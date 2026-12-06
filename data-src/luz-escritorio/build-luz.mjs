@@ -167,7 +167,7 @@ for (const [key, p] of byKey) {
     luz: round1(clamp(scoreLuz(p) + (adj.luz || 0))),
     ajuste: round1(clamp(scoreAjuste(p) + (adj.ajuste || 0))),
     pantalla: round1(clamp(scorePantalla(p) + (adj.pantalla || 0))),
-    popular: round1(clamp(scorePopular(p) - Math.min(2, (rv?.red_flags || []).filter(Boolean).length) + (adj.popular || 0)))
+    popular: round1(clamp(scorePopular(p) - Math.min(3, 1.5 * (rv?.red_flags || []).filter(Boolean).length) + (adj.popular || 0)))
   };
   const e = effLumens(p);
   p.stores.sort((a, b) => (a.price ?? 1e9) - (b.price ?? 1e9));

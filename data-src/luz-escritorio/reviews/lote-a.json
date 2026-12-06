@@ -1,0 +1,163 @@
+[
+  {
+    "name": "SKYLEO doble cabezal 2400 lm",
+    "verdict": "Mucha luz y muy regulable, pero Amazon la marca como «devuelta con frecuencia»: fallan mando, fuente y encendido.",
+    "user_pros": ["Ilumina mucho, mesa ancha", "Dos barras orientables", "Mando cómodo y memoria", "Montaje fácil con pinza"],
+    "user_cons": ["Mando y táctil fallan", "Pitido al cambiar ajustes", "Barras giran con un toque", "Brazos grandes, ocupa sitio"],
+    "red_flags": [
+      "Amazon.es la etiqueta como «Producto devuelto con frecuencia»",
+      "Varios casos de fallo a los 2-4 meses: fuente de alimentación que muere, fogonazos, deja de encender",
+      "Un solo mando controla todas las unidades (interfiere si hay varias)",
+      "Las opiniones mezclan la variante de 61 cm/12 W y fichas antiguas"
+    ],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": "Un comprador midió 24 W reales de consumo al máximo (reseña Amazon.de/BE); sin medición independiente de lúmenes, CRI ni parpadeo."},
+    "rating": 4.2,
+    "reviews": 1143,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/71PzNekg4pL._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B0DHYTRRLV",
+      "https://www.amazon.co.uk/dp/B0DHYTRRLV",
+      "https://www.amazon.de/dp/B0DHYTRRLV",
+      "https://www.amazon.com.be/dp/B0DHYTRRLV"
+    ],
+    "confidence": "media"
+  },
+  {
+    "name": "SKYLEO flexo arquitecto 1300 lm",
+    "verdict": "Muy bien valorada: buena luz para escritorio y pinza metálica firme. Algunos la ven justa de potencia y hay fallos al año.",
+    "user_pros": ["Buena luz y 5 tonos", "Pinza metálica muy firme", "Memoria y temporizador", "Barata y fácil de montar"],
+    "user_cons": ["El cabezal no gira en horizontal", "Mandos en el cable USB", "Sin cargador en algunas unidades", "Brillo máximo justo para algunos"],
+    "red_flags": [
+      "Casos de parpadeo o muerte a los 2-12 meses (fuente quemada)",
+      "Un usuario midió 7,6 W reales frente a los 12 W anunciados: la potencia está inflada"
+    ],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": "Usuario de Amazon.de midió 7,6 W máximos con fuente 5 V/2 A (anuncia 12 W); sin medición independiente de lúmenes ni CRI."},
+    "rating": 4.6,
+    "reviews": 2922,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/81BmsA+gTML._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B0D1DLY4H4",
+      "https://www.amazon.de/dp/B0D1DLY4H4",
+      "https://www.amazon.co.uk/dp/B0D1DLY4H4",
+      "https://www.youtube.com/watch?v=SMBKdonuDfU"
+    ],
+    "confidence": "media"
+  },
+  {
+    "name": "SKYLEO Flexo LED con pinza (Clip)",
+    "verdict": "Superventas barato y práctico, pero como luz única se queda corto y la durabilidad es su punto débil según las reseñas.",
+    "user_pros": ["Muy barato y compacto", "Pinza que no ocupa mesa", "Tonos y brillo regulables", "Sirve de luz de apoyo"],
+    "user_cons": ["Poca luz como única fuente", "Botón y USB frágiles", "No recuerda el brillo", "Cargador de poca calidad"],
+    "red_flags": [
+      "Amazon resume la durabilidad como negativa: deja de funcionar o parpadea a los pocos meses",
+      "Quejas de conector USB que se calienta y de fuentes dañadas"
+    ],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": null},
+    "rating": 4.3,
+    "reviews": 6581,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/61+M7Z-G-HS._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B08HV2JNNN",
+      "https://www.amazon.de/dp/B08HV2JNNN",
+      "https://www.amazon.co.uk/dp/B08HV2JNNN",
+      "https://www.youtube.com/watch?v=YgXpMEOXn7c"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "name": "Jeebel doble cabezal 24W 78 cm",
+    "verdict": "Pocas reseñas pero casi todas buenas: ilumina mucho la mesa, mando útil y vendedor atento. Sin quejas repetidas.",
+    "user_pros": ["Luz potente y amplia", "Mando y modos automáticos", "Sobrepasa monitores de 27\"", "Vendedor resolutivo"],
+    "user_cons": ["Parece endeble al principio", "Algún usuario pide más brillo", "Pocas reseñas en España"],
+    "red_flags": [],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": null},
+    "rating": 4.6,
+    "reviews": 197,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/815Np8xwWwL._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B0CY22QQCT",
+      "https://www.amazon.de/dp/B0CY22QQCT",
+      "https://www.amazon.se/-/en/dp/B0DWF8MVGR"
+    ],
+    "confidence": "baja"
+  },
+  {
+    "name": "YICAIZI 24W 80 cm con pinza",
+    "verdict": "Ilumina mesas grandes y gusta, pero hay quejas de calidad: parpadeo al cargar por USB, montaje duro y unidades que fallan.",
+    "user_pros": ["Alumbra toda la mesa", "Mando a distancia útil", "Puertos USB-A y USB-C", "Buen precio"],
+    "user_cons": ["Mando de plástico flojo", "Barras no giran en horizontal", "Cuesta encajar las barras", "Pinza poco estable"],
+    "red_flags": [
+      "Un usuario la devolvió porque parpadea al cargar un móvil en su puerto USB",
+      "Varias unidades llegaron sin funcionar o con un cable desoldado"
+    ],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": "Sin medición independiente; parpadeo leve reportado por un usuario solo con un dispositivo cargando en el USB."},
+    "rating": 4.4,
+    "reviews": 375,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/71JtN-jHlcL._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B0FB99V6G5",
+      "https://www.amazon.de/dp/B0FB99V6G5",
+      "https://www.amazon.it/dp/B0FB99V6G5",
+      "https://www.amazon.fr/dp/B0FB99V6G5"
+    ],
+    "confidence": "baja"
+  },
+  {
+    "name": "Hensam doble cabezal arquitecto",
+    "verdict": "Pocas reseñas; gusta su luz y movilidad para manualidades, pero hay quejas de plástico frágil que se agrieta.",
+    "user_pros": ["Buena luz para manualidades", "Dos barras orientables", "Control táctil sencillo", "Fácil de montar"],
+    "user_cons": ["Plástico frágil en uniones", "Le falta algo de potencia", "Pocas reseñas", "Color mediocre (CRI 83)"],
+    "red_flags": ["Varias reseñas de piezas de plástico que se agrietan o rompen al orientar las barras"],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": null},
+    "rating": 4.6,
+    "reviews": 173,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/71NREUDIZYL._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B0D22V6Y3B",
+      "https://www.amazon.fr/dp/B0D22V6Y3B"
+    ],
+    "confidence": "baja"
+  },
+  {
+    "name": "EYOCEAN arquitecto doble fuente",
+    "verdict": "Muy bien valorada y sin quejas repetidas: sólida, articulaciones que aguantan y pinza firme. Luz correcta, no enorme.",
+    "user_pros": ["Robusta, aluminio", "Articulaciones que no ceden", "Pinza firme en mesas gruesas", "Mando y dos luces separadas"],
+    "user_cons": ["Mando casi imprescindible", "Pilas del mando no incluidas", "Brazos algo cortos", "Brillo correcto, no extremo"],
+    "red_flags": [],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": "Sin medición independiente; la cifra de reseñas en Amazon.es puede incluir variantes (hay reseñas de una versión de 10 W)."},
+    "rating": 4.6,
+    "reviews": 3881,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/7149ki2Px2L._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B09ZHYNYB9",
+      "https://www.amazon.de/dp/B09ZHYNYB9",
+      "https://www.amazon.it/dp/B09ZHYNYB9"
+    ],
+    "confidence": "media"
+  },
+  {
+    "name": "EYOCEAN cuello de cisne CRI95",
+    "verdict": "La mejor valorada del lote: discreta, sólida y duradera (reseñas de hasta 5 años). Luz buena, sin ser la más potente.",
+    "user_pros": ["Muy fiable a largo plazo", "Cuello firme, no se cae", "Mando y memoria", "CRI>95 anunciado"],
+    "user_cons": ["Haz ancho: deslumbra al leer", "Potencia media (1000 lm)", "Cabezal de solo 34 cm"],
+    "red_flags": [],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": "Sin medición independiente; la ficha anuncia CRI>95 y 1000 lm."},
+    "rating": 4.7,
+    "reviews": 1659,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/61OWcVpGnlL._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B09HVCP5HZ",
+      "https://www.amazon.fr/dp/B09HVCP5HZ",
+      "https://www.amazon.de/dp/B09HVCP5HZ"
+    ],
+    "confidence": "media"
+  }
+]

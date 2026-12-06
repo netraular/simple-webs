@@ -51,7 +51,7 @@ button,select,input{font:inherit;color:inherit}
 .lampart .beam{fill:var(--glow);opacity:.55}
 
 /* ---- overview ---- */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:16px}
 .stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .stat b{display:block;font-family:Fraunces,serif;font-size:28px;line-height:1.1}
 .stat span{color:var(--mute);font-size:13px}
@@ -92,6 +92,13 @@ details summary{cursor:pointer;color:var(--mute);font-size:14px;font-weight:600;
 .ctl input[type=range]{accent-color:var(--accent);width:130px}
 .ctl output{color:var(--ink);min-width:52px}
 .count{margin-left:auto;font-size:13px;color:var(--mute)}
+.ctl.chk input{accent-color:var(--accent);width:16px;height:16px;margin:0}
+.ctl.search input{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:6px 10px;width:190px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.morewrap{display:flex;justify-content:center;margin-top:16px}
+.morebtn{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:10px 22px;font-weight:700;cursor:pointer;box-shadow:var(--shadow)}
+.chip.warn{background:color-mix(in srgb,var(--glow) 35%,transparent)}
+.buy a{white-space:nowrap}.buy small{font-weight:400;color:var(--mute)}
 
 /* ---- list ---- */
 .list{display:grid;gap:12px}
@@ -227,10 +234,16 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
   <label class="ctl">Tipo
     <select id="type"><option value="">Todos</option></select>
   </label>
+  <label class="ctl">Tienda
+    <select id="store"><option value="">Todas</option></select>
+  </label>
+  <label class="ctl chk"><input type="checkbox" id="cri95"> Solo CRI 95+</label>
+  <label class="ctl search"><span class="sr">Buscar</span><input type="search" id="q" placeholder="Buscar marca o modelo" autocomplete="off"></label>
   <span class="count" id="count" aria-live="polite"></span>
 </div>
 
 <section class="list" id="list" aria-label="Lámparas"></section>
+<div class="morewrap"><button type="button" id="more" class="morebtn" hidden></button></div>
 
 <div class="more">
   <details>
@@ -263,7 +276,7 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
 
 <script>
 "use strict";
-const CHECKED = "6 de diciembre de 2026";
+let CHECKED = "";
 
 /* Tipos: color + forma (identidad nunca solo por color) */
 const TYPES = {
@@ -273,110 +286,7 @@ const TYPES = {
 };
 
 /* s = notas 0-10: color (CRI y temperatura), luz (intensidad y cobertura), ajuste (brazo, alcance, montaje), pantalla (sin reflejos ni parpadeo, cómoda con el monitor) */
-const DATA = [
-  {id:"r9", name:"Redgrass R9 Desk Lamp", short:"Redgrass R9", type:"hobby", price:279.99, priceNote:"Tienda oficial, envío gratis en la UE",
-   stores:[{s:"Redgrass ES",u:"https://www.redgrasscreative.com/es/producto/redgrass-r9-desk-lamp"}],
-   cri:98.5, cct:[5000,5000], light:"1800 lm · 3700 lx a 45 cm", mount:"Pinza", reach:"brazo ~1 m", extras:"2 barras",
-   rating:4.95, reviews:144, ratingSrc:"web oficial", s:{color:10,luz:10,ajuste:9,pantalla:6},
-   why:"La referencia para pintar: color casi perfecto y dos barras que borran las sombras.",
-   pros:["El mejor color (R9 = 98)","Dos barras: sin sombra de la mano"], cons:["Cara","Solo 5000 K, sin luz cálida"]},
-  {id:"neatfi-pro", name:"Neatfi Pro XL CRI 95", short:"Neatfi Pro XL", type:"hobby", price:169.95, priceNote:"Precio de Amazon.de; en Amazon.es aparece sin oferta destacada",
-   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B0GCM87MHJ"},{s:"Amazon.de",u:"https://www.amazon.de/dp/B0GCM87MHJ"}],
-   cri:95, cct:[3000,6000], light:"2500 lm", mount:"Pinza", reach:"cabezal de 56 cm", extras:"",
-   rating:null, s:{color:8,luz:9.5,ajuste:8,pantalla:6},
-   why:"Mucha luz, cabezal muy ancho y temperatura regulable para pintar y estudiar.",
-   pros:["Ilumina toda la mesa","Cálida o fría, CRI 95"], cons:["Cabezal voluminoso","Versión nueva, pocas opiniones"]},
-  {id:"honeywell", name:"Honeywell HJ1 Sunturalux", short:"Honeywell HJ1", type:"brazo", price:94, priceNote:"Aprox. (idealo.de); disponibilidad irregular en España",
-   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B0DXKVG6WF"}],
-   cri:97, cct:[3000,5700], light:"1200 lm", mount:"Pinza", reach:"cabezal de 80 cm", extras:"",
-   rating:4.8, reviews:53, ratingSrc:"Amazon.es", s:{color:8.5,luz:8,ajuste:7.5,pantalla:7},
-   why:"CRI 97 y una barra de 80 cm por menos de 100 €.",
-   pros:["CRI 97 a precio medio","Barra ancha, sin parpadeo"], cons:["Pocas opiniones en España","Stock irregular"]},
-  {id:"benq-ereading", name:"BenQ e-Reading LED", short:"BenQ e-Reading", type:"brazo", price:229, priceNote:"Amazon (vía idealo.es); la pinza va aparte",
-   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B017NOD9KI"},{s:"BenQ ES",u:"https://www.benq.eu/es-es/lighting/e-reading-desk-lamp/e-reading.html"}],
-   cri:95, cct:[2700,5700], light:"900 lm · 1600 lx a 45 cm", mount:"Base (pinza opcional)", reach:"cubre 90 cm", extras:"Modo pantalla",
-   rating:4.6, reviews:null, ratingSrc:"Amazon.com", s:{color:7,luz:7.5,ajuste:6.5,pantalla:9.5},
-   why:"La más cómoda con el ordenador y los apuntes; luz amplia y sin reflejos.",
-   pros:["Modo pantalla sin reflejos","Luz uniforme en 90 cm"], cons:["Máx. 5700 K","Cara; pinza aparte"]},
-  {id:"r9-solo", name:"Redgrass R9 Solo", short:"R9 Solo", type:"hobby", price:179.99, priceNote:"Tienda oficial; pinza 19,99 € aparte",
-   stores:[{s:"Redgrass ES",u:"https://www.redgrasscreative.com/es/producto/redgrass-r9-solo-desk-lamp"}],
-   cri:98.5, cct:[5000,5000], light:"1100 lm", mount:"Base (pinza opcional)", reach:"", extras:"Plegable",
-   rating:4.68, reviews:31, ratingSrc:"web oficial", s:{color:10,luz:7,ajuste:6.5,pantalla:6},
-   why:"El mismo color que la R9 con una sola barra y 100 € menos.",
-   pros:["Mismo color que la R9","Compacta y transportable"], cons:["Una barra: más sombra","Solo 5000 K"]},
-  {id:"slimline4", name:"Daylight Slimline 4", short:"Slimline 4", type:"hobby", price:159.99, priceNote:"Tienda Daylight EU; envío a España sin confirmar",
-   stores:[{s:"Daylight EU",u:"https://daylightcompany.com/eu/product/slimline-4-table-lamp-brushed-steel"},{s:"Piranha Supplies",u:"https://piranhasupplies.com/en/products/daylight-slimline-4-table"}],
-   cri:95, cct:[6000,6000], light:"1000 lm · 3200 lx a 30 cm", mount:"Pinza (base aparte)", reach:"", extras:"USB-C",
-   rating:null, s:{color:8,luz:7,ajuste:7.5,pantalla:5},
-   why:"Clásica de manualidades: fina, luz difusa y CRI 95.",
-   pros:["Luz suave y difusa","Puerto USB-C"], cons:["Fija a 6000 K, fría para leer","Base aparte"]},
-  {id:"halo2", name:"BenQ ScreenBar Halo 2", short:"ScreenBar Halo 2", type:"barra", price:179, priceNote:"PcComponentes / idealo.es",
-   stores:[{s:"PcComponentes",u:"https://www.pccomponentes.com/luz-de-pantalla-benq-screenbar-halo-2-gris-control-inalambrico-sin-deslumbramiento"},{s:"Amazon.es",u:"https://www.amazon.es/dp/B0DK59YKRS"},{s:"BenQ ES",u:"https://www.benq.eu/es-es/lighting/monitor-light/screenbar-halo-2/buy.html"}],
-   cri:95, cct:[2700,6500], light:"1200 lm · 85×50 cm a 500 lx", mount:"Sobre el monitor", reach:"", extras:"Mando + luz trasera",
-   rating:4.8, reviews:1447, ratingSrc:"Amazon.es", s:{color:8,luz:6.5,ajuste:2.5,pantalla:10},
-   why:"La mejor para la pantalla; no ocupa mesa, pero no se orienta a la pieza.",
-   pros:["Cero reflejos en el monitor","Mando dial y luz trasera"], cons:["No se puede orientar","Cara para una barra"]},
-  {id:"xiaomi-lamp2", name:"Xiaomi LED Desk Lamp 2", short:"Xiaomi Lamp 2", type:"brazo", price:47.1, priceNote:"Desde idealo.es",
-   stores:[{s:"Xiaomi ES",u:"https://www.mi.com/es/product/xiaomi-led-desk-lamp-2"}],
-   cri:95, cct:[2700,5100], light:"10 W · cabezal de 60 cm", mount:"Base", reach:"solo inclina 25°", extras:"App y Alexa",
-   rating:null, s:{color:7,luz:6,ajuste:3.5,pantalla:8},
-   why:"Barata, Ra 95 y sin parpadeo; buena para estudiar.",
-   pros:["Ra 95 y sin parpadeo","Precio contenido"], cons:["No se acerca a la pieza","Máx. 5100 K"]},
-  {id:"tertial", name:"2× IKEA TERTIAL + bombillas CRI 90", short:"2× TERTIAL", type:"brazo", price:40, priceNote:"Estimación: 2 × 9,99 € + 2 bombillas E27 de ~8 €",
-   stores:[{s:"IKEA ES",u:"https://www.ikea.com/es/es/p/tertial-flexo-de-trabajo-gris-oscuro-50355395/"}],
-   cri:90, cct:null, light:"~1000 lm por bombilla", mount:"2 pinzas", reach:"", extras:"Luz cruzada",
-   rating:4.6, reviews:2207, ratingSrc:"IKEA ES", s:{color:5.5,luz:8,ajuste:8,pantalla:3},
-   why:"El truco clásico de los pintores: dos flexos cruzados, casi sin sombras.",
-   pros:["Muy barato","Dos focos: casi sin sombras"], cons:["Depende de la bombilla","Bombilla a la vista, deslumbra"]},
-  {id:"screenbar-pro", name:"BenQ ScreenBar Pro", short:"ScreenBar Pro", type:"barra", price:139, priceNote:"PcComponentes / idealo.es",
-   stores:[{s:"PcComponentes",u:"https://www.pccomponentes.com/luz-de-pantalla-benq-screenbar-pro-regulable-usb-1000-lm-cri95-botones"},{s:"Amazon.es",u:"https://www.amazon.es/dp/B0CZ9P1QW9"}],
-   cri:95, cct:[2700,6500], light:"1000 lm", mount:"Sobre el monitor", reach:"", extras:"Sensor de presencia",
-   rating:4.7, reviews:1360, ratingSrc:"Amazon.es", s:{color:8,luz:6,ajuste:2.5,pantalla:9.5},
-   why:"Casi la Halo 2 por 40 € menos, sin mando.",
-   pros:["Se enciende al sentarte","Sin reflejos"], cons:["Sin mando","No se orienta"]},
-  {id:"dyson", name:"Dyson Solarcycle Morph", short:"Dyson Morph", type:"brazo", price:399, priceNote:"Desde idealo.es (versión de sobremesa)",
-   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B0C4KMDNWF"},{s:"Dyson ES",u:"https://www.dyson.es/iluminacion/solarcycle-morph"}],
-   cri:90, cct:[2700,6500], light:"850 lm · 1546 lx", mount:"Base", reach:"brazo de 41 cm", extras:"Sigue la luz del día",
-   rating:4, reviews:null, ratingSrc:"TechRadar", s:{color:5,luz:7,ajuste:7.5,pantalla:7.5},
-   why:"Preciosa y muy versátil, pero CRI 90 (R9 = 48): floja para pintar.",
-   pros:["2700–6500 K","Muy bien construida"], cons:["Rojos pobres (R9 48)","Carísima"]},
-  {id:"gsw-arch", name:"Green Stuff World Hobby Arch", short:"GSW Arch", type:"hobby", price:67.5, priceNote:"Tienda oficial (10 % dto.; PVP 75 €)",
-   stores:[{s:"Green Stuff World",u:"https://www.greenstuffworld.com/en/arch-lamps/2516-hobby-arch-led-lamp-darth-black.html"}],
-   cri:null, cct:[6000,6500], light:"24 W · arco de 73 cm", mount:"Sobre la mesa", reach:"", extras:"Soporte cámara",
-   rating:4.92, reviews:null, ratingSrc:"web oficial", s:{color:5,luz:7.5,ajuste:4,pantalla:4},
-   why:"Arco de luz española y barata, sin sombras desde arriba.",
-   pros:["Luz pareja, sin sombras","Marca española"], cons:["CRI impreciso (80–95)","Solo luz fría"]},
-  {id:"skyleo", name:"SKYLEO flexo arquitecto 1300 lm", short:"SKYLEO", type:"brazo", price:29.99, priceNote:"Visto en Amazon.ie; precio en España sin confirmar",
-   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B0D1DLY4H4"}],
-   cri:90, cct:null, light:"1300 lm · barra de 42 cm", mount:"Pinza", reach:"hasta 80 cm", extras:"",
-   rating:4.6, reviews:2922, ratingSrc:"Amazon.es", s:{color:5,luz:7,ajuste:7.5,pantalla:5.5},
-   why:"La más barata con brazo largo y pinza.",
-   pros:["Muy barata","Brazo largo con pinza"], cons:["CRI 90","Kelvin sin publicar"]},
-  {id:"neatfi-lupa", name:"Neatfi XL Bifocal (lupa)", short:"Neatfi lupa", type:"hobby", price:152.96, priceNote:"Amazon.es, oferta más baja (versión sin CCT)",
-   stores:[{s:"Amazon.es",u:"https://www.amazon.es/s?k=neatfi+xl+bifocal"}],
-   cri:null, cct:null, light:"1600 lm", mount:"Pinza", reach:"brazo de 91 cm", magnifier:true, extras:"5D + 20D",
-   rating:4.4, reviews:424, ratingSrc:"Amazon.es", s:{color:4,luz:6,ajuste:8.5,pantalla:3},
-   why:"Para ojos y caras: lupa grande con brazo muy largo.",
-   pros:["Lupa grande, manos libres","Brazo de 91 cm"], cons:["CRI sin publicar","Lente acrílica"]},
-  {id:"unopro", name:"Daylight UnoPro (pinza)", short:"UnoPro", type:"hobby", price:42.99, priceNote:"Cultura (FR); en Amazon.es sin precio visible",
-   stores:[{s:"Cultura",u:"https://www.cultura.com/p-pince-unopro-daylight-10850244.html"}],
-   cri:95, cct:[6000,6000], light:"1150 lx a 30 cm", mount:"Pinza", reach:"cuello de ~37 cm", extras:"",
-   rating:null, s:{color:7.5,luz:4.5,ajuste:5,pantalla:5},
-   why:"CRI 95 barato como segunda luz de apoyo.",
-   pros:["CRI 95 por poco","Marca de manualidades"], cons:["Poca luz y cobertura","Fija a 6000 K"]},
-  {id:"quntis-bar", name:"Quntis ScreenLinear", short:"Quntis", type:"barra", price:41.96, priceNote:"Amazon.es (versión táctil de 40 cm)",
-   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B08HMLKS2N"}],
-   cri:95, cct:[3000,6500], light:"\"900 lx\" (sin distancia)", mount:"Sobre el monitor", reach:"", extras:"",
-   rating:4.6, reviews:19124, ratingSrc:"Amazon.es", s:{color:6.5,luz:4,ajuste:2,pantalla:7.5},
-   why:"Barra barata para la pantalla.",
-   pros:["Barata","Muchísimas opiniones"], cons:["Datos poco verificables","Poca luz para pintar"]},
-  {id:"xiaomi-bar", name:"Xiaomi Mi Monitor Light Bar", short:"Xiaomi barra", type:"barra", price:38.2, priceNote:"Desde idealo.es (+ envío)",
-   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B08W2C5W59"},{s:"Xiaomi ES",u:"https://www.mi.com/es/product/mi-computer-monitor-light-bar/"}],
-   cri:95, cct:[2700,6500], light:"270 lm", mount:"Sobre el monitor", reach:"", extras:"Mando dial",
-   rating:4.6, reviews:6312, ratingSrc:"Amazon.es", s:{color:7,luz:3,ajuste:2,pantalla:8.5},
-   why:"La barra barata de referencia para el teclado.",
-   pros:["Muy barata","Mando dial, sin parpadeo"], cons:["Solo 270 lm","No sirve para pintar"]}
-];
+let DATA = [];  /* se carga de data/luz-escritorio.json (data-src/luz-escritorio/build-luz.mjs) */
 const TIPS = [
   "<b>CRI 95 o más</b>, y mejor si publican el R9 (rojos).",
   "<b>5000–6500 K</b> para pintar; <b>2700–4000 K</b> para leer de noche. Regulable = las dos cosas.",
@@ -410,6 +320,7 @@ const PROFILES = {
 const CRIT = [["color","Color"],["luz","Luz"],["ajuste","Ajuste"],["pantalla","Pantalla"],["precio","Precio"]];
 
 const $ = s => document.querySelector(s);
+const norm = s => String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const eur = n => { const f = Number.isInteger(n) || n >= 100 ? 0 : 2; return n.toLocaleString("es-ES",{minimumFractionDigits:f,maximumFractionDigits:f}) + " €"; };
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
@@ -421,7 +332,8 @@ const scoreOf = (d, prof) => {
   return Math.round(10 * Object.keys(w).reduce((a,k) => a + w[k]*s[k], 0));
 };
 
-const state = {prof:"todo", sort:"score", budget:300, type:"", picked:new Set()};
+const PAGE = 24;
+const state = {prof:"todo", sort:"score", budget:300, type:"", store:"", cri95:false, q:"", limit:PAGE, picked:new Set()};
 
 /* ---------- shapes ---------- */
 function shapeSVG(type, x, y, r, extra=""){
@@ -443,6 +355,7 @@ function renderOverview(){
   $("#stats").innerHTML = [
     [DATA.length, "lámparas comparadas"],
     [`${Math.round(Math.min(...prices))}–${Math.round(Math.max(...prices))} €`, "rango de precios"],
+    [new Set(DATA.flatMap(d => d.stores.map(s => s.s))).size, "tiendas"],
     [hiCri, "con CRI 95 o más"],
     [eur(r[0].d.price), "cuesta la recomendada"]
   ].map(([b,s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
@@ -493,7 +406,7 @@ function renderChart(){
     let s = shapeSVG(d.type, cx, cy, top.has(d.id)?8:6.5, `class="dot" data-id="${d.id}" tabindex="0" role="button" aria-label="${esc(d.name)}: ${sc} puntos, ${eur(d.price)}"`);
     if (top.has(d.id)) {
       const right = cx < W*0.72;
-      s += `<text class="lbl" x="${cx + (right?13:-13)}" y="${cy+4}" text-anchor="${right?"start":"end"}">${esc(d.short||d.name)}</text>`;
+      s += `<text class="lbl" x="${cx + (right?13:-13)}" y="${cy+4}" text-anchor="${right?"start":"end"}">${esc(shortName(d))}</text>`;
     }
     return s;
   }).join("");
@@ -516,6 +429,16 @@ function renderChart(){
 
 /* ---------- list ---------- */
 const luzVal = d => d.s.luz;
+const MOUNT = {pinza:"Pinza", base:"Base", ambos:"Pinza o base", monitor:"Sobre el monitor"};
+const fmtN = n => n.toLocaleString("es-ES");
+function lightTxt(d){
+  const a = [];
+  if (d.lumens) a.push(`${fmtN(d.lumens)} lm`); else if (d.lmEst) a.push(`~${fmtN(d.lmEst)} lm (estimado)`);
+  if (d.lux) a.push(`${fmtN(d.lux)} lx${d.luxCm ? ` a ${d.luxCm} cm` : ""}`);
+  return a.join(" · ");
+}
+const sizeTxt = d => d.reach ? `alcance ${d.reach} cm` : d.headCm ? `cabezal ${d.headCm} cm` : "";
+const shortName = d => d.name.length > 24 ? d.name.slice(0, 22).trim() + "…" : d.name;
 function cctBar(d){
   if (!d.cct) return `<p class="note">Temperatura de color: sin dato</p>`;
   const lo = 2500, hi = 7000, pct = k => (Math.min(hi,Math.max(lo,k))-lo)/(hi-lo)*100;
@@ -524,10 +447,18 @@ function cctBar(d){
   return `<div class="cct" title="Temperatura de color"><div class="bar"><span class="rng" style="left:calc(${a}% - 3px);width:calc(${Math.max(b-a,0)}% + 6px)"></span></div>
     <div class="ax"><span>cálida</span><span>${lbl}</span><span>fría</span></div></div>`;
 }
+function filtered(){
+  const q = norm(state.q);
+  return ranked(state.prof).filter(({d}) => inBudget(d)
+    && (!state.type || d.type === state.type)
+    && (!state.store || d.stores.some(s => s.s === state.store))
+    && (!state.cri95 || (d.cri || 0) >= 95)
+    && (!q || norm(d.name + " " + (d.brand || "")).includes(q)));
+}
 function renderList(){
   const r = ranked(state.prof);
   const pos = new Map(r.map((o,i) => [o.d.id, i+1]));
-  let rows = r.filter(({d}) => inBudget(d) && (!state.type || d.type === state.type));
+  const rows = filtered();
   const by = {
     score: (a,b) => b.sc - a.sc,
     price: (a,b) => a.d.price - b.d.price,
@@ -536,17 +467,24 @@ function renderList(){
   }[state.sort];
   rows.sort(by);
   $("#count").textContent = `${rows.length} de ${DATA.length}`;
-  if (!rows.length) { $("#list").innerHTML = `<p class="empty">Ninguna lámpara con estos filtros. Sube el presupuesto.</p>`; return; }
-  $("#list").innerHTML = rows.map(({d,sc}) => {
+  const more = $("#more");
+  if (!rows.length) { $("#list").innerHTML = `<p class="empty">Ninguna lámpara con estos filtros.</p>`; more.hidden = true; return; }
+  const shown = rows.slice(0, state.limit);
+  more.hidden = rows.length <= state.limit;
+  more.textContent = `Ver ${Math.min(PAGE, rows.length - state.limit)} más (quedan ${rows.length - state.limit})`;
+  $("#list").innerHTML = shown.map(({d,sc}) => {
     const s = subs(d);
     const chips = [
-      d.cri ? `<span class="chip">CRI <b>${d.cri}</b></span>` : `<span class="chip">CRI <b>?</b></span>`,
-      d.light ? `<span class="chip">☀ ${esc(d.light)}</span>` : "",
-      d.mount ? `<span class="chip">${esc(d.mount)}</span>` : "",
-      d.reach ? `<span class="chip">↔ ${esc(d.reach)}</span>` : "",
-      d.magnifier ? `<span class="chip">🔍 Lupa</span>` : "",
-      d.extras ? `<span class="chip">${esc(d.extras)}</span>` : ""
+      `<span class="chip">CRI <b>${d.cri ?? "?"}</b>${d.r9 != null ? ` · R9 ${d.r9}` : ""}</span>`,
+      lightTxt(d) ? `<span class="chip">☀ ${esc(lightTxt(d))}</span>` : "",
+      d.mount ? `<span class="chip">${MOUNT[d.mount] || esc(d.mount)}</span>` : "",
+      sizeTxt(d) ? `<span class="chip">↔ ${esc(sizeTxt(d))}</span>` : "",
+      d.heads >= 2 ? `<span class="chip">${d.heads} focos</span>` : "",
+      d.magnifier ? `<span class="chip">🔍 Lupa${d.diopters ? " " + esc(d.diopters) : ""}</span>` : "",
+      d.flicker === true ? `<span class="chip">Sin parpadeo</span>` : "",
+      d.screen && d.type !== "barra" ? `<span class="chip">Sin reflejos en pantalla</span>` : ""
     ].join("");
+    const stores = d.stores.slice(0, 4).map(st => `<a href="${esc(st.u)}" target="_blank" rel="noopener nofollow">${esc(st.s)}${st.price ? ` <small>${eur(st.price)}</small>` : ""} ↗</a>`).join("");
     return `<article class="card" id="p-${d.id}">
       <div class="rank" aria-label="Puesto ${pos.get(d.id)}">${pos.get(d.id)}</div>
       <div>
@@ -559,9 +497,9 @@ function renderList(){
       <div class="side">
         <div class="score"><b>${sc}</b><span>/100 · ${PROFILES[state.prof].name}</span></div>
         <div class="subs">${CRIT.map(([k,n]) => `<div><span>${n}</span><span class="t"><i style="width:${s[k]*10}%"></i></span><em>${Math.round(s[k])}</em></div>`).join("")}</div>
-        <div><span class="price">${eur(d.price)}</span>${d.priceNote ? `<div class="note">${esc(d.priceNote)}</div>` : ""}</div>
-        <div class="buy">${d.stores.map(st => `<a href="${esc(st.u)}" target="_blank" rel="noopener nofollow">${esc(st.s)} ↗</a>`).join("")}</div>
-        ${d.rating ? `<div class="note">★ ${d.rating.toLocaleString("es-ES")} · ${d.reviews ? `${d.reviews.toLocaleString("es-ES")} opiniones, ` : ""}${esc(d.ratingSrc||"")}</div>` : ""}
+        <div><span class="price">${eur(d.price)}</span>${d.priceConf === "baja" ? ` <span class="chip warn">orientativo</span>` : ""}${d.priceNote ? `<div class="note">${esc(d.priceNote)}</div>` : ""}</div>
+        <div class="buy">${stores}</div>
+        ${d.rating ? `<div class="note">★ ${d.rating.toLocaleString("es-ES")} · ${d.reviews ? `${fmtN(d.reviews)} opiniones, ` : ""}${esc(d.ratingSrc||"")}</div>` : ""}
         <label class="cmp"><input type="checkbox" data-pick="${d.id}" ${state.picked.has(d.id)?"checked":""}> Comparar</label>
       </div>
     </article>`;
@@ -584,9 +522,11 @@ function openCompare(){
     ["CRI", d => d.cri, "max"],
     ["Temperatura", d => d.cct ? (d.cct[0]===d.cct[1] ? `${d.cct[0]} K` : `${d.cct[0]}–${d.cct[1]} K`) : "?"],
     ...CRIT.map(([k,n]) => [`Nota ${n.toLowerCase()}`, d => Math.round(subs(d)[k]), "max"]),
-    ["Luz", d => d.light || "?"],
-    ["Montaje", d => d.mount || "?"],
-    ["Alcance", d => d.reach || "?"],
+    ["Luz", d => lightTxt(d) || "?"],
+    ["Montaje", d => MOUNT[d.mount] || "?"],
+    ["Tamaño", d => sizeTxt(d) || "?"],
+    ["Sin parpadeo", d => d.flicker === true ? "Sí" : d.flicker === false ? "No" : "?"],
+    ["Tiendas", d => d.stores.map(x => x.s).join(", ")],
     ["Lupa", d => d.magnifier ? "Sí" : "No"],
     ["A favor", d => d.pros.join(" · ")],
     ["En contra", d => d.cons.join(" · ")]
@@ -604,10 +544,15 @@ function openCompare(){
 /* ---------- misc ---------- */
 function jump(id){
   const t = DATA.find(d=>d.id===id);
-  if (!inBudget(t) || (state.type && t.type !== state.type)) {
-    state.budget = 300; state.type = ""; $("#budget").value = 300; $("#type").value = ""; syncBudget(); renderList();
+  let idx = filtered().findIndex(o => o.d.id === id);
+  if (idx < 0) {
+    Object.assign(state, {budget:300, type:"", store:"", cri95:false, q:""});
+    $("#budget").value = 300; $("#type").value = ""; $("#store").value = ""; $("#cri95").checked = false; $("#q").value = "";
+    syncBudget();
   }
-  const el = document.getElementById("p-"+id); if (!el) return;
+  if (!document.getElementById("p-"+id)) { state.limit = Math.max(state.limit, DATA.length); }
+  renderList(); renderCbar();
+  const el = document.getElementById("p-"+id); if (!el || !t) return;
   el.scrollIntoView({block:"start"}); el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash");
 }
 const inBudget = d => state.budget >= 300 || d.price <= state.budget;
@@ -621,7 +566,7 @@ function setTheme(t){
   try { localStorage.setItem("luz-theme", t); } catch {}
 }
 
-function init(){
+async function init(){
   let t = null; try { t = localStorage.getItem("luz-theme"); } catch {}
   setTheme(t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
   $("#theme").addEventListener("click", () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
@@ -633,12 +578,30 @@ function init(){
     document.querySelectorAll("[data-prof]").forEach(x => x.setAttribute("aria-pressed", x === b));
     renderAll();
   });
+  try {
+    const res = await fetch("data/luz-escritorio.json", {cache:"no-cache"});
+    if (!res.ok) throw new Error(res.status);
+    const j = await res.json();
+    DATA = j.products;
+    CHECKED = new Date(j.checked + "T12:00:00").toLocaleDateString("es-ES", {day:"numeric", month:"long", year:"numeric"});
+  } catch (err) {
+    $("#list").innerHTML = `<p class="empty">No se pudieron cargar los datos (${esc(err.message)}).</p>`;
+    return;
+  }
+  const storeCount = new Map();
+  DATA.forEach(d => new Set(d.stores.map(s => s.s)).forEach(s => storeCount.set(s, (storeCount.get(s)||0) + 1)));
+  $("#store").insertAdjacentHTML("beforeend", [...storeCount].sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0])).map(([n,c]) => `<option value="${esc(n)}">${esc(n)} (${c})</option>`).join(""));
   $("#type").insertAdjacentHTML("beforeend", Object.entries(TYPES).filter(([k]) => DATA.some(d=>d.type===k)).map(([k,t]) => `<option value="${k}">${t.name}</option>`).join(""));
   $("#legend").innerHTML = Object.entries(TYPES).filter(([k]) => DATA.some(d=>d.type===k)).map(([k,t]) => `<span>${swatch(k)} ${t.name}</span>`).join("");
   $("#budget").value = state.budget; syncBudget();
-  $("#budget").addEventListener("input", e => { state.budget = +e.target.value; syncBudget(); renderList(); renderCbar(); });
-  $("#sort").addEventListener("change", e => { state.sort = e.target.value; renderList(); renderCbar(); });
-  $("#type").addEventListener("change", e => { state.type = e.target.value; renderList(); renderCbar(); });
+  const refilter = () => { state.limit = PAGE; renderList(); renderCbar(); };
+  $("#budget").addEventListener("input", e => { state.budget = +e.target.value; syncBudget(); refilter(); });
+  $("#sort").addEventListener("change", e => { state.sort = e.target.value; refilter(); });
+  $("#type").addEventListener("change", e => { state.type = e.target.value; refilter(); });
+  $("#store").addEventListener("change", e => { state.store = e.target.value; refilter(); });
+  $("#cri95").addEventListener("change", e => { state.cri95 = e.target.checked; refilter(); });
+  $("#q").addEventListener("input", e => { state.q = e.target.value.trim(); refilter(); });
+  $("#more").addEventListener("click", () => { state.limit += PAGE; renderList(); renderCbar(); });
   $("#list").addEventListener("change", e => {
     const id = e.target.dataset.pick; if (!id) return;
     e.target.checked ? state.picked.add(id) : state.picked.delete(id); renderCbar();

@@ -1,0 +1,174 @@
+// Junta raw/*.json (un fichero por barrido de tiendas), quita duplicados, calcula
+// las notas 0-10 con reglas fijas a partir de las especificaciones y escribe
+// ../../pages/data/luz-escritorio.json. Formato de entrada: SCHEMA.md.
+// Ajustes manuales (fusiones, exclusiones, retoques de nota): overrides.json.
+import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const here = dirname(fileURLToPath(import.meta.url));
+const OUT = join(here, "../../pages/data/luz-escritorio.json");
+const CHECKED = "2026-12-06";
+
+const overrides = existsSync(join(here, "overrides.json"))
+  ? JSON.parse(readFileSync(join(here, "overrides.json"), "utf8"))
+  : { exclude: [], alias: {}, adjust: {}, patch: {} };
+
+const norm = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+const slug = s => norm(s).replace(/ /g, "-").slice(0, 48);
+const num = v => (typeof v === "number" && isFinite(v) ? v : (typeof v === "string" && v.trim() && isFinite(+v) ? +v : null));
+const clamp = (v, lo = 0, hi = 10) => Math.max(lo, Math.min(hi, v));
+const round1 = v => Math.round(v * 10) / 10;
+
+const STORE_NAMES = [
+  [/amazon\.es/, "Amazon"], [/amazon\.(de|fr|it|ie|co\.uk)/, m => "Amazon." + m[1]],
+  [/pccomponentes/, "PcComponentes"], [/mediamarkt/, "MediaMarkt"], [/worten/, "Worten"], [/fnac/, "Fnac"],
+  [/elcorteingles/, "El Corte Inglés"], [/carrefour/, "Carrefour"], [/ikea/, "IKEA"], [/leroymerlin/, "Leroy Merlin"],
+  [/bricodepot/, "Brico Depôt"], [/bauhaus/, "Bauhaus"], [/lidl/, "Lidl"], [/aldi/, "Aldi"], [/conforama/, "Conforama"],
+  [/aliexpress/, "AliExpress"], [/greenstuffworld/, "Green Stuff World"], [/redgrass/, "Redgrass"],
+  [/daylightcompany/, "Daylight EU"], [/benq/, "BenQ"], [/mi\.com/, "Xiaomi"], [/dyson/, "Dyson"], [/yeelight/, "Yeelight"],
+  [/philips-hue|philips\.es|philips\.com/, "Philips"], [/gerstaecker/, "Gerstaecker"], [/totenart/, "Totenart"],
+  [/dungeonmarvels/, "Dungeon Marvels"], [/goblintrader/, "Goblin Trader"], [/jacksonsart/, "Jackson's"],
+  [/artemiranda/, "Artemiranda"], [/elgato/, "Elgato"], [/logitech/, "Logitech"], [/cultura\.com/, "Cultura"],
+  [/piranhasupplies/, "Piranha Supplies"], [/idealo/, "idealo"]
+];
+function storeName(s, u) {
+  let host = "";
+  try { host = new URL(u).hostname; } catch { return s || "Tienda"; }
+  for (const [re, name] of STORE_NAMES) { const m = host.match(re); if (m) return typeof name === "function" ? name(m) : name; }
+  return s || host.replace(/^www\./, "");
+}
+
+// ---------- reglas de puntuación (0-10) ----------
+function scoreColor(d) {
+  let s;
+  if (d.cri == null) s = 3.5;
+  else if (d.cri >= 98) s = 10;
+  else if (d.cri >= 95) s = 8.5 + (d.cri - 95) * 0.5;
+  else if (d.cri >= 90) s = 6.5 + (d.cri - 90) * 0.4;
+  else if (d.cri >= 80) s = 4 + (d.cri - 80) * 0.25;
+  else s = 3;
+  if (d.cct_max == null) s -= 0.5;
+  else if (d.cct_max < 5000) s -= 1.5;          // sin luz de día: los colores se ven amarillos
+  if (d.r9 != null) { if (d.r9 >= 90) s += 0.5; else if (d.r9 < 60) s -= 1.5; }
+  return clamp(s);
+}
+function effLumens(d) {
+  if (d.lumens) return { lm: d.lumens, est: false };
+  const ests = [];
+  if (d.lux) ests.push(d.lux * Math.pow((d.lux_cm || 45) / 100, 2) * 2.5);
+  if (d.power_w) ests.push(d.power_w * 60);
+  return ests.length ? { lm: Math.max(...ests), est: true } : null;
+}
+function scoreLuz(d) {
+  const e = effLumens(d);
+  let s = e ? 3 + 2 * Math.log2(e.lm / 250) : 4.5;
+  if (e && e.est) s = Math.min(s, 7.5);          // estimada: no premiar más allá
+  if (d.heads >= 2) s += 1;
+  if (d.head_cm >= 55) s += 0.5;
+  if (d.bare_bulb) s -= 1.5;
+  if (d.magnifier) s -= 1.5;                      // luz concentrada en la lente
+  if (d.mount === "monitor") s -= 1;              // cae delante del teclado, no se orienta
+  return clamp(s, 2);
+}
+function scoreAjuste(d) {
+  if (d.mount === "monitor") return 2.5;
+  let s = { "articulado": 7, "cuello-flexible": 5.5, "fijo": 3.5, "ninguno": 2.5 }[d.arm] ?? 5;
+  if (d.mount === "pinza" || d.mount === "ambos") s += 1;
+  if (d.reach_cm >= 90) s += 1; else if (d.reach_cm >= 70) s += 0.5;
+  if (d.heads >= 2) s += 0.5;
+  return clamp(s);
+}
+function scorePantalla(d) {
+  let s = 5;
+  if (d.screen_friendly || d.mount === "monitor") s += 2.5;
+  if (d.flicker_free === true) s += 1; else if (d.flicker_free === false) s -= 1;
+  if (d.cct_min != null && d.cct_max != null) {
+    if (d.cct_min <= 3000 && d.cct_max >= 5000) s += 1;
+    else if (d.cct_min >= 5000) s -= 0.5;
+  }
+  if (d.bare_bulb) s -= 2;
+  if (d.magnifier) s -= 1.5;
+  if (d.dimmable === false) s -= 1;
+  return clamp(s);
+}
+
+// ---------- carga ----------
+const rawDir = join(here, "raw");
+const products = [], offers = [];
+for (const f of readdirSync(rawDir).filter(f => f.endsWith(".json")).sort()) {
+  const j = JSON.parse(readFileSync(join(rawDir, f), "utf8"));
+  const list = Array.isArray(j) ? j : (j.products || []);
+  list.forEach(p => products.push({ ...p, _src: f }));
+  (j.extra_offers || []).forEach(o => offers.push({ ...o, _src: f }));
+}
+
+const warn = [];
+const byKey = new Map();
+for (const p0 of products) {
+  if (!p0 || !p0.name) continue;
+  let key = norm(p0.name);
+  if (overrides.alias[key]) key = overrides.alias[key];
+  if (overrides.exclude.includes(key)) continue;
+  const p = { ...p0, ...(overrides.patch[key] || {}) };
+  for (const k of ["price_eur","cri","r9","cct_min","cct_max","lumens","lux","lux_cm","power_w","head_cm","heads","reach_cm","rating","reviews"]) p[k] = num(p[k]);
+  p.heads = p.heads || 1;
+  p.stores = (p.stores || []).filter(st => st && /^https:\/\//.test(st.u || "")).map(st => ({ s: storeName(st.s, st.u), u: st.u, price: num(st.price) }));
+  if (!["flexo","hobby","barra"].includes(p.type)) { warn.push(`tipo raro (${p.type}): ${p.name}`); p.type = p.mount === "monitor" ? "barra" : "flexo"; }
+  const prev = byKey.get(key);
+  if (prev) {
+    // mismo producto desde otro barrido: juntar tiendas y quedarse con el dato más completo
+    for (const st of p.stores) if (!prev.stores.some(x => x.u === st.u)) prev.stores.push(st);
+    for (const [k, v] of Object.entries(p)) if (prev[k] == null && v != null) prev[k] = v;
+    if (p.price_eur != null && (prev.price_eur == null || p.price_eur < prev.price_eur)) { prev.price_eur = p.price_eur; prev.price_note = p.price_note; prev.price_confidence = p.price_confidence; }
+    prev._src += "," + p._src;
+  } else byKey.set(key, p);
+}
+
+// ofertas extra de productos que ya estaban
+for (const o of offers) {
+  const k = overrides.alias[norm(o.name)] || norm(o.name);
+  const target = byKey.get(k) || [...byKey.entries()].find(([kk]) => kk.includes(k) || k.includes(kk))?.[1];
+  if (!target || !/^https:\/\//.test(o.u || "")) { warn.push(`oferta sin producto: ${o.name} (${o._src})`); continue; }
+  if (!target.stores.some(x => x.u === o.u)) target.stores.push({ s: storeName(o.s, o.u), u: o.u, price: num(o.price) });
+}
+
+const out = [];
+const ids = new Set();
+for (const [key, p] of byKey) {
+  const storePrices = p.stores.map(s => s.price).filter(v => v != null);
+  const price = [p.price_eur, ...storePrices].filter(v => v != null && v > 0);
+  if (!price.length) { warn.push(`sin precio, fuera: ${p.name}`); continue; }
+  if (!p.stores.length) { warn.push(`sin tienda, fuera: ${p.name}`); continue; }
+  let id = slug(p.name); while (ids.has(id)) id += "-2"; ids.add(id);
+  const adj = overrides.adjust[key] || {};
+  const s = {
+    color: round1(clamp(scoreColor(p) + (adj.color || 0))),
+    luz: round1(clamp(scoreLuz(p) + (adj.luz || 0))),
+    ajuste: round1(clamp(scoreAjuste(p) + (adj.ajuste || 0))),
+    pantalla: round1(clamp(scorePantalla(p) + (adj.pantalla || 0)))
+  };
+  const e = effLumens(p);
+  p.stores.sort((a, b) => (a.price ?? 1e9) - (b.price ?? 1e9));
+  out.push({
+    id, name: p.name, brand: p.brand || null, type: p.type,
+    price: Math.min(...price), priceConf: p.price_confidence || "media", priceNote: p.price_note || "",
+    stores: p.stores, cri: p.cri, r9: p.r9,
+    cct: p.cct_min != null && p.cct_max != null ? [p.cct_min, p.cct_max] : null,
+    lumens: p.lumens, lmEst: e && e.est ? Math.round(e.lm / 50) * 50 : null, lux: p.lux, luxCm: p.lux_cm, power: p.power_w,
+    headCm: p.head_cm, heads: p.heads, arm: p.arm || null, reach: p.reach_cm, mount: p.mount || null,
+    dimmable: p.dimmable !== false, screen: !!(p.screen_friendly || p.mount === "monitor"), flicker: p.flicker_free ?? null,
+    bareBulb: !!p.bare_bulb, magnifier: !!p.magnifier, diopters: p.diopters || null,
+    rating: p.rating, reviews: p.reviews, ratingSrc: p.rating_source || null,
+    why: p.summary || "", pros: (p.pros || []).slice(0, 3), cons: (p.cons || []).slice(0, 3),
+    specUrls: (p.spec_urls || []).filter(u => /^https:\/\//.test(u)).slice(0, 3), conf: p.confidence || "media", s
+  });
+}
+
+writeFileSync(OUT, JSON.stringify({ checked: CHECKED, count: out.length, products: out }, null, 0) + "\n");
+console.log(`${out.length} productos → ${OUT}`);
+const byType = out.reduce((a, d) => (a[d.type] = (a[d.type] || 0) + 1, a), {});
+console.log("por tipo:", byType);
+const stores = new Map(); out.forEach(d => new Set(d.stores.map(s => s.s)).forEach(s => stores.set(s, (stores.get(s) || 0) + 1)));
+console.log("por tienda:", Object.fromEntries([...stores].sort((a, b) => b[1] - a[1])));
+if (warn.length) console.log("avisos:\n  " + warn.join("\n  "));

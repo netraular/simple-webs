@@ -1,0 +1,873 @@
+{
+ "products": [
+  {
+   "name": "Redgrass R9 Desk Lamp",
+   "brand": "Redgrass",
+   "type": "hobby",
+   "price_eur": 279.99,
+   "price_confidence": "alta",
+   "price_note": "Tienda oficial, envío gratis en la UE",
+   "stores": [
+    {
+     "s": "Redgrass",
+     "u": "https://www.redgrasscreative.com/es/producto/redgrass-r9-desk-lamp",
+     "price": 279.99
+    }
+   ],
+   "cri": 98.5,
+   "r9": 98,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 1800,
+   "lux": 3700,
+   "lux_cm": 45,
+   "power_w": null,
+   "head_cm": 42.5,
+   "heads": 2,
+   "arm": "articulado",
+   "reach_cm": 100,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.95,
+   "reviews": 144,
+   "rating_source": "web oficial",
+   "summary": "La referencia para pintar: color casi perfecto y dos barras que borran las sombras.",
+   "pros": [
+    "El mejor color (R9 = 98)",
+    "Dos barras: sin sombra de la mano"
+   ],
+   "cons": [
+    "Cara",
+    "Solo 5000 K, sin luz cálida"
+   ],
+   "spec_urls": [
+    "https://ageofminiatures.com/redgrass-r9-desk-lamp-review"
+   ],
+   "confidence": "alta"
+  },
+  {
+   "name": "Neatfi Pro XL CRI 95",
+   "brand": "Neatfi",
+   "type": "hobby",
+   "price_eur": 169.95,
+   "price_confidence": "media",
+   "price_note": "Precio de Amazon.de; en Amazon.es sin oferta destacada",
+   "stores": [
+    {
+     "s": "Amazon",
+     "u": "https://www.amazon.es/dp/B0GCM87MHJ",
+     "price": null
+    },
+    {
+     "s": "Amazon.de",
+     "u": "https://www.amazon.de/dp/B0GCM87MHJ",
+     "price": 169.95
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 2500,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 30,
+   "head_cm": 56,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Mucha luz, cabezal muy ancho y temperatura regulable para pintar y estudiar.",
+   "pros": [
+    "Ilumina toda la mesa",
+    "Cálida o fría, CRI 95"
+   ],
+   "cons": [
+    "Cabezal voluminoso",
+    "Versión nueva, pocas opiniones"
+   ],
+   "spec_urls": [
+    "https://www.amazon.de/dp/B0GCM87MHJ"
+   ],
+   "confidence": "media"
+  },
+  {
+   "name": "Honeywell HJ1 Sunturalux",
+   "brand": "Honeywell",
+   "type": "flexo",
+   "price_eur": 94,
+   "price_confidence": "baja",
+   "price_note": "Aprox. (idealo.de); stock irregular en España",
+   "stores": [
+    {
+     "s": "Amazon",
+     "u": "https://www.amazon.es/dp/B0DXKVG6WF",
+     "price": null
+    }
+   ],
+   "cri": 97,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 5700,
+   "lumens": 1200,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 18,
+   "head_cm": 80,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 60,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.8,
+   "reviews": 53,
+   "rating_source": "Amazon.es",
+   "summary": "CRI 97 y una barra de 80 cm por menos de 100 €.",
+   "pros": [
+    "CRI 97 a precio medio",
+    "Barra ancha, sin parpadeo"
+   ],
+   "cons": [
+    "Pocas opiniones en España",
+    "Stock irregular"
+   ],
+   "spec_urls": [
+    "https://www.honeywellstore.com/store/products/honeywell-hj1-eye-caring-desk-lamp-with-clamp.htm"
+   ],
+   "confidence": "media"
+  },
+  {
+   "name": "BenQ e-Reading LED",
+   "brand": "BenQ",
+   "type": "flexo",
+   "price_eur": 229,
+   "price_confidence": "media",
+   "price_note": "Amazon vía idealo.es; la pinza va aparte",
+   "stores": [
+    {
+     "s": "Amazon",
+     "u": "https://www.amazon.es/dp/B017NOD9KI",
+     "price": 229
+    },
+    {
+     "s": "BenQ",
+     "u": "https://www.benq.eu/es-es/lighting/e-reading-desk-lamp/e-reading.html",
+     "price": null
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 2700,
+   "cct_max": 5700,
+   "lumens": 900,
+   "lux": 1600,
+   "lux_cm": 45,
+   "power_w": 18,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.6,
+   "reviews": null,
+   "rating_source": "Amazon.com",
+   "summary": "La más cómoda con el ordenador y los apuntes; luz amplia y sin reflejos.",
+   "pros": [
+    "Modo pantalla sin reflejos",
+    "Luz uniforme en 90 cm"
+   ],
+   "cons": [
+    "Máx. 5700 K",
+    "Cara; pinza aparte"
+   ],
+   "spec_urls": [
+    "https://www.benq.eu/es-es/lighting/e-reading-desk-lamp/e-reading.html"
+   ],
+   "confidence": "media"
+  },
+  {
+   "name": "Redgrass R9 Solo",
+   "brand": "Redgrass",
+   "type": "hobby",
+   "price_eur": 179.99,
+   "price_confidence": "alta",
+   "price_note": "Tienda oficial; pinza 19,99 € aparte",
+   "stores": [
+    {
+     "s": "Redgrass",
+     "u": "https://www.redgrasscreative.com/es/producto/redgrass-r9-solo-desk-lamp",
+     "price": 179.99
+    }
+   ],
+   "cri": 98.5,
+   "r9": 98,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 1100,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 12,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.68,
+   "reviews": 31,
+   "rating_source": "web oficial",
+   "summary": "El mismo color que la R9 con una sola barra y 100 € menos.",
+   "pros": [
+    "Mismo color que la R9",
+    "Compacta y transportable"
+   ],
+   "cons": [
+    "Una barra: más sombra",
+    "Solo 5000 K"
+   ],
+   "spec_urls": [
+    "https://taleofpainters.com/2025/01/review-redgrass-creative-r9-solo-desk-lamp"
+   ],
+   "confidence": "alta"
+  },
+  {
+   "name": "Daylight Slimline 4",
+   "brand": "Daylight",
+   "type": "hobby",
+   "price_eur": 159.99,
+   "price_confidence": "media",
+   "price_note": "Tienda Daylight EU; envío a España sin confirmar",
+   "stores": [
+    {
+     "s": "Daylight EU",
+     "u": "https://daylightcompany.com/eu/product/slimline-4-table-lamp-brushed-steel",
+     "price": 159.99
+    },
+    {
+     "s": "Piranha Supplies",
+     "u": "https://piranhasupplies.com/en/products/daylight-slimline-4-table",
+     "price": null
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 6000,
+   "cct_max": 6000,
+   "lumens": 1000,
+   "lux": 3200,
+   "lux_cm": 30,
+   "power_w": 13.6,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Clásica de manualidades: fina, luz difusa y CRI 95.",
+   "pros": [
+    "Luz suave y difusa",
+    "Puerto USB-C"
+   ],
+   "cons": [
+    "Fija a 6000 K, fría para leer",
+    "Base aparte"
+   ],
+   "spec_urls": [],
+   "confidence": "media"
+  },
+  {
+   "name": "BenQ ScreenBar Halo 2",
+   "brand": "BenQ",
+   "type": "barra",
+   "price_eur": 179,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes / idealo.es",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/luz-de-pantalla-benq-screenbar-halo-2-gris-control-inalambrico-sin-deslumbramiento",
+     "price": 179
+    },
+    {
+     "s": "Amazon",
+     "u": "https://www.amazon.es/dp/B0DK59YKRS",
+     "price": null
+    },
+    {
+     "s": "BenQ",
+     "u": "https://www.benq.eu/es-es/lighting/monitor-light/screenbar-halo-2/buy.html",
+     "price": null
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 2700,
+   "cct_max": 6500,
+   "lumens": 1200,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 15,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.8,
+   "reviews": 1447,
+   "rating_source": "Amazon.es",
+   "summary": "La mejor para la pantalla; no ocupa mesa, pero no se orienta a la pieza.",
+   "pros": [
+    "Cero reflejos en el monitor",
+    "Mando dial y luz trasera"
+   ],
+   "cons": [
+    "No se puede orientar",
+    "Cara para una barra"
+   ],
+   "spec_urls": [],
+   "confidence": "alta"
+  },
+  {
+   "name": "Xiaomi LED Desk Lamp 2",
+   "brand": "Xiaomi",
+   "type": "flexo",
+   "price_eur": 47.1,
+   "price_confidence": "media",
+   "price_note": "Desde idealo.es",
+   "stores": [
+    {
+     "s": "Xiaomi",
+     "u": "https://www.mi.com/es/product/xiaomi-led-desk-lamp-2",
+     "price": null
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 2700,
+   "cct_max": 5100,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 10,
+   "head_cm": 60,
+   "heads": 1,
+   "arm": "fijo",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barata, Ra 95 y sin parpadeo; buena para estudiar.",
+   "pros": [
+    "Ra 95 y sin parpadeo",
+    "Precio contenido"
+   ],
+   "cons": [
+    "No se acerca a la pieza",
+    "Máx. 5100 K"
+   ],
+   "spec_urls": [
+    "https://www.mi.com/es/product/xiaomi-led-desk-lamp-2/specs"
+   ],
+   "confidence": "alta"
+  },
+  {
+   "name": "2× IKEA TERTIAL + bombillas CRI 90",
+   "brand": "IKEA",
+   "type": "flexo",
+   "price_eur": 40,
+   "price_confidence": "baja",
+   "price_note": "Estimación: 2 × 9,99 € + 2 bombillas E27 de ~8 €",
+   "stores": [
+    {
+     "s": "IKEA",
+     "u": "https://www.ikea.com/es/es/p/tertial-flexo-de-trabajo-gris-oscuro-50355395/",
+     "price": 9.99
+    }
+   ],
+   "cri": 90,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 2110,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 2,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": true,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.6,
+   "reviews": 2207,
+   "rating_source": "IKEA ES",
+   "summary": "El truco clásico de los pintores: dos flexos cruzados, casi sin sombras.",
+   "pros": [
+    "Muy barato",
+    "Dos focos: casi sin sombras"
+   ],
+   "cons": [
+    "Depende de la bombilla",
+    "Bombilla a la vista, deslumbra"
+   ],
+   "spec_urls": [],
+   "confidence": "media"
+  },
+  {
+   "name": "BenQ ScreenBar Pro",
+   "brand": "BenQ",
+   "type": "barra",
+   "price_eur": 139,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes / idealo.es",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/luz-de-pantalla-benq-screenbar-pro-regulable-usb-1000-lm-cri95-botones",
+     "price": 139
+    },
+    {
+     "s": "Amazon",
+     "u": "https://www.amazon.es/dp/B0CZ9P1QW9",
+     "price": null
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 2700,
+   "cct_max": 6500,
+   "lumens": 1000,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.7,
+   "reviews": 1360,
+   "rating_source": "Amazon.es",
+   "summary": "Casi la Halo 2 por 40 € menos, sin mando.",
+   "pros": [
+    "Se enciende al sentarte",
+    "Sin reflejos"
+   ],
+   "cons": [
+    "Sin mando",
+    "No se orienta"
+   ],
+   "spec_urls": [],
+   "confidence": "alta"
+  },
+  {
+   "name": "Dyson Solarcycle Morph",
+   "brand": "Dyson",
+   "type": "flexo",
+   "price_eur": 399,
+   "price_confidence": "media",
+   "price_note": "Desde idealo.es (versión de sobremesa)",
+   "stores": [
+    {
+     "s": "Amazon",
+     "u": "https://www.amazon.es/dp/B0C4KMDNWF",
+     "price": null
+    },
+    {
+     "s": "Dyson",
+     "u": "https://www.dyson.es/iluminacion/solarcycle-morph",
+     "price": null
+    }
+   ],
+   "cri": 90,
+   "r9": 48,
+   "cct_min": 2700,
+   "cct_max": 6500,
+   "lumens": 850,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 11.2,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 41,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4,
+   "reviews": null,
+   "rating_source": "TechRadar",
+   "summary": "Preciosa y muy versátil, pero CRI 90 (R9 = 48): floja para pintar.",
+   "pros": [
+    "2700–6500 K",
+    "Muy bien construida"
+   ],
+   "cons": [
+    "Rojos pobres (R9 48)",
+    "Carísima"
+   ],
+   "spec_urls": [],
+   "confidence": "alta"
+  },
+  {
+   "name": "Green Stuff World Hobby Arch",
+   "brand": "Green Stuff World",
+   "type": "hobby",
+   "price_eur": 67.5,
+   "price_confidence": "alta",
+   "price_note": "Tienda oficial (10 % dto.; PVP 75 €)",
+   "stores": [
+    {
+     "s": "Green Stuff World",
+     "u": "https://www.greenstuffworld.com/en/arch-lamps/2516-hobby-arch-led-lamp-darth-black.html",
+     "price": 67.5
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 6000,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 24,
+   "head_cm": 73,
+   "heads": 1,
+   "arm": "fijo",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.92,
+   "reviews": null,
+   "rating_source": "web oficial",
+   "summary": "Arco de luz español y barato, sin sombras desde arriba.",
+   "pros": [
+    "Luz pareja, sin sombras",
+    "Marca española"
+   ],
+   "cons": [
+    "CRI impreciso (80–95)",
+    "Solo luz fría"
+   ],
+   "spec_urls": [],
+   "confidence": "media"
+  },
+  {
+   "name": "SKYLEO flexo arquitecto 1300 lm",
+   "brand": "SKYLEO",
+   "type": "flexo",
+   "price_eur": 29.99,
+   "price_confidence": "baja",
+   "price_note": "Visto en Amazon.ie; precio en España sin confirmar",
+   "stores": [
+    {
+     "s": "Amazon",
+     "u": "https://www.amazon.es/dp/B0D1DLY4H4",
+     "price": null
+    }
+   ],
+   "cri": 90,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 1300,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 12,
+   "head_cm": 42,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 80,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.6,
+   "reviews": 2922,
+   "rating_source": "Amazon.es",
+   "summary": "La más barata con brazo largo y pinza.",
+   "pros": [
+    "Muy barata",
+    "Brazo largo con pinza"
+   ],
+   "cons": [
+    "CRI 90",
+    "Kelvin sin publicar"
+   ],
+   "spec_urls": [],
+   "confidence": "media"
+  },
+  {
+   "name": "Neatfi XL Bifocal (lupa)",
+   "brand": "Neatfi",
+   "type": "hobby",
+   "price_eur": 152.96,
+   "price_confidence": "media",
+   "price_note": "Amazon.es, oferta más baja (versión sin CCT)",
+   "stores": [
+    {
+     "s": "Amazon",
+     "u": "https://www.amazon.es/s?k=neatfi+xl+bifocal",
+     "price": 152.96
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 1600,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 16,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 91,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": "5D + 20D",
+   "rating": 4.4,
+   "reviews": 424,
+   "rating_source": "Amazon.es",
+   "summary": "Para ojos y caras: lupa grande con brazo muy largo.",
+   "pros": [
+    "Lupa grande, manos libres",
+    "Brazo de 91 cm"
+   ],
+   "cons": [
+    "CRI sin publicar",
+    "Lente acrílica"
+   ],
+   "spec_urls": [],
+   "confidence": "media"
+  },
+  {
+   "name": "Daylight UnoPro (pinza)",
+   "brand": "Daylight",
+   "type": "hobby",
+   "price_eur": 42.99,
+   "price_confidence": "media",
+   "price_note": "Cultura (FR); en Amazon.es sin precio visible",
+   "stores": [
+    {
+     "s": "Cultura",
+     "u": "https://www.cultura.com/p-pince-unopro-daylight-10850244.html",
+     "price": 42.99
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 6000,
+   "cct_max": 6000,
+   "lumens": null,
+   "lux": 1150,
+   "lux_cm": 30,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 37,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "CRI 95 barato como segunda luz de apoyo.",
+   "pros": [
+    "CRI 95 por poco",
+    "Marca de manualidades"
+   ],
+   "cons": [
+    "Poca luz y cobertura",
+    "Fija a 6000 K"
+   ],
+   "spec_urls": [],
+   "confidence": "media"
+  },
+  {
+   "name": "Quntis ScreenLinear",
+   "brand": "Quntis",
+   "type": "barra",
+   "price_eur": 41.96,
+   "price_confidence": "alta",
+   "price_note": "Amazon.es (versión táctil de 40 cm)",
+   "stores": [
+    {
+     "s": "Amazon",
+     "u": "https://www.amazon.es/dp/B08HMLKS2N",
+     "price": 41.96
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": 900,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 40,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.6,
+   "reviews": 19124,
+   "rating_source": "Amazon.es",
+   "summary": "Barra barata para la pantalla.",
+   "pros": [
+    "Barata",
+    "Muchísimas opiniones"
+   ],
+   "cons": [
+    "Datos poco verificables",
+    "Poca luz para pintar"
+   ],
+   "spec_urls": [],
+   "confidence": "media"
+  },
+  {
+   "name": "Xiaomi Mi Monitor Light Bar",
+   "brand": "Xiaomi",
+   "type": "barra",
+   "price_eur": 38.2,
+   "price_confidence": "media",
+   "price_note": "Desde idealo.es (+ envío)",
+   "stores": [
+    {
+     "s": "Amazon",
+     "u": "https://www.amazon.es/dp/B08W2C5W59",
+     "price": null
+    },
+    {
+     "s": "Xiaomi",
+     "u": "https://www.mi.com/es/product/mi-computer-monitor-light-bar/",
+     "price": null
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 2700,
+   "cct_max": 6500,
+   "lumens": 270,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": 45,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.6,
+   "reviews": 6312,
+   "rating_source": "Amazon.es",
+   "summary": "La barra barata de referencia para el teclado.",
+   "pros": [
+    "Muy barata",
+    "Mando dial, sin parpadeo"
+   ],
+   "cons": [
+    "Solo 270 lm",
+    "No sirve para pintar"
+   ],
+   "spec_urls": [],
+   "confidence": "alta"
+  }
+ ],
+ "extra_offers": []
+}

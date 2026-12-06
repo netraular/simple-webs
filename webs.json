@@ -42,5 +42,9 @@
   "auroras.html": {
     "title": "Abisko · Cuándo viajar para ver auroras",
     "description": "Meses y año orientativos para buscar auroras en Abisko durante el siguiente ciclo solar, dentro del horizonte aproximado de 2035–2036. Combina historial geomagnético y oscuridad, con límites claros: es un escenario, no una fecha confirmada ni una garantía de auroras intensas. Datos de GFZ, Kyoto, SILSO y NOAA."
+  },
+  "luz-escritorio.html": {
+    "title": "Luz de mesa · Ordenador, estudio y miniaturas",
+    "description": "Compara 17 lámparas de escritorio y barras de monitor a la venta en España para trabajar con el ordenador, estudiar y pintar miniaturas. Ranking según el uso, CRI, temperatura de color, luz, brazo y precio, con comparación lado a lado."
   }
 }

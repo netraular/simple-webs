@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Comparador de lámparas de escritorio para trabajar con el ordenador, estudiar y pintar miniaturas: CRI, temperatura de color, luz, brazo y precio en tiendas de España.">
+<title>Luz de mesa · Ordenador, estudio y miniaturas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&amp;family=Figtree:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#f3ede2;--paper:#fffdf8;--ink:#1f1b16;--mute:#5f574c;--line:#ddd3c3;--soft:#ece4d6;
+  --glow:#ffd98a;--accent:#b4510f;--accent-ink:#8a3c08;--good:#1d6b39;--bad:#9b2c1f;
+  --s1:#257de0;--s2:#f47230;--s3:#00b894;--grid:#e9e1d3;--axis:#c4b8a5;
+  --shadow:0 1px 2px #3a2a1514,0 8px 24px -12px #3a2a1533;
+}
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --bg:#121317;--paper:#1c1d22;--ink:#efe9de;--mute:#a59e92;--line:#34353c;--soft:#26272d;
+  --glow:#ffcf73;--accent:#f39a4f;--accent-ink:#ffb877;--good:#5fcb7e;--bad:#ff8a78;
+  --s1:#338ced;--s2:#e76624;--s3:#00a888;--grid:#2a2b31;--axis:#4a4b52;
+  --shadow:0 1px 2px #0006,0 10px 30px -12px #000a;
+}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Figtree,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+body::before{content:"";position:fixed;inset:-20vh -10vw auto auto;width:70vw;height:80vh;pointer-events:none;z-index:0;
+  background:radial-gradient(closest-side,color-mix(in srgb,var(--glow) 38%,transparent),transparent);opacity:.75}
+:root[data-theme=dark] body::before{opacity:.32}
+main{position:relative;z-index:1;max-width:1120px;margin:auto;padding:18px 24px 60px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;margin:0;line-height:1.05;letter-spacing:-.01em}
+p{margin:0}a{color:var(--accent-ink);text-underline-offset:3px}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ---- top ---- */
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.back{color:var(--mute);text-decoration:none;font-size:14px;padding:8px 0}
+.switch{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 14px 6px 8px;cursor:pointer;font-size:13px;color:var(--mute)}
+.switch .knob{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--glow);color:#3b2600;box-shadow:0 0 14px var(--glow)}
+:root[data-theme=dark] .switch .knob{background:var(--soft);color:var(--mute);box-shadow:none}
+.hero{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end;padding:26px 0 22px}
+.hero h1{font-size:clamp(38px,6vw,64px);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .sub{margin-top:10px;color:var(--mute);font-size:17px;max-width:560px}
+.uses{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.uses span{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-size:13px;font-weight:600}
+.lampart{width:170px;height:150px;color:var(--ink)}
+.lampart .beam{fill:var(--glow);opacity:.55}
+
+/* ---- overview ---- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.stat b{display:block;font-family:Fraunces,serif;font-size:28px;line-height:1.1}
+.stat span{color:var(--mute);font-size:13px}
+.podium{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:12px}
+.pick{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;min-width:0}
+.pick.first{background:linear-gradient(160deg,color-mix(in srgb,var(--glow) 30%,var(--paper)),var(--paper) 60%);border-color:color-mix(in srgb,var(--glow) 70%,var(--line))}
+.pick .tag{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent-ink)}
+.pick h3{font-size:22px}.pick.first h3{font-size:28px}
+.pick .why{color:var(--mute);font-size:14px}
+.pick .row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-top:auto}
+.price{font-family:Fraunces,serif;font-weight:700;font-size:24px}
+.pick a.go{font-weight:600;font-size:14px}
+
+/* ---- chart ---- */
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-top:16px}
+.panel-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.panel h2{font-size:22px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.chart{position:relative;margin-top:8px}
+.chart svg{width:100%;height:auto;display:block;overflow:visible}
+.chart text{fill:var(--mute);font-size:12px}
+.chart .lbl{fill:var(--ink);font-weight:600}
+.chart .dot{cursor:pointer;stroke:var(--paper);stroke-width:2}
+.chart .dot:hover,.chart .dot.on{stroke:var(--ink)}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--paper);padding:7px 10px;border-radius:8px;font-size:13px;white-space:nowrap;transform:translate(-50%,calc(-100% - 12px));box-shadow:var(--shadow)}
+.tip small{opacity:.8;display:block}
+details.twin{margin-top:8px}
+details summary{cursor:pointer;color:var(--mute);font-size:14px;font-weight:600;padding:6px 0}
+
+/* ---- controls ---- */
+.controls{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:26px -8px 14px;padding:10px 8px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px)}
+.seg{display:inline-flex;background:var(--soft);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;padding:7px 14px;border-radius:999px;cursor:pointer;font-weight:600;font-size:14px;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--paper);color:var(--ink);box-shadow:var(--shadow)}
+.ctl{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);font-weight:600}
+.ctl select{border:1px solid var(--line);background:var(--paper);border-radius:10px;padding:6px 8px}
+.ctl input[type=range]{accent-color:var(--accent);width:130px}
+.ctl output{color:var(--ink);min-width:52px}
+.count{margin-left:auto;font-size:13px;color:var(--mute)}
+
+/* ---- list ---- */
+.list{display:grid;gap:12px}
+.card{display:grid;grid-template-columns:64px 1fr 230px;gap:4px 18px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow);scroll-margin-top:80px}
+.card.flash{animation:flash 1.4s}
+@keyframes flash{0%,40%{box-shadow:0 0 0 4px var(--glow)}}
+.rank{font-family:Fraunces,serif;font-weight:800;font-size:44px;line-height:1;color:var(--accent)}
+.card .kind{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+.kind i{width:10px;height:10px;display:inline-block}
+.card h3{font-size:22px;margin:2px 0 6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}
+.chip{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;padding:3px 9px;border-radius:8px;background:var(--soft)}
+.chip b{font-weight:700}
+.cct{margin:6px 0 2px;max-width:360px}
+.cct .bar{position:relative;height:10px;border-radius:5px;background:linear-gradient(90deg,#ffa64d,#ffd9a8 35%,#fff6ea 60%,#dfe9ff 85%,#b9ceff)}
+.cct .rng{position:absolute;top:-3px;bottom:-3px;border:2px solid var(--ink);border-radius:7px}
+.cct .ax{display:flex;justify-content:space-between;font-size:11px;color:var(--mute);margin-top:2px}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;font-size:14px;margin-top:8px}
+.pc ul{margin:0;padding:0;list-style:none;display:grid;gap:2px}
+.pc li{padding-left:20px;position:relative}
+.pc li::before{position:absolute;left:0;font-weight:800}
+.pc .p li::before{content:"✓";color:var(--good)}
+.pc .c li::before{content:"✗";color:var(--bad)}
+.side{display:flex;flex-direction:column;gap:8px;border-left:1px dashed var(--line);padding-left:18px}
+.score{display:flex;align-items:baseline;gap:6px}
+.score b{font-family:Fraunces,serif;font-size:38px;line-height:1}
+.score span{color:var(--mute);font-size:13px}
+.subs{display:grid;gap:4px;font-size:12px;color:var(--mute)}
+.subs div{display:grid;grid-template-columns:66px 1fr 22px;align-items:center;gap:6px}
+.subs .t{height:6px;border-radius:3px;background:var(--soft);overflow:hidden}
+.subs .t i{display:block;height:100%;background:var(--accent);border-radius:3px}
+.subs em{font-style:normal;color:var(--ink);text-align:right}
+.buy{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:14px;font-weight:600;margin-top:auto}
+.cmp{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--mute);cursor:pointer}
+.cmp input{accent-color:var(--accent);width:17px;height:17px;margin:0}
+.note{font-size:12px;color:var(--mute)}
+.empty{padding:30px;text-align:center;color:var(--mute)}
+
+/* ---- compare ---- */
+.cbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:9;display:flex;align-items:center;gap:12px;background:var(--ink);color:var(--paper);padding:8px 8px 8px 18px;border-radius:999px;box-shadow:var(--shadow);font-size:14px}
+.cbar button{border:0;border-radius:999px;padding:8px 14px;font-weight:700;cursor:pointer}
+.cbar .go{background:var(--glow);color:#3b2600}.cbar .x{background:transparent;color:var(--paper);opacity:.75}
+dialog{border:0;border-radius:18px;padding:0;background:var(--paper);color:var(--ink);width:min(960px,calc(100% - 24px));max-height:88vh;box-shadow:var(--shadow)}
+dialog::backdrop{background:#0008}
+.dhead{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--paper)}
+.dhead button{border:1px solid var(--line);background:var(--soft);border-radius:999px;padding:6px 12px;cursor:pointer}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+td.best{font-weight:700;background:color-mix(in srgb,var(--glow) 22%,transparent)}
+.cmp-table th[scope=row]{color:var(--mute);font-weight:600;width:150px}
+
+/* ---- bottom ---- */
+.more{display:grid;gap:10px;margin-top:28px}
+.more details{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:6px 16px}
+.more details[open]{padding-bottom:14px}
+.more ul{margin:4px 0 0;padding-left:20px;display:grid;gap:4px;font-size:14px}
+.more p{font-size:14px;color:var(--mute);margin-top:6px}
+footer{margin-top:22px;font-size:13px;color:var(--mute)}
+
+@media (max-width:900px){
+  .podium{grid-template-columns:1fr 1fr}.pick.first{grid-column:1/-1}
+  .card{grid-template-columns:48px 1fr}.side{grid-column:1/-1;border-left:0;border-top:1px dashed var(--line);padding:12px 0 0}
+  .rank{font-size:34px}.stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  main{padding:12px 14px 80px}.hero{grid-template-columns:1fr}.lampart{display:none}
+  .podium{grid-template-columns:1fr}.pc{grid-template-columns:1fr}
+  .card{grid-template-columns:1fr}.rank{font-size:28px}
+  .count{margin-left:0}.ctl input[type=range]{width:110px}
+  .controls{position:static}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card.flash{animation:none;outline:3px solid var(--glow)}}
+@media (forced-colors:active){.chart .dot{stroke:CanvasText}}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <a class="back" href="../index.html">&larr; Todas las webs</a>
+  <button class="switch" id="theme" type="button" aria-pressed="false">
+    <span class="knob" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.3h6c0-1 .4-1.8 1-2.3A7 7 0 0 0 12 2z"/></svg></span>
+    <span id="theme-label">Apagar la luz</span>
+  </button>
+</div>
+
+<header class="hero">
+  <div>
+    <h1>Luz de mesa para <em>ver bien</em></h1>
+    <p class="sub">Una lámpara para el ordenador, los apuntes y los pinceles. Ordenadas de la más a la menos recomendada.</p>
+    <div class="uses" aria-label="Usos">
+      <span>💻 Ordenador</span><span>📚 Estudio</span><span>🖌️ Miniaturas</span>
+    </div>
+  </div>
+  <svg class="lampart" viewBox="0 0 170 150" aria-hidden="true">
+    <path class="beam" d="M106 52 L170 150 L52 150 Z"/>
+    <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 146h52"/><path d="M48 146 L30 82 L78 30"/>
+    </g>
+    <circle cx="30" cy="82" r="6" fill="currentColor"/><circle cx="78" cy="30" r="6" fill="currentColor"/>
+    <path d="M80 26 L118 36 L104 62 Z" fill="currentColor"/>
+  </svg>
+</header>
+
+<section aria-labelledby="h-over">
+  <h2 id="h-over" hidden>Resumen</h2>
+  <div class="stats" id="stats"></div>
+  <div class="podium" id="podium"></div>
+</section>
+
+<section class="panel" aria-labelledby="h-chart">
+  <div class="panel-head">
+    <h2 id="h-chart">Puntuación frente a precio</h2>
+    <div class="legend" id="legend"></div>
+  </div>
+  <p class="note">Arriba a la izquierda: mucha lámpara por poco dinero.</p>
+  <div class="chart" id="chart"></div>
+  <details class="twin"><summary>Ver como tabla</summary><div class="scroll" id="twin"></div></details>
+</section>
+
+<div class="controls" role="region" aria-label="Ordenar y filtrar">
+  <div class="seg" role="group" aria-label="Para qué la quieres sobre todo" id="profiles"></div>
+  <label class="ctl">Ordenar
+    <select id="sort">
+      <option value="score">Recomendadas</option>
+      <option value="price">Más baratas</option>
+      <option value="cri">Mejor color (CRI)</option>
+      <option value="luz">Más luz</option>
+    </select>
+  </label>
+  <label class="ctl">Hasta <input type="range" id="budget" min="20" max="300" step="5"><output id="budget-out"></output></label>
+  <label class="ctl">Tipo
+    <select id="type"><option value="">Todos</option></select>
+  </label>
+  <span class="count" id="count" aria-live="polite"></span>
+</div>
+
+<section class="list" id="list" aria-label="Lámparas"></section>
+
+<div class="more">
+  <details>
+    <summary>Qué mirar al comprar</summary>
+    <ul id="tips"></ul>
+  </details>
+  <details>
+    <summary>Cómo se calcula la puntuación</summary>
+    <p>Cada lámpara tiene una nota de 0 a 10 en cinco aspectos. La puntuación final (0–100) los pondera según el uso elegido arriba.</p>
+    <div class="scroll"><table id="weights"></table></div>
+    <p>Precio: 10 puntos hasta 25 €, bajando hasta 2 puntos a partir de 300 €. Las notas de color, luz, ajuste y pantalla salen de las fichas técnicas y de reseñas; son una valoración, no una medición propia.</p>
+  </details>
+  <details>
+    <summary>Fuentes</summary>
+    <ul id="sources"></ul>
+  </details>
+</div>
+<footer id="foot"></footer>
+</main>
+
+<div class="cbar" id="cbar" hidden>
+  <span id="cbar-txt"></span>
+  <button type="button" class="x" id="cbar-clear">Quitar</button>
+  <button type="button" class="go" id="cbar-go">Comparar</button>
+</div>
+<dialog id="dlg" aria-labelledby="dlg-h">
+  <div class="dhead"><h2 id="dlg-h" style="font-size:22px">Comparativa</h2><button type="button" id="dlg-close">Cerrar</button></div>
+  <div class="scroll" id="dlg-body"></div>
+</dialog>
+
+<script>
+"use strict";
+const CHECKED = "6 de diciembre de 2026";
+
+/* Tipos: color + forma (identidad nunca solo por color) */
+const TYPES = {
+  brazo: {name:"Flexo de escritorio", color:"--s1", shape:"circle"},
+  hobby: {name:"Lámpara para hobby", color:"--s2", shape:"square"},
+  barra: {name:"Barra de monitor", color:"--s3", shape:"triangle"}
+};
+
+/* s = notas 0-10: color (CRI y temperatura), luz (intensidad y cobertura), ajuste (brazo, alcance, montaje), pantalla (sin reflejos ni parpadeo, cómoda con el monitor) */
+const DATA = [
+  {id:"r9", name:"Redgrass R9 Desk Lamp", short:"Redgrass R9", type:"hobby", price:279.99, priceNote:"Tienda oficial, envío gratis en la UE",
+   stores:[{s:"Redgrass ES",u:"https://www.redgrasscreative.com/es/producto/redgrass-r9-desk-lamp"}],
+   cri:98.5, cct:[5000,5000], light:"1800 lm · 3700 lx a 45 cm", mount:"Pinza", reach:"brazo ~1 m", extras:"2 barras",
+   rating:4.95, reviews:144, ratingSrc:"web oficial", s:{color:10,luz:10,ajuste:9,pantalla:6},
+   why:"La referencia para pintar: color casi perfecto y dos barras que borran las sombras.",
+   pros:["El mejor color (R9 = 98)","Dos barras: sin sombra de la mano"], cons:["Cara","Solo 5000 K, sin luz cálida"]},
+  {id:"neatfi-pro", name:"Neatfi Pro XL CRI 95", short:"Neatfi Pro XL", type:"hobby", price:169.95, priceNote:"Precio de Amazon.de; en Amazon.es aparece sin oferta destacada",
+   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B0GCM87MHJ"},{s:"Amazon.de",u:"https://www.amazon.de/dp/B0GCM87MHJ"}],
+   cri:95, cct:[3000,6000], light:"2500 lm", mount:"Pinza", reach:"cabezal de 56 cm", extras:"",
+   rating:null, s:{color:8,luz:9.5,ajuste:8,pantalla:6},
+   why:"Mucha luz, cabezal muy ancho y temperatura regulable para pintar y estudiar.",
+   pros:["Ilumina toda la mesa","Cálida o fría, CRI 95"], cons:["Cabezal voluminoso","Versión nueva, pocas opiniones"]},
+  {id:"honeywell", name:"Honeywell HJ1 Sunturalux", short:"Honeywell HJ1", type:"brazo", price:94, priceNote:"Aprox. (idealo.de); disponibilidad irregular en España",
+   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B0DXKVG6WF"}],
+   cri:97, cct:[3000,5700], light:"1200 lm", mount:"Pinza", reach:"cabezal de 80 cm", extras:"",
+   rating:4.8, reviews:53, ratingSrc:"Amazon.es", s:{color:8.5,luz:8,ajuste:7.5,pantalla:7},
+   why:"CRI 97 y una barra de 80 cm por menos de 100 €.",
+   pros:["CRI 97 a precio medio","Barra ancha, sin parpadeo"], cons:["Pocas opiniones en España","Stock irregular"]},
+  {id:"benq-ereading", name:"BenQ e-Reading LED", short:"BenQ e-Reading", type:"brazo", price:229, priceNote:"Amazon (vía idealo.es); la pinza va aparte",
+   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B017NOD9KI"},{s:"BenQ ES",u:"https://www.benq.eu/es-es/lighting/e-reading-desk-lamp/e-reading.html"}],
+   cri:95, cct:[2700,5700], light:"900 lm · 1600 lx a 45 cm", mount:"Base (pinza opcional)", reach:"cubre 90 cm", extras:"Modo pantalla",
+   rating:4.6, reviews:null, ratingSrc:"Amazon.com", s:{color:7,luz:7.5,ajuste:6.5,pantalla:9.5},
+   why:"La más cómoda con el ordenador y los apuntes; luz amplia y sin reflejos.",
+   pros:["Modo pantalla sin reflejos","Luz uniforme en 90 cm"], cons:["Máx. 5700 K","Cara; pinza aparte"]},
+  {id:"r9-solo", name:"Redgrass R9 Solo", short:"R9 Solo", type:"hobby", price:179.99, priceNote:"Tienda oficial; pinza 19,99 € aparte",
+   stores:[{s:"Redgrass ES",u:"https://www.redgrasscreative.com/es/producto/redgrass-r9-solo-desk-lamp"}],
+   cri:98.5, cct:[5000,5000], light:"1100 lm", mount:"Base (pinza opcional)", reach:"", extras:"Plegable",
+   rating:4.68, reviews:31, ratingSrc:"web oficial", s:{color:10,luz:7,ajuste:6.5,pantalla:6},
+   why:"El mismo color que la R9 con una sola barra y 100 € menos.",
+   pros:["Mismo color que la R9","Compacta y transportable"], cons:["Una barra: más sombra","Solo 5000 K"]},
+  {id:"slimline4", name:"Daylight Slimline 4", short:"Slimline 4", type:"hobby", price:159.99, priceNote:"Tienda Daylight EU; envío a España sin confirmar",
+   stores:[{s:"Daylight EU",u:"https://daylightcompany.com/eu/product/slimline-4-table-lamp-brushed-steel"},{s:"Piranha Supplies",u:"https://piranhasupplies.com/en/products/daylight-slimline-4-table"}],
+   cri:95, cct:[6000,6000], light:"1000 lm · 3200 lx a 30 cm", mount:"Pinza (base aparte)", reach:"", extras:"USB-C",
+   rating:null, s:{color:8,luz:7,ajuste:7.5,pantalla:5},
+   why:"Clásica de manualidades: fina, luz difusa y CRI 95.",
+   pros:["Luz suave y difusa","Puerto USB-C"], cons:["Fija a 6000 K, fría para leer","Base aparte"]},
+  {id:"halo2", name:"BenQ ScreenBar Halo 2", short:"ScreenBar Halo 2", type:"barra", price:179, priceNote:"PcComponentes / idealo.es",
+   stores:[{s:"PcComponentes",u:"https://www.pccomponentes.com/luz-de-pantalla-benq-screenbar-halo-2-gris-control-inalambrico-sin-deslumbramiento"},{s:"Amazon.es",u:"https://www.amazon.es/dp/B0DK59YKRS"},{s:"BenQ ES",u:"https://www.benq.eu/es-es/lighting/monitor-light/screenbar-halo-2/buy.html"}],
+   cri:95, cct:[2700,6500], light:"1200 lm · 85×50 cm a 500 lx", mount:"Sobre el monitor", reach:"", extras:"Mando + luz trasera",
+   rating:4.8, reviews:1447, ratingSrc:"Amazon.es", s:{color:8,luz:6.5,ajuste:2.5,pantalla:10},
+   why:"La mejor para la pantalla; no ocupa mesa, pero no se orienta a la pieza.",
+   pros:["Cero reflejos en el monitor","Mando dial y luz trasera"], cons:["No se puede orientar","Cara para una barra"]},
+  {id:"xiaomi-lamp2", name:"Xiaomi LED Desk Lamp 2", short:"Xiaomi Lamp 2", type:"brazo", price:47.1, priceNote:"Desde idealo.es",
+   stores:[{s:"Xiaomi ES",u:"https://www.mi.com/es/product/xiaomi-led-desk-lamp-2"}],
+   cri:95, cct:[2700,5100], light:"10 W · cabezal de 60 cm", mount:"Base", reach:"solo inclina 25°", extras:"App y Alexa",
+   rating:null, s:{color:7,luz:6,ajuste:3.5,pantalla:8},
+   why:"Barata, Ra 95 y sin parpadeo; buena para estudiar.",
+   pros:["Ra 95 y sin parpadeo","Precio contenido"], cons:["No se acerca a la pieza","Máx. 5100 K"]},
+  {id:"tertial", name:"2× IKEA TERTIAL + bombillas CRI 90", short:"2× TERTIAL", type:"brazo", price:40, priceNote:"Estimación: 2 × 9,99 € + 2 bombillas E27 de ~8 €",
+   stores:[{s:"IKEA ES",u:"https://www.ikea.com/es/es/p/tertial-flexo-de-trabajo-gris-oscuro-50355395/"}],
+   cri:90, cct:null, light:"~1000 lm por bombilla", mount:"2 pinzas", reach:"", extras:"Luz cruzada",
+   rating:4.6, reviews:2207, ratingSrc:"IKEA ES", s:{color:5.5,luz:8,ajuste:8,pantalla:3},
+   why:"El truco clásico de los pintores: dos flexos cruzados, casi sin sombras.",
+   pros:["Muy barato","Dos focos: casi sin sombras"], cons:["Depende de la bombilla","Bombilla a la vista, deslumbra"]},
+  {id:"screenbar-pro", name:"BenQ ScreenBar Pro", short:"ScreenBar Pro", type:"barra", price:139, priceNote:"PcComponentes / idealo.es",
+   stores:[{s:"PcComponentes",u:"https://www.pccomponentes.com/luz-de-pantalla-benq-screenbar-pro-regulable-usb-1000-lm-cri95-botones"},{s:"Amazon.es",u:"https://www.amazon.es/dp/B0CZ9P1QW9"}],
+   cri:95, cct:[2700,6500], light:"1000 lm", mount:"Sobre el monitor", reach:"", extras:"Sensor de presencia",
+   rating:4.7, reviews:1360, ratingSrc:"Amazon.es", s:{color:8,luz:6,ajuste:2.5,pantalla:9.5},
+   why:"Casi la Halo 2 por 40 € menos, sin mando.",
+   pros:["Se enciende al sentarte","Sin reflejos"], cons:["Sin mando","No se orienta"]},
+  {id:"dyson", name:"Dyson Solarcycle Morph", short:"Dyson Morph", type:"brazo", price:399, priceNote:"Desde idealo.es (versión de sobremesa)",
+   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B0C4KMDNWF"},{s:"Dyson ES",u:"https://www.dyson.es/iluminacion/solarcycle-morph"}],
+   cri:90, cct:[2700,6500], light:"850 lm · 1546 lx", mount:"Base", reach:"brazo de 41 cm", extras:"Sigue la luz del día",
+   rating:4, reviews:null, ratingSrc:"TechRadar", s:{color:5,luz:7,ajuste:7.5,pantalla:7.5},
+   why:"Preciosa y muy versátil, pero CRI 90 (R9 = 48): floja para pintar.",
+   pros:["2700–6500 K","Muy bien construida"], cons:["Rojos pobres (R9 48)","Carísima"]},
+  {id:"gsw-arch", name:"Green Stuff World Hobby Arch", short:"GSW Arch", type:"hobby", price:67.5, priceNote:"Tienda oficial (10 % dto.; PVP 75 €)",
+   stores:[{s:"Green Stuff World",u:"https://www.greenstuffworld.com/en/arch-lamps/2516-hobby-arch-led-lamp-darth-black.html"}],
+   cri:null, cct:[6000,6500], light:"24 W · arco de 73 cm", mount:"Sobre la mesa", reach:"", extras:"Soporte cámara",
+   rating:4.92, reviews:null, ratingSrc:"web oficial", s:{color:5,luz:7.5,ajuste:4,pantalla:4},
+   why:"Arco de luz española y barata, sin sombras desde arriba.",
+   pros:["Luz pareja, sin sombras","Marca española"], cons:["CRI impreciso (80–95)","Solo luz fría"]},
+  {id:"skyleo", name:"SKYLEO flexo arquitecto 1300 lm", short:"SKYLEO", type:"brazo", price:29.99, priceNote:"Visto en Amazon.ie; precio en España sin confirmar",
+   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B0D1DLY4H4"}],
+   cri:90, cct:null, light:"1300 lm · barra de 42 cm", mount:"Pinza", reach:"hasta 80 cm", extras:"",
+   rating:4.6, reviews:2922, ratingSrc:"Amazon.es", s:{color:5,luz:7,ajuste:7.5,pantalla:5.5},
+   why:"La más barata con brazo largo y pinza.",
+   pros:["Muy barata","Brazo largo con pinza"], cons:["CRI 90","Kelvin sin publicar"]},
+  {id:"neatfi-lupa", name:"Neatfi XL Bifocal (lupa)", short:"Neatfi lupa", type:"hobby", price:152.96, priceNote:"Amazon.es, oferta más baja (versión sin CCT)",
+   stores:[{s:"Amazon.es",u:"https://www.amazon.es/s?k=neatfi+xl+bifocal"}],
+   cri:null, cct:null, light:"1600 lm", mount:"Pinza", reach:"brazo de 91 cm", magnifier:true, extras:"5D + 20D",
+   rating:4.4, reviews:424, ratingSrc:"Amazon.es", s:{color:4,luz:6,ajuste:8.5,pantalla:3},
+   why:"Para ojos y caras: lupa grande con brazo muy largo.",
+   pros:["Lupa grande, manos libres","Brazo de 91 cm"], cons:["CRI sin publicar","Lente acrílica"]},
+  {id:"unopro", name:"Daylight UnoPro (pinza)", short:"UnoPro", type:"hobby", price:42.99, priceNote:"Cultura (FR); en Amazon.es sin precio visible",
+   stores:[{s:"Cultura",u:"https://www.cultura.com/p-pince-unopro-daylight-10850244.html"}],
+   cri:95, cct:[6000,6000], light:"1150 lx a 30 cm", mount:"Pinza", reach:"cuello de ~37 cm", extras:"",
+   rating:null, s:{color:7.5,luz:4.5,ajuste:5,pantalla:5},
+   why:"CRI 95 barato como segunda luz de apoyo.",
+   pros:["CRI 95 por poco","Marca de manualidades"], cons:["Poca luz y cobertura","Fija a 6000 K"]},
+  {id:"quntis-bar", name:"Quntis ScreenLinear", short:"Quntis", type:"barra", price:41.96, priceNote:"Amazon.es (versión táctil de 40 cm)",
+   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B08HMLKS2N"}],
+   cri:95, cct:[3000,6500], light:"\"900 lx\" (sin distancia)", mount:"Sobre el monitor", reach:"", extras:"",
+   rating:4.6, reviews:19124, ratingSrc:"Amazon.es", s:{color:6.5,luz:4,ajuste:2,pantalla:7.5},
+   why:"Barra barata para la pantalla.",
+   pros:["Barata","Muchísimas opiniones"], cons:["Datos poco verificables","Poca luz para pintar"]},
+  {id:"xiaomi-bar", name:"Xiaomi Mi Monitor Light Bar", short:"Xiaomi barra", type:"barra", price:38.2, priceNote:"Desde idealo.es (+ envío)",
+   stores:[{s:"Amazon.es",u:"https://www.amazon.es/dp/B08W2C5W59"},{s:"Xiaomi ES",u:"https://www.mi.com/es/product/mi-computer-monitor-light-bar/"}],
+   cri:95, cct:[2700,6500], light:"270 lm", mount:"Sobre el monitor", reach:"", extras:"Mando dial",
+   rating:4.6, reviews:6312, ratingSrc:"Amazon.es", s:{color:7,luz:3,ajuste:2,pantalla:8.5},
+   why:"La barra barata de referencia para el teclado.",
+   pros:["Muy barata","Mando dial, sin parpadeo"], cons:["Solo 270 lm","No sirve para pintar"]}
+];
+const TIPS = [
+  "<b>CRI 95 o más</b>, y mejor si publican el R9 (rojos).",
+  "<b>5000–6500 K</b> para pintar; <b>2700–4000 K</b> para leer de noche. Regulable = las dos cosas.",
+  "<b>Mucha luz difusa</b>: unos 1000 lm o más sobre la zona de trabajo.",
+  "<b>Dos focos cruzados</b> (o una barra doble o ancha) quitan la sombra de la mano.",
+  "<b>Sin parpadeo</b> (IEEE 1789) y sin bombilla a la vista.",
+  "<b>Brazo largo con pinza</b>: luz alta, delante y sin ocupar mesa.",
+  "<b>Barra de monitor</b>: ideal para la pantalla, pero sola no basta para pintar. Combina bien con un flexo.",
+  "<b>Lupa</b>: opcional, como segunda lámpara para ojos y caras."
+];
+const SOURCES = [
+  ["Age of Miniatures · Mejores lámparas para pintar","https://ageofminiatures.com/best-lamp"],
+  ["Age of Miniatures · Análisis Redgrass R9","https://ageofminiatures.com/redgrass-r9-desk-lamp-review"],
+  ["Loot Studios · Lámparas para pintar miniaturas 2026","https://blog.lootstudios.com/paint/best-desk-lamps-for-painting-miniatures-in-2026"],
+  ["Tale of Painters · Análisis R9 Solo","https://taleofpainters.com/2025/01/review-redgrass-creative-r9-solo-desk-lamp"],
+  ["Brushslinger · Iluminación para miniaturas 2026","https://brushslinger.com/blog/best-miniature-painting-lamps-lighting-2026"],
+  ["Desk Lighting Guide · Flexo o barra de monitor","https://desklightingguide.com/posts/desk-lamp-vs-monitor-light-bar"],
+  ["BenQ · Ficha ScreenBar Halo 2","https://www.benq.eu/es-es/lighting/monitor-light/screenbar-halo-2/spec.html"],
+  ["BenQ · e-Reading","https://www.benq.eu/es-es/lighting/e-reading-desk-lamp/e-reading.html"],
+  ["Xiaomi · Ficha LED Desk Lamp 2","https://www.mi.com/es/product/xiaomi-led-desk-lamp-2/specs"],
+  ["Honeywell · HJ1","https://www.honeywellstore.com/store/products/honeywell-hj1-eye-caring-desk-lamp-with-clamp.htm"],
+  ["Dyson · Solarcycle Morph","https://www.dyson.co.uk/lighting/desk-lamps/solarcycle-morph/black-brass"],
+  ["Precios: idealo.es, PcComponentes, Amazon.es y tiendas oficiales","https://www.idealo.es/"]
+];
+
+const PROFILES = {
+  todo:     {name:"Todo en uno",  w:{color:.25,luz:.25,ajuste:.2, pantalla:.15,precio:.15}},
+  mini:     {name:"Miniaturas",   w:{color:.35,luz:.3, ajuste:.2, pantalla:.05,precio:.1}},
+  pantalla: {name:"Ordenador y estudio", w:{color:.1, luz:.2, ajuste:.15,pantalla:.35,precio:.2}}
+};
+const CRIT = [["color","Color"],["luz","Luz"],["ajuste","Ajuste"],["pantalla","Pantalla"],["precio","Precio"]];
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const eur = n => { const f = Number.isInteger(n) || n >= 100 ? 0 : 2; return n.toLocaleString("es-ES",{minimumFractionDigits:f,maximumFractionDigits:f}) + " €"; };
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+
+const priceScore = p => Math.max(2, Math.min(10, 10 - 8 * Math.log(p/25) / Math.log(300/25)));
+const subs = d => ({...d.s, precio: priceScore(d.price)});
+const scoreOf = (d, prof) => {
+  const w = PROFILES[prof].w, s = subs(d);
+  return Math.round(10 * Object.keys(w).reduce((a,k) => a + w[k]*s[k], 0));
+};
+
+const state = {prof:"todo", sort:"score", budget:300, type:"", picked:new Set()};
+
+/* ---------- shapes ---------- */
+function shapeSVG(type, x, y, r, extra=""){
+  const t = TYPES[type], fill = `var(${t.color})`;
+  if (t.shape === "square") return `<rect x="${x-r*.88}" y="${y-r*.88}" width="${r*1.76}" height="${r*1.76}" rx="2" fill="${fill}" ${extra}/>`;
+  if (t.shape === "triangle") return `<path d="M${x} ${y-r*1.1} L${x+r*1.05} ${y+r*.75} L${x-r*1.05} ${y+r*.75} Z" fill="${fill}" stroke-linejoin="round" ${extra}/>`;
+  return `<circle cx="${x}" cy="${y}" r="${r}" fill="${fill}" ${extra}/>`;
+}
+const swatch = type => `<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true">${shapeSVG(type,6,6.4,5)}</svg>`;
+
+/* ---------- overview ---------- */
+function ranked(prof){
+  return DATA.map(d => ({d, sc:scoreOf(d,prof)})).sort((a,b) => b.sc - a.sc || a.d.price - b.d.price);
+}
+function renderOverview(){
+  const r = ranked(state.prof);
+  const prices = DATA.map(d => d.price);
+  const hiCri = DATA.filter(d => (d.cri||0) >= 95).length;
+  $("#stats").innerHTML = [
+    [DATA.length, "lámparas comparadas"],
+    [`${Math.round(Math.min(...prices))}–${Math.round(Math.max(...prices))} €`, "rango de precios"],
+    [hiCri, "con CRI 95 o más"],
+    [eur(r[0].d.price), "cuesta la recomendada"]
+  ].map(([b,s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
+
+  const first = r[0].d;
+  const second = r.map(x=>x.d).find(d => d.id !== first.id && d.price < 100) || r[1].d;
+  const alt = state.prof === "pantalla" ? "mini" : "pantalla";
+  const third = ranked(alt).map(x=>x.d).find(d => d.id !== first.id && d.id !== second.id);
+  const picks = [
+    [first, "La recomendada", "first"],
+    [second, second.price < 100 ? "Mejor por menos de 100 €" : "Segunda opción", ""],
+    [third, alt === "mini" ? "Mejor para pintar" : "Más cómoda con el ordenador", ""]
+  ];
+  $("#podium").innerHTML = picks.map(([d,tag,cls]) => `
+    <article class="pick ${cls}">
+      <span class="tag">${tag}</span>
+      <h3>${esc(d.name)}</h3>
+      <p class="why">${esc(d.why)}</p>
+      <div class="row"><span class="price">${eur(d.price)}</span><span class="score"><b style="font-size:26px">${scoreOf(d,state.prof)}</b><span>/100</span></span></div>
+      <a class="go" href="#p-${d.id}" data-jump="${d.id}">Ver ficha &darr;</a>
+    </article>`).join("");
+}
+
+/* ---------- chart ---------- */
+function renderChart(){
+  const W = 1040, H = 330, m = {l:44, r:20, t:14, b:40};
+  const lo = 15, hi = 400;
+  const x = p => m.l + (Math.log(p/lo)/Math.log(hi/lo)) * (W-m.l-m.r);
+  const ys = DATA.map(d => scoreOf(d,state.prof));
+  const yMin = Math.max(0, Math.floor((Math.min(...ys)-8)/10)*10), yMax = 100;
+  const y = v => m.t + (1-(v-yMin)/(yMax-yMin)) * (H-m.t-m.b);
+  let g = "";
+  for (let v=yMin; v<=yMax; v+=10){
+    g += `<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/>`;
+    g += `<text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+  }
+  [20,30,50,75,100,150,200,300].forEach(p => {
+    g += `<line x1="${x(p)}" x2="${x(p)}" y1="${H-m.b}" y2="${H-m.b+5}" stroke="var(--axis)"/>`;
+    g += `<text x="${x(p)}" y="${H-m.b+19}" text-anchor="middle">${p} €</text>`;
+  });
+  g += `<line x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}" stroke="var(--axis)"/>`;
+  g += `<text x="${W-m.r}" y="${H-4}" text-anchor="end">Precio (escala logarítmica)</text>`;
+  g += `<text x="${m.l}" y="${m.t-2}" text-anchor="start" dy="-2">Puntuación</text>`;
+  const r = ranked(state.prof), top = new Set(r.slice(0,3).map(o=>o.d.id));
+  // dibuja primero las de menos nota para que las mejores queden encima
+  const pts = r.slice().reverse().map(({d,sc}) => {
+    const cx = x(d.price), cy = y(sc);
+    let s = shapeSVG(d.type, cx, cy, top.has(d.id)?8:6.5, `class="dot" data-id="${d.id}" tabindex="0" role="button" aria-label="${esc(d.name)}: ${sc} puntos, ${eur(d.price)}"`);
+    if (top.has(d.id)) {
+      const right = cx < W*0.72;
+      s += `<text class="lbl" x="${cx + (right?13:-13)}" y="${cy+4}" text-anchor="${right?"start":"end"}">${esc(d.short||d.name)}</text>`;
+    }
+    return s;
+  }).join("");
+  $("#chart").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico de dispersión: puntuación de cada lámpara frente a su precio">${g}${pts}</svg><div class="tip" hidden></div>`;
+  const tip = $("#chart .tip"), box = $("#chart");
+  const show = el => {
+    const d = DATA.find(o => o.id === el.dataset.id), b = el.getBoundingClientRect(), c = box.getBoundingClientRect();
+    tip.innerHTML = `<b>${esc(d.name)}</b><small>${scoreOf(d,state.prof)} puntos · ${eur(d.price)} · CRI ${d.cri ?? "?"}</small>`;
+    tip.style.left = (b.left + b.width/2 - c.left) + "px"; tip.style.top = (b.top - c.top) + "px"; tip.hidden = false;
+  };
+  box.querySelectorAll(".dot").forEach(el => {
+    el.addEventListener("mouseenter", () => show(el)); el.addEventListener("focus", () => show(el));
+    el.addEventListener("mouseleave", () => tip.hidden = true); el.addEventListener("blur", () => tip.hidden = true);
+    el.addEventListener("click", () => jump(el.dataset.id));
+    el.addEventListener("keydown", e => { if (e.key==="Enter"||e.key===" ") { e.preventDefault(); jump(el.dataset.id); } });
+  });
+  $("#twin").innerHTML = `<table><thead><tr><th>#</th><th>Lámpara</th><th>Tipo</th><th>Precio</th><th>Puntuación</th></tr></thead><tbody>${
+    r.map(({d,sc},i) => `<tr><td>${i+1}</td><td>${esc(d.name)}</td><td>${TYPES[d.type].name}</td><td>${eur(d.price)}</td><td>${sc}</td></tr>`).join("")}</tbody></table>`;
+}
+
+/* ---------- list ---------- */
+const luzVal = d => d.s.luz;
+function cctBar(d){
+  if (!d.cct) return `<p class="note">Temperatura de color: sin dato</p>`;
+  const lo = 2500, hi = 7000, pct = k => (Math.min(hi,Math.max(lo,k))-lo)/(hi-lo)*100;
+  const a = pct(d.cct[0]), b = pct(d.cct[1]);
+  const lbl = d.cct[0]===d.cct[1] ? `${d.cct[0]} K fija` : `${d.cct[0]}–${d.cct[1]} K`;
+  return `<div class="cct" title="Temperatura de color"><div class="bar"><span class="rng" style="left:calc(${a}% - 3px);width:calc(${Math.max(b-a,0)}% + 6px)"></span></div>
+    <div class="ax"><span>cálida</span><span>${lbl}</span><span>fría</span></div></div>`;
+}
+function renderList(){
+  const r = ranked(state.prof);
+  const pos = new Map(r.map((o,i) => [o.d.id, i+1]));
+  let rows = r.filter(({d}) => inBudget(d) && (!state.type || d.type === state.type));
+  const by = {
+    score: (a,b) => b.sc - a.sc,
+    price: (a,b) => a.d.price - b.d.price,
+    cri:   (a,b) => (b.d.cri||0) - (a.d.cri||0) || b.sc - a.sc,
+    luz:   (a,b) => luzVal(b.d) - luzVal(a.d) || b.sc - a.sc
+  }[state.sort];
+  rows.sort(by);
+  $("#count").textContent = `${rows.length} de ${DATA.length}`;
+  if (!rows.length) { $("#list").innerHTML = `<p class="empty">Ninguna lámpara con estos filtros. Sube el presupuesto.</p>`; return; }
+  $("#list").innerHTML = rows.map(({d,sc}) => {
+    const s = subs(d);
+    const chips = [
+      d.cri ? `<span class="chip">CRI <b>${d.cri}</b></span>` : `<span class="chip">CRI <b>?</b></span>`,
+      d.light ? `<span class="chip">☀ ${esc(d.light)}</span>` : "",
+      d.mount ? `<span class="chip">${esc(d.mount)}</span>` : "",
+      d.reach ? `<span class="chip">↔ ${esc(d.reach)}</span>` : "",
+      d.magnifier ? `<span class="chip">🔍 Lupa</span>` : "",
+      d.extras ? `<span class="chip">${esc(d.extras)}</span>` : ""
+    ].join("");
+    return `<article class="card" id="p-${d.id}">
+      <div class="rank" aria-label="Puesto ${pos.get(d.id)}">${pos.get(d.id)}</div>
+      <div>
+        <span class="kind">${swatch(d.type)} ${TYPES[d.type].name}</span>
+        <h3>${esc(d.name)}</h3>
+        <div class="chips">${chips}</div>
+        ${cctBar(d)}
+        <div class="pc"><ul class="p">${d.pros.map(p=>`<li>${esc(p)}</li>`).join("")}</ul><ul class="c">${d.cons.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>
+      </div>
+      <div class="side">
+        <div class="score"><b>${sc}</b><span>/100 · ${PROFILES[state.prof].name}</span></div>
+        <div class="subs">${CRIT.map(([k,n]) => `<div><span>${n}</span><span class="t"><i style="width:${s[k]*10}%"></i></span><em>${Math.round(s[k])}</em></div>`).join("")}</div>
+        <div><span class="price">${eur(d.price)}</span>${d.priceNote ? `<div class="note">${esc(d.priceNote)}</div>` : ""}</div>
+        <div class="buy">${d.stores.map(st => `<a href="${esc(st.u)}" target="_blank" rel="noopener nofollow">${esc(st.s)} ↗</a>`).join("")}</div>
+        ${d.rating ? `<div class="note">★ ${d.rating.toLocaleString("es-ES")} · ${d.reviews ? `${d.reviews.toLocaleString("es-ES")} opiniones, ` : ""}${esc(d.ratingSrc||"")}</div>` : ""}
+        <label class="cmp"><input type="checkbox" data-pick="${d.id}" ${state.picked.has(d.id)?"checked":""}> Comparar</label>
+      </div>
+    </article>`;
+  }).join("");
+}
+
+/* ---------- compare ---------- */
+function renderCbar(){
+  const n = state.picked.size;
+  $("#cbar").hidden = n === 0;
+  $("#cbar-txt").textContent = n === 1 ? "1 elegida · elige otra" : `${n} elegidas`;
+  $("#cbar-go").disabled = n < 2;
+  document.querySelectorAll("[data-pick]").forEach(i => { i.disabled = !i.checked && n >= 3; });
+}
+function openCompare(){
+  const ds = [...state.picked].map(id => DATA.find(d => d.id === id));
+  const rows = [
+    ["Puntuación", d => scoreOf(d,state.prof), "max"],
+    ["Precio", d => d.price, "min", eur],
+    ["CRI", d => d.cri, "max"],
+    ["Temperatura", d => d.cct ? (d.cct[0]===d.cct[1] ? `${d.cct[0]} K` : `${d.cct[0]}–${d.cct[1]} K`) : "?"],
+    ...CRIT.map(([k,n]) => [`Nota ${n.toLowerCase()}`, d => Math.round(subs(d)[k]), "max"]),
+    ["Luz", d => d.light || "?"],
+    ["Montaje", d => d.mount || "?"],
+    ["Alcance", d => d.reach || "?"],
+    ["Lupa", d => d.magnifier ? "Sí" : "No"],
+    ["A favor", d => d.pros.join(" · ")],
+    ["En contra", d => d.cons.join(" · ")]
+  ];
+  const body = rows.map(([label, f, best, fmt]) => {
+    const vals = ds.map(f);
+    let target = null;
+    if (best) { const nums = vals.filter(v => typeof v === "number"); if (nums.length > 1 && new Set(nums).size > 1) target = best==="max" ? Math.max(...nums) : Math.min(...nums); }
+    return `<tr><th scope="row">${label}</th>${vals.map(v => `<td class="${v===target?"best":""}">${esc(v==null?"?":(fmt?fmt(v):v))}</td>`).join("")}</tr>`;
+  }).join("");
+  $("#dlg-body").innerHTML = `<table class="cmp-table"><thead><tr><th></th>${ds.map(d=>`<th>${swatch(d.type)} ${esc(d.name)}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table>`;
+  $("#dlg").showModal();
+}
+
+/* ---------- misc ---------- */
+function jump(id){
+  const t = DATA.find(d=>d.id===id);
+  if (!inBudget(t) || (state.type && t.type !== state.type)) {
+    state.budget = 300; state.type = ""; $("#budget").value = 300; $("#type").value = ""; syncBudget(); renderList();
+  }
+  const el = document.getElementById("p-"+id); if (!el) return;
+  el.scrollIntoView({block:"start"}); el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash");
+}
+const inBudget = d => state.budget >= 300 || d.price <= state.budget;
+function syncBudget(){ $("#budget-out").textContent = state.budget >= 300 ? "sin límite" : eur(state.budget); }
+function renderAll(){ renderOverview(); renderChart(); renderList(); renderCbar(); }
+
+function setTheme(t){
+  document.documentElement.dataset.theme = t;
+  $("#theme").setAttribute("aria-pressed", t === "dark");
+  $("#theme-label").textContent = t === "dark" ? "Encender la luz" : "Apagar la luz";
+  try { localStorage.setItem("luz-theme", t); } catch {}
+}
+
+function init(){
+  let t = null; try { t = localStorage.getItem("luz-theme"); } catch {}
+  setTheme(t || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+  $("#theme").addEventListener("click", () => setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"));
+
+  $("#profiles").innerHTML = Object.entries(PROFILES).map(([k,p]) => `<button type="button" data-prof="${k}" aria-pressed="${k===state.prof}">${p.name}</button>`).join("");
+  $("#profiles").addEventListener("click", e => {
+    const b = e.target.closest("[data-prof]"); if (!b) return;
+    state.prof = b.dataset.prof;
+    document.querySelectorAll("[data-prof]").forEach(x => x.setAttribute("aria-pressed", x === b));
+    renderAll();
+  });
+  $("#type").insertAdjacentHTML("beforeend", Object.entries(TYPES).filter(([k]) => DATA.some(d=>d.type===k)).map(([k,t]) => `<option value="${k}">${t.name}</option>`).join(""));
+  $("#legend").innerHTML = Object.entries(TYPES).filter(([k]) => DATA.some(d=>d.type===k)).map(([k,t]) => `<span>${swatch(k)} ${t.name}</span>`).join("");
+  $("#budget").value = state.budget; syncBudget();
+  $("#budget").addEventListener("input", e => { state.budget = +e.target.value; syncBudget(); renderList(); renderCbar(); });
+  $("#sort").addEventListener("change", e => { state.sort = e.target.value; renderList(); renderCbar(); });
+  $("#type").addEventListener("change", e => { state.type = e.target.value; renderList(); renderCbar(); });
+  $("#list").addEventListener("change", e => {
+    const id = e.target.dataset.pick; if (!id) return;
+    e.target.checked ? state.picked.add(id) : state.picked.delete(id); renderCbar();
+  });
+  document.addEventListener("click", e => { const a = e.target.closest("[data-jump]"); if (a) { e.preventDefault(); jump(a.dataset.jump); } });
+  $("#cbar-go").addEventListener("click", openCompare);
+  $("#cbar-clear").addEventListener("click", () => { state.picked.clear(); renderList(); renderCbar(); });
+  $("#dlg-close").addEventListener("click", () => $("#dlg").close());
+  $("#dlg").addEventListener("click", e => { if (e.target === $("#dlg")) $("#dlg").close(); });
+
+  $("#weights").innerHTML = `<thead><tr><th>Uso</th>${CRIT.map(([,n])=>`<th>${n}</th>`).join("")}</tr></thead><tbody>${
+    Object.values(PROFILES).map(p => `<tr><td>${p.name}</td>${CRIT.map(([k])=>`<td>${Math.round(p.w[k]*100)} %</td>`).join("")}</tr>`).join("")}</tbody>`;
+  $("#tips").innerHTML = TIPS.map(t => `<li>${t}</li>`).join("");
+  $("#sources").innerHTML = SOURCES.map(([n,u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a></li>`).join("");
+  $("#foot").textContent = `Precios consultados el ${CHECKED} en tiendas online de España; cambian a menudo. Sin enlaces de afiliado.`;
+  renderAll();
+}
+init();
+</script>
+</body>
+</html>

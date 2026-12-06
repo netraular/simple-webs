@@ -53,12 +53,26 @@ function scoreColor(d) {
   if (d.r9 != null) { if (d.r9 >= 90) s += 0.5; else if (d.r9 < 60) s -= 1.5; }
   return clamp(s);
 }
+// Un LED de escritorio decente da ~80-110 lm/W. Si la ficha promete más de 120 lm/W,
+// se cuenta lo creíble (W × 100); si no publica vatios, sus lúmenes cuentan un 15 % menos.
+const LM_PER_W = 100;
 function effLumens(d) {
-  if (d.lumens) return { lm: d.lumens, est: false };
+  if (d.lumens) {
+    // las bombillas E27/E14/GU10 modernas sí llegan a 150-210 lm/W; los LED integrados rara vez pasan de 120
+    const bulb = /\+|bombilla|\be27\b|\be14\b|\bgu10\b|solhetta|kajplats|lexman/i.test(d.name);
+    const max = bulb ? 210 : 120, fair = bulb ? 160 : LM_PER_W;
+    if (d.power_w) return d.lumens > d.power_w * max ? { lm: d.power_w * fair, est: false, capped: true } : { lm: d.lumens, est: false };
+    return { lm: d.lumens * 0.85, est: false, unverified: true };
+  }
   const ests = [];
   if (d.lux) ests.push(d.lux * Math.pow((d.lux_cm || 45) / 100, 2) * 2.5);
   if (d.power_w) ests.push(d.power_w * 60);
   return ests.length ? { lm: Math.max(...ests), est: true } : null;
+}
+// Con batería: la luz suele ser más floja y baja al descargarse. El dueño prefiere enchufe.
+function isBattery(d) {
+  const t = [d.name, d.summary, ...(d.pros || []), ...(d.cons || [])].join(" ").toLowerCase();
+  return /recargable|bater[ií]a|rechargeable|battery|cordless/.test(t) && !/sin bater[ií]a/.test(t);
 }
 function scoreLuz(d) {
   const e = effLumens(d);
@@ -69,6 +83,7 @@ function scoreLuz(d) {
   if (d.bare_bulb) s -= 1.5;
   if (d.magnifier) s -= 1.5;                      // luz concentrada en la lente
   if (d.mount === "monitor") s -= 1;              // cae delante del teclado, no se orienta
+  if (isBattery(d)) s -= 1.5;
   return clamp(s, 2);
 }
 function scoreAjuste(d) {
@@ -176,7 +191,8 @@ for (const [key, p] of byKey) {
     price: Math.min(...price), priceConf: p.price_confidence || "media", priceNote: p.price_note || "",
     stores: p.stores, cri: p.cri, r9: p.r9,
     cct: p.cct_min != null && p.cct_max != null ? [p.cct_min, p.cct_max] : null,
-    lumens: p.lumens, lmEst: e && e.est ? Math.round(e.lm / 50) * 50 : null, lux: p.lux, luxCm: p.lux_cm, power: p.power_w,
+    lumens: p.lumens, lmEst: e && e.est ? Math.round(e.lm / 50) * 50 : null,
+    lmCapped: e && e.capped ? Math.round(e.lm) : null, lmUnverified: !!(e && e.unverified), battery: isBattery(p), lux: p.lux, luxCm: p.lux_cm, power: p.power_w,
     headCm: p.head_cm, heads: p.heads, arm: p.arm || null, reach: p.reach_cm, mount: p.mount || null,
     dimmable: p.dimmable !== false, screen: !!(p.screen_friendly || p.mount === "monitor"), flicker: p.flicker_free ?? null,
     bareBulb: !!p.bare_bulb, magnifier: !!p.magnifier, diopters: p.diopters || null,

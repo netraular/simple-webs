@@ -119,7 +119,7 @@ details summary{cursor:pointer;color:var(--mute);font-size:14px;font-weight:600;
 .pdot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--glow);margin-left:6px;vertical-align:middle;box-shadow:0 0 0 2px color-mix(in srgb,var(--glow) 40%,transparent)}
 .metrics{display:flex;gap:6px;margin:0 4px;flex-wrap:wrap}
 .m{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;padding:3px 8px;border-radius:999px;background:var(--soft);white-space:nowrap}
-.m svg{width:13px;height:13px;flex:none}.m.no{color:var(--mute);font-weight:500}
+.m svg{width:13px;height:13px;flex:none}.m.no{color:var(--mute);font-weight:500}.m.sus{background:color-mix(in srgb,var(--bad) 16%,var(--soft))}
 .pickbtn{position:relative;z-index:1;align-self:flex-start;margin:2px 4px 0;border:1px solid var(--line);background:none;border-radius:999px;padding:4px 10px;font-size:12.5px;font-weight:600;color:var(--mute);cursor:pointer}
 .pickbtn[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .pickbtn:disabled{opacity:.4;cursor:not-allowed}
@@ -297,7 +297,7 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
     <p>Cada lámpara tiene una nota de 0 a 10 en cinco aspectos. La puntuación final (0–100) los pondera según el uso elegido arriba.</p>
     <div class="scroll"><table id="weights"></table></div>
     <ul>
-      <li><b>Luz:</b> lúmenes publicados (o estimados por la potencia, con tope), +1 si tiene dos focos, menos si es lupa, barra de monitor o bombilla a la vista.</li>
+      <li><b>Luz:</b> lúmenes publicados, comprobados con los vatios (más de 120 lm/W en un LED integrado no es creíble: cuenta W × 100). Sin vatios, cuentan un 15 % menos. +1 con dos focos; resta si es lupa, barra de monitor, bombilla a la vista o con batería.</li>
       <li><b>Opiniones:</b> número de opiniones y nota media; resta si las reseñas repiten fallos graves.</li>
       <li><b>Precio:</b> en «Para ti», casi pleno hasta 60 €, baja hasta 100 € y se hunde después. En el resto, 10 hasta 25 € y 2 desde 300 €.</li>
       <li><b>Color:</b> CRI (y R9 si se publica); resta si no llega a 5000 K.</li>
@@ -368,7 +368,7 @@ const priceGeneral = p => clamp(10 - 8 * Math.log(p/25) / Math.log(300/25), 2, 1
 /* precio "para ti": casi pleno hasta 60 €, baja hasta 100 € y se hunde por encima */
 const priceTu = p => p <= 30 ? 10 : p <= 60 ? 10 - (p-30)/30 : p <= 100 ? 9 - (p-60)/40*4 : p <= 150 ? 5 - (p-100)/50*3.5 : 1;
 const PROFILES = {
-  tu:       {name:"Para ti", hint:"Mucha luz, popular y barata (ideal < 60 €)", price:priceTu, w:{luz:.35,popular:.2,precio:.25,color:.1,ajuste:.1,pantalla:0}},
+  tu:       {name:"Para ti", hint:"Mucha luz real (lúmenes y vatios), popular y barata (ideal < 60 €). Sin batería mejor", price:priceTu, w:{luz:.35,popular:.2,precio:.25,color:.1,ajuste:.1,pantalla:0}},
   todo:     {name:"Todo en uno", hint:"Equilibrio entre color, luz, brazo, pantalla y precio", price:priceGeneral, w:{color:.2,luz:.25,ajuste:.15,pantalla:.15,precio:.15,popular:.1}},
   mini:     {name:"Miniaturas", hint:"Color fiel y mucha luz por encima de todo", price:priceGeneral, w:{color:.35,luz:.25,ajuste:.2,pantalla:.05,precio:.1,popular:.05}},
   pantalla: {name:"Ordenador y estudio", hint:"Sin reflejos en el monitor y cómoda para leer", price:priceGeneral, w:{color:.1,luz:.15,ajuste:.15,pantalla:.35,precio:.15,popular:.1}}
@@ -510,7 +510,8 @@ function ring(sc){
 function metrics(d){
   const lm = lmShort(d);
   return `<div class="metrics">
-    <span class="m${lm ? "" : " no"}" title="Luz">${ICON.sun}${lm || "?"}</span>
+    <span class="m${lm ? "" : " no"}${d.lmCapped ? " sus" : ""}" title="${d.lmCapped ? `La ficha dice ${fmtN(d.lumens)} lm, pero con ${d.power} W lo creíble es ~${fmtN(d.lmCapped)} lm` : "Luz y consumo"}">${ICON.sun}${lm || "?"}${d.power ? ` · ${d.power} W` : ""}${d.lmCapped ? " ⚠" : ""}</span>
+    ${d.battery ? `<span class="m" title="Funciona con batería">🔋</span>` : ""}
     <span class="m${d.cri ? "" : " no"}" title="Fidelidad de color (CRI)">${ICON.drop}${d.cri ? "CRI " + d.cri : "?"}</span>
     <span class="m${d.reviews ? "" : " no"}" title="Valoración">${ICON.star}${d.rating ? String(d.rating).replace(".", ",") : "?"}${d.reviews ? ` · ${kfmt(d.reviews)}` : ""}</span>
   </div>`;
@@ -524,7 +525,7 @@ function specTable(d){
   const rows = [
     ["Temperatura de color", d.cct ? (d.cct[0]===d.cct[1] ? `${d.cct[0]} K` : `${d.cct[0]}–${d.cct[1]} K`) : "Sin dato"],
     ["CRI (Ra) / R9", `${d.cri ?? "Sin dato"}${d.r9 != null ? ` / R9 ${d.r9}` : ""}`],
-    ["Lúmenes", d.lumens ? `${fmtN(d.lumens)} lm` : d.lmEst ? `~${fmtN(d.lmEst)} lm (estimado por potencia)` : "Sin dato"],
+    ["Lúmenes", d.lumens ? `${fmtN(d.lumens)} lm${d.lmCapped ? ` (con ${d.power} W, lo creíble es ~${fmtN(d.lmCapped)} lm)` : d.lmUnverified ? " (sin vatios para comprobarlo)" : ""}` : d.lmEst ? `~${fmtN(d.lmEst)} lm (estimado por potencia)` : "Sin dato"],
     ["Iluminancia", d.lux ? `${fmtN(d.lux)} lx${d.luxCm ? ` a ${d.luxCm} cm` : ""}` : "Sin dato"],
     ["Potencia", d.power ? `${d.power} W` : "Sin dato"],
     ["Cabezal", `${d.headCm ? d.headCm + " cm" : "Sin dato"}${d.heads > 1 ? ` · ${d.heads} focos` : ""}`],
@@ -532,6 +533,7 @@ function specTable(d){
     ["Alcance", d.reach ? `${d.reach} cm` : "Sin dato"],
     ["Montaje", MOUNT[d.mount] || "Sin dato"],
     ["Regulable", d.dimmable ? "Sí" : "No"],
+    ["Alimentación", d.battery ? "Batería" : "Enchufe / USB"],
     ["Sin parpadeo", yn(d.flicker)],
     ["Sin reflejos en pantalla", d.screen ? "Sí" : "No consta"],
     ["Lupa", d.magnifier ? `Sí${d.diopters ? " (" + esc(d.diopters) + ")" : ""}` : "No"],

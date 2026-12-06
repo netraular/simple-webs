@@ -29,5 +29,6 @@
   "pros": ["≤ 35 caracteres", "≤ 35 caracteres"],
   "cons": ["≤ 35 caracteres", "≤ 35 caracteres"],
   "spec_urls": ["https://..."],
+  "image": "https://… foto principal del producto (opcional)",
   "confidence": "alta | media | baja"     // fiabilidad de las especificaciones
 }

@@ -15,6 +15,12 @@ de lo que había a la venta ese día.
   página la enlaza, no la copia.
 - `overrides.json` — fusiones de duplicados, exclusiones y retoques manuales de nota.
 
+Tiendas que bloquean `curl` (MediaMarkt, PcComponentes, El Corte Inglés, Carrefour,
+Leroy Merlin, Worten…): `byparr-get.mjs` pide la página a Byparr, el navegador real que ya
+corre en el clúster (namespace `media`, servicio `flaresolverr`), con
+`kubectl -n media port-forward svc/flaresolverr 18191:8191`. Peticiones de una en una,
+con pausa y caché de 12 h en `_work/pages/`. No se resuelven CAPTCHAs.
+
 Los precios salen de la ficha de la tienda (confianza alta), de comparadores como
 idealo.es (media) o de otra tienda europea o estimaciones (baja). Muchas tiendas
 bloquean peticiones automáticas: MediaMarkt, PcComponentes, El Corte Inglés,

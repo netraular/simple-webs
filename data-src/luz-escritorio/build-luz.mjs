@@ -183,7 +183,7 @@ for (const [key, p] of byKey) {
     rating: p.rating, reviews: p.reviews, ratingSrc: p.rating_source || null,
     why: p.summary || "", pros: (p.pros || []).slice(0, 3), cons: (p.cons || []).slice(0, 3),
     specUrls: (p.spec_urls || []).filter(u => /^https:\/\//.test(u)).slice(0, 3), conf: p.confidence || "media", s,
-    image: [rv?.image, images[key], images[norm(p.name)]].find(u => /^https:\/\//.test(u || "")) || null,
+    image: [rv?.image, images[key], images[norm(p.name)], p.image].find(u => /^https:\/\//.test(u || "")) || null,
     review: rv ? {
       verdict: rv.verdict || "", pros: (rv.user_pros || []).slice(0, 3), cons: (rv.user_cons || []).slice(0, 3),
       flags: (rv.red_flags || []).filter(Boolean).slice(0, 3), note: rv.measured?.note || null,

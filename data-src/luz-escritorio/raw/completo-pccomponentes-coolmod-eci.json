@@ -1,0 +1,2093 @@
+{
+ "products": [
+  {
+   "name": "El Corte Inglés Carter",
+   "brand": "El Corte Inglés",
+   "type": "flexo",
+   "price_eur": 89.95,
+   "price_confidence": "alta",
+   "price_note": "El Corte Inglés, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "El Corte Inglés",
+     "u": "https://www.elcorteingles.es/hogar/A50256184-2401904483988-pr-flexo-con-led-integrado-carter-el-corte-ingles-negro",
+     "price": 89.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 62,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo metálico minimalista de luz cálida regulable para escritorio o despacho.",
+   "pros": [
+    "LED integrado regulable",
+    "Metal, base pesada (2,5 kg)",
+    "62 cm de alto"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Solo luz cálida",
+    "Caro para sus datos"
+   ],
+   "spec_urls": [
+    "https://www.elcorteingles.es/hogar/A50256184-2401904483988-pr-flexo-con-led-integrado-carter-el-corte-ingles-negro"
+   ],
+   "image": "https://dam.elcorteingles.es/producto/www-001011202002140-00.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "El Corte Inglés Samper",
+   "brand": "El Corte Inglés",
+   "type": "flexo",
+   "price_eur": 59.95,
+   "price_confidence": "alta",
+   "price_note": "El Corte Inglés, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "El Corte Inglés",
+     "u": "https://www.elcorteingles.es/hogar/A46216921-2401864088698-pr-flexo-con-led-integrado-samper-negro",
+     "price": 59.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 40.5,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de fabricación española con luz cálida, neutra o fría.",
+   "pros": [
+    "3 tonos de luz",
+    "Fabricado en España",
+    "LED integrado"
+   ],
+   "cons": [
+    "Sin lúmenes ni potencia",
+    "Sin CRI publicado",
+    "Ficha muy escueta"
+   ],
+   "spec_urls": [
+    "https://www.elcorteingles.es/hogar/A46216921-2401864088698-pr-flexo-con-led-integrado-samper-negro"
+   ],
+   "image": "https://dam.elcorteingles.es/producto/www-001011202002017-00.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "El Corte Inglés Nouvel",
+   "brand": "El Corte Inglés",
+   "type": "flexo",
+   "price_eur": 44.95,
+   "price_confidence": "alta",
+   "price_note": "El Corte Inglés, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "El Corte Inglés",
+     "u": "https://www.elcorteingles.es/hogar/A41596554-2401816034063-pr-flexo-led-nouvel-el-corte-ingles-blanco",
+     "price": 44.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 3000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 38.5,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de 5 W con brazo flexible y luz cálida para lectura en mesa.",
+   "pros": [
+    "Brazo flexible",
+    "Metal y PVC",
+    "Regulable"
+   ],
+   "cons": [
+    "Solo 3000 K",
+    "Lúmenes publicados dudosos",
+    "Sin CRI"
+   ],
+   "spec_urls": [
+    "https://www.elcorteingles.es/hogar/A41596554-2401816034063-pr-flexo-led-nouvel-el-corte-ingles-blanco"
+   ],
+   "image": "https://dam.elcorteingles.es/producto/www-001011202001795-00.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "El Corte Inglés Dani",
+   "brand": "El Corte Inglés",
+   "type": "flexo",
+   "price_eur": 49.95,
+   "price_confidence": "alta",
+   "price_note": "El Corte Inglés, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "El Corte Inglés",
+     "u": "https://www.elcorteingles.es/hogar/A200422623-2102685273972-pr-flexo-con-led-integrado-dani-blanco",
+     "price": 49.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 38,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo rectangular de diseño con luz regulable y cambio de tono.",
+   "pros": [
+    "Regulable",
+    "Cambia el tono de luz",
+    "Diseño compacto"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Solo 38 cm de alto",
+    "Ficha muy escueta"
+   ],
+   "spec_urls": [
+    "https://www.elcorteingles.es/hogar/A200422623-2102685273972-pr-flexo-con-led-integrado-dani-blanco"
+   ],
+   "image": "https://dam.elcorteingles.es/producto/www-001011202002348-00.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "El Corte Inglés Lucas",
+   "brand": "El Corte Inglés",
+   "type": "flexo",
+   "price_eur": 29.95,
+   "price_confidence": "alta",
+   "price_note": "El Corte Inglés, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "El Corte Inglés",
+     "u": "https://www.elcorteingles.es/hogar/A50256190-2401904499408-pr-flexo-con-led-integrado-lucas-el-corte-ingles-blanco",
+     "price": 29.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 38.5,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo barato de cuello de silicona con 3 intensidades y 3 tonos.",
+   "pros": [
+    "Barato",
+    "Cuello flexible",
+    "3 tonos de luz"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Plástico",
+    "Solo 3 intensidades"
+   ],
+   "spec_urls": [
+    "https://www.elcorteingles.es/hogar/A50256190-2401904499408-pr-flexo-con-led-integrado-lucas-el-corte-ingles-blanco"
+   ],
+   "image": "https://dam.elcorteingles.es/producto/www-001011202002165-00.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "El Corte Inglés Lucas con pinza",
+   "brand": "El Corte Inglés",
+   "type": "flexo",
+   "price_eur": 29.95,
+   "price_confidence": "alta",
+   "price_note": "El Corte Inglés, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "El Corte Inglés",
+     "u": "https://www.elcorteingles.es/hogar/A50256200-2401904499422-pr-flexo-con-led-integrado-y-base-de-pinza-lucas-el-corte-ingles-blanco",
+     "price": 29.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 35.7,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de pinza con batería, 3 intensidades y 3 tonos para mesas pequeñas.",
+   "pros": [
+    "Pinza y batería",
+    "Brazo flexible",
+    "3 tonos de luz"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Pequeño (36 cm)",
+    "Plástico"
+   ],
+   "spec_urls": [
+    "https://www.elcorteingles.es/hogar/A50256200-2401904499422-pr-flexo-con-led-integrado-y-base-de-pinza-lucas-el-corte-ingles-blanco"
+   ],
+   "image": "https://dam.elcorteingles.es/producto/www-001011202002181-00.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "El Corte Inglés Malmo",
+   "brand": "El Corte Inglés",
+   "type": "flexo",
+   "price_eur": 39.95,
+   "price_confidence": "alta",
+   "price_note": "El Corte Inglés, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "El Corte Inglés",
+     "u": "https://www.elcorteingles.es/hogar/A200422625-2102685274207-pr-flexo-con-led-integrado-malmo-mostaza",
+     "price": 39.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo metálico de luz cálida con intensidades táctiles; más decorativo.",
+   "pros": [
+    "Metal",
+    "Control táctil",
+    "Varios colores"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Adaptador no incluido",
+    "Solo luz cálida"
+   ],
+   "spec_urls": [
+    "https://www.elcorteingles.es/hogar/A200422625-2102685274207-pr-flexo-con-led-integrado-malmo-mostaza"
+   ],
+   "image": "https://dam.elcorteingles.es/producto/www-001011202002397-00.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "El Corte Inglés Meier Room",
+   "brand": "El Corte Inglés",
+   "type": "flexo",
+   "price_eur": 79.95,
+   "price_confidence": "alta",
+   "price_note": "El Corte Inglés, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "El Corte Inglés",
+     "u": "https://www.elcorteingles.es/hogar/A41598764-2401816033622-pr-flexo-led-meier-el-corte-ingles-room-negro",
+     "price": 79.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 3000,
+   "lumens": 800,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 39,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de aluminio de 8 W y 800 lm con pantalla orientable y luz cálida.",
+   "pros": [
+    "800 lm",
+    "Pantalla orientable",
+    "Atenuación táctil"
+   ],
+   "cons": [
+    "Solo 3000 K",
+    "Sin CRI publicado",
+    "Bajo (39 cm)"
+   ],
+   "spec_urls": [
+    "https://www.elcorteingles.es/hogar/A41598764-2401816033622-pr-flexo-led-meier-el-corte-ingles-room-negro"
+   ],
+   "image": "https://dam.elcorteingles.es/producto/www-001011202001761-00.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "El Corte Inglés Julio",
+   "brand": "El Corte Inglés",
+   "type": "flexo",
+   "price_eur": 99.95,
+   "price_confidence": "alta",
+   "price_note": "El Corte Inglés, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "El Corte Inglés",
+     "u": "https://www.elcorteingles.es/hogar/A54586799-2401947927432-pr-flexo-con-led-integrado-julio-el-corte-ingles-oro",
+     "price": 99.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 47,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo dorado de metal con LED regulable táctil; más estético que técnico.",
+   "pros": [
+    "Metal",
+    "Regulable táctil",
+    "47 cm de alto"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Solo luz cálida",
+    "Caro para sus datos"
+   ],
+   "spec_urls": [
+    "https://www.elcorteingles.es/hogar/A54586799-2401947927432-pr-flexo-con-led-integrado-julio-el-corte-ingles-oro"
+   ],
+   "image": "https://dam.elcorteingles.es/producto/www-001011202002298-00.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "El Corte Inglés Limu XL",
+   "brand": "El Corte Inglés",
+   "type": "flexo",
+   "price_eur": 89.95,
+   "price_confidence": "alta",
+   "price_note": "El Corte Inglés, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "El Corte Inglés",
+     "u": "https://www.elcorteingles.es/hogar/A200422621-2102685273842-pr-flexo-con-led-integrado-limu-xl-blanco",
+     "price": 89.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Versión grande del Limu con modos lectura, trabajo y ambiente.",
+   "pros": [
+    "Cabezal inclinable",
+    "Modos lectura/trabajo",
+    "Temporizador"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "ABS",
+    "Caro para sus datos"
+   ],
+   "spec_urls": [
+    "https://www.elcorteingles.es/hogar/A200422621-2102685273842-pr-flexo-con-led-integrado-limu-xl-blanco"
+   ],
+   "image": "https://dam.elcorteingles.es/producto/www-001011202002322-00.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "El Corte Inglés Bram",
+   "brand": "El Corte Inglés",
+   "type": "flexo",
+   "price_eur": 29.95,
+   "price_confidence": "alta",
+   "price_note": "El Corte Inglés, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "El Corte Inglés",
+     "u": "https://www.elcorteingles.es/hogar/A54586789-2401947927296-pr-flexo-con-led-integrado-bram-el-corte-ingles-blanco",
+     "price": 29.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 5000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 50,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de estudio barato con portalápices y luz de 3000 a 5000 K.",
+   "pros": [
+    "Barato",
+    "Portalápices integrado",
+    "3000-5000 K"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Sin regulación publicada",
+    "Metal y plástico"
+   ],
+   "spec_urls": [
+    "https://www.elcorteingles.es/hogar/A54586789-2401947927296-pr-flexo-con-led-integrado-bram-el-corte-ingles-blanco"
+   ],
+   "image": "https://dam.elcorteingles.es/producto/www-001011202002280-00.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Equip lámpara LED USB para monitor",
+   "brand": "Equip",
+   "type": "barra",
+   "price_eur": 30.99,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/equip-lampara-led-usb-para-monitor",
+     "price": 30.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 2800,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 4.6,
+   "head_cm": 40,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.6,
+   "reviews": 32,
+   "rating_source": "PcComponentes",
+   "summary": "Barra de monitor barata con luz asimétrica y tono de 2800 a 6500 K.",
+   "pros": [
+    "Muy barata",
+    "Óptica asimétrica",
+    "2800-6500 K regulable"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Solo 4,6 W",
+    "Marca poco conocida"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/equip-lampara-led-usb-para-monitor"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1006/10068096/1285-equip-lampara-led-usb-para-monitor-mejor-precio.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Lepro 310005",
+   "brand": "Lepro",
+   "type": "flexo",
+   "price_eur": 33.53,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/lampara-de-escritorio-led-lepro-310005-con-brazo-flexible-y-pinza-tipo-c",
+     "price": 33.53
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": 460,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de pinza USB con cuello de ganso, 460 lm y 3 tonos para escritorio.",
+   "pros": [
+    "Pinza hasta 5 cm",
+    "3 tonos y 10 brillos",
+    "Sin parpadeo"
+   ],
+   "cons": [
+    "Solo 460 lm",
+    "CRI no publicado",
+    "Control en el cable USB"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/lampara-de-escritorio-led-lepro-310005-con-brazo-flexible-y-pinza-tipo-c"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1119/11196469/1434-lampara-de-escritorio-led-lepro-310005-con-brazo-flexible-y-pinza-tipo-c.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Xiaomi lámpara flexible recargable",
+   "brand": "Xiaomi",
+   "type": "flexo",
+   "price_eur": 34.99,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/xiaomi-lampara-flexible-recargable-3-5w-blanca",
+     "price": 34.99
+    }
+   ],
+   "cri": 90,
+   "r9": null,
+   "cct_min": 2700,
+   "cct_max": 5000,
+   "lumens": 100,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "ambos",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.95,
+   "reviews": 7,
+   "rating_source": "PcComponentes",
+   "summary": "Lamparita con batería y pinza, CRI 90; para leer, se queda corta para estudiar.",
+   "pros": [
+    "CRI 90",
+    "Batería y pinza",
+    "Sin parpadeo visible"
+   ],
+   "cons": [
+    "Solo 100 lm",
+    "3,5 W",
+    "Poca luz para estudiar"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/xiaomi-lampara-flexible-recargable-3-5w-blanca"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1086/10867679/1290-xiaomi-lampara-flexible-recargable-35w-blanca.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Ksix lámpara de lectura para pantallas",
+   "brand": "Ksix",
+   "type": "barra",
+   "price_eur": 26.78,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/ksix-lampara-de-lectura-para-pantallas",
+     "price": 26.78
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 2800,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": 26.1,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barra de monitor corta (26 cm) y barata con 3 tonos y 10 niveles de brillo.",
+   "pros": [
+    "Barata",
+    "2800-6500 K",
+    "10 niveles de brillo"
+   ],
+   "cons": [
+    "Solo 26 cm de ancho",
+    "Sin lúmenes ni CRI",
+    "5 W"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/ksix-lampara-de-lectura-para-pantallas"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1075/10751403/1312-ksix-lampara-de-lectura-para-pantallas.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Digitus luminaria LED para monitor",
+   "brand": "Digitus",
+   "type": "barra",
+   "price_eur": 46.3,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/luminaria-led-digitus-para-monitor-con-regulador-tactil-y-fijacion-de-presion",
+     "price": 46.3
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barra de monitor de aluminio con control táctil y 5 tonos de 3000 a 6500 K.",
+   "pros": [
+    "Aluminio",
+    "5 tonos 3000-6500 K",
+    "Monitores hasta 45 mm"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "5 W",
+    "Precio alto para sus datos"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/luminaria-led-digitus-para-monitor-con-regulador-tactil-y-fijacion-de-presion"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1104/11046538/186-luminaria-led-digitus-para-monitor-con-regulador-tactil-y-fijacion-de-presion.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Unilux Sol LED 4 W",
+   "brand": "Unilux",
+   "type": "flexo",
+   "price_eur": 38.41,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, blanca 38,41 € (negra ref. 400077402 a 53,91 €), 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/lampara-de-escritorio-led-unilux-sol-blanco-oficina-4w",
+     "price": 38.41
+    },
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/lampara-de-escritorio-led-unilux-400077402-negro-brazo-flexible-4w-oficina",
+     "price": 53.91
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3500,
+   "cct_max": 3500,
+   "lumens": 500,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 4,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 45,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de oficina sencillo de brazo flexible, 500 lm y luz cálida de 3500 K.",
+   "pros": [
+    "500 lm con solo 4 W",
+    "Brazo flexible",
+    "Marca de oficina"
+   ],
+   "cons": [
+    "Sin regulación",
+    "Tono fijo 3500 K",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/lampara-de-escritorio-led-unilux-sol-blanco-oficina-4w"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1109/11090684/1838-lampara-de-escritorio-led-unilux-sol-blanco-oficina-4w.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Unilux Terra LED",
+   "brand": "Unilux",
+   "type": "flexo",
+   "price_eur": 78.3,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/lampara-de-escritorio-led-unilux-terra-negro-metalico-oficina",
+     "price": 78.3
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3500,
+   "cct_max": 3500,
+   "lumens": 500,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 38,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de oficina de aluminio regulable con 500 lm y luz cálida de 3500 K.",
+   "pros": [
+    "Regulable táctil",
+    "Cabezal ajustable",
+    "Aluminio, 40.000 h"
+   ],
+   "cons": [
+    "Tono fijo 3500 K",
+    "Solo 500 lm",
+    "Caro para sus datos"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/lampara-de-escritorio-led-unilux-terra-negro-metalico-oficina"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1109/11090688/1366-lampara-de-escritorio-led-unilux-terra-negro-metalico-oficina.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Unilux Mambo LED",
+   "brand": "Unilux",
+   "type": "flexo",
+   "price_eur": 86.62,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/lampara-de-mesa-unilux-mambo-led-65w-negro",
+     "price": 86.62
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 3000,
+   "lumens": 600,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 6.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "ambos",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de oficina de doble brazo con muelles, base y pinza; 600 lm a 3000 K.",
+   "pros": [
+    "Doble brazo con muelles",
+    "Base y pinza incluidas",
+    "600 lm"
+   ],
+   "cons": [
+    "Tono fijo 3000 K",
+    "Sin regulación publicada",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/lampara-de-mesa-unilux-mambo-led-65w-negro"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1105/11050180/129-lampara-de-mesa-unilux-mambo-led-65w-negro.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Philips LED Performance EyeComfort 14 W",
+   "brand": "Philips",
+   "type": "flexo",
+   "price_eur": 71.07,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/lampara-de-escritorio-philips-led-performance-eyecomfort-regulable-14w",
+     "price": 71.07
+    }
+   ],
+   "cri": 80,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 800,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 14,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 42,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo Philips regulable sin parpadeo, 800 lm a 4000 K; CRI justo (80).",
+   "pros": [
+    "800 lm, regulable",
+    "EyeComfort sin parpadeo",
+    "Marca fiable"
+   ],
+   "cons": [
+    "CRI 80",
+    "Tono fijo 4000 K",
+    "Poco eficiente (57 lm/W)"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/lampara-de-escritorio-philips-led-performance-eyecomfort-regulable-14w"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1116/11161699/1219-lampara-de-escritorio-philips-led-performance-eyecomfort-regulable-14w.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Nedis MAGLE2WT con lupa",
+   "brand": "Nedis",
+   "type": "hobby",
+   "price_eur": 49.0,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/lampara-de-escritorio-nedis-magle2wt-con-lupa-brazo-flexible-blanca",
+     "price": 49.0
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara con lupa y brazo flexible para electrónica, soldadura o maquetas.",
+   "pros": [
+    "Lupa integrada",
+    "Brazo flexible",
+    "Base de escritorio"
+   ],
+   "cons": [
+    "Sin lúmenes, K ni aumentos",
+    "Ficha muy escueta",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/lampara-de-escritorio-nedis-magle2wt-con-lupa-brazo-flexible-blanca"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1100/11002691/1733-lampara-de-escritorio-nedis-magle2wt-con-lupa-brazo-flexible-blanca.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "LogiLink WZ0059 lámpara lupa",
+   "brand": "LogiLink",
+   "type": "hobby",
+   "price_eur": 55.39,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/lampara-de-lupa-logilink-wz0059-175x-4x-led-65-w",
+     "price": 55.39
+    }
+   ],
+   "cri": 80,
+   "r9": null,
+   "cct_min": 6500,
+   "cct_max": 6500,
+   "lumens": 520,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 6.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lupa de sobremesa 1,75x/4x con 520 lm de luz fría para trabajos de detalle.",
+   "pros": [
+    "Lupa 1,75x y 4x",
+    "520 lm",
+    "Estable (1,1 kg)"
+   ],
+   "cons": [
+    "CRI 80",
+    "Solo 6500 K",
+    "Sin regulación publicada"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/lampara-de-lupa-logilink-wz0059-175x-4x-led-65-w"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1105/11053487/1464-lampara-de-lupa-logilink-wz0059-175x-4x-led-65-w.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "BlitzWolf BW-CML6",
+   "brand": "BlitzWolf",
+   "type": "barra",
+   "price_eur": 73.45,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/lampara-de-monitor-blitzwolf-bw-cml6-led-rgb-con-mando-inalambrico",
+     "price": 73.45
+    }
+   ],
+   "cri": 90,
+   "r9": null,
+   "cct_min": 2800,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 6,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barra de monitor asimétrica con CRI 90, mando inalámbrico y luz trasera RGB.",
+   "pros": [
+    "CRI ≥90",
+    "Mando inalámbrico",
+    "Óptica asimétrica"
+   ],
+   "cons": [
+    "Sin lúmenes publicados",
+    "Solo 3 tonos",
+    "Cara frente a rivales"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/lampara-de-monitor-blitzwolf-bw-cml6-led-rgb-con-mando-inalambrico"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1109/11094590/1610-lampara-de-monitor-blitzwolf-bw-cml6-led-rgb-con-mando-inalambrico.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Vention PDAB0",
+   "brand": "Vention",
+   "type": "barra",
+   "price_eur": 37.99,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/barra-de-luz-led-para-monitor-vention-pdab0-usb-c-5w-negra",
+     "price": 37.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 160,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": null,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.0,
+   "reviews": 2,
+   "rating_source": "PcComponentes",
+   "summary": "Barra de monitor USB-C sencilla de 160 lm con 3 tonos; luz justa.",
+   "pros": [
+    "Barata",
+    "USB-C",
+    "3 tonos 3000-6000 K"
+   ],
+   "cons": [
+    "Solo 160 lm",
+    "Sin CRI publicado",
+    "Medidas no publicadas"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/barra-de-luz-led-para-monitor-vention-pdab0-usb-c-5w-negra"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1111/11118656/1564-barra-de-luz-led-para-monitor-vention-pdab0-usb-c-5w-negra.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Nedis NBML110BK",
+   "brand": "Nedis",
+   "type": "barra",
+   "price_eur": 33.04,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/barra-de-luz-para-monitor-nedis-nbml110bk-led-60-lm-ajustable-40-cm",
+     "price": 33.04
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 60,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 40,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.5,
+   "reviews": 1,
+   "rating_source": "PcComponentes",
+   "summary": "Barra de monitor de 40 cm con 5 tonos; muy poca luz (60 lm), solo de apoyo.",
+   "pros": [
+    "40 cm de ancho",
+    "5 tonos de luz",
+    "Barata"
+   ],
+   "cons": [
+    "Solo 60 lm",
+    "Sin CRI publicado",
+    "Sin datos de K"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/barra-de-luz-para-monitor-nedis-nbml110bk-led-60-lm-ajustable-40-cm"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1100/11004072/1499-barra-de-luz-para-monitor-nedis-nbml110bk-led-60-lm-ajustable-40-cm.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Yeelight Pura 52 cm",
+   "brand": "Yeelight",
+   "type": "barra",
+   "price_eur": 69.99,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/barra-de-luz-para-monitor-yeelight-pura-negro-1446-lm-usb-520-mm",
+     "price": 69.99
+    }
+   ],
+   "cri": 98,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": 1446,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 52,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barra de monitor larga (52 cm) con CRI 98 y 3000-6500 K para diseño y trabajo.",
+   "pros": [
+    "CRI Ra98 declarado",
+    "52 cm de ancho",
+    "1446 lm declarados"
+   ],
+   "cons": [
+    "Solo 4 brillos y 4 tonos",
+    "Lúmenes poco creíbles",
+    "Marca con poca ficha"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/barra-de-luz-para-monitor-yeelight-pura-negro-1446-lm-usb-520-mm"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1108/11083925/1751-barra-de-luz-para-monitor-yeelight-pura-negro-1446-lm-usb-520-mm.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Yeelight Pura 40 cm",
+   "brand": "Yeelight",
+   "type": "barra",
+   "price_eur": 49.99,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/barra-de-luz-para-monitor-yeelight-pura-negro-400-mm-usb-1350-lm",
+     "price": 49.99
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": 1350,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 40,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barra de monitor de 40 cm con CRI 95 y 3000-6500 K; válida para monitores curvos.",
+   "pros": [
+    "CRI Ra95 declarado",
+    "3000-6500 K",
+    "Monitores curvos"
+   ],
+   "cons": [
+    "Lúmenes poco creíbles",
+    "Sin datos de potencia",
+    "Ficha escueta"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/barra-de-luz-para-monitor-yeelight-pura-negro-400-mm-usb-1350-lm"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1108/11084132/191-barra-de-luz-para-monitor-yeelight-pura-negro-400-mm-usb-1350-lm.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "MSI Modern LED Lux",
+   "brand": "MSI",
+   "type": "barra",
+   "price_eur": 50.04,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/barra-de-luz-para-monitor-msi-h01-0001892-modern-led-lux-diseno-elegante-y-sin-reflejos",
+     "price": 50.04
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barra de monitor de MSI con clip sin herramientas; la tienda no da datos de luz.",
+   "pros": [
+    "Instalación con clip",
+    "Regulable",
+    "Diseño cuidado"
+   ],
+   "cons": [
+    "Sin lúmenes, K ni CRI",
+    "Solo monitores planos",
+    "Ficha sin especificaciones"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/barra-de-luz-para-monitor-msi-h01-0001892-modern-led-lux-diseno-elegante-y-sin-reflejos"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1100/11004548/1969-barra-de-luz-para-monitor-msi-h01-0001892-modern-led-lux-diseno-elegante-y-sin-reflejos-opiniones.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Asus ROG Aura Light Bar ALB01",
+   "brand": "Asus",
+   "type": "barra",
+   "price_eur": 160.95,
+   "price_confidence": "alta",
+   "price_note": "Coolmod 160,95 € (PcComponentes 190,99 €), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Coolmod",
+     "u": "https://www.coolmod.com/asus-rog-aura-light-bar-alb01/",
+     "price": 160.95
+    },
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/asus-alb01-barra-de-luz-para-monitor-5w",
+     "price": 190.99
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 2700,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": 800,
+   "lux_cm": 45,
+   "power_w": 5,
+   "head_cm": 49.8,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.53,
+   "reviews": 17,
+   "rating_source": "PcComponentes",
+   "summary": "Barra de monitor gaming con CRI 95, óptica asimétrica y luz trasera Aura RGB.",
+   "pros": [
+    "CRI ≥95",
+    "Óptica asimétrica",
+    "2700-6500 K"
+   ],
+   "cons": [
+    "Muy cara",
+    "Montaje algo inestable",
+    "Solo 5 W"
+   ],
+   "spec_urls": [
+    "https://www.coolmod.com/asus-rog-aura-light-bar-alb01/",
+    "https://www.pccomponentes.com/asus-alb01-barra-de-luz-para-monitor-5w"
+   ],
+   "image": "https://www.coolmod.com/images/product/large/PROD-039502_1.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Gembird lámpara de escritorio con cargador Qi",
+   "brand": "Gembird",
+   "type": "flexo",
+   "price_eur": 11.95,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/gembird-lampara-de-escritorio-con-cargador-inalambrico-blanca",
+     "price": 11.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 3.38,
+   "reviews": 2,
+   "rating_source": "PcComponentes",
+   "summary": "Lamparita LED con base de carga Qi de 10 W; más cargador que flexo.",
+   "pros": [
+    "Muy barata",
+    "Carga Qi 10 W",
+    "Compacta"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Poca potencia según opiniones",
+    "No sirve para estudiar"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/gembird-lampara-de-escritorio-con-cargador-inalambrico-blanca"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1073/10739607/1820-gembird-lampara-de-escritorio-con-cargador-inalambrico-blanca-opiniones.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Xiaomi Magnetic Reading Light Bar",
+   "brand": "Xiaomi",
+   "type": "flexo",
+   "price_eur": 13.95,
+   "price_confidence": "alta",
+   "price_note": "Coolmod 13,95 € (PcComponentes 21,99 €), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Coolmod",
+     "u": "https://www.coolmod.com/xiaomi-magnetic-reading/",
+     "price": 13.95
+    },
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/xiaomi-magnetic-reading-light-bar-barra-de-luz-de-lectura-magnetica-con-bateria-2000mah-4000k-blanca",
+     "price": 21.99
+    }
+   ],
+   "cri": 90,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 150,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": 36,
+   "heads": 1,
+   "arm": "fijo",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barra de lectura con batería y base magnética, CRI 90; luz de apoyo, no principal.",
+   "pros": [
+    "CRI 90",
+    "Batería 2000 mAh",
+    "Muy barata"
+   ],
+   "cons": [
+    "Solo 150 lm",
+    "Tono fijo 4000 K",
+    "3 niveles de brillo"
+   ],
+   "spec_urls": [
+    "https://www.coolmod.com/xiaomi-magnetic-reading/"
+   ],
+   "image": "https://www.coolmod.com/images/product/large/PROD-039509_1.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Cool Compact con base de carga Qi",
+   "brand": "Cool",
+   "type": "flexo",
+   "price_eur": 27.99,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, blanca 27,99 € (negra 35,95 €), 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/cool-compact-lampara-led-con-base-qi-carga-inalambrica-blanco",
+     "price": 27.99
+    },
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/lampara-led-cool-compact-con-base-de-carga-inalambrica-qi-negro",
+     "price": 35.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "fijo",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.45,
+   "reviews": 11,
+   "rating_source": "PcComponentes",
+   "summary": "Lámpara compacta de escritorio con carga Qi de hasta 15 W y luz cálida o fría.",
+   "pros": [
+    "Carga Qi hasta 15 W",
+    "Cálida, fría o mixta",
+    "Ocupa poco"
+   ],
+   "cons": [
+    "Solo 3-5 W de LED",
+    "Sin lúmenes ni CRI",
+    "Parpadeo al cargar (opinión)"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/cool-compact-lampara-led-con-base-qi-carga-inalambrica-blanco"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1063/10638794/1300-cool-compact-lampara-led-con-base-qi-carga-inalambrica-blanco.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Cool Fold con base de carga Qi",
+   "brand": "Cool",
+   "type": "flexo",
+   "price_eur": 18.16,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, blanca 18,16 € (negra 24,12 €), 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/cool-fold-lampara-led-con-base-carga-inalambrica-qi-blanco",
+     "price": 18.16
+    },
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/lampara-cool-fold-led-con-base-de-carga-inalambrica-qi-negro",
+     "price": 24.12
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "fijo",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 3.25,
+   "reviews": 6,
+   "rating_source": "PcComponentes",
+   "summary": "Lámpara plegable barata con carga Qi y luz cálida o fría para mesas pequeñas.",
+   "pros": [
+    "Muy barata",
+    "Carga Qi hasta 15 W",
+    "Plegable"
+   ],
+   "cons": [
+    "Solo 3-5 W de LED",
+    "Sin lúmenes ni CRI",
+    "Poca luz para estudiar"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/cool-fold-lampara-led-con-base-carga-inalambrica-qi-blanco"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1063/10638803/1402-cool-fold-lampara-led-con-base-carga-inalambrica-qi-blanco-caracteristicas.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Cool lámpara LED con base de carga Qi",
+   "brand": "Cool",
+   "type": "flexo",
+   "price_eur": 18.95,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/cool-lampara-led-con-base-carga-inalambrica-qi",
+     "price": 18.95
+    },
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/cool-lampara-led-con-cargador-inalambrico-qi-blanco",
+     "price": 20.95
+    },
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/cool-lampara-led-con-cargador-inalambrico-qi-celeste",
+     "price": 20.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 3.1,
+   "reviews": 5,
+   "rating_source": "PcComponentes",
+   "summary": "Lámpara LED ajustable con cargador Qi en la base; ficha sin datos de luz.",
+   "pros": [
+    "Barata",
+    "Carga Qi hasta 15 W",
+    "Compacta"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Opiniones flojas",
+    "No sirve como luz principal"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/cool-lampara-led-con-base-carga-inalambrica-qi"
+   ],
+   "image": "https://img.pccomponentes.com/articles/47/477961/1268-cool-lampara-led-con-base-carga-inalambrica-qi-opiniones.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Muvit iO lámpara de sobremesa WiFi",
+   "brand": "Muvit",
+   "type": "flexo",
+   "price_eur": 25.08,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/muvit-io-lampara-sobremesa-wifi-blanca",
+     "price": 25.08
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 2700,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": 1200,
+   "lux_cm": null,
+   "power_w": 6,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 43,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.0,
+   "reviews": 1,
+   "rating_source": "PcComponentes",
+   "summary": "Flexo WiFi barato de brazo flexible con tono de 2700 a 6500 K y control por app.",
+   "pros": [
+    "WiFi y control táctil",
+    "2700-6500 K",
+    "Brazo flexible"
+   ],
+   "cons": [
+    "Solo 6 W",
+    "Sin lúmenes ni CRI",
+    "Marca poco conocida"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/muvit-io-lampara-sobremesa-wifi-blanca"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1048/10488625/1134-muvit-io-lampara-sobremesa-wifi-blanca.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Muvit iO lámpara de sobremesa WiFi con carga Qi",
+   "brand": "Muvit",
+   "type": "flexo",
+   "price_eur": 30.09,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/muvit-io-lampara-sobremesa-wifi-con-base-de-carga-inalambrica-g-blanca",
+     "price": 30.09
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 5000,
+   "lumens": null,
+   "lux": 800,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 41.2,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.63,
+   "reviews": 4,
+   "rating_source": "PcComponentes",
+   "summary": "Lámpara WiFi sin parpadeo con 3 tonos y base de carga Qi para escritorio.",
+   "pros": [
+    "Sin parpadeo",
+    "WiFi y carga Qi",
+    "3000-5000 K"
+   ],
+   "cons": [
+    "LED de solo 5 W",
+    "Sin lúmenes ni CRI",
+    "Carga Qi lenta (5 W)"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/muvit-io-lampara-sobremesa-wifi-con-base-de-carga-inalambrica-g-blanca"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1048/10488623/1622-muvit-io-lampara-sobremesa-wifi-con-base-de-carga-inalambrica-blanca.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Dam Electronics lámpara plegable con Qi y batería",
+   "brand": "Dam Electronics",
+   "type": "flexo",
+   "price_eur": 10.99,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/lampara-dam-electronics-multifuncion-plegable-inalambrica-10w-power-bank-3000-mah",
+     "price": 10.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "fijo",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara plegable de 28 LED con batería y carga Qi; para viaje o apoyo.",
+   "pros": [
+    "Muy barata",
+    "Batería 3000 mAh",
+    "Carga Qi 10 W"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Solo 28 LED",
+    "Más gadget que flexo"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/lampara-dam-electronics-multifuncion-plegable-inalambrica-10w-power-bank-3000-mah"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1120/11207243/1341-lampara-dam-electronics-multifuncion-plegable-inalambrica-10w-power-bank-3000-mah.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "ACT AC8050 barra LED con clip",
+   "brand": "ACT",
+   "type": "barra",
+   "price_eur": 35.11,
+   "price_confidence": "alta",
+   "price_note": "PcComponentes, ficha del producto, 6-dic-2026",
+   "stores": [
+    {
+     "s": "PcComponentes",
+     "u": "https://www.pccomponentes.com/barra-led-act-ac8050-ajustable-clip-portatil-usb",
+     "price": 35.11
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": 2000,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barra USB con clip orientable hacia el teclado, CRI 95 y 3 tonos de 3000 a 6500 K.",
+   "pros": [
+    "CRI 95 declarado",
+    "Ángulo ajustable",
+    "3000-6500 K"
+   ],
+   "cons": [
+    "2000 lm poco creíbles",
+    "Sin datos de potencia",
+    "Solo 3 tonos"
+   ],
+   "spec_urls": [
+    "https://www.pccomponentes.com/barra-led-act-ac8050-ajustable-clip-portatil-usb"
+   ],
+   "image": "https://img.pccomponentes.com/articles/1122/11222015/1363-barra-led-act-ac8050-ajustable-clip-portatil-usb.jpg",
+   "confidence": "media"
+  }
+ ],
+ "extra_offers": [
+  {
+   "name": "Xiaomi LED Desk Lamp 2",
+   "s": "PcComponentes",
+   "u": "https://www.pccomponentes.com/xiaomi-led-desk-lamp-2-lampara-de-escritorio-10w-blanca",
+   "price": 49.9
+  },
+  {
+   "name": "Baseus i-wok 3",
+   "s": "PcComponentes",
+   "u": "https://www.pccomponentes.com/luz-led-baseus-i-wok-3-para-monitor-usb-c-2700k-6000k-250-lm-negro",
+   "price": 58.6
+  },
+  {
+   "name": "Yeelight 4-in-1 Rechargeable Desk Lamp (YLYTD-0011)",
+   "s": "PcComponentes",
+   "u": "https://www.pccomponentes.com/lampara-portatil-yeelight-ylytd-0011-led-negra-bateria-y-usb-5-w-4500-k",
+   "price": 16.99
+  },
+  {
+   "name": "Xiaomi Desk Lamp Lite",
+   "s": "PcComponentes",
+   "u": "https://www.pccomponentes.com/xiaomi-desk-lamp-lite-lampara-de-mesa-blanca",
+   "price": 45.62
+  }
+ ],
+ "notes": [
+  "PcComponentes (Byparr): recorrida entera la categoría Lámparas (8 páginas, 289 productos), el filtro 'De Escritorio y Flexos' (30), la categoría Barras LED (33), el filtro 'Lámpara Monitor' de Accesorios Gaming y búsquedas 'lampara monitor', 'barra de luz monitor', 'screenbar', 'lampara lupa', 'lampara escritorio'.",
+  "PcComponentes: BenQ ScreenBar Max, Phoenix Helios Pro, Baseus i-Wok (5 W) y Xiaomi Mi Smart LED Desk Lamp Pro no salen en los listados revisados hoy (de Accesorios Gaming solo se vio la página 1 de 5 y el filtro 'Lámpara Monitor'); no se abrieron sus fichas.",
+  "PcComponentes, descartados por no ser lámparas de trabajo: Kodak lámpara portátil 260 lm (de camping/linterna), Lepro TB1/TB2, Govee, Meross, Nanoleaf, Yeelight Cube (ambientales RGB), Homcom banquero E27 (decorativa), Gembird NL-LEDRING-01 (aro USB de 5 €), Ksix Sense/Grace/Sophia y Muvit/UnicView (luces con sensor para armarios), Yealink BLT60 (indicador de ocupado), Neewer/Godox/Puluz/Ulanzi/Elgato Key Light (luces de vídeo), Beurer TL (terapia de luz), SBS PRFOLDLAMPW y Muitomas DREAMLAMP (lámparas ambientales de mesilla), Cool/Gembird/Dam se incluyeron aunque son más cargador Qi que flexo.",
+  "Coolmod (curl normal, sin bloqueo; listados vía su buscador Doofinder y sitemaps): solo vende Xiaomi y Asus en este tipo de productos. En stock hoy: Asus ROG Aura ALB01 (160,95 €) y Xiaomi Magnetic Reading Light Bar (13,95 €). Con ficha pero 'Artículo no disponible': Xiaomi Desk Lamp 2 (45,96 €), Desk Lamp Lite (25,95 €), Mi Smart LED Desk Lamp 1S (47,95 €), Mi Smart LED Desk Lamp Pro (81,95 €) y Mi Computer Monitor Light Bar (55,95 €); no se añadieron como ofertas por estar agotados.",
+  "El Corte Inglés (Byparr): la categoría Hogar > Iluminación > Flexos tiene 21 productos (2 páginas), todos de marca propia; 'lamparas-de-mesa' es decorativa (salón/mesita). El buscador autocorrige (screenbar→screentap, lupa→luna) y no encuentra barras de monitor ni lupas. Flexo Litt ya no aparece.",
+  "El Corte Inglés, descartados: línea infantil Mini Home (New Rabbit, Arquitecto Mini, Clip con pinza), Mini flexo Lecto (luz de libro de 35 lm), Isak (decorativo E14 sin bombilla), Marcel (retro E27 sin bombilla, 40 W máx.), flexos de merchandising (Harry Potter, Batman, Star Wars, One Piece). Las fichas de ECI no publican lúmenes ni CRI en casi ningún flexo; muchos quedan con arm=null.",
+  "El Corte Inglés Nouvel: la ficha dice '5 W ... hasta 6600 lúmenes', dato imposible; se dejó lumens=null.",
+  "Yeelight Pura (PcComponentes): los 1350/1446 lm son los que publica la tienda; parecen altos para una barra USB, revisar si se usan para puntuar.",
+  "Unilux Sol: la variante negra (ref. 400077402) tiene las mismas especificaciones y se añadió como segunda oferta del mismo producto.",
+  "Peticiones Byparr de este agente: ~66 (PcComponentes ~47, El Corte Inglés ~19); Coolmod ~12 con curl.",
+  "Cool lámpara LED con base de carga Qi: los anuncios 'con cargador inalámbrico Qi' blanco y celeste (20,95 €) tienen las mismas medidas (220x160x85 mm) y se añadieron como ofertas del mismo producto."
+ ]
+}

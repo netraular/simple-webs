@@ -186,6 +186,8 @@ for (const [key, p] of byKey) {
   };
   const e = effLumens(p);
   p.stores.sort((a, b) => (a.price ?? 1e9) - (b.price ?? 1e9));
+  // una entrada por tienda (las variantes de color repiten tienda): la más barata
+  p.stores = p.stores.filter((st, i, arr) => arr.findIndex(x => x.s === st.s) === i);
   out.push({
     id, name: p.name, brand: p.brand || null, type: p.type,
     price: Math.min(...price), priceConf: p.price_confidence || "media", priceNote: p.price_note || "",

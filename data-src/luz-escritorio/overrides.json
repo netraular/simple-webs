@@ -2,13 +2,25 @@
   "exclude": [],
   "alias": {
     "baseus i wok 3 series barra de monitor": "baseus i wok 3",
-    "yeelight lampara de barra 60 cm matter": "yeelight barra de escritorio 60 cm ra97"
+    "yeelight lampara de barra 60 cm matter": "yeelight barra de escritorio 60 cm ra97",
+    "7house zenith led 50 cm base o pinza": "7house flexo led zenith 50 cm"
   },
   "adjust": {
-    "skyleo flexo arquitecto 1300 lm": { "luz": -1, "_why": "un comprador midió 7,6 W frente a los 12 W anunciados" },
-    "2 ikea tertial bombillas cri 90": { "popular": -1, "_why": "las opiniones son de la lámpara sola, no del conjunto con bombillas" }
+    "skyleo flexo arquitecto 1300 lm": {
+      "luz": -1,
+      "_why": "un comprador midió 7,6 W frente a los 12 W anunciados"
+    },
+    "2 ikea tertial bombillas cri 90": {
+      "popular": -1,
+      "_why": "las opiniones son de la lámpara sola, no del conjunto con bombillas"
+    }
   },
   "patch": {
-    "ikea ranarp solhetta e27 1521 lm": { "cct_min": 2700, "cct_max": 2700, "flicker_free": false, "_why": "IKEA da la bombilla a 2700 K; un vídeo muestra parpadeo en cámara" }
+    "ikea ranarp solhetta e27 1521 lm": {
+      "cct_min": 2700,
+      "cct_max": 2700,
+      "flicker_free": false,
+      "_why": "IKEA da la bombilla a 2700 K; un vídeo muestra parpadeo en cámara"
+    }
   }
 }

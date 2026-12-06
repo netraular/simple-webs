@@ -1,0 +1,5202 @@
+{
+ "products": [
+  {
+   "name": "INSPIRE Zomba LED CCT",
+   "brand": "INSPIRE (Leroy Merlin)",
+   "type": "flexo",
+   "price_eur": 51.99,
+   "price_confidence": "alta",
+   "price_note": "Leroy Merlin 06/12/2026, ficha (vendido por Leroy Merlin Europe).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-zomba-inspire-con-estructura-blanca-cct-3000k-6500k-alimentacion-a-red-89727928.html",
+     "price": 51.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": 1230,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 10,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 40,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED táctil de 1230 lm con color regulable 3000-6500 K para estudiar.",
+   "pros": [
+    "1230 lm",
+    "Regulable 3000-6500 K",
+    "Táctil"
+   ],
+   "cons": [
+    "CRI no publicado",
+    "Caro para su marca",
+    "Altura 40 cm"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-zomba-inspire-con-estructura-blanca-cct-3000k-6500k-alimentacion-a-red-89727928.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "INSPIRE Mei LED 6500 K",
+   "brand": "INSPIRE (Leroy Merlin)",
+   "type": "flexo",
+   "price_eur": 25.29,
+   "price_confidence": "media",
+   "price_note": "Leroy Merlin 06/12/2026, listado (blanco/rosa 25,29 €; el negro solo en marketplace).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-mei-inspire-con-estructura-negra-luz-fria-6500k-74765482.html",
+     "price": 25.29
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 6500,
+   "cct_max": 6500,
+   "lumens": 710,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 6.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 55,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.7,
+   "reviews": null,
+   "rating_source": "Leroy Merlin",
+   "summary": "Flexo LED de cuello flexible con 710 lm en luz fría para estudio.",
+   "pros": [
+    "710 lm",
+    "Táctil, 3 intensidades",
+    "Barato"
+   ],
+   "cons": [
+    "Solo luz fría 6500 K",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-mei-inspire-con-estructura-negra-luz-fria-6500k-74765482.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "INSPIRE Murray LED a pilas",
+   "brand": "INSPIRE (Leroy Merlin)",
+   "type": "flexo",
+   "price_eur": 11.99,
+   "price_confidence": "media",
+   "price_note": "Leroy Merlin 06/12/2026, listado.",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-para-escritorio-led-con-control-de-intensidad-de-luz-murray-inspire-con-estructura-blanca-luz-neutra-4000k-de-pilas-82943394.html",
+     "price": 11.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 200,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 32,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Mini flexo recargable por USB (8 h) para luz de apoyo puntual.",
+   "pros": [
+    "Sin cable, 8 h",
+    "Muy barato"
+   ],
+   "cons": [
+    "Solo 200 lm",
+    "Pequeño (32 cm)"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-para-escritorio-led-con-control-de-intensidad-de-luz-murray-inspire-con-estructura-blanca-luz-neutra-4000k-de-pilas-82943394.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "INSPIRE Alex LED CCT con reloj",
+   "brand": "INSPIRE (Leroy Merlin)",
+   "type": "flexo",
+   "price_eur": 28.29,
+   "price_confidence": "alta",
+   "price_note": "Leroy Merlin 06/12/2026, ficha.",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-alex-inspire-con-estructura-negra-cct-3000k-6500k-alimentacion-a-red-89112850.html",
+     "price": 28.29
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": 820,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 6.8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 33,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.6,
+   "reviews": null,
+   "rating_source": "Leroy Merlin",
+   "summary": "Flexo LED articulado de 820 lm con 3 tonos, reloj y USB; para estudiar.",
+   "pros": [
+    "820 lm",
+    "3 tonos y 5 intensidades",
+    "Reloj y puerto USB"
+   ],
+   "cons": [
+    "Bajo (33 cm)",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-alex-inspire-con-estructura-negra-cct-3000k-6500k-alimentacion-a-red-89112850.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "INSPIRE Pico LED USB",
+   "brand": "INSPIRE (Leroy Merlin)",
+   "type": "flexo",
+   "price_eur": 39.99,
+   "price_confidence": "alta",
+   "price_note": "Leroy Merlin 06/12/2026, ficha.",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-led-inspire-pico-negro-con-usb-955463.html",
+     "price": 39.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 3000,
+   "lumens": 480,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 37,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de cuello flexible en luz cálida, con USB; luz de lectura.",
+   "pros": [
+    "Táctil regulable",
+    "Puerto USB"
+   ],
+   "cons": [
+    "Solo luz cálida 3000 K",
+    "480 lm, caro"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-led-inspire-pico-negro-con-usb-955463.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "INSPIRE Chil con lupa",
+   "brand": "INSPIRE (Leroy Merlin)",
+   "type": "hobby",
+   "price_eur": 39.99,
+   "price_confidence": "alta",
+   "price_note": "Leroy Merlin 06/12/2026, ficha.",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-led-inspire-chil-con-lupa-81956225.html",
+     "price": 39.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 470,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": 13,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 74,
+   "mount": "pinza",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara lupa de pinza con brazo de 74 cm para manualidades y precisión.",
+   "pros": [
+    "Lupa integrada",
+    "Brazo de 74 cm",
+    "Pinza"
+   ],
+   "cons": [
+    "Solo 470 lm",
+    "Aumento no publicado",
+    "Sin regulación"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-led-inspire-chil-con-lupa-81956225.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "FORLIGHT Hommy LED sin cable",
+   "brand": "FORLIGHT",
+   "type": "flexo",
+   "price_eur": 9.99,
+   "price_confidence": "media",
+   "price_note": "Leroy Merlin 06/12/2026, listado.",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-para-escritorio-sin-cable-tactil-led-con-control-de-intensidad-de-luz-hommy-forlight-con-estructura-blanca-luz-neutra-4000k-88298085.html",
+     "price": 9.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 180,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 1,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 41,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de pinza recargable y muy barato para luz de apoyo.",
+   "pros": [
+    "Sin cable, USB",
+    "Pinza, 9,99 €"
+   ],
+   "cons": [
+    "Solo 180 lm",
+    "No sirve como luz principal"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-para-escritorio-sin-cable-tactil-led-con-control-de-intensidad-de-luz-hommy-forlight-con-estructura-blanca-luz-neutra-4000k-88298085.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "FORLIGHT Avance LED CCT",
+   "brand": "FORLIGHT",
+   "type": "flexo",
+   "price_eur": 39.99,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado 39,99 €; Leroy Merlin 06/12/2026, ficha (blanco; negro 63,99 €).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-con-control-de-intensidad-de-luz-avance-forlight-con-estructura-blanca-cct-3000k-6000k-88298088.html",
+     "price": 42.99
+    },
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/forlight-avance-flexo-led-tactil-con-regulador-de-intensidad-y-temperatura-de-luz-cargador-para-movil-de-induccion-blanco-80433984",
+     "price": 39.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 350,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 40,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de diseño en aluminio con 3 tonos; poca luz para su precio.",
+   "pros": [
+    "3 tonos de luz",
+    "Aluminio"
+   ],
+   "cons": [
+    "Solo 350 lm",
+    "Caro"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-con-control-de-intensidad-de-luz-avance-forlight-con-estructura-blanca-cct-3000k-6000k-88298088.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "FORLIGHT Loupe lupa LED CCT",
+   "brand": "FORLIGHT",
+   "type": "hobby",
+   "price_eur": 39.99,
+   "price_confidence": "alta",
+   "price_note": "Leroy Merlin 06/12/2026, ficha.",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-para-escritorio-led-con-control-de-intensidad-de-luz-flexible-y-plegable-loupe-forlight-con-estructura-de-acero-negro-cct-2700k-6000k-84953672.html",
+     "price": 39.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 2700,
+   "cct_max": 6000,
+   "lumens": 1145,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7.6,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 56,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara lupa de pinza con 1145 lm y color regulable para trabajos finos.",
+   "pros": [
+    "1145 lm",
+    "Regulable 2700-6000 K",
+    "Lupa y pinza"
+   ],
+   "cons": [
+    "Aumento no publicado",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-para-escritorio-led-con-control-de-intensidad-de-luz-flexible-y-plegable-loupe-forlight-con-estructura-de-acero-negro-cct-2700k-6000k-84953672.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "FORLIGHT Joy LED sin cable",
+   "brand": "FORLIGHT",
+   "type": "flexo",
+   "price_eur": 25.29,
+   "price_confidence": "alta",
+   "price_note": "Leroy Merlin 06/12/2026, ficha (blanco; verde/rosa 31,99 €).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-para-escritorio-sin-cable-tactil-led-con-control-de-intensidad-de-luz-joy-forlight-con-estructura-blanca-cct-3000k-6000k-84953670.html",
+     "price": 25.29
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 490,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 35,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo portátil de batería con pinza y 3000-6000 K, cómodo junto al portátil.",
+   "pros": [
+    "Batería, sin cable",
+    "Regulable 3000-6000 K",
+    "Pinza"
+   ],
+   "cons": [
+    "490 lm",
+    "Brazo corto"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-para-escritorio-sin-cable-tactil-led-con-control-de-intensidad-de-luz-joy-forlight-con-estructura-blanca-cct-3000k-6000k-84953670.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "EGLO Laroa LED 4000 K",
+   "brand": "EGLO",
+   "type": "flexo",
+   "price_eur": 25.99,
+   "price_confidence": "alta",
+   "price_note": "Leroy Merlin 06/12/2026, ficha (versión 27,5 cm 25,99 €; 32,5 cm 32,99 €).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-laroa-eglo-con-estructura-negra-luz-neutra-4000k-alimentacion-a-red-82348743.html",
+     "price": 25.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 400,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 33,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo pequeño de EGLO con 400 lm en luz neutra para luz de apoyo.",
+   "pros": [
+    "Luz neutra 4000 K",
+    "Marca conocida"
+   ],
+   "cons": [
+    "Solo 400 lm",
+    "Pequeño"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-laroa-eglo-con-estructura-negra-luz-neutra-4000k-alimentacion-a-red-82348743.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "EGLO Riccione LED CCT",
+   "brand": "EGLO",
+   "type": "flexo",
+   "price_eur": 24.99,
+   "price_confidence": "media",
+   "price_note": "Leroy Merlin 06/12/2026, buscador (24,99 €; antes 34,99 €).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-flexible-con-control-de-intensidad-de-luz-riccione-eglo-con-estructura-niquel-de-acero-cct-2700k-6500k-alimentacion-a-red-de-39-5-cm-de-alto-97126959.html",
+     "price": 24.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 2700,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 40,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo flexible de acero con color regulable 2700-6500 K y táctil.",
+   "pros": [
+    "Regulable 2700-6500 K",
+    "Táctil"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "Altura 39,5 cm"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-flexible-con-control-de-intensidad-de-luz-riccione-eglo-con-estructura-niquel-de-acero-cct-2700k-6500k-alimentacion-a-red-de-39-5-cm-de-alto-97126959.html"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "EGLO Coluccia LED 4000 K",
+   "brand": "EGLO",
+   "type": "flexo",
+   "price_eur": 19.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus 06/12/2026, listado 19,99 €; Leroy Merlin 27,49 €.",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-con-control-de-intensidad-de-luz-coluccia-eglo-con-estructura-blanca-luz-neutra-4000k-alimentacion-a-red-96820314.html",
+     "price": 27.49
+    },
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/flexos-con-pinza-de-agarre/eglo-lampara-de-sobremesa-led-coluccia/p/32996078",
+     "price": 19.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 380,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3.2,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 26,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED compacto de EGLO, táctil con 3 intensidades; luz de apoyo.",
+   "pros": [
+    "Táctil, 3 intensidades",
+    "Barato en Bauhaus"
+   ],
+   "cons": [
+    "Solo 380 lm",
+    "Muy bajo (26 cm)"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-para-escritorio-tactil-led-con-control-de-intensidad-de-luz-coluccia-eglo-con-estructura-blanca-luz-neutra-4000k-alimentacion-a-red-96820314.html"
+   ],
+   "image": "https://media.cdn.bauhaus/m/3522287/prod_medium_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "Rabalux flexo LED 7,5 W 4000 K",
+   "brand": "Rabalux",
+   "type": "flexo",
+   "price_eur": 31.57,
+   "price_confidence": "alta",
+   "price_note": "Leroy Merlin 06/12/2026, ficha (marketplace, vendido por ECOLAMP).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-de-escritorio-led-7-5-w-4000-k-ip20-negro-rabalux-93411779.html",
+     "price": 31.57
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 440,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 58,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de Rabalux en luz neutra, alto (58 cm) pero con poca luz.",
+   "pros": [
+    "Luz neutra 4000 K",
+    "58 cm de alto"
+   ],
+   "cons": [
+    "Solo 440 lm",
+    "No regulable",
+    "Clase G"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-de-escritorio-led-7-5-w-4000-k-ip20-negro-rabalux-93411779.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "CRISTAL RECORD Attom LED sin cable",
+   "brand": "Cristal Record",
+   "type": "flexo",
+   "price_eur": 26.49,
+   "price_confidence": "media",
+   "price_note": "Leroy Merlin 06/12/2026, marketplace (otras ofertas 35,64-39,03 €).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/flexo-para-escritorio-sin-cable-tactil-led-con-control-de-intensidad-de-luz-y-plegable-attom-cristal-record-con-estructura-negra-cct-3000k-5000k-95589133.html",
+     "price": 26.49
+    },
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-led-con-bateria-recargable-attom-3cct-dim-5w-negro-92440754",
+     "price": 28.85
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 5000,
+   "lumens": 610,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo plegable con batería (150 min) y 3 tonos; práctico para mover.",
+   "pros": [
+    "Batería, plegable",
+    "610 lm",
+    "3 tonos"
+   ],
+   "cons": [
+    "Autonomía 150 min",
+    "Marketplace"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/flexo-para-escritorio-sin-cable-tactil-led-con-control-de-intensidad-de-luz-y-plegable-attom-cristal-record-con-estructura-negra-cct-3000k-5000k-95589133.html"
+   ],
+   "image": null,
+   "confidence": "media"
+  },
+  {
+   "name": "Lámpara de pinza 24 W 1500 lm 95 cm (Lapamax)",
+   "brand": "Genérica (Lapamax)",
+   "type": "flexo",
+   "price_eur": 72.99,
+   "price_confidence": "alta",
+   "price_note": "Leroy Merlin 06/12/2026, ficha (marketplace, vendido por Lapamax).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/lampara-de-escritorio-led-con-pinza-24-w-1500-lm-95-cm-de-ancho-brazo-articulado-tactil-5-temperaturas-de-color-regulable-y-modo-automatico-76363200.html",
+     "price": 72.99
+    }
+   ],
+   "cri": 90,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 1500,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 24,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 78,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara ancha de pinza con 1500 lm y CRI>90 para cubrir todo el escritorio.",
+   "pros": [
+    "1500 lm, CRI>90",
+    "Muy ancha (95 cm)",
+    "Sin parpadeo"
+   ],
+   "cons": [
+    "Marketplace genérico",
+    "Kelvin exactos no publicados"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/lampara-de-escritorio-led-con-pinza-24-w-1500-lm-95-cm-de-ancho-brazo-articulado-tactil-5-temperaturas-de-color-regulable-y-modo-automatico-76363200.html"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "Lámpara doble cabezal 24 W 1000 lm barra 80 cm (Lapamax)",
+   "brand": "Genérica (Lapamax)",
+   "type": "flexo",
+   "price_eur": 51.99,
+   "price_confidence": "alta",
+   "price_note": "Leroy Merlin 06/12/2026, ficha (marketplace; Lapamax 55,99 €).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/lampara-de-escritorio-led-de-doble-cabezal-24-w-1000-lm-barra-80-cm-abrazadera-mando-a-distancia-5-temperaturas-de-color-y-5-niveles-de-brillo-76363050.html",
+     "price": 51.99
+    }
+   ],
+   "cri": 90,
+   "r9": null,
+   "cct_min": 3200,
+   "cct_max": 6500,
+   "lumens": 1000,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 24,
+   "head_cm": 80,
+   "heads": 2,
+   "arm": "cuello-flexible",
+   "reach_cm": 80,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barra doble de 80 cm con pinza y mando, CRI>90; ilumina un escritorio ancho.",
+   "pros": [
+    "Barra de 80 cm",
+    "CRI>90, sin parpadeo",
+    "Mando a distancia"
+   ],
+   "cons": [
+    "Solo 1000 lm para 24 W",
+    "Marketplace genérico"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/lampara-de-escritorio-led-de-doble-cabezal-24-w-1000-lm-barra-80-cm-abrazadera-mando-a-distancia-5-temperaturas-de-color-y-5-niveles-de-brillo-76363050.html"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "Barra de monitor asimétrica 50 cm (VIBE NEST)",
+   "brand": "Genérica",
+   "type": "barra",
+   "price_eur": 34.59,
+   "price_confidence": "alta",
+   "price_note": "Leroy Merlin 06/12/2026, ficha (marketplace, vendido por VIBE NEST).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/lampara-de-escritorio-led-barra-de-luz-ajustable-para-pantalla-de-ordenador-lampara-de-lectura-electronica-de-50-cm-control-tactil-98862018.html",
+     "price": 34.59
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 50,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barra de monitor USB-C de 50 cm con óptica asimétrica y 3 tonos.",
+   "pros": [
+    "Óptica asimétrica",
+    "USB-C, táctil",
+    "Temporizador 60 min"
+   ],
+   "cons": [
+    "Lúmenes/CRI no publicados",
+    "Marketplace genérico"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/lampara-de-escritorio-led-barra-de-luz-ajustable-para-pantalla-de-ordenador-lampara-de-lectura-electronica-de-50-cm-control-tactil-98862018.html"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "Lámpara lupa 5X 64 LED con pinza (PureHaven)",
+   "brand": "Genérica",
+   "type": "hobby",
+   "price_eur": 45.99,
+   "price_confidence": "media",
+   "price_note": "Leroy Merlin 06/12/2026, buscador (marketplace, vendido por PureHaven).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/lupa-lampara-de-escritorio-con-brazo-oscilante-regulable-64-led-gran-lupa-lampara-lupa-con-3-modos-de-color-74190091.html",
+     "price": 45.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 10.5,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lupa 5x de cristal (105 mm) con 64 LED, 3 tonos y 10 niveles; USB.",
+   "pros": [
+    "Lente de cristal 5x",
+    "3 tonos, 10 niveles"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "Marketplace genérico"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/lupa-lampara-de-escritorio-con-brazo-oscilante-regulable-64-led-gran-lupa-lampara-lupa-con-3-modos-de-color-74190091.html"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "Lámpara lupa 10x con 3 lentes de repuesto",
+   "brand": "Genérica",
+   "type": "hobby",
+   "price_eur": 27.99,
+   "price_confidence": "media",
+   "price_note": "Leroy Merlin 06/12/2026, buscador (marketplace).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/lampara-de-escritorio-estilo-lupa-led-de-10x-con-tres-lentes-de-aumento-de-repuesto-para-reparacion-inspeccion-y-asistencia-con-iluminacion-99462019.html",
+     "price": 27.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara lupa 10x con lentes intercambiables para reparación e inspección.",
+   "pros": [
+    "Aumento 10x",
+    "Lentes de repuesto"
+   ],
+   "cons": [
+    "Specs de luz no publicadas",
+    "Marketplace genérico"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/lampara-de-escritorio-estilo-lupa-led-de-10x-con-tres-lentes-de-aumento-de-repuesto-para-reparacion-inspeccion-y-asistencia-con-iluminacion-99462019.html"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "Lámpara lupa 10x con clip de mantenimiento",
+   "brand": "Genérica",
+   "type": "hobby",
+   "price_eur": 35.99,
+   "price_confidence": "media",
+   "price_note": "Leroy Merlin 06/12/2026, buscador (marketplace).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/lampara-de-aumento-10x-lupa-de-escritorio-con-iluminacion-led-ajustable-y-clip-de-mantenimiento-61391956.html",
+     "price": 35.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lupa 10x con luz LED regulable y pinza para electrónica y manualidades.",
+   "pros": [
+    "Aumento 10x",
+    "Pinza"
+   ],
+   "cons": [
+    "Specs de luz no publicadas",
+    "Marketplace genérico"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/lampara-de-aumento-10x-lupa-de-escritorio-con-iluminacion-led-ajustable-y-clip-de-mantenimiento-61391956.html"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "Lupa 10 aumentos con lámpara y clip, negra",
+   "brand": "Genérica",
+   "type": "hobby",
+   "price_eur": 36.99,
+   "price_confidence": "media",
+   "price_note": "Leroy Merlin 06/12/2026, buscador (marketplace).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/lupa-de-10-aumentos-con-lampara-de-escritorio-y-clip-3-modos-de-color-intensidad-de-luz-led-ajustable-de-forma-continua-color-negro-76628689.html",
+     "price": 36.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lupa 10x de pinza con 3 tonos y regulación continua para trabajos finos.",
+   "pros": [
+    "Aumento 10x",
+    "3 tonos, regulable"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "Marketplace genérico"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/lupa-de-10-aumentos-con-lampara-de-escritorio-y-clip-3-modos-de-color-intensidad-de-luz-led-ajustable-de-forma-continua-color-negro-76628689.html"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "Lámpara lupa 5X plegable para joyeros",
+   "brand": "Genérica",
+   "type": "hobby",
+   "price_eur": 25.99,
+   "price_confidence": "media",
+   "price_note": "Leroy Merlin 06/12/2026, buscador (marketplace).",
+   "stores": [
+    {
+     "s": "Leroy Merlin",
+     "u": "https://www.leroymerlin.es/productos/lampara-de-aumento-5x-lampara-de-escritorio-led-regulable-de-3-colores-lupa-portatil-plegable-con-soporte-pinza-para-joyeros-98529810.html",
+     "price": 25.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "ambos",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lupa 5x plegable con soporte o pinza y 3 tonos; barata para manualidades.",
+   "pros": [
+    "Plegable, base o pinza",
+    "3 tonos"
+   ],
+   "cons": [
+    "Solo 5x",
+    "Marketplace genérico"
+   ],
+   "spec_urls": [
+    "https://www.leroymerlin.es/productos/lampara-de-aumento-5x-lampara-de-escritorio-led-regulable-de-3-colores-lupa-portatil-plegable-con-soporte-pinza-para-joyeros-98529810.html"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "7house Zenith LED 50 cm (base o pinza)",
+   "brand": "7house",
+   "type": "flexo",
+   "price_eur": 24.91,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/l-ampara-flexo-led-de-escritorio-zenith-de-metal-50cm-7house-8429160850850",
+     "price": 24.91
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 50,
+   "mount": "ambos",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED articulado de metal con base o pinza y USB; sin datos de luz.",
+   "pros": [
+    "Base o pinza",
+    "Puerto USB",
+    "Barato"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "Kelvin no publicados"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/l-ampara-flexo-led-de-escritorio-zenith-de-metal-50cm-7house-8429160850850"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/7/f/7f6a761104b0f627.03980889.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "7house LED RGB recargable 60 cm",
+   "brand": "7house",
+   "type": "flexo",
+   "price_eur": 17.91,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/l-ampara-flexo-de-escritorio-led-rgb-recargable-y-regulable-60cm-7house-8429160850904",
+     "price": 17.91
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 300,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 60,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo recargable con 3 tonos y luz RGB ambiental; poca luz útil.",
+   "pros": [
+    "Batería recargable",
+    "3 tonos + RGB",
+    "Barato"
+   ],
+   "cons": [
+    "Solo 300 lm",
+    "Más ambiente que trabajo"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/l-ampara-flexo-de-escritorio-led-rgb-recargable-y-regulable-60cm-7house-8429160850904"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/b/7/b76a76110bc41347.11047577.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "7house LED regulable 36,5 cm",
+   "brand": "7house",
+   "type": "flexo",
+   "price_eur": 11.91,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/l-ampara-flexo-de-escritorio-led-regulable-y-ajustable-36-5cm-7house-8429160850898",
+     "price": 11.91
+    },
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lampara-flexo-de-escritorio-led-regulable-y-ajustable-con-portalapices-365cm-7house-226211563",
+     "price": 11.91
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": 150,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 4.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 37,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Mini flexo barato con 3 tonos; solo vale como luz de apoyo.",
+   "pros": [
+    "Muy barato",
+    "3 tonos"
+   ],
+   "cons": [
+    "Solo 150 lm",
+    "Pequeño"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/l-ampara-flexo-de-escritorio-led-regulable-y-ajustable-36-5cm-7house-8429160850898"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/8/e/8e6a76110a5867f2.13487051.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Flexo LED 3 W recargable 4000 K",
+   "brand": "Jandei",
+   "type": "flexo",
+   "price_eur": 18.99,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/l-ampara-flexo-led-3w-recargable-regulable-luz-natural-4000k-dfabca6c",
+     "price": 18.99
+    },
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lamparita-mesa-con-bateria-led-3w-regulable-y-orientable-con-bateria-luz-4000k-12746878",
+     "price": 20.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo pequeño de batería en luz neutra para apoyo puntual.",
+   "pros": [
+    "Batería recargable",
+    "Luz neutra"
+   ],
+   "cons": [
+    "Solo 3 W",
+    "Lúmenes no publicados"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/l-ampara-flexo-led-3w-recargable-regulable-luz-natural-4000k-dfabca6c"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/6/5/6569964a67ce9f8.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "AZABAK Flex R2 8 W 4000 K",
+   "brand": "AZABAK",
+   "type": "flexo",
+   "price_eur": 37.69,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/l-ampara-de-sobremesa-led-flex-r2-8w-4000k-dimable-aluminio-azabak-4f6b4ef1",
+     "price": 37.69
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 1000,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de aluminio con 1000 lm en luz neutra y regulable.",
+   "pros": [
+    "1000 lm",
+    "Aluminio",
+    "3 años garantía"
+   ],
+   "cons": [
+    "Solo 4000 K",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/l-ampara-de-sobremesa-led-flex-r2-8w-4000k-dimable-aluminio-azabak-4f6b4ef1"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/7/5/75699611a58674a.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "AZABAK Flex G1 14 W CCT",
+   "brand": "AZABAK",
+   "type": "flexo",
+   "price_eur": 52.85,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/l-ampara-de-sobremesa-led-flex-g1-14w-3000-k-6500-k-dimable-azabak-ee1d9fd9",
+     "price": 52.85
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": 1000,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 14,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de aluminio de 1000 lm con color regulable 3000-6500 K.",
+   "pros": [
+    "1000 lm",
+    "Regulable 3000-6500 K"
+   ],
+   "cons": [
+    "Caro",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/l-ampara-de-sobremesa-led-flex-g1-14w-3000-k-6500-k-dimable-azabak-ee1d9fd9"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/9/9/99699640f21449c.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Lámpara LED 12 W orientable con cargador USB",
+   "brand": "Jandei",
+   "type": "flexo",
+   "price_eur": 26.99,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/l-ampara-mesa-led-12w-regulable-y-orientable-con-cargador-usb-2115ba49",
+     "price": 26.99
+    },
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/jandei-lampara-escritorio-led-con-carga-usb-para-movil-lamparas-mesita-de-noche-luz-de-lectura-flexo-tactil-3-tonos-de-color-intensidad-regulable-funcion-noche-y-modo-lectura-19518906",
+     "price": 36.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 12,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara LED de 12 W con 3 tonos y cargador USB a precio bajo.",
+   "pros": [
+    "12 W",
+    "3 tonos",
+    "Cargador USB"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "Marca no indicada"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/l-ampara-mesa-led-12w-regulable-y-orientable-con-cargador-usb-2115ba49"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/c/3/c369960763025c8.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp 140671008 LED 7 W",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 35.17,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace) (antes 36,93 €).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/l-ampara-de-escritorio-fabrilamp-140671008-led-integrada-7w-560-l-ume-132876f5",
+     "price": 35.17
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": 560,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de 560 lm con 3 tonos de luz para escritorio.",
+   "pros": [
+    "3 tonos de luz",
+    "560 lm"
+   ],
+   "cons": [
+    "CRI no publicado",
+    "Marketplace"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/l-ampara-de-escritorio-fabrilamp-140671008-led-integrada-7w-560-l-ume-132876f5"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/4/b/4b6996093f0a747.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Lorca 15 W 1200 lm",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 61.14,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-lorca-blanco-fria-20cm-6c757d5b",
+     "price": 61.14
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 1200,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 15,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo plegable de 1200 lm en luz blanca 5000 K; de lo más potente aquí.",
+   "pros": [
+    "1200 lm",
+    "Plegable",
+    "Táctil"
+   ],
+   "cons": [
+    "Solo 5000 K",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-lorca-blanco-fria-20cm-6c757d5b"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/d/6/d66996165725795.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Murillo 10 W 790 lm CCT",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 42.57,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-murillo-negro-cct-regulable-17cm-b7b56e7c",
+     "price": 42.57
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 790,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 10,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de 790 lm con 3 tonos y memoria; buena opción de estudio.",
+   "pros": [
+    "790 lm",
+    "3 tonos con memoria"
+   ],
+   "cons": [
+    "CRI no publicado",
+    "Marketplace"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-murillo-negro-cct-regulable-17cm-b7b56e7c"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/3/7/37699632dca4c1e.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Hamlet 10 W 800 lm",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 56.78,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-hamlet-blanco-cct-regulable-28cm-5ea07b09",
+     "price": 56.78
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 800,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 10,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de 800 lm con color regulable, reloj y aviso de descanso.",
+   "pros": [
+    "800 lm",
+    "Aviso de descanso",
+    "Reloj"
+   ],
+   "cons": [
+    "Kelvin no publicados",
+    "Caro"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-hamlet-blanco-cct-regulable-28cm-5ea07b09"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/1/5/1569961ca8e9593.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Borges 10 W 900 lm",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 78.1,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-led-borges-negro-10w-900-l-umenes-luz-regulable-articulado-22735eee",
+     "price": 78.1
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 900,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 10,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo articulado de 900 lm con luz regulable para trabajo o estudio.",
+   "pros": [
+    "900 lm",
+    "Brazo articulado"
+   ],
+   "cons": [
+    "Caro (78 €)",
+    "Kelvin no publicados"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-led-borges-negro-10w-900-l-umenes-luz-regulable-articulado-22735eee"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/b/5/b569960158a6560.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Goya 8 W 590 lm CCT",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 54.13,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado 54,13 €; Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-goya-cobre-negro-8w-590lm-3000-4000-6500k-usb-t-actil-40-4x17-1x31-6-c-597fd0c9",
+     "price": 56.67
+    },
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-goya-cobrenegro-8w-590lm-3000k-4000k-6500k-regulable-intensidad-puerto-usb-tactil-404x171x316-cm-82428306",
+     "price": 54.13
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": 590,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de 590 lm con 3 tonos, regulable y con USB.",
+   "pros": [
+    "3 tonos",
+    "Puerto USB"
+   ],
+   "cons": [
+    "590 lm",
+    "Caro para su luz"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-goya-cobre-negro-8w-590lm-3000-4000-6500k-usb-t-actil-40-4x17-1x31-6-c-597fd0c9"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/f/1/f1699612dc5d0e4.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Clase 7 W 595 lm CCT",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 49.56,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-clase-plata-cct-regulable-19cm-d2ca4727",
+     "price": 49.56
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 595,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo plegable de 595 lm con 3 tonos, USB y temporizador.",
+   "pros": [
+    "3 tonos",
+    "USB y temporizador",
+    "Plegable"
+   ],
+   "cons": [
+    "595 lm",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-clase-plata-cct-regulable-19cm-d2ca4727"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/5/0/5069964b14605a4.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Pandeo 7 W 595 lm",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 45.89,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-pandeo-negro-cct-regulable-18cm-a577826b",
+     "price": 45.89
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 595,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 62,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo alto (62 cm) de cuello flexible con 3 tonos, USB y memoria.",
+   "pros": [
+    "62 cm de alto",
+    "3 tonos, memoria",
+    "USB"
+   ],
+   "cons": [
+    "595 lm",
+    "Kelvin exactos no publicados"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-pandeo-negro-cct-regulable-18cm-a577826b"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/e/a/ea699644ac58ce8.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Mezcla 8 W 590 lm",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 46.12,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-mezcla-negro-cct-regulable-19cm-fb417508",
+     "price": 46.12
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 590,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de cuello flexible con 3 tonos y memoria; luz de estudio básica.",
+   "pros": [
+    "3 tonos con memoria",
+    "Cuello flexible"
+   ],
+   "cons": [
+    "590 lm",
+    "Kelvin no publicados"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-mezcla-negro-cct-regulable-19cm-fb417508"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/d/0/d0699640378aa03.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Virtual 8 W 595 lm inalámbrico",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 42.69,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-virtual-blanco-neutra-17cm-4e9ff0b3",
+     "price": 42.69
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 595,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 52,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de 52 cm con cargador inalámbrico y temporizador, luz neutra.",
+   "pros": [
+    "Cargador inalámbrico",
+    "Luz neutra 4000 K"
+   ],
+   "cons": [
+    "595 lm",
+    "Sin cambio de tono"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-virtual-blanco-neutra-17cm-4e9ff0b3"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/9/6/9669960325a7b92.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Rilke 8 W 595 lm",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 39.83,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-rilke-negro-fria-14cm-4f8a6bfb",
+     "price": 39.83
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 595,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo táctil de cabezal flexible en luz 5000 K, sencillo y barato.",
+   "pros": [
+    "Táctil",
+    "Cabezal flexible"
+   ],
+   "cons": [
+    "Solo 5000 K",
+    "595 lm"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-rilke-negro-fria-14cm-4f8a6bfb"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/a/2/a26996136b28b50.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Cobain 8 W 595 lm",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 39.95,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-cobain-blanco-fria-12cm-24869d76",
+     "price": 39.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 595,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo táctil de 595 lm en 5000 K con portalápices.",
+   "pros": [
+    "Táctil",
+    "Portalápices"
+   ],
+   "cons": [
+    "Solo 5000 K",
+    "595 lm"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-cobain-blanco-fria-12cm-24869d76"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/6/0/606996041a4d4b5.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Verne 7 W 590 lm inalámbrico",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 51.48,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-verne-blanco-fria-14cm-17b2200a",
+     "price": 51.48
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 590,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo compacto con cargador inalámbrico y luz 5000 K.",
+   "pros": [
+    "Cargador inalámbrico",
+    "Táctil"
+   ],
+   "cons": [
+    "Solo 5000 K",
+    "Pequeño (33 cm)"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-verne-blanco-fria-14cm-17b2200a"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/5/5/556995feb05ba7d.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Decada 7 W 525 lm",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 35.11,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-decada-negro-fria-11cm-7da5f05e",
+     "price": 35.11
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 6000,
+   "cct_max": 6000,
+   "lumens": 525,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo plegable de aluminio en luz fría con 3 intensidades.",
+   "pros": [
+    "Plegable",
+    "Aluminio"
+   ],
+   "cons": [
+    "Solo 6000 K",
+    "525 lm"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-decada-negro-fria-11cm-7da5f05e"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/7/c/7c699617750a715.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Bosco 6 W 450 lm",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 27.47,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace) (antes 28,84 €).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-bosco-blanco-cct-regulable-17cm-93dd8200",
+     "price": 27.47
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 450,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 6,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo plegable y táctil con color regulable; luz justa para leer.",
+   "pros": [
+    "Táctil, plegable",
+    "Barato"
+   ],
+   "cons": [
+    "Solo 450 lm",
+    "Kelvin no publicados"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-bosco-blanco-cct-regulable-17cm-93dd8200"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/c/d/cd699635e4d4a94.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Monet 9 W 720 lm",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 86.49,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-monet-dorado-cct-regulable-20cm-a93ec7c5",
+     "price": 86.49
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 720,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 9,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "ambos",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de diseño en cuero con base o pinza y 720 lm regulables.",
+   "pros": [
+    "Base o pinza",
+    "720 lm"
+   ],
+   "cons": [
+    "Caro (86 €)",
+    "Kelvin no publicados"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-monet-dorado-cct-regulable-20cm-a93ec7c5"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/6/3/63699646cea8833.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Apofilita 5 W 400 lm con reloj",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 87.2,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/flexo-apofilita-negro-0cm-5f83afa9",
+     "price": 87.2
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 400,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo con pantalla de fecha, hora, alarma y temperatura; poca luz.",
+   "pros": [
+    "Reloj y alarma",
+    "Luz neutra"
+   ],
+   "cons": [
+    "Solo 400 lm",
+    "Muy caro (87 €)"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/flexo-apofilita-negro-0cm-5f83afa9"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/1/7/17699615d5e6e91.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Aigostar flexo LED plegable táctil 3 modos",
+   "brand": "Aigostar",
+   "type": "flexo",
+   "price_eur": 15.99,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace) (antes 31,99 €).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/decoracion-iluminacion/interior/lamparas-de-mesa/aigostar-lampara-escritorio-led-flexo-plegable-control-tactil-3-modos-8719138862405",
+     "price": 15.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED plegable con 3 tonos y 4 niveles, base desmontable y barato.",
+   "pros": [
+    "Muy barato",
+    "3 tonos, 4 niveles",
+    "Plegable"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "Kelvin no publicados"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/decoracion-iluminacion/interior/lamparas-de-mesa/aigostar-lampara-escritorio-led-flexo-plegable-control-tactil-3-modos-8719138862405"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/7/b/7b699e2262a1b0f.png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Aigostar flexo LED 360° con memoria",
+   "brand": "Aigostar",
+   "type": "flexo",
+   "price_eur": 24.99,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace) (antes 49,99 €).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/decoracion-iluminacion/interior/lamparas-de-mesa/aigostar-flexo-led-escritorio-360-0-brillo-temp-ajustable-memoria-azul-8719138861439",
+     "price": 24.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED con brazo orientable 360°, brillo y tono regulables y memoria.",
+   "pros": [
+    "Brillo y tono regulables",
+    "Memoria"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "Kelvin no publicados"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/decoracion-iluminacion/interior/lamparas-de-mesa/aigostar-flexo-led-escritorio-360-0-brillo-temp-ajustable-memoria-azul-8719138861439"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/8/4/84699e221529259.png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Beliani Pictor LED regulable",
+   "brand": "Beliani",
+   "type": "flexo",
+   "price_eur": 65.52,
+   "price_confidence": "alta",
+   "price_note": "Bricodepot.es 06/12/2026, listado (exclusivo online, marketplace).",
+   "stores": [
+    {
+     "s": "Brico Depôt",
+     "u": "https://www.bricodepot.es/l-ampara-led-de-escritorio-pictor-con-regulador-de-intensidad-gris-oscuro-4069605045959",
+     "price": 65.52
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de oficina con luz lateral antideslumbrante y brazo ajustable.",
+   "pros": [
+    "Luz lateral antideslumbrante",
+    "Táctil regulable"
+   ],
+   "cons": [
+    "Luz cálida, sin datos",
+    "Caro para lo publicado"
+   ],
+   "spec_urls": [
+    "https://www.bricodepot.es/l-ampara-led-de-escritorio-pictor-con-regulador-de-intensidad-gris-oscuro-4069605045959"
+   ],
+   "image": "https://www.bricodepot.es/media/catalog/product/f/3/f36aeedfe3de87e5.56494640.png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Globo Minea LED 5 W",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 37.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado y ficha.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-minea/p/24747848",
+     "price": 37.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 280,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 56,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 5.0,
+   "reviews": 3,
+   "rating_source": "Bauhaus",
+   "summary": "Flexo de brazo flexible con 280 lm a 5000 K y base RGB; luz de apoyo.",
+   "pros": [
+    "Brazo flexible",
+    "Táctil regulable"
+   ],
+   "cons": [
+    "Solo 280 lm",
+    "Base RGB decorativa"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-minea/p/24747848"
+   ],
+   "image": "https://media.cdn.bauhaus/m/288213-1/prod_large_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "Globo Mitti LED 8 W",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 79.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado y ficha.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-mitti/p/26836380",
+     "price": 79.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 450,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 64,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 5.0,
+   "reviews": 1,
+   "rating_source": "Bauhaus",
+   "summary": "Flexo de brazo flexible con 450 lm y luz nocturna de colores en la base.",
+   "pros": [
+    "Brazo flexible",
+    "Regulable"
+   ],
+   "cons": [
+    "Solo 450 lm",
+    "Caro (80 €)"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-mitti/p/26836380"
+   ],
+   "image": "https://media.cdn.bauhaus/m/634457/prod_large_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "Globo Ursino LED 9 W CCT",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 99.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado y ficha.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-ursino/p/27880098",
+     "price": 99.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 480,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 9,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 107,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo arquitecto de 3 articulaciones y 107 cm, color 3000-6000 K regulable.",
+   "pros": [
+    "Brazo de 107 cm",
+    "Regulable 3000-6000 K",
+    "Táctil"
+   ],
+   "cons": [
+    "Solo 480 lm",
+    "Caro (100 €)"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-ursino/p/27880098"
+   ],
+   "image": "https://media.cdn.bauhaus/m/691843/prod_large_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "Globo Tanna LED 7 W con reloj",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 59.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado y ficha.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-tanna/p/26836371",
+     "price": 59.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 278,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 59,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo plegable con pantalla de hora, fecha y temperatura; poca luz.",
+   "pros": [
+    "Plegable",
+    "Reloj y termómetro"
+   ],
+   "cons": [
+    "Solo 278 lm",
+    "Caro"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-tanna/p/26836371"
+   ],
+   "image": "https://media.cdn.bauhaus/m/613178/prod_large_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "Globo Konsti LED 9 W doble brazo",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 67.49,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado y ficha.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-konsti/p/31228592",
+     "price": 67.49
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6300,
+   "lumens": 605,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 9,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 90,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 5.0,
+   "reviews": 2,
+   "rating_source": "Bauhaus",
+   "summary": "Lámpara de aluminio con dos brazos ajustables, 605 lm y 3 tonos.",
+   "pros": [
+    "Aluminio, 2 brazos",
+    "3 tonos 3000-6300 K",
+    "90 cm de alto"
+   ],
+   "cons": [
+    "605 lm",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-konsti/p/31228592"
+   ],
+   "image": "https://media.cdn.bauhaus/m/1687144-2/prod_large_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "Globo Sophie LED 6 W con reloj",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 57.49,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado y ficha.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-sophie/p/25873144",
+     "price": 57.49
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 300,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 6,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 50,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 1.0,
+   "reviews": 2,
+   "rating_source": "Bauhaus",
+   "summary": "Flexo de brazo flexible con color ajustable y pantalla de hora y fecha.",
+   "pros": [
+    "Color ajustable",
+    "Reloj y termómetro"
+   ],
+   "cons": [
+    "Solo 300 lm",
+    "Caro (57 €)"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-sophie/p/25873144"
+   ],
+   "image": "https://media.cdn.bauhaus/m/280107-1/prod_large_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "Globo Halvar LED 8 W 820 lm",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 54.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado y ficha.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-escritorio/globo-lampara-de-sobremesa-led-halvar/p/31672418",
+     "price": 54.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 820,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 76,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de aluminio orientable con 820 lm regulables y memoria.",
+   "pros": [
+    "Hasta 820 lm",
+    "Regulación continua",
+    "Aluminio"
+   ],
+   "cons": [
+    "Solo luz neutra",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-escritorio/globo-lampara-de-sobremesa-led-halvar/p/31672418"
+   ],
+   "image": "https://media.cdn.bauhaus/m/1891667-2/prod_large_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "Globo Solana LED 12 W",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 69.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado y ficha.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-escritorio/globo-lampara-de-sobremesa-led-solana/p/31672427",
+     "price": 69.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 970,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 12,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 50,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de dos articulaciones con hasta 970 lm y luz ambiental de color.",
+   "pros": [
+    "Hasta 970 lm",
+    "2 articulaciones"
+   ],
+   "cons": [
+    "Kelvin no publicados",
+    "Caro (70 €)"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-escritorio/globo-lampara-de-sobremesa-led-solana/p/31672427"
+   ],
+   "image": "https://media.cdn.bauhaus/m/1891703-2/prod_large_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "Globo Pia LED con pinza y batería",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 35.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado y ficha.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/flexos-con-pinza-de-agarre/globo-flexo-con-pinza-de-agarre-pia/p/31656537",
+     "price": 35.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 120,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 49,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de pinza con batería y 120 lm: solo luz de lectura puntual.",
+   "pros": [
+    "Pinza y batería",
+    "Táctil"
+   ],
+   "cons": [
+    "Solo 120 lm",
+    "Caro para su luz"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/flexos-con-pinza-de-agarre/globo-flexo-con-pinza-de-agarre-pia/p/31656537"
+   ],
+   "image": "https://media.cdn.bauhaus/m/3530104-2/prod_large_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "Globo Pegasi LED con pinza",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 37.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado y ficha.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/flexos-con-pinza-de-agarre/globo-lampara-led-con-fijacion-pegasi/p/22223892",
+     "price": 37.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 3000,
+   "lumens": 450,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 47,
+   "mount": "pinza",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de pinza con brazo flexible y 450 lm en luz cálida.",
+   "pros": [
+    "Pinza",
+    "Brazo flexible"
+   ],
+   "cons": [
+    "Solo luz cálida 3000 K",
+    "No regulable"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/flexos-con-pinza-de-agarre/globo-lampara-led-con-fijacion-pegasi/p/22223892"
+   ],
+   "image": "https://media.cdn.bauhaus/m/1291507-2/prod_large_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "EGLO Banderalo LED 4,8 W con carga Qi",
+   "brand": "EGLO",
+   "type": "flexo",
+   "price_eur": 34.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado y ficha.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-escritorio/eglo-lampara-de-sobremesa-led-banderalo/p/32150263",
+     "price": 34.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 700,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 4.8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 41,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de 700 lm con color ajustable y cargador Qi en la base.",
+   "pros": [
+    "700 lm",
+    "Cargador Qi",
+    "Táctil"
+   ],
+   "cons": [
+    "Bajo (40 cm)",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-escritorio/eglo-lampara-de-sobremesa-led-banderalo/p/32150263"
+   ],
+   "image": "https://media.cdn.bauhaus/m/2841007/prod_large_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "Globo Tarron LED 5,2 W",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 53.49,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado y ficha.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-tarron/p/22739016",
+     "price": 53.49
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 280,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5.2,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 53,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de brazo flexible con 280 lm en luz diurna; luz de apoyo.",
+   "pros": [
+    "Brazo flexible",
+    "Regulable"
+   ],
+   "cons": [
+    "Solo 280 lm",
+    "Caro (53 €)"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-mesa/globo-lampara-de-sobremesa-led-tarron/p/22739016"
+   ],
+   "image": "https://media.cdn.bauhaus/m/269447-1/prod_large_square.webp",
+   "confidence": "media"
+  },
+  {
+   "name": "Globo Basic flexo de pinza E27",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 13.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-mesa/globo-flexo-con-pinza-de-agarre-basic/p/20823436",
+     "price": 13.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo clásico de pinza para bombilla E27 (no incluida), muy barato.",
+   "pros": [
+    "Muy barato",
+    "Pinza",
+    "Bombilla a elegir"
+   ],
+   "cons": [
+    "Sin bombilla",
+    "Specs según bombilla"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-mesa/globo-flexo-con-pinza-de-agarre-basic/p/20823436"
+   ],
+   "image": "https://media.cdn.bauhaus/m/198677/prod_large_square.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "EDM Tokyo flexo de pinza E27",
+   "brand": "EDM",
+   "type": "flexo",
+   "price_eur": 12.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/flexos-con-pinza-de-agarre/edm-flexo-con-pinza-de-agarre-tokyo/p/32087565",
+     "price": 12.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 45,
+   "mount": "pinza",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de pinza E27 de 45 cm; pon tú una bombilla de alto CRI.",
+   "pros": [
+    "Barato",
+    "Pinza",
+    "Bombilla a elegir"
+   ],
+   "cons": [
+    "Sin bombilla",
+    "Specs según bombilla"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/flexos-con-pinza-de-agarre/edm-flexo-con-pinza-de-agarre-tokyo/p/32087565"
+   ],
+   "image": "https://media.cdn.bauhaus/m/3507816-3/prod_large_square.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "Globo Robby flexo de pinza GU10",
+   "brand": "Globo",
+   "type": "flexo",
+   "price_eur": 24.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/flexos-con-pinza-de-agarre/globo-robby-flexo-con-pinza-de-agarre-robby/p/30710847",
+     "price": 24.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 42,
+   "mount": "pinza",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Foco de pinza para bombilla GU10 de 25 W máx.; luz dirigida.",
+   "pros": [
+    "Pinza",
+    "GU10 intercambiable"
+   ],
+   "cons": [
+    "Sin bombilla",
+    "Haz estrecho"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/flexos-con-pinza-de-agarre/globo-robby-flexo-con-pinza-de-agarre-robby/p/30710847"
+   ],
+   "image": "https://media.cdn.bauhaus/m/1708867-1/prod_large_square.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "EDM Melbourne flexo arquitecto con mordaza E27",
+   "brand": "EDM",
+   "type": "flexo",
+   "price_eur": 14.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/flexos-con-pinza-de-agarre/lampara-de-sobremesa-melbourne/p/31370545",
+     "price": 14.99
+    },
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-arquitecto-blanco-modelo-melbourne-con-mordaza-de-fijacion-e27-60w-edm-5543441",
+     "price": 35.57
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo arquitecto clásico con mordaza y cabezal 360°, para bombilla E27.",
+   "pros": [
+    "Brazo articulado",
+    "Cabezal 360°",
+    "Barato"
+   ],
+   "cons": [
+    "Specs no publicadas",
+    "Sin bombilla"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/flexos-con-pinza-de-agarre/lampara-de-sobremesa-melbourne/p/31370545"
+   ],
+   "image": "https://media.cdn.bauhaus/m/1737489-2/prod_large_square.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "Tween Light Pelle LED 3,2 W",
+   "brand": "Tween Light",
+   "type": "flexo",
+   "price_eur": 34.95,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-mesa/tween-light-lampara-de-sobremesa-led-pelle/p/25387186",
+     "price": 34.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3.2,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 1.8,
+   "reviews": 4,
+   "rating_source": "Bauhaus",
+   "summary": "Flexo LED pequeño en luz neutra de 3,2 W; luz de apoyo.",
+   "pros": [
+    "Luz neutra"
+   ],
+   "cons": [
+    "Solo 3,2 W",
+    "Valoraciones bajas"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-mesa/tween-light-lampara-de-sobremesa-led-pelle/p/25387186"
+   ],
+   "image": "https://media.cdn.bauhaus/m/790523-2/prod_large_square.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "Reality Leuchten Viper LED 3 W",
+   "brand": "Reality Leuchten",
+   "type": "flexo",
+   "price_eur": 22.99,
+   "price_confidence": "alta",
+   "price_note": "Bauhaus.es 06/12/2026, listado.",
+   "stores": [
+    {
+     "s": "Bauhaus",
+     "u": "https://www.bauhaus.es/lamparas-de-mesa/reality-leuchten-lampara-de-sobremesa-led-viper/p/24489919",
+     "price": 22.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 3000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de cuello flexible de 3 W en luz cálida para lectura.",
+   "pros": [
+    "Cuello flexible",
+    "Barato"
+   ],
+   "cons": [
+    "Solo 3 W",
+    "Luz cálida"
+   ],
+   "spec_urls": [
+    "https://www.bauhaus.es/lamparas-de-mesa/reality-leuchten-lampara-de-sobremesa-led-viper/p/24489919"
+   ],
+   "image": "https://media.cdn.bauhaus/m/509205-1/prod_large_square.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "LEDBOX Bipo LED con carga Qi",
+   "brand": "LEDBOX",
+   "type": "flexo",
+   "price_eur": 22.95,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Ledthink).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-led-bipo-con-cargador-inalambrico-iq-blanco-neutro-regulable-10954297",
+     "price": 22.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 370,
+   "lux": 1000,
+   "lux_cm": 30,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": 40,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.28,
+   "reviews": 25,
+   "rating_source": "ManoMano",
+   "summary": "Flexo de cuello flexible con 370 lm, carga Qi y luz neutra; barato.",
+   "pros": [
+    "1000 lux a 30 cm",
+    "Cargador Qi",
+    "Barato"
+   ],
+   "cons": [
+    "Solo 370 lm",
+    "Solo 4000 K"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/flexo-led-bipo-con-cargador-inalambrico-iq-blanco-neutro-regulable-10954297"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/1f39c74fd3ca1a9456505b2639a583cff4fa6d80.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "LEDBOX Holmen LED con carga Qi y sensor",
+   "brand": "LEDBOX",
+   "type": "flexo",
+   "price_eur": 39.95,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Ledthink).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-led-holmen-con-cargador-inalambrico-iq-blanco-dual-regulable-3751488",
+     "price": 39.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.5,
+   "reviews": 6,
+   "rating_source": "ManoMano",
+   "summary": "Flexo LED con 3 tonos, sensor de luz y cargador Qi.",
+   "pros": [
+    "3 tonos",
+    "Sensor de luminosidad",
+    "Cargador Qi"
+   ],
+   "cons": [
+    "Lúmenes no publicados"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/flexo-led-holmen-con-cargador-inalambrico-iq-blanco-dual-regulable-3751488"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/0fcb2b5275ca1113eea5fe6ff2605455af25e6b6.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "LEDBOX Obi Wood LED CCT",
+   "brand": "LEDBOX",
+   "type": "flexo",
+   "price_eur": 25.9,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Ledthink).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-led-obi-wood-multifuncin-blanco-dual-regulable-42571866",
+     "price": 25.9
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 2700,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.6,
+   "reviews": 5,
+   "rating_source": "ManoMano",
+   "summary": "Flexo LED fino con 3 tonos (2700-6500 K), regulable y temporizador.",
+   "pros": [
+    "2700-6500 K",
+    "Temporizador",
+    "Barato"
+   ],
+   "cons": [
+    "Lúmenes no publicados"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/flexo-led-obi-wood-multifuncin-blanco-dual-regulable-42571866"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/e53e62ad0a450266300ebd1d9fc771cf2595c502.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "LEDBOX Kopy LED CCT",
+   "brand": "LEDBOX",
+   "type": "flexo",
+   "price_eur": 14.95,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Ledthink).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-led-kopy-regulable-3000-4000-6000k-regulable-76274063",
+     "price": 14.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 5,
+   "reviews": 2,
+   "rating_source": "ManoMano",
+   "summary": "Flexo LED muy barato con 3 tonos y botonera táctil.",
+   "pros": [
+    "3000-6000 K",
+    "Muy barato"
+   ],
+   "cons": [
+    "Lúmenes no publicados"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/flexo-led-kopy-regulable-3000-4000-6000k-regulable-76274063"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/3398d670b743db167cc404f9ebed879509841a49.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "LEDBOX Magnet LED con linterna",
+   "brand": "LEDBOX",
+   "type": "flexo",
+   "price_eur": 14.95,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Ledthink).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-led-magnet-multifuncin-blanco-dual-blanco-dual-42883768",
+     "price": 14.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 500,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4,
+   "reviews": 2,
+   "rating_source": "ManoMano",
+   "summary": "Flexo LED de 500 lm con brazo 360° y linterna desmontable.",
+   "pros": [
+    "500 lm",
+    "Linterna desmontable",
+    "Muy barato"
+   ],
+   "cons": [
+    "Kelvin no publicados"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/flexo-led-magnet-multifuncin-blanco-dual-blanco-dual-42883768"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/b1dbec3399972d0546266b6552411ab062cc38e9.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "LEDBOX Moon LED 15 W",
+   "brand": "LEDBOX",
+   "type": "flexo",
+   "price_eur": 29.95,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Ledthink).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-led-moon-15w-multifuncion-blanco-neutro-regulable-92884818",
+     "price": 29.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 15,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 5,
+   "reviews": 1,
+   "rating_source": "ManoMano",
+   "summary": "Flexo LED de 15 W en luz neutra, regulable y multifunción.",
+   "pros": [
+    "15 W",
+    "Regulable",
+    "Barato"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "Solo luz neutra"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/flexo-led-moon-15w-multifuncion-blanco-neutro-regulable-92884818"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/29d16a12ef8a8bcbaee11436a132efa10d2b9b9d.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "LEDBOX Bresslo lupa LED articulado",
+   "brand": "LEDBOX",
+   "type": "hobby",
+   "price_eur": 24.95,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Ledthink).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-led-bresslo-lupa-articulado-negro-blanco-neutro-regulable-8421948",
+     "price": 24.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 600,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": 3,
+   "reviews": 2,
+   "rating_source": "ManoMano",
+   "summary": "Flexo articulado con lupa y 600 lm neutros para trabajos de precisión.",
+   "pros": [
+    "Lupa integrada",
+    "600 lm",
+    "Barato"
+   ],
+   "cons": [
+    "Aumento no publicado",
+    "Pocas reseñas (3/5)"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/flexo-led-bresslo-lupa-articulado-negro-blanco-neutro-regulable-8421948"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/7f47c68ef236e0f1aa1516b8aded205e0131624d.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "SULION Hawking LED regulable",
+   "brand": "SULION",
+   "type": "flexo",
+   "price_eur": 51.01,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Brico Profesional).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-led-hawking-4560881",
+     "price": 51.01
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.6,
+   "reviews": 10,
+   "rating_source": "ManoMano",
+   "summary": "Flexo LED regulable de Sulion bien valorado en ManoMano.",
+   "pros": [
+    "Bien valorado (4,6/5)",
+    "Regulable"
+   ],
+   "cons": [
+    "Specs no publicadas en listado",
+    "Caro"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/flexo-led-hawking-4560881"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/7b61a775abae68ec0986d1a000bb1ce265d65fa1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "OSQI lámpara LED sin cable 2000 mAh",
+   "brand": "OSQI",
+   "type": "flexo",
+   "price_eur": 18.47,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por BlitzN).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/osqi-lampara-de-escritorio-led-inalambrica-recargable-de-2000-mah-3-temperaturas-de-color-6-niveles-de-brillo-ajustables-control-tactil-56182550",
+     "price": 18.47
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.13,
+   "reviews": 15,
+   "rating_source": "ManoMano",
+   "summary": "Lámpara de batería (2000 mAh) con colores y 6 niveles; muy barata.",
+   "pros": [
+    "Sin cable",
+    "6 niveles",
+    "Barata"
+   ],
+   "cons": [
+    "Specs de luz no publicadas"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/osqi-lampara-de-escritorio-led-inalambrica-recargable-de-2000-mah-3-temperaturas-de-color-6-niveles-de-brillo-ajustables-control-tactil-56182550"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/99a5e514ce44f9b2ccc619df1b74688ae1b88872.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Faro Barcelona Lena LED 3 W",
+   "brand": "Faro Barcelona",
+   "type": "flexo",
+   "price_eur": 38,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Andalucia Iluminación).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lena-flexo-negro-led-3w-4000k-cm-485x22x115-faro-barcelona-52058-6167717",
+     "price": 38
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.57,
+   "reviews": 7,
+   "rating_source": "ManoMano",
+   "summary": "Flexo de diseño de Faro con LED de 3 W en luz neutra.",
+   "pros": [
+    "Diseño Faro",
+    "Bien valorado (4,6/5)"
+   ],
+   "cons": [
+    "Solo 3 W",
+    "Caro para su luz"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/lena-flexo-negro-led-3w-4000k-cm-485x22x115-faro-barcelona-52058-6167717"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/c4e0c0ad4dc38af85edf7a7650489a8ee13464f0.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Faro Barcelona Ito LED 5 W",
+   "brand": "Faro Barcelona",
+   "type": "flexo",
+   "price_eur": 69,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Andalucia Iluminación).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/ito-flexo-negro-led-5w-dimable-3000k-cm-59x70x15-faro-barcelona-52071-6168193",
+     "price": 69
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 3000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 70,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4,
+   "reviews": 4,
+   "rating_source": "ManoMano",
+   "summary": "Flexo articulado de Faro (70 cm) con LED regulable en luz cálida.",
+   "pros": [
+    "Brazo de 70 cm",
+    "Regulable"
+   ],
+   "cons": [
+    "Solo luz cálida",
+    "Solo 5 W"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/ito-flexo-negro-led-5w-dimable-3000k-cm-59x70x15-faro-barcelona-52071-6168193"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/1ffb65469c4fa343e366a417b7a56e553965089f.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Faro Barcelona Studio de pinza E14",
+   "brand": "Faro Barcelona",
+   "type": "flexo",
+   "price_eur": 30.9,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Andalucia Iluminación).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/studio-pinza-blanco-blanco-e14-cm-14x30x9-faro-barcelona-51135-6168576",
+     "price": 30.9
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.67,
+   "reviews": 3,
+   "rating_source": "ManoMano",
+   "summary": "Foco de pinza de Faro para bombilla E14; luz de apoyo.",
+   "pros": [
+    "Pinza",
+    "Bien valorado"
+   ],
+   "cons": [
+    "Sin bombilla",
+    "E14 de poca luz"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/studio-pinza-blanco-blanco-e14-cm-14x30x9-faro-barcelona-51135-6168576"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/dd02e8d78d756d67ace2e8b163881cef18366756.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Lindby Felipe LED con pinza",
+   "brand": "Lindby",
+   "type": "flexo",
+   "price_eur": 38.9,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Lampara ES).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lamparaled-de-escritoriofelipe-con-pinza-2716791",
+     "price": 38.9
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.5,
+   "reviews": 4,
+   "rating_source": "ManoMano",
+   "summary": "Flexo LED de pinza de Lindby, gris, para escritorio o estantería.",
+   "pros": [
+    "Pinza",
+    "Bien valorado (4,5/5)"
+   ],
+   "cons": [
+    "Specs no publicadas en listado"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/lamparaled-de-escritoriofelipe-con-pinza-2716791"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/168d15e16948202ce9726af64ea763c199a0f4ab.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "F-Bright flexo dibujante de muelles E27",
+   "brand": "F-Bright",
+   "type": "flexo",
+   "price_eur": 19.77,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Lamparicas).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-arquitecto-pinza-plata-e27-f-bright-1900025-pl-6586330",
+     "price": 19.77
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 80,
+   "mount": "pinza",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.3,
+   "reviews": 10,
+   "rating_source": "ManoMano",
+   "summary": "Flexo arquitecto de muelles con brazo de 80 cm para bombilla E27.",
+   "pros": [
+    "Brazo de 80 cm",
+    "Pinza",
+    "Bombilla a elegir"
+   ],
+   "cons": [
+    "Sin bombilla",
+    "Specs según bombilla"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/flexo-arquitecto-pinza-plata-e27-f-bright-1900025-pl-6586330"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/2b767f55cf08fa8f7393893f4dc0229113e7434b.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Relaxdays flexo articulado E27",
+   "brand": "Relaxdays",
+   "type": "flexo",
+   "price_eur": 32.99,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por relaxdays).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/relaxdays-flexo-lmpara-de-escritorio-brazo-articulado-luz-de-lectura-e27-metal-negro-50-x-27-x-15-cm-51661453",
+     "price": 32.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 50,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.5,
+   "reviews": 10,
+   "rating_source": "ManoMano",
+   "summary": "Flexo de metal de brazo articulado para bombilla E27.",
+   "pros": [
+    "Brazo articulado",
+    "Bombilla a elegir"
+   ],
+   "cons": [
+    "Sin bombilla",
+    "Specs según bombilla"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/relaxdays-flexo-lmpara-de-escritorio-brazo-articulado-luz-de-lectura-e27-metal-negro-50-x-27-x-15-cm-51661453"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/e692df3ccc1778d81803b673b3b2dd472f5ca3dc.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "MAUL MAULatlantic LED",
+   "brand": "MAUL",
+   "type": "flexo",
+   "price_eur": 155.31,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Electropolis).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lampara-de-escritorio-metal-kuplata-hmax450mm-con-abrazadera-de-mesa-con-led-5143724",
+     "price": 155.31
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 45,
+   "mount": "pinza",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 5,
+   "reviews": 1,
+   "rating_source": "ManoMano",
+   "summary": "Lámpara de oficina LED de MAUL con brazo y mordaza de mesa.",
+   "pros": [
+    "Marca de oficina",
+    "Mordaza de mesa"
+   ],
+   "cons": [
+    "Cara",
+    "Specs no publicadas en listado"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/lampara-de-escritorio-metal-kuplata-hmax450mm-con-abrazadera-de-mesa-con-led-5143724"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/44b04b7ddc3e8dd0660b5be948e0d1d6a5a2434a.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "CRISTAL RECORD Sedan LED 10 W CCT",
+   "brand": "Cristal Record",
+   "type": "flexo",
+   "price_eur": 52.85,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Latiendadeelectricidad).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-led-sedan-10w-7665454",
+     "price": 52.85
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 550,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 10,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 5,
+   "reviews": 1,
+   "rating_source": "ManoMano",
+   "summary": "Flexo táctil de 10 W y 550 lm con 3 tonos de luz.",
+   "pros": [
+    "3 tonos",
+    "Táctil"
+   ],
+   "cons": [
+    "550 lm para 10 W",
+    "Caro"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/flexo-led-sedan-10w-7665454"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/13ba662e41c5f4d089f17980fc38c5d5c62ea0f7.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "LANGRAY lámpara luz diurna 3 en 1",
+   "brand": "LANGRAY",
+   "type": "flexo",
+   "price_eur": 42.29,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Korva).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lampara-de-escritorio-con-luz-diurna-3-en-1-lampara-de-escritorio-led-brillo-ajustable-de-3-niveles-y-control-tactil-3w-4000k-blanco-natural-sin-parpadeo-y-sin-fatiga-para-leer-1-pieza-25646061",
+     "price": 42.29
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "ambos",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": true,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.5,
+   "reviews": 2,
+   "rating_source": "ManoMano",
+   "summary": "Lámpara 3 en 1 de luz diurna sin parpadeo para leer y manualidades.",
+   "pros": [
+    "Luz diurna",
+    "Sin parpadeo"
+   ],
+   "cons": [
+    "Specs no publicadas en listado"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/lampara-de-escritorio-con-luz-diurna-3-en-1-lampara-de-escritorio-led-brillo-ajustable-de-3-niveles-y-control-tactil-3w-4000k-blanco-natural-sin-parpadeo-y-sin-fatiga-para-leer-1-pieza-25646061"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/a3267623607e221bd826b7250da7001bfcc95a9d.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Velleman VTLAMP10 lámpara lupa 12 W",
+   "brand": "Velleman",
+   "type": "hobby",
+   "price_eur": 102.03,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por The Retailer Network ES).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/velleman-vtlamp10-lamapara-de-lupa-6298291",
+     "price": 102.03
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 12,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": 4.7,
+   "reviews": 20,
+   "rating_source": "ManoMano",
+   "summary": "Lámpara lupa clásica de taller con tubo fluorescente de 12 W.",
+   "pros": [
+    "La más valorada (4,7/5)",
+    "Lupa de taller"
+   ],
+   "cons": [
+    "Fluorescente, no LED",
+    "Cara"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/velleman-vtlamp10-lamapara-de-lupa-6298291"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/6643664eae3f6d3b3a2e40831a3293d9539b9097.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Velleman lámpara lupa 24 cm 3x",
+   "brand": "Velleman",
+   "type": "hobby",
+   "price_eur": 144.84,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por The Retailer Network ES).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/electrical-tools-flexo-lupa-de-8-dioptras-22-w-color-blanco-5066342",
+     "price": 144.84
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 24,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": 4.57,
+   "reviews": 7,
+   "rating_source": "ManoMano",
+   "summary": "Lámpara lupa de precisión con lente grande y 3 aumentos.",
+   "pros": [
+    "Lente grande",
+    "Bien valorada (4,6/5)"
+   ],
+   "cons": [
+    "Cara",
+    "Specs de luz no publicadas"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/electrical-tools-flexo-lupa-de-8-dioptras-22-w-color-blanco-5066342"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/e5641acc9fc32f5f53956fc3cd233c2ee54e268f.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "MAUL lámpara lupa LED cristal 127 mm (8263390)",
+   "brand": "MAUL",
+   "type": "hobby",
+   "price_eur": 199.83,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Werkzeugstore24).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lampara-de-lupa-led-lente-de-vidrio-127-mm-5-pulgadas-abrazadera-de-mesa-blanco-11854230",
+     "price": 199.83
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 12.7,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": 5,
+   "reviews": 1,
+   "rating_source": "ManoMano",
+   "summary": "Lupa LED profesional de MAUL con lente de cristal de 5\" y mordaza.",
+   "pros": [
+    "Lente de cristal 127 mm",
+    "Marca profesional"
+   ],
+   "cons": [
+    "Muy cara (200 €)",
+    "Specs de luz no publicadas"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/lampara-de-lupa-led-lente-de-vidrio-127-mm-5-pulgadas-abrazadera-de-mesa-blanco-11854230"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/3276acbcf6d972b35c8381e9abee1fe54daa5a2f.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Electrobilsa flexo LED lupa 3 dioptrías 7 W",
+   "brand": "Electrobilsa",
+   "type": "hobby",
+   "price_eur": 60.53,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por ILUMINACION DE DISEÑO).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/flexo-led-lupa-aumento-3x-7w-6500k-100-230v-negro-55666365",
+     "price": 60.53
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 6500,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": 3,
+   "rating": 4,
+   "reviews": 1,
+   "rating_source": "ManoMano",
+   "summary": "Flexo lupa LED de 7 W con lente de 3 dioptrías (1,75x).",
+   "pros": [
+    "Lupa 3 dioptrías",
+    "LED 7 W"
+   ],
+   "cons": [
+    "Solo luz fría",
+    "Aumento bajo"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/flexo-led-lupa-aumento-3x-7w-6500k-100-230v-negro-55666365"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/27f076e4445d58c755c167a50a753b6d8c2e31da.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "F-Bright flexo lupa 3 dioptrías T5 22 W",
+   "brand": "F-Bright",
+   "type": "hobby",
+   "price_eur": 59.7,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Lamparicas).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/1950071-flexo-lupa-muelle-t5-22w-negro-3716460",
+     "price": 59.7
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 6400,
+   "cct_max": 6400,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 22,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": 3,
+   "rating": 5,
+   "reviews": 1,
+   "rating_source": "ManoMano",
+   "summary": "Flexo lupa de pinza con tubo T5 de 22 W y lente de 3 dioptrías.",
+   "pros": [
+    "Lupa 3 dioptrías",
+    "Pinza"
+   ],
+   "cons": [
+    "Fluorescente, no LED",
+    "Solo luz fría"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/1950071-flexo-lupa-muelle-t5-22w-negro-3716460"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/b7a1d2e3d2191736fa5f5038f829901ae3ee5f5c.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "FERVI 0530 lámpara flexible con lupa",
+   "brand": "FERVI",
+   "type": "hobby",
+   "price_eur": 116,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por GLS72).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lampara-de-bajo-consumo-tipo-flexo-fervi-0530-15723231",
+     "price": 116
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": 4,
+   "reviews": 1,
+   "rating_source": "ManoMano",
+   "summary": "Lámpara lupa de taller de FERVI para laboratorio y precisión.",
+   "pros": [
+    "Marca de taller",
+    "Lupa"
+   ],
+   "cons": [
+    "Cara",
+    "Specs no publicadas en listado"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/lampara-de-bajo-consumo-tipo-flexo-fervi-0530-15723231"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/32eab38319ff91b8916c325dec24c7e837e430b2.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "RANEX flexo LED 2,5 W",
+   "brand": "RANEX",
+   "type": "flexo",
+   "price_eur": 9.66,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por FerreteriaPlus).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/ranex-lampara-de-escritorio-de-6-leds-con-interruptor-color-blanco-25-w-de-consumo-diseno-moderno-1073110",
+     "price": 9.66
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 2.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 5,
+   "reviews": 6,
+   "rating_source": "ManoMano",
+   "summary": "Mini flexo LED de 2,5 W muy barato y bien valorado.",
+   "pros": [
+    "Muy barato",
+    "5/5 en ManoMano"
+   ],
+   "cons": [
+    "Solo 2,5 W",
+    "Luz de apoyo"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/ranex-lampara-de-escritorio-de-6-leds-con-interruptor-color-blanco-25-w-de-consumo-diseno-moderno-1073110"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/51c183b18caae23c89320f0d7bc78a15886ad00f.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Monzana LED con calendario y despertador",
+   "brand": "Monzana",
+   "type": "flexo",
+   "price_eur": 33.99,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Deuba).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/monzana-4-en-1-lampara-blanca-de-escritorio-mesa-de-noche-con-leds-pantalla-despertador-termometro-calendario-ajustable-15067165",
+     "price": 33.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.23,
+   "reviews": 196,
+   "rating_source": "ManoMano",
+   "summary": "Flexo LED con 3 niveles, pantalla de hora/fecha y termómetro; muy vendido.",
+   "pros": [
+    "196 reseñas (4,2/5)",
+    "Reloj y despertador"
+   ],
+   "cons": [
+    "Solo 3 niveles",
+    "Lúmenes no publicados"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/monzana-4-en-1-lampara-blanca-de-escritorio-mesa-de-noche-con-leds-pantalla-despertador-termometro-calendario-ajustable-15067165"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/c221adf5c47ec13e2806b3298201b8325b9b01be.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "MAUL MAULstudy 51 cm",
+   "brand": "MAUL",
+   "type": "flexo",
+   "price_eur": 48.43,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por The Retailer Network ES).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lampara-de-escritorio-study-plata-4273495",
+     "price": 48.43
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 51,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.34,
+   "reviews": 64,
+   "rating_source": "ManoMano",
+   "summary": "Flexo de oficina de MAUL con brazo de 51 cm, muy valorado en ManoMano.",
+   "pros": [
+    "64 reseñas (4,3/5)",
+    "Marca de oficina"
+   ],
+   "cons": [
+    "Specs de luz no publicadas"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/lampara-de-escritorio-study-plata-4273495"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/f4163e219b3e17fb5ba9572a2a98198373c39dd1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Lindby Eleni LED",
+   "brand": "Lindby",
+   "type": "flexo",
+   "price_eur": 48.1,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Lampara ES).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lampara-escritorio-led-muy-moderna-eleni-blanca-2631263",
+     "price": 48.1
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.29,
+   "reviews": 7,
+   "rating_source": "ManoMano",
+   "summary": "Lámpara de escritorio LED de Lindby en plástico blanco.",
+   "pros": [
+    "Bien valorada (4,3/5)"
+   ],
+   "cons": [
+    "Specs no publicadas en listado"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/lampara-escritorio-led-muy-moderna-eleni-blanca-2631263"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/073208f8b7ab98b0a962b8f6fd2845e89386c040.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "SJLERST LED con abrazadera",
+   "brand": "SJLERST",
+   "type": "flexo",
+   "price_eur": 39.65,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Kaiven).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/sjlerst-lampara-de-escritorio-led-lampara-de-escritorio-con-abrazadera-lampara-de-monitor-24-w-3-modos-de-color-y-10-brillo-lampara-de-mesa-ajustable-para-lectura-90694105",
+     "price": 39.65
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 5,
+   "reviews": 3,
+   "rating_source": "ManoMano",
+   "summary": "Lámpara LED de escritorio con abrazadera para fijar al borde de la mesa.",
+   "pros": [
+    "Abrazadera",
+    "5/5 (3 reseñas)"
+   ],
+   "cons": [
+    "Specs no publicadas en listado"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/sjlerst-lampara-de-escritorio-led-lampara-de-escritorio-con-abrazadera-lampara-de-monitor-24-w-3-modos-de-color-y-10-brillo-lampara-de-mesa-ajustable-para-lectura-90694105"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/fde4d1a6f4fa51398d63f1fcf1a0c90a691dd110.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "LEDBOX Triangle con cargador inalámbrico",
+   "brand": "LEDBOX",
+   "type": "flexo",
+   "price_eur": 39.95,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Ledthink).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lampara-de-estudio-negro-triangle-con-cargador-inalambrico-ti-blanco-dual-regulable-6750882",
+     "price": 39.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 5,
+   "reviews": 2,
+   "rating_source": "ManoMano",
+   "summary": "Lámpara de estudio LED con 2 tonos regulables y cargador inalámbrico.",
+   "pros": [
+    "Cargador inalámbrico",
+    "Regulable"
+   ],
+   "cons": [
+    "Lúmenes no publicados"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/lampara-de-estudio-negro-triangle-con-cargador-inalambrico-ti-blanco-dual-regulable-6750882"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/8e11f97c614a6547942afaa7582b9441e2ee5ff0.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "MAUL 8201702 LED",
+   "brand": "MAUL",
+   "type": "flexo",
+   "price_eur": 65.09,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Electropolis).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lampara-de-escritorio-colour-vario-blanco-7472099",
+     "price": 65.09
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 5,
+   "reviews": 1,
+   "rating_source": "ManoMano",
+   "summary": "Lámpara de mesa LED blanca de MAUL para oficina.",
+   "pros": [
+    "Marca de oficina"
+   ],
+   "cons": [
+    "Specs no publicadas en listado"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/lampara-de-escritorio-colour-vario-blanco-7472099"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/54287b56356e6a4e8e7a224d9b3a0c74a78a6450.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Philips flexo LED recargable de pinza 3 W",
+   "brand": "Philips",
+   "type": "flexo",
+   "price_eur": 35.28,
+   "price_confidence": "alta",
+   "price_note": "ManoMano 06/12/2026, listado (vendido por Latiendadeelectricidad).",
+   "stores": [
+    {
+     "s": "ManoMano",
+     "u": "https://www.manomano.es/p/lampara-de-escritorio-led-blanca-50774637",
+     "price": 35.28
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 175,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4,
+   "reviews": 1,
+   "rating_source": "ManoMano",
+   "summary": "Flexo de pinza recargable de Philips con 175 lm: solo luz de lectura.",
+   "pros": [
+    "Pinza y batería",
+    "Marca fiable"
+   ],
+   "cons": [
+    "Solo 175 lm",
+    "Caro para su luz"
+   ],
+   "spec_urls": [
+    "https://www.manomano.es/p/lampara-de-escritorio-led-blanca-50774637"
+   ],
+   "image": "https://cdn.manomano.com/pim-media/images/medium/b41f4587e7693061c3f4eb837873b503118516c4.jpg",
+   "confidence": "media"
+  }
+ ],
+ "extra_offers": [
+  {
+   "name": "Forlight Tap",
+   "s": "Leroy Merlin",
+   "u": "https://www.leroymerlin.es/productos/forlight-lampara-de-escritorio-en-color-blanco-31-5-x-28-x-12-5-cm-91828695.html",
+   "price": 17.99
+  },
+  {
+   "name": "Fabrilamp Enfoque",
+   "s": "Brico Depôt",
+   "u": "https://www.bricodepot.es/flexo-enfoque-negro-cct-regulable-14cm-899978e7",
+   "price": 56.73
+  },
+  {
+   "name": "Xiaomi Mi LED Desk Lamp 1S",
+   "s": "ManoMano",
+   "u": "https://www.manomano.es/p/lmpara-de-escritorio-xiaomi-mi-led-desk-lamp-1s-metal-blanco-520-lm-6934177763113-s0442083-xiaomi-64761632",
+   "price": 78.15
+  },
+  {
+   "name": "Forlight Tap",
+   "s": "ManoMano",
+   "u": "https://www.manomano.es/p/forlight-tap-lmpara-flexo-de-escritorio-led-con-luz-de-intensidad-y-temperatura-regulable-3000-4000-6000k-66858178",
+   "price": 15
+  }
+ ],
+ "notes": [
+  "Leroy Merlin: categoría bloqueada por DataDome (también con Byparr, interstitial de 'Device Check'); no se resolvió. Fichas y listados leídos con el extractor Tavily y su buscador. Se incluyen todos los flexos vendidos por Leroy Merlin que se pudieron localizar (INSPIRE, FORLIGHT, EGLO) y una selección del marketplace (lupas, barras dobles 24 W, barra de monitor); el marketplace tiene miles de flexos genéricos y no se recorrió entero.",
+  "Leroy Merlin: no se encontró URL de ficha para INSPIRE Swallow (19,99 €), Piat (17,99 €), Buro E27 (6,99 €), Jordi GU10 (12,99 €) ni Tekla GU10 (16,99 €), vistos solo en listados; tampoco precio de EGLO Trunca, Brolini y Clavellina. No incluidos.",
+  "Brico Depôt: Byparr agota el tiempo con el reto de Cloudflare (2 intentos). Listados /v/lamparas-flexo, /v/flexos-de-mesa y /v/lamparas-de-escritorio-led leídos con Tavily (nombre, precio, foto, URL). Casi todo es marketplace 'exclusivo online'. Los flexos de series con nombre propio (Lorca, Murillo, Goya, Hamlet, etc.) se atribuyen a Fabrilamp por el formato del feed y porque Enfoque/Plath son Fabrilamp: confirmar marca si importa.",
+  "Brico Depôt: excluidas lámparas decorativas Beliani (Caroy, Deneb, Enif, Hydrus, Lepus, Canopus…) sin datos de luz, salvo Pictor (luz lateral antideslumbrante); excluidas también lámparas E27/E14 de diseño (Antígona, Tadao, Rayo, Carpo, Yezco, Homcom).",
+  "Bauhaus: recorridas las categorías lámparas de escritorio (2 pág.), flexos con pinza, lámparas para oficina (son plafones) y lupas (solo una lupa de mano); de lámparas de mesa (10 pág., casi todo decorativo) solo se revisaron 5. Lúmenes y Kelvin sacados de 12 fichas. Las valoraciones de Bauhaus tienen muy pocas reseñas.",
+  "ManoMano: marketplace; recorridos /cat/flexo+led (2 pág. de 10), lámparas de oficina (1 de 19), /cat/lampara+lupa y /cat/lampara+escritorio. Selección de unas 30 lámparas de trabajo por reseñas y relevancia; se indica vendedor en price_note. Casi todos los productos tienen 0-25 reseñas; specs solo las del título del listado.",
+  "Obramat: sin flexos ni lámparas de escritorio/lupa en su catálogo (solo iluminación profesional: plafones, focos, tiras); comprobado en la categoría de iluminación funcional interior y con buscador.",
+  "Coincidencias entre tiendas: EGLO Coluccia (Leroy + Bauhaus), Cristal Record Attom (Leroy + ManoMano), Fabrilamp Goya y 7house 36,5 cm (Brico Depôt + ManoMano), FORLIGHT Avance (Leroy + ManoMano), EDM Melbourne (Bauhaus + ManoMano; la de Bauhaus aparece sin marca), lámparas Jandei 3 W/12 W (Brico Depôt sin marca + ManoMano)."
+ ]
+}

@@ -1,0 +1,3779 @@
+{
+ "products": [
+  {
+   "name": "Fabrilamp Gates (pinza)",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 23.87,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-acrilico-blanco-gates/8435684336152/p",
+     "price": 23.87
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 450,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 6,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de pinza y brazo flexible para estudiar con luz neutra.",
+   "pros": [
+    "Pinza de mesa",
+    "450 lm por poco dinero"
+   ],
+   "cons": [
+    "Solo 5000 K fijos",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-acrilico-blanco-gates/8435684336152/p",
+    "https://www.fabrilamp.com/es/flexo-led/17170-flexo-gates-blanco-6w-450lm-5000k-fijacion-c-pinza-flexible-orientable-31x7x11-5-cm-8435684336152.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684336152_1.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Virtual",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 39.1,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-acrilico-blanco-virtual/8435684335018/p",
+     "price": 39.1
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 595,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de 595 lm con temporizador y carga inalámbrica.",
+   "pros": [
+    "595 lm",
+    "Temporizador y regulación"
+   ],
+   "cons": [
+    "Solo 4000 K",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-acrilico-blanco-virtual/8435684335018/p",
+    "https://www.fabrilamp.com/es/flexo-led/17060-flexo-virtual-blanco-8w-595lm-4000k-5-posiciones-de-regulacion-8435684335018.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684335018_1.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Woku",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 28.46,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: blanco, negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-acrilico-blanco-woku/8435684311593/p",
+     "price": 28.46
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": 525,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED plegable con tres tonos de 3000 a 6500 K.",
+   "pros": [
+    "3 tonos 3000-6500 K",
+    "Plegable y táctil"
+   ],
+   "cons": [
+    "525 lm justos",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-acrilico-blanco-woku/8435684311593/p",
+    "https://www.fabrilamp.com/es/flexo-led/14598-flexo-woku-7w-3000k-6500k-blanco-525lm-intensidad-regulable-8435684311593.html",
+    "https://www.fabrilamp.com/es/flexo-led/14599-flexo-woku-7w-3000k-6500k-negro-525lm-intensidad-regulable-8435684311609.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684311593_1.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Oliver",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 31.52,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-acrilico-negro-oliver/8435684311425/p",
+     "price": 31.52
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 6000,
+   "cct_max": 6000,
+   "lumens": 375,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED pequeño de cuello flexible y luz fría.",
+   "pros": [
+    "Cuello flexible",
+    "Táctil, 3 intensidades"
+   ],
+   "cons": [
+    "Solo 375 lm",
+    "Luz fría 6000 K fija"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-acrilico-negro-oliver/8435684311425/p",
+    "https://www.fabrilamp.com/es/flexo-led/14581-flexo-oliver-5w-5800k-6200k-negro-375lm-43x10x25-regulacion-3-intencidades-8435684311425.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684311425_1.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Rilke",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 36.01,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-acrilico-negro-rilke/8435684336084/p",
+     "price": 36.01
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 595,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED flexible de 595 lm y luz neutra para el escritorio.",
+   "pros": [
+    "595 lm",
+    "Flexible y orientable"
+   ],
+   "cons": [
+    "Solo 5000 K",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-acrilico-negro-rilke/8435684336084/p",
+    "https://www.fabrilamp.com/es/flexo-led/17165-flexo-rilke-negro-8w-595lm-5000k-reg-intens-tactil-flexible-orientable-8435684336084.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684336084_1.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Verne",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 46.81,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: blanco, negro, gris",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-policarbonato-blanco-verne/8435684335971/p",
+     "price": 46.81
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 590,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED inalámbrico de 590 lm con base de haya.",
+   "pros": [
+    "590 lm",
+    "Sin cable, táctil"
+   ],
+   "cons": [
+    "Solo 5000 K",
+    "Pequeño (33 cm)"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-policarbonato-blanco-verne/8435684335971/p",
+    "https://www.fabrilamp.com/es/flexo-led/17153-flexo-verne-7w-5000k-blanco-haya-590lm-inalambrico-tactil-reg-intensidad-orient-33x14x14-cm-8435684335971.html",
+    "https://www.fabrilamp.com/es/flexo-led/17154-flexo-verne-7w-5000k-negro-haya-590lm-inalambrico-tactil-reg-intensidad-orient-33x14x14-cm-8435684335988.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684335971_1.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Anhidrita",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 23.79,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-policarbonato-negro-anhidrita/8435161489968/p",
+     "price": 23.79
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 400,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED plegable y compacto para mesas pequeñas.",
+   "pros": [
+    "Plegable",
+    "Táctil, 3 intensidades"
+   ],
+   "cons": [
+    "Solo 400 lm",
+    "Solo 4000 K"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-policarbonato-negro-anhidrita/8435161489968/p",
+    "https://www.fabrilamp.com/es/flexo-led/10516-flexo-anhidrita-5w-400lm-negro-tactil-3-grados-de-intensidad-8435161489968.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435161489968_1.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Andalucita",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 39.17,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: blanco, marrón",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-andalucita-7w-560lm-3500-6500k-blanco-41x16x30-cm-5-colores-x-3-intensid-tactil/8435161489944/p",
+     "price": 39.17
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3500,
+   "cct_max": 6500,
+   "lumens": 560,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de 560 lm con 5 tonos de luz y 3 intensidades.",
+   "pros": [
+    "5 tonos 3500-6500 K",
+    "Táctil"
+   ],
+   "cons": [
+    "Solo 3 niveles de brillo",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-andalucita-7w-560lm-3500-6500k-blanco-41x16x30-cm-5-colores-x-3-intensid-tactil/8435161489944/p",
+    "https://www.fabrilamp.com/es/flexo-led/10512-flexo-andalucita-7w-560lm-3500-6500k-blanco-5-colores-x-3-intensid-8435161489944.html",
+    "https://www.fabrilamp.com/es/flexo-led/10513-flexo-andalucita-7w-560lm-3500-6500k-marron-5-colores-x-3-intensid-8435161489951.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435161489944_1.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Turmalita",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 29.91,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: rojo",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-turmalita-7w-560lm-rojo-3000-4000-6000k-45x35x16-cm-regintensidad/8435161490193/p",
+     "price": 29.91
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 560,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de 560 lm con tres tonos y regulación de brillo.",
+   "pros": [
+    "3 tonos 3000-6000 K",
+    "Regulable y táctil"
+   ],
+   "cons": [
+    "CRI no publicado",
+    "Color rojo llamativo"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-turmalita-7w-560lm-rojo-3000-4000-6000k-45x35x16-cm-regintensidad/8435161490193/p",
+    "https://www.fabrilamp.com/es/flexo-led/10537-flexo-turmalita-7w-560lm-3500-6000k-rojo-8435161490193.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435161490193_1.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Kodonita",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 39.14,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: blanco, negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-flexible-kodonita-5w-blanco-cromo-cargador-de-movil/8435161489906/p",
+     "price": 39.14
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3500,
+   "cct_max": 6000,
+   "lumens": 400,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED flexible con cargador Qi para el móvil.",
+   "pros": [
+    "Cargador inalámbrico Qi",
+    "Tonos 3500-6000 K"
+   ],
+   "cons": [
+    "Solo 400 lm",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-flexible-kodonita-5w-blanco-cromo-cargador-de-movil/8435161489906/p",
+    "https://www.fabrilamp.com/es/flexo-led/10508-flexo-flexible-kodonita-5w-400lm-3500-6000k-blanco-cromo-carg-mov-qi-tactil-c-reg-intens-8435161489906.html",
+    "https://www.fabrilamp.com/es/flexo-led/10509-flexo-flexible-kodonita-5w-400lm-3500-6000k-negro-cromo-carg-mov-inalamb-qi-c-reg-intens-8435161489890.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435161489906_1.jpg",
+   "confidence": "media"
+  },
+  {
+   "name": "Fabrilamp Genio",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 22.27,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Mundozone (marketplace), 6-dic-2026; colores: blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-acrilico-blanco-genio/8435684334967/p",
+     "price": 22.27
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de sobremesa Genio de Fabrilamp; la tienda no publica datos de luz.",
+   "pros": [
+    "Diseño de sobremesa"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Datos técnicos no publicados"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-acrilico-blanco-genio/8435684334967/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684334967_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Honey",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 23.83,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Mundozone (marketplace), 6-dic-2026; colores: blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-acrilico-blanco-honey/8435684311555/p",
+     "price": 23.83
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de sobremesa Honey de Fabrilamp; la tienda no publica datos de luz.",
+   "pros": [
+    "Diseño de sobremesa"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Datos técnicos no publicados"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-acrilico-blanco-honey/8435684311555/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684311555_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Mezcla",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 42.11,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: blanco, negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-acrilico-blanco-mezcla/8435684335469/p",
+     "price": 42.11
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de sobremesa Mezcla de Fabrilamp; la tienda no publica datos de luz.",
+   "pros": [
+    "Diseño de sobremesa"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Datos técnicos no publicados"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-acrilico-blanco-mezcla/8435684335469/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684335469_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Clase",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 45.14,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-acrilico-negro-clase/8435684335186/p",
+     "price": 45.14
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de sobremesa Clase de Fabrilamp; la tienda no publica datos de luz.",
+   "pros": [
+    "Diseño de sobremesa"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Datos técnicos no publicados"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-acrilico-negro-clase/8435684335186/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684335186_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Soroya",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 54.45,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-acrilico-negro-soroya/8435684335438/p",
+     "price": 54.45
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de sobremesa Soroya de Fabrilamp; la tienda no publica datos de luz.",
+   "pros": [
+    "Diseño de sobremesa"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Datos técnicos no publicados"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-acrilico-negro-soroya/8435684335438/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684335438_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Rubens",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 57.47,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: plata",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-acrilico-plata-rubens/8435684335414/p",
+     "price": 57.47
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de sobremesa Rubens de Fabrilamp; la tienda no publica datos de luz.",
+   "pros": [
+    "Diseño de sobremesa"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Datos técnicos no publicados"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-acrilico-plata-rubens/8435684335414/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684335414_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Borges",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 74.26,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-aluminio-negro-borges/8435684336176/p",
+     "price": 74.26
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de sobremesa Borges de Fabrilamp; la tienda no publica datos de luz.",
+   "pros": [
+    "Diseño de sobremesa"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Datos técnicos no publicados"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-aluminio-negro-borges/8435684336176/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684336176_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Miro",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 62.09,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: plata, gris",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-metal-plata-miro/8435684335391/p",
+     "price": 62.09
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de sobremesa Miro de Fabrilamp; la tienda no publica datos de luz.",
+   "pros": [
+    "Diseño de sobremesa"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI",
+    "Datos técnicos no publicados"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-metal-plata-miro/8435684335391/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684335391_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Yodo E27",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 11.86,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: blanco, gris, negro, amarillo",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-yodo-1xe27-blanco-30x14x14cm/8435161489807/p",
+     "price": 11.86
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de bombilla E27 muy barato y compacto (30 cm).",
+   "pros": [
+    "Casquillo E27 intercambiable",
+    "Eliges la bombilla"
+   ],
+   "cons": [
+    "Bombilla no incluida",
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-yodo-1xe27-blanco-30x14x14cm/8435161489807/p",
+    "https://www.fabrilamp.com/es/flexo-de-bombilla/10505-flexo-yodo-1xe27-blanco-30x14x14-cm-8435161489807.html",
+    "https://www.fabrilamp.com/es/flexo-de-bombilla/10544-flexo-yodo-1xe27-gris-30x14x14-cm-8435161489838.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435161489807_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Lazulita E27",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 18.07,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-lazulita-color-negro-bombilla-e27-33x23x145cm/8435161489609/p",
+     "price": 18.07
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de bombilla E27 de 33 cm para escritorio.",
+   "pros": [
+    "Casquillo E27 intercambiable",
+    "Eliges la bombilla"
+   ],
+   "cons": [
+    "Bombilla no incluida",
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-lazulita-color-negro-bombilla-e27-33x23x145cm/8435161489609/p",
+    "https://www.fabrilamp.com/es/flexo-de-bombilla/10489-flexo-lazulita-1xe27-negro-33x23x14-5-cm-8435161489609.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435161489609_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Yezco E27",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 9.61,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: blanco, morado, verde",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-metal-blanco-yezco/8435684334165/p",
+     "price": 9.61
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de bombilla E27 de metal al precio más bajo.",
+   "pros": [
+    "Casquillo E27 intercambiable",
+    "Eliges la bombilla"
+   ],
+   "cons": [
+    "Bombilla no incluida",
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-metal-blanco-yezco/8435684334165/p",
+    "https://www.fabrilamp.com/es/flexo-de-bombilla/16947-flexos-yezco-1xe27-blanco-8435684334165.html",
+    "https://www.fabrilamp.com/es/flexo-de-bombilla/16953-flexos-yezco-1xe27-morado-8435684334189.html"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435684334165_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Elian E27",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 38.95,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: blanco/cromo",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-elian-e27-blancocromo-44x24x35-cm-orientable-y-articulable/8435161449887/p",
+     "price": 38.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo E27 orientable y articulado de 44 cm.",
+   "pros": [
+    "Casquillo E27 intercambiable",
+    "Eliges la bombilla"
+   ],
+   "cons": [
+    "Bombilla no incluida",
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-elian-e27-blancocromo-44x24x35-cm-orientable-y-articulable/8435161449887/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435161449887_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Lujan E27",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 32.82,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: negro, blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-lujan-orientable-e27-negro-56x50x18/8435161484758/p",
+     "price": 32.82
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 56,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo E27 orientable con brazo de 56 cm.",
+   "pros": [
+    "Casquillo E27 intercambiable",
+    "Eliges la bombilla"
+   ],
+   "cons": [
+    "Bombilla no incluida",
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-lujan-orientable-e27-negro-56x50x18/8435161484758/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435161484758_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Baptista E27",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 38.85,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: negro/haya",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-baptista-e27-negrohaya-46x14x35-cm-articulable/8435161434289/p",
+     "price": 38.85
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo E27 articulable en negro y haya.",
+   "pros": [
+    "Casquillo E27 intercambiable",
+    "Eliges la bombilla"
+   ],
+   "cons": [
+    "Bombilla no incluida",
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-baptista-e27-negrohaya-46x14x35-cm-articulable/8435161434289/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435161434289_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Biel E27",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 38.96,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: blanco/haya",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-biel-e27-blancohaya-48x15x50-cm/8435161400833/p",
+     "price": 38.96
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo E27 de 50 cm en blanco y madera de haya.",
+   "pros": [
+    "Casquillo E27 intercambiable",
+    "Eliges la bombilla"
+   ],
+   "cons": [
+    "Bombilla no incluida",
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-biel-e27-blancohaya-48x15x50-cm/8435161400833/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435161400833_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Fabrilamp Basil E14",
+   "brand": "Fabrilamp",
+   "type": "flexo",
+   "price_eur": 32.87,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: negro/haya",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-basil-e14-negrohaya-50x17x23-cm-articulable-y-orientable-350/8435161448644/p",
+     "price": 32.87
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo E14 articulable y orientable 350°.",
+   "pros": [
+    "Casquillo E14 intercambiable",
+    "Eliges la bombilla"
+   ],
+   "cons": [
+    "Bombilla no incluida",
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-basil-e14-negrohaya-50x17x23-cm-articulable-y-orientable-350/8435161448644/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435161448644_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Interlusa Clip",
+   "brand": "Interlusa",
+   "type": "flexo",
+   "price_eur": 18.09,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Electropolis (marketplace), 6-dic-2026; colores: rojo, amarillo",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-metal-rojo-clip/5608409002103/p",
+     "price": 18.09
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo metálico Clip; la tienda no publica datos de luz.",
+   "pros": [
+    "Barato",
+    "Metal"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Montaje no especificado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-metal-rojo-clip/5608409002103/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/5608409002103_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Interlusa Arquitect",
+   "brand": "Interlusa",
+   "type": "flexo",
+   "price_eur": 53.28,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Electropolis (marketplace), 6-dic-2026; colores: blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-metal-blanco-arquitect/5608409002202/p",
+     "price": 53.28
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo tipo arquitecto metálico; sin datos de luz publicados.",
+   "pros": [
+    "Brazo de arquitecto"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Bombilla no especificada"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-metal-blanco-arquitect/5608409002202/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/5608409002202_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Interlusa Antígona",
+   "brand": "Interlusa",
+   "type": "flexo",
+   "price_eur": 35.29,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Electropolis (marketplace), 6-dic-2026; colores: amarillo, morado",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-aluminio-amarillo-antigona/8432722005087/p",
+     "price": 35.29
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de aluminio de colores; sin datos de luz publicados.",
+   "pros": [
+    "Aluminio"
+   ],
+   "cons": [
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-aluminio-amarillo-antigona/8432722005087/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8432722005087_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Bel Air Bridge",
+   "brand": "Bel Air",
+   "type": "flexo",
+   "price_eur": 33.41,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Electropolis (marketplace), 6-dic-2026; colores: negro, plata",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/akunadecor-flexo-metal-negro-bridge/8432722011354/p",
+     "price": 33.41
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo metálico Bridge; sin datos de luz publicados.",
+   "pros": [
+    "Metal"
+   ],
+   "cons": [
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/akunadecor-flexo-metal-negro-bridge/8432722011354/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8432722011354_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Bel Air Argos",
+   "brand": "Bel Air",
+   "type": "flexo",
+   "price_eur": 26.75,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Electropolis (marketplace), 6-dic-2026; colores: blanco/madera, negro/madera",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-argos-bel-air-diseno-nordico-blanco-madera-15x42-cm/8432722003632/p",
+     "price": 26.75
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo nórdico de 42 cm en metal y madera.",
+   "pros": [
+    "Diseño nórdico"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Más decorativo que técnico"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-argos-bel-air-diseno-nordico-blanco-madera-15x42-cm/8432722003632/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8432722003632_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Bel Air Mobil LED 5 W",
+   "brand": "Bel Air",
+   "type": "flexo",
+   "price_eur": 26.5,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Electropolis (marketplace), 6-dic-2026; colores: blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-de-sobremesa-mobil-bel-air-luz-led-5w-carga-usb-blanco-40x28x12-cm/8432722011234/p",
+     "price": 26.5
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de 5 W con puerto USB de carga.",
+   "pros": [
+    "LED integrado",
+    "Puerto USB"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "Solo 5 W"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-de-sobremesa-mobil-bel-air-luz-led-5w-carga-usb-blanco-40x28x12-cm/8432722011234/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8432722011234_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Lumit Darci 11 W",
+   "brand": "Lumit",
+   "type": "flexo",
+   "price_eur": 57.02,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Electropolis (marketplace), 6-dic-2026; colores: negro/natural, blanco/natural",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-darci-lumit-11w-altura-regulable-negro-natural-35-cm/5608409036276/p",
+     "price": 57.02
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 11,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de 11 W con altura regulable y base de madera.",
+   "pros": [
+    "Altura regulable",
+    "11 W"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-darci-lumit-11w-altura-regulable-negro-natural-35-cm/5608409036276/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/5608409036276_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Lumit Dalva 11 W",
+   "brand": "Lumit",
+   "type": "flexo",
+   "price_eur": 39.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Electropolis (marketplace), 6-dic-2026; colores: negro/natural",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-dalva-lumit-11w-de-sobremesa-negro-natural-23x47-cm/5608409037358/p",
+     "price": 39.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 11,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de sobremesa de 11 W en negro y madera.",
+   "pros": [
+    "11 W"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-dalva-lumit-11w-de-sobremesa-negro-natural-23x47-cm/5608409037358/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/5608409037358_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Lumit Stu",
+   "brand": "Lumit",
+   "type": "flexo",
+   "price_eur": 49.13,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Electropolis (marketplace), 6-dic-2026; colores: cobre",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-stu-lumit-40w-cuerpo-articulado-cobre-28x43-cm/5608409057516/p",
+     "price": 49.13
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo articulado en cobre para bombilla de hasta 40 W.",
+   "pros": [
+    "Cuerpo articulado"
+   ],
+   "cons": [
+    "Bombilla no incluida",
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-stu-lumit-40w-cuerpo-articulado-cobre-28x43-cm/5608409057516/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/5608409057516_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Lumit Python LED",
+   "brand": "Lumit",
+   "type": "flexo",
+   "price_eur": 40.54,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Electropolis (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-de-sobremesa-python-lumit-luz-led-500lm-negro-33x32x15-cm/5608409008365/p",
+     "price": 40.54
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 500,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de sobremesa de 500 lm.",
+   "pros": [
+    "500 lm",
+    "LED integrado"
+   ],
+   "cons": [
+    "Tono no publicado",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-de-sobremesa-python-lumit-luz-led-500lm-negro-33x32x15-cm/5608409008365/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/5608409008365_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Flexo Daisy LED 5 W",
+   "brand": null,
+   "type": "flexo",
+   "price_eur": 42.11,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Electropolis (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-daisy-luz-led-5w-280-lm-negro-40x17x30-cm/5608409037365/p",
+     "price": 42.11
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 280,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED pequeño de 280 lm para leer en la mesa.",
+   "pros": [
+    "LED integrado"
+   ],
+   "cons": [
+    "Solo 280 lm",
+    "Marca no indicada"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-daisy-luz-led-5w-280-lm-negro-40x17x30-cm/5608409037365/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/5608409037365_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Wonderlamp Litrobo 6 W",
+   "brand": "Wonderlamp",
+   "type": "flexo",
+   "price_eur": 80.48,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Lámparas On-line (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-led-litrobo-6w-negro/8435197459690/p",
+     "price": 80.48
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 6,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de diseño de 6 W; la tienda no publica lúmenes.",
+   "pros": [
+    "LED integrado"
+   ],
+   "cons": [
+    "Caro para 6 W",
+    "Sin lúmenes ni CRI"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-led-litrobo-6w-negro/8435197459690/p"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "Wonderlamp Vader 5 W",
+   "brand": "Wonderlamp",
+   "type": "flexo",
+   "price_eur": 80.36,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Lámparas On-line (marketplace), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-led-vader-5w/8435197459614/p",
+     "price": 80.36
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de diseño de 5 W; sin datos de luz.",
+   "pros": [
+    "LED integrado"
+   ],
+   "cons": [
+    "Caro para 5 W",
+    "Sin lúmenes ni CRI"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-led-vader-5w/8435197459614/p"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "Wonderlamp Amidala 3 W",
+   "brand": "Wonderlamp",
+   "type": "flexo",
+   "price_eur": 31.96,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Lámparas On-line (marketplace), 6-dic-2026; colores: amarillo",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-led-amidala-amarillo-3w/8435197468982/p",
+     "price": 31.96
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED pequeño de 3 W, más decorativo que de trabajo.",
+   "pros": [
+    "LED integrado"
+   ],
+   "cons": [
+    "Solo 3 W",
+    "Sin lúmenes"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-led-amidala-amarillo-3w/8435197468982/p"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "Wonderlamp Norima 5 W",
+   "brand": "Wonderlamp",
+   "type": "flexo",
+   "price_eur": 37.95,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Lámparas On-line (marketplace), 6-dic-2026; colores: blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-led-5w-norima-blanco-con-bateria-recargable-interruptor-tactil-y-cargador-inalambrico-para-moviles-3000-4000-6000k/8435775609639/p",
+     "price": 37.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED con batería y cargador inalámbrico para el móvil.",
+   "pros": [
+    "Batería recargable",
+    "3 tonos 3000-6000 K"
+   ],
+   "cons": [
+    "Solo 5 W",
+    "Lúmenes no publicados"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-led-5w-norima-blanco-con-bateria-recargable-interruptor-tactil-y-cargador-inalambrico-para-moviles-3000-4000-6000k/8435775609639/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435775609639_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Cristalrecord Ventix 12 W",
+   "brand": "Cristalrecord",
+   "type": "flexo",
+   "price_eur": 68,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Lámparas On-line (marketplace), 6-dic-2026; colores: verde",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-led-ventix-12w-color-verde/8435197458426/p",
+     "price": 68
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 12,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de 12 W; la tienda no publica lúmenes ni tono.",
+   "pros": [
+    "12 W de potencia"
+   ],
+   "cons": [
+    "Sin lúmenes ni CRI"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-led-ventix-12w-color-verde/8435197458426/p"
+   ],
+   "image": null,
+   "confidence": "baja"
+  },
+  {
+   "name": "F-Bright flexo LED profesional con lupa 3x/12x",
+   "brand": "F-Bright",
+   "type": "hobby",
+   "price_eur": 52.62,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por ElectroMGD (marketplace), 6-dic-2026; colores: blanco (52,62 €), negro (60,29 € en MS2 Digital)",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/flexo-led-profesional-con-lupa-aumento-3x-12x-4w-blanco/8435151062027/p",
+     "price": 52.62
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 4,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo con lupa de 3 y 12 aumentos para manualidades y miniaturas.",
+   "pros": [
+    "Lupa 3x y 12x",
+    "LED integrado"
+   ],
+   "cons": [
+    "Solo 4 W",
+    "Sin datos de CRI"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/flexo-led-profesional-con-lupa-aumento-3x-12x-4w-blanco/8435151062027/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435151062027_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Papuq sobremesa con lupa",
+   "brand": "Papuq",
+   "type": "hobby",
+   "price_eur": 28,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Papuq (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/sobremesa-con-lupa-metalico-3-tonos-de-color-de-luz-dimable-articulado-negro/8436590312094/p",
+     "price": 28
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara con lupa articulada, 3 tonos y regulable para manualidades.",
+   "pros": [
+    "Lupa",
+    "3 tonos y regulable"
+   ],
+   "cons": [
+    "Sin lúmenes ni aumentos",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/sobremesa-con-lupa-metalico-3-tonos-de-color-de-luz-dimable-articulado-negro/8436590312094/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8436590312094_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Bilake flexo articulable E27 + LED CCT 12 W",
+   "brand": "Bilake",
+   "type": "flexo",
+   "price_eur": 27.34,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Bricoprofesional (marketplace), 6-dic-2026; colores: dos acabados",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-flexo-articulable-bilake-e27-con-bombilla-led-cct-12w-1200-3-tonos-de-luz/8435725117887/p",
+     "price": 27.34
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 1200,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 12,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de brazo articulado con bombilla LED de 12 W y 3 tonos incluida.",
+   "pros": [
+    "Bombilla de 1200 lm incluida",
+    "3 tonos de luz"
+   ],
+   "cons": [
+    "CRI no publicado",
+    "Bombilla a la vista posible"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-flexo-articulable-bilake-e27-con-bombilla-led-cct-12w-1200-3-tonos-de-luz/8435725117887/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435725117887_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Nettlife lámpara de escritorio con abrazadera 5 W",
+   "brand": "Nettlife",
+   "type": "flexo",
+   "price_eur": 20.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Nettlife (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/nettlife-lampara-de-escritorio-con-abrazadera-led-negra-3-colores-5-niveles-de-brillo-usb-5-w-luz-diurna-proteccion-ocular-flexible/0692090964906/p",
+     "price": 20.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de pinza flexible con 3 tonos y 5 niveles por USB.",
+   "pros": [
+    "Pinza",
+    "3 tonos, 5 niveles"
+   ],
+   "cons": [
+    "Solo 5 W",
+    "Lúmenes no publicados"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/nettlife-lampara-de-escritorio-con-abrazadera-led-negra-3-colores-5-niveles-de-brillo-usb-5-w-luz-diurna-proteccion-ocular-flexible/0692090964906/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/0692090964906_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Nettlife lámpara de escritorio LED 11 W",
+   "brand": "Nettlife",
+   "type": "flexo",
+   "price_eur": 32.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Nettlife (marketplace), 6-dic-2026; colores: blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/nettlife-lampara-de-escritorio-led-regulable-con-enchufe-blanco-5-niveles-de-brillo-11-w-flexible-con-funcion-de-temporizador-de-luz-nocturna/0692090964890/p",
+     "price": 32.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 11,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED flexible de 11 W con 5 niveles y temporizador.",
+   "pros": [
+    "11 W",
+    "Temporizador"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/nettlife-lampara-de-escritorio-led-regulable-con-enchufe-blanco-5-niveles-de-brillo-11-w-flexible-con-funcion-de-temporizador-de-luz-nocturna/0692090964890/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/0692090964890_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Nettlife lámpara pivotante GU10",
+   "brand": "Nettlife",
+   "type": "flexo",
+   "price_eur": 25.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Nettlife (marketplace), 6-dic-2026; colores: blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/nettlife-lampara-de-mesa-blanca-pivotante-350-gu10-metal-oficina/0692090964050/p",
+     "price": 25.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo metálico de oficina para bombilla GU10, gira 350°.",
+   "pros": [
+    "Gira 350°",
+    "Bombilla GU10 cambiable"
+   ],
+   "cons": [
+    "Bombilla no especificada",
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/nettlife-lampara-de-mesa-blanca-pivotante-350-gu10-metal-oficina/0692090964050/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/0692090964050_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Nettlife lámpara de escritorio anillo",
+   "brand": "Nettlife",
+   "type": "flexo",
+   "price_eur": 56.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Nettlife (marketplace), 6-dic-2026; colores: blanco y negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-de-mesa-led-nettlife-moderna-lampara-de-escritorio-giratoria-con-forma-de-anillo-color-blanco-y-negro/0692090964555/p",
+     "price": 56.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio LED giratoria en forma de anillo.",
+   "pros": [
+    "Cabezal giratorio"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Más decorativa"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-de-mesa-led-nettlife-moderna-lampara-de-escritorio-giratoria-con-forma-de-anillo-color-blanco-y-negro/0692090964555/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/0692090964555_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Nettlife lámpara de escritorio a batería",
+   "brand": "Nettlife",
+   "type": "flexo",
+   "price_eur": 24.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Nettlife (marketplace), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-de-mesa-led-inalambrica-nettlife-lampara-de-escritorio-a-bateria-regulable-de-3000-k-a-6500-k-recargable-por-usb-c-altura-ajustable/0717686879812/p",
+     "price": 24.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara LED sin cable, altura ajustable y tono de 3000 a 6500 K.",
+   "pros": [
+    "Batería USB-C",
+    "3000-6500 K"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "Más ambiental"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-de-mesa-led-inalambrica-nettlife-lampara-de-escritorio-a-bateria-regulable-de-3000-k-a-6500-k-recargable-por-usb-c-altura-ajustable/0717686879812/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/0717686879812_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Herdasa Nórdic lámpara de estudio LED",
+   "brand": "Herdasa",
+   "type": "flexo",
+   "price_eur": 85.2,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Herdasa (marketplace), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-de-estudio-nordic-escritorio-luz-led-en-metal-y-madera-de-herdasa/8435183712693/p",
+     "price": 85.2
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de estudio LED en metal y madera.",
+   "pros": [
+    "LED integrado",
+    "Metal y madera"
+   ],
+   "cons": [
+    "Cara",
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-de-estudio-nordic-escritorio-luz-led-en-metal-y-madera-de-herdasa/8435183712693/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435183712693_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Herdasa Galaxy LED",
+   "brand": "Herdasa",
+   "type": "flexo",
+   "price_eur": 68.58,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Herdasa (marketplace), 6-dic-2026; colores: blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-de-mesa-escritorio-galaxy-blanca-luz-led-de-metal-lacado-y-vidrio-de-herdasa/8435183712648/p",
+     "price": 68.58
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de mesa-escritorio LED en metal lacado y vidrio.",
+   "pros": [
+    "LED integrado"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Más decorativa"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-de-mesa-escritorio-galaxy-blanca-luz-led-de-metal-lacado-y-vidrio-de-herdasa/8435183712648/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/8435183712648_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Iconik Interior Bruce",
+   "brand": "Iconik Interior",
+   "type": "flexo",
+   "price_eur": 31.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Iconik Interior (marketplace), 6-dic-2026; colores: plata",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-de-mesa-lampara-de-escritorio-diseno-escandinavo-bruce-plata/5056667024915/p",
+     "price": 31.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio de diseño Bruce; no publica datos de luz.",
+   "pros": [
+    "Diseño"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Pensada para decorar"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-de-mesa-lampara-de-escritorio-diseno-escandinavo-bruce-plata/5056667024915/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/5056667024915_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Iconik Interior Domenico",
+   "brand": "Iconik Interior",
+   "type": "flexo",
+   "price_eur": 38.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Iconik Interior (marketplace), 6-dic-2026; colores: dorado",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-de-mesa-lampara-de-escritorio-de-diseno-domenico-dorado/5056667039506/p",
+     "price": 38.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio de diseño Domenico; no publica datos de luz.",
+   "pros": [
+    "Diseño"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Pensada para decorar"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-de-mesa-lampara-de-escritorio-de-diseno-domenico-dorado/5056667039506/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/5056667039506_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Iconik Interior Giulio",
+   "brand": "Iconik Interior",
+   "type": "flexo",
+   "price_eur": 76.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Iconik Interior (marketplace), 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-de-mesa-lampara-de-escritorio-diseno-tubo-giulio-negro/5056667039711/p",
+     "price": 76.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio de diseño Giulio; no publica datos de luz.",
+   "pros": [
+    "Diseño"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Pensada para decorar"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-de-mesa-lampara-de-escritorio-diseno-tubo-giulio-negro/5056667039711/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/5056667039711_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Iconik Interior Bim",
+   "brand": "Iconik Interior",
+   "type": "flexo",
+   "price_eur": 140.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Iconik Interior (marketplace), 6-dic-2026; colores: humo",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-de-mesa-lampara-de-escritorio-de-diseno-bim-humo/5056667074613/p",
+     "price": 140.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio de diseño Bim; no publica datos de luz.",
+   "pros": [
+    "Diseño"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Pensada para decorar"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-de-mesa-lampara-de-escritorio-de-diseno-bim-humo/5056667074613/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/5056667074613_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Iconik Interior Spuing",
+   "brand": "Iconik Interior",
+   "type": "flexo",
+   "price_eur": 270.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Iconik Interior (marketplace), 6-dic-2026; colores: negro, mármol",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-de-escritorio-spuing-marmol-acero-vidrio-opalino-negro/5056665750977/p",
+     "price": 270.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio de diseño Spuing; no publica datos de luz.",
+   "pros": [
+    "Diseño"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Pensada para decorar"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-de-escritorio-spuing-marmol-acero-vidrio-opalino-negro/5056665750977/p"
+   ],
+   "image": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_350x_/5056665750977_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "7House flexo Nórdico",
+   "brand": "7House",
+   "type": "flexo",
+   "price_eur": 7.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Carrefour, 6-dic-2026; colores: blanco, celeste, mint, negro, rosa",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-flexo-de-sobremesa-7house-nordico-blanco/VC4A-35014847/p",
+     "price": 7.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de sobremesa básico y muy barato en cinco colores.",
+   "pros": [
+    "Muy barato",
+    "5 colores"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Bombilla no especificada"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-flexo-de-sobremesa-7house-nordico-blanco/VC4A-35014847/p"
+   ],
+   "image": "https://static.carrefour.es/hd_350x_/crs/cdn_static/catalog/hd/762723_00_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "7House flexo Axis 50 cm",
+   "brand": "7House",
+   "type": "flexo",
+   "price_eur": 12.49,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Carrefour, 6-dic-2026; colores: negro, blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-flexo-de-escritorio-axis-de-metal-50-cm-7house-negro/VC4A-31410997/p",
+     "price": 12.49
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo metálico de 50 cm para la mesa de estudio.",
+   "pros": [
+    "Metal",
+    "Barato"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Bombilla no especificada"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-flexo-de-escritorio-axis-de-metal-50-cm-7house-negro/VC4A-31410997/p"
+   ],
+   "image": "https://static.carrefour.es/hd_350x_/crs/cdn_static/catalog/hd/414424_00_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "7House flexo LED Zenith 50 cm",
+   "brand": "7House",
+   "type": "flexo",
+   "price_eur": 15.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Carrefour, 6-dic-2026; colores: negro, blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-flexo-led-de-escritorio-zenith-de-metal-50-cm-7house-negro/VC4A-31472931/p",
+     "price": 15.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED metálico de 50 cm a precio bajo.",
+   "pros": [
+    "LED integrado",
+    "Metal"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-flexo-led-de-escritorio-zenith-de-metal-50-cm-7house-negro/VC4A-31472931/p"
+   ],
+   "image": "https://static.carrefour.es/hd_350x_/crs/cdn_static/catalog/hd/414421_00_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "7House flexo Nook 33 cm",
+   "brand": "7House",
+   "type": "flexo",
+   "price_eur": 9.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Carrefour, 6-dic-2026; colores: negro",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-flexo-de-escritorio-nook-de-metal-33-cm-7house-negro/VC4A-31410996/p",
+     "price": 9.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo metálico pequeño de 33 cm para mesas reducidas.",
+   "pros": [
+    "Compacto",
+    "Barato"
+   ],
+   "cons": [
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-flexo-de-escritorio-nook-de-metal-33-cm-7house-negro/VC4A-31410996/p"
+   ],
+   "image": "https://static.carrefour.es/hd_350x_/crs/cdn_static/catalog/hd/414384_00_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "7House lámpara de escritorio con portalápices",
+   "brand": "7House",
+   "type": "flexo",
+   "price_eur": 12.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Carrefour, 6-dic-2026; colores: blanco, azul, rosa",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-de-escritorio-con-portalapices-7house-blanco/VC4A-31561294/p",
+     "price": 12.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio con portalápices en la base, para estudiantes.",
+   "pros": [
+    "Portalápices",
+    "Barata"
+   ],
+   "cons": [
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-de-escritorio-con-portalapices-7house-blanco/VC4A-31561294/p"
+   ],
+   "image": "https://static.carrefour.es/hd_350x_/crs/cdn_static/catalog/hd/607724_00_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "7House lámpara de escritorio recargable RGB con portalápices",
+   "brand": "7House",
+   "type": "flexo",
+   "price_eur": 17.91,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por 7House Store (marketplace), 6-dic-2026; colores: blanco",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-escritorio-recargable-con-luz-noche-led-rgb-con-portalapices-7house-blanco/VC4A-31643707/p",
+     "price": 17.91
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara recargable con portalápices y luz nocturna RGB.",
+   "pros": [
+    "Batería",
+    "Portalápices"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "RGB más decorativo"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-escritorio-recargable-con-luz-noche-led-rgb-con-portalapices-7house-blanco/VC4A-31643707/p"
+   ],
+   "image": "https://static.carrefour.es/hd_350x_/crs/cdn_static/catalog/hd/607726_00_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Grundig lámpara de escritorio con cargador inalámbrico",
+   "brand": "Grundig",
+   "type": "flexo",
+   "price_eur": 19.99,
+   "price_confidence": "alta",
+   "price_note": "Carrefour.es, vendido por Carrefour, 6-dic-2026",
+   "stores": [
+    {
+     "s": "Carrefour",
+     "u": "https://www.carrefour.es/lampara-de-escritorio-con-cargador-inalambrico-regulable-tactil-grundig/VC4A-34645287/p",
+     "price": 19.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio regulable táctil con base de carga inalámbrica.",
+   "pros": [
+    "Carga el móvil",
+    "Regulable táctil"
+   ],
+   "cons": [
+    "Sin lúmenes publicados"
+   ],
+   "spec_urls": [
+    "https://www.carrefour.es/lampara-de-escritorio-con-cargador-inalambrico-regulable-tactil-grundig/VC4A-34645287/p"
+   ],
+   "image": "https://static.carrefour.es/hd_350x_/crs/cdn_static/catalog/hd/749185_00_1.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Action lámpara de escritorio con pinza 10 W",
+   "brand": null,
+   "type": "flexo",
+   "price_eur": 8.95,
+   "price_confidence": "alta",
+   "price_note": "Action.com/es-es (listado), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Action",
+     "u": "https://www.action.com/es-es/p/3016614/lampara-de-escritorio-con-pinza/",
+     "price": 8.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 300,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 10,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de pinza de 67,9 cm y 300 lm por menos de 10 €.",
+   "pros": [
+    "Pinza",
+    "Muy barato"
+   ],
+   "cons": [
+    "Solo 300 lm",
+    "Sin tono ni CRI"
+   ],
+   "spec_urls": [
+    "https://www.action.com/es-es/p/3016614/lampara-de-escritorio-con-pinza/"
+   ],
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_640/24346848.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "Briloner lámpara de escritorio (Action)",
+   "brand": "Briloner",
+   "type": "flexo",
+   "price_eur": 8.95,
+   "price_confidence": "alta",
+   "price_note": "Action.com/es-es (listado), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Action",
+     "u": "https://www.action.com/es-es/p/3217209/lampara-de-escritorio-brilo/",
+     "price": 8.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 600,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio LED de 600 lm por menos de 10 €.",
+   "pros": [
+    "600 lm",
+    "Muy barata"
+   ],
+   "cons": [
+    "Sin tono ni CRI",
+    "Varios colores sin elegir"
+   ],
+   "spec_urls": [
+    "https://www.action.com/es-es/p/3217209/lampara-de-escritorio-brilo/"
+   ],
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_640/3217209_4002707484172-110_03_xj2cqd.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "Action lámpara de escritorio recargable",
+   "brand": null,
+   "type": "flexo",
+   "price_eur": 5.95,
+   "price_confidence": "alta",
+   "price_note": "Action.com/es-es (listado), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Action",
+     "u": "https://www.action.com/es-es/p/3012954/lampara-de-escritorio-recargable/",
+     "price": 5.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara pequeña recargable de 31 cm para la mesa.",
+   "pros": [
+    "Sin cable",
+    "Muy barata"
+   ],
+   "cons": [
+    "Sin lúmenes",
+    "Pequeña"
+   ],
+   "spec_urls": [
+    "https://www.action.com/es-es/p/3012954/lampara-de-escritorio-recargable/"
+   ],
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_640/3012954_8718964315482-110_01_qb58rg.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "Action lámpara de escritorio con cargador inalámbrico",
+   "brand": null,
+   "type": "flexo",
+   "price_eur": 9.95,
+   "price_confidence": "alta",
+   "price_note": "Action.com/es-es (listado), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Action",
+     "u": "https://www.action.com/es-es/p/3220887/lampara-de-escritorio-con-cargador-inalambrico/",
+     "price": 9.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio con base de carga inalámbrica para el móvil.",
+   "pros": [
+    "Carga el móvil",
+    "Barata"
+   ],
+   "cons": [
+    "Sin lúmenes",
+    "Sin tono ni CRI"
+   ],
+   "spec_urls": [
+    "https://www.action.com/es-es/p/3220887/lampara-de-escritorio-con-cargador-inalambrico/"
+   ],
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_640/3220887_8721335810530-110_03_l7reif.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "Grundig lámpara de escritorio y pared 2 en 1",
+   "brand": "Grundig",
+   "type": "flexo",
+   "price_eur": 4.95,
+   "price_confidence": "alta",
+   "price_note": "Action.com/es-es (listado), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Action",
+     "u": "https://www.action.com/es-es/p/3224720/lampara-de-escritorio-y-de-pared-2-en-1-grundig/",
+     "price": 4.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 200,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara LED de 200 lm que va en la mesa o en la pared.",
+   "pros": [
+    "Mesa o pared",
+    "Muy barata"
+   ],
+   "cons": [
+    "Solo 200 lm"
+   ],
+   "spec_urls": [
+    "https://www.action.com/es-es/p/3224720/lampara-de-escritorio-y-de-pared-2-en-1-grundig/"
+   ],
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_640/3224720_8718964294206-111_01_bguoo9.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "Re-load cargador inalámbrico con lámpara",
+   "brand": "Re-load",
+   "type": "flexo",
+   "price_eur": 9.95,
+   "price_confidence": "alta",
+   "price_note": "Action.com/es-es (listado), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Action",
+     "u": "https://www.action.com/es-es/p/3208980/cargador-inalambrico-con-lampara-re-load/",
+     "price": 9.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de mesa con cargador inalámbrico de 15 W.",
+   "pros": [
+    "Carga el móvil a 15 W"
+   ],
+   "cons": [
+    "Sin lúmenes",
+    "Luz secundaria"
+   ],
+   "spec_urls": [
+    "https://www.action.com/es-es/p/3208980/cargador-inalambrico-con-lampara-re-load/"
+   ],
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_640/3208980_8721098348462-110_02_apegl4.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "Lab31 lámpara LED USB flexible",
+   "brand": "Lab31",
+   "type": "flexo",
+   "price_eur": 1.99,
+   "price_confidence": "alta",
+   "price_note": "Action.com/es-es (listado), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Action",
+     "u": "https://www.action.com/es-es/p/3212899/lampara-led-usb-flexible-lab31/",
+     "price": 1.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 60,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Luz USB de cuello flexible de 44 cm para el portátil.",
+   "pros": [
+    "1,99 €",
+    "Cuello flexible"
+   ],
+   "cons": [
+    "Solo 60 lm",
+    "Necesita USB"
+   ],
+   "spec_urls": [
+    "https://www.action.com/es-es/p/3212899/lampara-led-usb-flexible-lab31/"
+   ],
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_640/3212899_8715342049007-111_01_oazfv0.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "Eurodomest lámpara LED con USB",
+   "brand": "Eurodomest",
+   "type": "flexo",
+   "price_eur": 1.99,
+   "price_confidence": "alta",
+   "price_note": "Action.com/es-es (listado), 6-dic-2026",
+   "stores": [
+    {
+     "s": "Action",
+     "u": "https://www.action.com/es-es/p/3218225/lampara-led-con-usb-eurodomest/",
+     "price": 1.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 50,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Luz USB de 37 cm y 50 lm para el portátil.",
+   "pros": [
+    "1,99 €"
+   ],
+   "cons": [
+    "Solo 50 lm",
+    "Necesita USB"
+   ],
+   "spec_urls": [
+    "https://www.action.com/es-es/p/3218225/lampara-led-con-usb-eurodomest/"
+   ],
+   "image": "https://asset.action.com/image/upload/t_digital_product_image/w_640/3218225_8712879164869-110_01_amdujm.webp",
+   "confidence": "baja"
+  },
+  {
+   "name": "Camilo Rigamonti flexo School E27",
+   "brand": "Camilo Rigamonti",
+   "type": "flexo",
+   "price_eur": 6.99,
+   "price_confidence": "alta",
+   "price_note": "compraonline.alcampo.es, vendido por Alcampo, 6-dic-2026",
+   "stores": [
+    {
+     "s": "Alcampo",
+     "u": "https://www.compraonline.alcampo.es/products/l%C3%A1mpara-flexo-school-e-27-max-40w-color-rojo-camilo-rigamonti/848019",
+     "price": 6.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": null,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo escolar de bombilla E27 (máx. 40 W) muy barato.",
+   "pros": [
+    "Muy barato",
+    "Bombilla E27 a elegir"
+   ],
+   "cons": [
+    "Bombilla no incluida",
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.compraonline.alcampo.es/products/l%C3%A1mpara-flexo-school-e-27-max-40w-color-rojo-camilo-rigamonti/848019"
+   ],
+   "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/75166f55-d27b-41c5-8565-6c28ee49850c/300x300.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Cellularline WirelessLight 15W",
+   "brand": "Cellularline",
+   "type": "flexo",
+   "price_eur": 19.99,
+   "price_confidence": "alta",
+   "price_note": "compraonline.alcampo.es, vendido por Alcampo, 6-dic-2026",
+   "stores": [
+    {
+     "s": "Alcampo",
+     "u": "https://www.compraonline.alcampo.es/products/lampara-cargador-tactil-cellularline-wirelesslight15wk-15w-para-smartphone-5w-para-auriculares-3-modos-de-luminosidad/710270",
+     "price": 19.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara táctil con 3 niveles y carga inalámbrica de 15 W para el móvil.",
+   "pros": [
+    "Carga inalámbrica 15 W",
+    "Táctil, 3 niveles"
+   ],
+   "cons": [
+    "Sin lúmenes publicados",
+    "Luz secundaria"
+   ],
+   "spec_urls": [
+    "https://www.compraonline.alcampo.es/products/lampara-cargador-tactil-cellularline-wirelesslight15wk-15w-para-smartphone-5w-para-auriculares-3-modos-de-luminosidad/710270"
+   ],
+   "image": "https://www.compraonline.alcampo.es/images-v3/37ea0506-72ec-4543-93c8-a77bb916ec12/27b5b274-1eb5-4476-9b7a-1a645da8bae8/300x300.jpg",
+   "confidence": "baja"
+  }
+ ],
+ "extra_offers": [
+  {
+   "name": "Fabrilamp Plath con lupa",
+   "s": "Carrefour",
+   "u": "https://www.carrefour.es/akunadecor-flexo-acrilico-negro-plath/8435684336121/p",
+   "price": 48.08
+  }
+ ],
+ "notes": [
+  "Carrefour: recorrida la categoría Hogar > Iluminación > Lámparas de sobremesa/flexos (1429 artículos, 60 páginas). Leídas 42 páginas (offset 0-984, ~1000 artículos); desde offset 1008 Cloudflare bloqueó también a Byparr ('Attention Required') y siguió bloqueado en 3 reintentos espaciados: faltan ~420 artículos (páginas 43-60).",
+  "Carrefour: la categoría está dominada por lámparas decorativas (Atmosphera, ZMH, Iconik, Casaselección…); se han descartado las de pantalla de tela, mesita, infantiles, de sal, proyectores y de pie. La API de búsqueda de Carrefour (Empathy) está bloqueada incluso con Byparr.",
+  "Carrefour: las fichas de producto no se pudieron abrir (bloqueo); las especificaciones salen del nombre del listado y, para Fabrilamp/Akunadecor, del catálogo del fabricante fabrilamp.com (cruzado por EAN, confianza 'media'). Lo demás va con confianza 'baja'.",
+  "Carrefour: Philips Tilpa, Xiaomi LED Desk Lamp 2 (infopavon 57,23 €) y Forlight ya estaban en el catálogo con la misma URL de Carrefour; no se repiten. No se encontraron en esta categoría los Xiaomi 1S/Pro ni el Baseus i-Wok2 (van en otras categorías ya cubiertas).",
+  "Carrefour: 'Akunadecor - Flexo Acrílico Negro Plath' (ElectroMGD 48,08 €) se ha tomado como el Fabrilamp Plath con lupa del catálogo; conviene confirmarlo.",
+  "Action: la categoría Vivienda > Lámparas (63 artículos, 3 páginas) y las búsquedas 'lampara escritorio', 'flexo', 'lupa' y 'lampara pinza' se leyeron con curl. Las fichas de producto muestran un reto de Cloudflare ('Just a moment') con curl y Byparr no devolvió respuesta, así que los datos salen de la tarjeta del listado (lúmenes, vatios, medida, precio). Descartadas 'Lámpara de lectura' (pinza para libro), 'Lámpara de mesa Grundig' y las lámparas de mesa decorativas.",
+  "Alcampo: alcampo.es redirige a compraonline.alcampo.es, que no tiene categoría de iluminación (solo bombillas). Búsquedas 'flexo', 'lámpara escritorio', 'lámpara estudio', 'lámpara pinza', 'lupa' y 'lampara' por secciones (Hogar, Tecnología, Papelería): solo 2 lámparas de trabajo. Las Versa Home son decorativas (Salón > Decoración). El WAF de AWS bloquea curl tras unas pocas peticiones; el resto se hizo con Byparr."
+ ]
+}

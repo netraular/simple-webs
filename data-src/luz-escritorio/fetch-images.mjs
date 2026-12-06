@@ -43,7 +43,7 @@ async function grab(url) {
   } catch { return null; }
 }
 
-const todo = products.filter(p => force || !images[norm(p.name)]);
+const todo = products.filter(p => force || (!images[norm(p.name)] && !/^https:\/\//.test(p.image || "")));
 let found = 0;
 const queue = [...todo];
 await Promise.all(Array.from({ length: 5 }, async () => {

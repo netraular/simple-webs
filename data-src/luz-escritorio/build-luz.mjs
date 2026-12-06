@@ -22,7 +22,7 @@ const round1 = v => Math.round(v * 10) / 10;
 
 const STORE_NAMES = [
   [/amazon\.es/, "Amazon"], [/amazon\.(de|fr|it|ie|co\.uk)/, m => "Amazon." + m[1]],
-  [/pccomponentes/, "PcComponentes"], [/mediamarkt/, "MediaMarkt"], [/worten/, "Worten"], [/fnac/, "Fnac"],
+  [/pccomponentes/, "PcComponentes"], [/mediamarkt/, "MediaMarkt"], [/canarias\.worten/, "Worten Canarias"], [/worten/, "Worten"], [/fnac/, "Fnac"],
   [/elcorteingles/, "El Corte Inglés"], [/carrefour/, "Carrefour"], [/ikea/, "IKEA"], [/leroymerlin/, "Leroy Merlin"],
   [/bricodepot/, "Brico Depôt"], [/bauhaus/, "Bauhaus"], [/lidl/, "Lidl"], [/aldi/, "Aldi"], [/conforama/, "Conforama"],
   [/aliexpress/, "AliExpress"], [/greenstuffworld/, "Green Stuff World"], [/redgrass/, "Redgrass"],

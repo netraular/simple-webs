@@ -9,6 +9,15 @@ de lo que había a la venta ese día.
   `pccomponentes-eci-carrefour`, `ikea-bricolaje` (IKEA, Leroy Merlin, Brico Depôt,
   Lidl, Conforama), `hobby-arte` (Daylight, Goblin Trader, Green Stuff World, Bandua…),
   `barras-marcas` (barras de monitor, Xiaomi, Yeelight, Elgato, Logitech…).
+- `raw/completo-*.json` — segundo barrido (6–7 dic 2026), por categorías completas y con
+  Byparr: MediaMarkt, PcComponentes, Coolmod, El Corte Inglés, Carrefour, Alcampo,
+  Action, Leroy Merlin, Bauhaus, Brico Depôt y ManoMano. Límites conocidos:
+  - Fnac y Leroy Merlin (DataDome) y Brico Depôt (Cloudflare) muestran un reto incluso con
+    Byparr: Fnac se dejó fuera; Leroy Merlin y Brico Depôt se leyeron con un extractor
+    (Tavily), así que su marketplace no está completo.
+  - Carrefour cortó el acceso tras 42 de 60 páginas de su categoría de flexos.
+  - Worten cerró la venta online en la península y Baleares; solo queda Worten Canarias.
+  - Obramat no vende lámparas de escritorio.
 - `reviews/*.json` — opiniones revisadas a fondo para los candidatos de menos de 100 €
   (Amazon, Reddit, YouTube, blogs): veredicto, quejas repetidas, mediciones independientes.
 - `images.json` — enlace a la foto principal de cada ficha (`fetch-images.mjs`); la

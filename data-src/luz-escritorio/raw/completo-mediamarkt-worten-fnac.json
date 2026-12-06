@@ -1,0 +1,2226 @@
+{
+ "products": [
+  {
+   "name": "Wonderlamp Norima 5 W",
+   "brand": "Wonderlamp",
+   "type": "flexo",
+   "price_eur": 37.95,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Lamparas On line), ficha, 6-7 dic 2026; blanco y negro al mismo precio",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-norima-wonderlamp-blanco-172948367.html",
+     "price": 37.95
+    },
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-norima-wonderlamp-negro-172948382.html",
+     "price": 37.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 610,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 51,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de 610 lm con 3 tonos; sencillo para estudiar o escritorio.",
+   "pros": [
+    "610 lm declarados",
+    "3 tonos de luz",
+    "Barato"
+   ],
+   "cons": [
+    "CRI no publicado",
+    "Marca poco conocida"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-norima-wonderlamp-blanco-172948367.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_172948474?x=1248&y=936&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=1248&ey=936&align=center&resizesource&unsharp=0.5x0.5",
+   "confidence": "media"
+  },
+  {
+   "name": "Wonderlamp Litrobo 6 W",
+   "brand": "Wonderlamp",
+   "type": "flexo",
+   "price_eur": 80.48,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Lamparas On line), listado de categoría, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-litrobo-wonderlamp-negro-172948378.html",
+     "price": 80.48
+    }
+   ],
+   "cri": 80,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 540,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 6,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 47,
+   "mount": "ambos",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo articulado de aluminio con base o pinza; luz neutra para trabajar.",
+   "pros": [
+    "540 lm a 4000 K",
+    "Base o pinza",
+    "Aluminio"
+   ],
+   "cons": [
+    "Caro para lo que da",
+    "CRI solo >80"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-litrobo-wonderlamp-negro-172948378.html",
+    "https://www.conforama.es/flexo-led-litrobo-6w-aluminio-moderno-mkp1625847"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_172948463/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Wonderlamp Vader 5 W",
+   "brand": "Wonderlamp",
+   "type": "flexo",
+   "price_eur": 80.36,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Lamparas On line), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-vadeer-wonderlamp-negro-172948366.html",
+     "price": 80.36
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6400,
+   "lumens": 500,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 50,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED de diseño con 500 lm y 3 tonos; caro para su luz.",
+   "pros": [
+    "500 lm",
+    "3 tonos (3000-6400 K)"
+   ],
+   "cons": [
+    "Precio alto",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-vadeer-wonderlamp-negro-172948366.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_172948418/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Wonderlamp Amidala 3 W",
+   "brand": "Wonderlamp",
+   "type": "flexo",
+   "price_eur": 31.96,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Lamparas On line), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-amidala-wonderlamp-amarillo-172948373.html",
+     "price": 31.96
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 35,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED pequeño de 3 W, más decorativo que de trabajo.",
+   "pros": [
+    "Barato",
+    "Compacto"
+   ],
+   "cons": [
+    "Poca potencia",
+    "Sin lúmenes publicados"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-amidala-wonderlamp-amarillo-172948373.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_172948426?x=1248&y=936&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=1248&ey=936&align=center&resizesource&unsharp=0.5x0.5",
+   "confidence": "baja"
+  },
+  {
+   "name": "Wonderlamp LevelUp 10 W RGB",
+   "brand": "Wonderlamp",
+   "type": "flexo",
+   "price_eur": 62.95,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Lamparas On line), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-levelup-wonderlamp-blanco-172948358.html",
+     "price": 62.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 5000,
+   "lumens": 450,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 10,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 34,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo gamer con luces RGB y cargador inalámbrico; 450 lm de luz útil.",
+   "pros": [
+    "Cargador inalámbrico",
+    "3 tonos de luz",
+    "RGB decorativo"
+   ],
+   "cons": [
+    "450 lm justos",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-levelup-wonderlamp-blanco-172948358.html",
+    "https://www.amazon.es/dp/B0DDY2JWR7"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_172948432/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Wonderlamp Pipo 5 W",
+   "brand": "Wonderlamp",
+   "type": "flexo",
+   "price_eur": 67.95,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Lamparas On line), ficha, 6-7 dic 2026; negro y marrón",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-pipo-wonderlamp-negro-172948381.html",
+     "price": 67.95
+    },
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-pipo-wonderlamp-marron-172948357.html",
+     "price": 67.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 5500,
+   "cct_max": 5500,
+   "lumens": 200,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 50,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de diseño en cuero y metal; luz fría de solo 200 lm.",
+   "pros": [
+    "Diseño cuidado",
+    "Luz fría 5500 K"
+   ],
+   "cons": [
+    "Solo 200 lm",
+    "Caro"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-pipo-wonderlamp-negro-172948381.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_172948519?x=1248&y=936&format=webp&quality=60&sp=yes&strip=yes&trim=yes&ex=1248&ey=936&align=center&resizesource&unsharp=0.5x0.5",
+   "confidence": "baja"
+  },
+  {
+   "name": "Wonderlamp Tale 4 W",
+   "brand": "Wonderlamp",
+   "type": "flexo",
+   "price_eur": 37.95,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Lamparas On line), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-tale-wonderlamp-blanco-172948356.html",
+     "price": 37.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 280,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 4,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 39,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio acrílica con 3 tonos; luz de apoyo, no de trabajo.",
+   "pros": [
+    "3 tonos de luz",
+    "Precio contenido"
+   ],
+   "cons": [
+    "Solo 280 lm",
+    "Diseño más decorativo"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-lectura-led-tale-wonderlamp-blanco-172948356.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_172948403/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "MAUL 8201702 LED",
+   "brand": "MAUL",
+   "type": "flexo",
+   "price_eur": 65.81,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MS2 Digital), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-8201702-maul-blanco-83675040.html",
+     "price": 65.81
+    }
+   ],
+   "cri": 80,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": 6500,
+   "lumens": 320,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 6,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 36,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de oficina MAUL regulable con luz de día; 320 lm, CRI 80.",
+   "pros": [
+    "Regulable",
+    "Marca de oficina"
+   ],
+   "cons": [
+    "Solo 320 lm",
+    "CRI 80"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-8201702-maul-blanco-83675040.html",
+    "https://www.manomano.es/p/lampara-de-escritorio-colour-vario-blanco-7472099"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_83674681/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "MAUL 8201802 LED",
+   "brand": "MAUL",
+   "type": "flexo",
+   "price_eur": 113.72,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MS2 Digital), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-8201802-maul-plata-blanco-84108197.html",
+     "price": 113.72
+    }
+   ],
+   "cri": 80,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 3000,
+   "lumens": 410,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 41,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo MAUL de aluminio regulable con luz cálida 3000 K.",
+   "pros": [
+    "Regulable",
+    "Aluminio"
+   ],
+   "cons": [
+    "Luz cálida fija",
+    "Caro (marketplace)"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-8201802-maul-plata-blanco-84108197.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_84108182/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "MAUL 8202195 LED",
+   "brand": "MAUL",
+   "type": "flexo",
+   "price_eur": 52.02,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Bricoymas), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-8202195-maul-plata-83677773.html",
+     "price": 52.02
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 440,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 8,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": 46,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo MAUL de aluminio con 440 lm neutros y cabezal inclinable.",
+   "pros": [
+    "440 lm a 4000 K",
+    "Regulable",
+    "Cabezal inclinable"
+   ],
+   "cons": [
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-8202195-maul-plata-83677773.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_83677629/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "MAUL 8204095 LED",
+   "brand": "MAUL",
+   "type": "flexo",
+   "price_eur": 125.13,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MS2 Digital), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-8204095-maul-plata-84108241.html",
+     "price": 125.13
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 11,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 45,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo MAUL de aluminio de 11 W con base pesada y luz neutra.",
+   "pros": [
+    "Luz neutra 4000 K",
+    "Base estable (3,5 kg)"
+   ],
+   "cons": [
+    "No regulable",
+    "Lúmenes no publicados",
+    "Caro"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-8204095-maul-plata-84108241.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_84108233/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "MAUL MAULatlantic LED",
+   "brand": "MAUL",
+   "type": "flexo",
+   "price_eur": 146.95,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MS2 Digital), ficha, 6-7 dic 2026; otro vendedor (MORELE.NET) a 163,43 €",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-maulatlantic-maul-negro-83674945.html",
+     "price": 146.95
+    },
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-maulatlantic-maul-negro-83674940.html",
+     "price": 163.43
+    }
+   ],
+   "cri": 80,
+   "r9": null,
+   "cct_min": 6500,
+   "cct_max": 6500,
+   "lumens": 404,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de oficina MAUL con brazo y mordaza de mesa; 404 lm luz de día.",
+   "pros": [
+    "Mordaza de mesa",
+    "Brazo largo"
+   ],
+   "cons": [
+    "Caro",
+    "CRI 80"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-maulatlantic-maul-negro-83674945.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_188061892/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "MAUL MAULwork LED",
+   "brand": "MAUL",
+   "type": "flexo",
+   "price_eur": 268.66,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MS2 Digital), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-maulwork-maul-blanco-83675446.html",
+     "price": 268.66
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 6500,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 21,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de puesto de trabajo MAUL de 21 W, regulable y con luz de día.",
+   "pros": [
+    "21 W, mucha luz",
+    "Regulable"
+   ],
+   "cons": [
+    "Muy cara (marketplace)",
+    "Lúmenes no publicados"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-maulwork-maul-blanco-83675446.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_83675439/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Philips LED Performance EyeComfort 14 W",
+   "brand": "Philips",
+   "type": "flexo",
+   "price_eur": 74.75,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por infopavon), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-philips-8719514430815-eficiencia-energetica-blanco-180841272.html",
+     "price": 74.75
+    }
+   ],
+   "cri": 80,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 800,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 14,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 42,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo Philips de 800 lm y 14 W; CRI justo (80).",
+   "pros": [
+    "800 lm",
+    "Metal"
+   ],
+   "cons": [
+    "CRI 80",
+    "Caro en MediaMarkt"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-philips-8719514430815-eficiencia-energetica-blanco-180841272.html",
+    "https://www.pccomponentes.com/lampara-de-escritorio-philips-led-performance-eyecomfort-regulable-14w"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_180841296/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Philips Funktional Rock LED",
+   "brand": "Philips",
+   "type": "flexo",
+   "price_eur": 41.55,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MORELE.NET SP. Z O. O. ES), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-lampara-de-escritorio-philips-funktional-rock-led-en-blanco-para-dormitorio-philips-blanco-143576118.html",
+     "price": 41.55
+    }
+   ],
+   "cri": 80,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 90,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 28,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo básico de Philips con luz fría; solo 90 lm, para lectura.",
+   "pros": [
+    "Marca fiable",
+    "Compacto"
+   ],
+   "cons": [
+    "Solo 90 lm",
+    "CRI 80"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-lampara-de-escritorio-philips-funktional-rock-led-en-blanco-para-dormitorio-philips-blanco-143576118.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173853862/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Philips flexo LED 4,5 W CRI 90 (8719514443778)",
+   "brand": "Philips",
+   "type": "flexo",
+   "price_eur": 70.95,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Tormino), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-8719514443778-philips-blanco-180840370.html",
+     "price": 70.95
+    }
+   ],
+   "cri": 90,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 80,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 4.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 39,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo Philips con CRI 90 pero muy poca luz (80 lm).",
+   "pros": [
+    "CRI 90"
+   ],
+   "cons": [
+    "Solo 80 lm",
+    "Caro en marketplace"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-8719514443778-philips-blanco-180840370.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_180840517/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Philips flexo LED recargable 7 W CRI 90 (8719514443792)",
+   "brand": "Philips",
+   "type": "flexo",
+   "price_eur": 37.62,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por infopavon), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-functional-8719514443792-signify-blanco-162679568.html",
+     "price": 37.62
+    }
+   ],
+   "cri": 90,
+   "r9": null,
+   "cct_min": 5700,
+   "cct_max": 5700,
+   "lumens": 200,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 7,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 34,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo Philips con batería y CRI 90; 200 lm de luz fría.",
+   "pros": [
+    "Batería",
+    "CRI 90"
+   ],
+   "cons": [
+    "Solo 200 lm",
+    "No regulable"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-functional-8719514443792-signify-blanco-162679568.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_162679569/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Philips Functional 5 W CRI 90 (8719514420410)",
+   "brand": "Philips",
+   "type": "flexo",
+   "price_eur": 44.8,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MS2 Digital), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-functional-8719514420410-signify-negro-blanco-154890763.html",
+     "price": 44.8
+    }
+   ],
+   "cri": 90,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 130,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 35,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo metálico de Philips regulable con CRI 90; 130 lm.",
+   "pros": [
+    "CRI 90",
+    "Regulable"
+   ],
+   "cons": [
+    "Solo 130 lm"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-functional-8719514420410-signify-negro-blanco-154890763.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_183701158/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Philips Functional recargable 4000 K (8719514420397)",
+   "brand": "Philips",
+   "type": "flexo",
+   "price_eur": 34.39,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por LeonLeds), ficha, 6-7 dic 2026; negro (…420397) y blanco (…420373) al mismo precio",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-functional-8719514420397-signify-negro-154891591.html",
+     "price": 34.39
+    },
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-functional-8719514420373-signify-blanco-159591193.html",
+     "price": 34.39
+    }
+   ],
+   "cri": 80,
+   "r9": null,
+   "cct_min": 4000,
+   "cct_max": 4000,
+   "lumens": 120,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 25,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo metálico Philips con batería y luz neutra; 120 lm para apoyo.",
+   "pros": [
+    "Batería",
+    "Regulable",
+    "Luz neutra"
+   ],
+   "cons": [
+    "Solo 120 lm",
+    "CRI 80"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-functional-8719514420397-signify-negro-154891591.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_160158222/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Philips Functional 150 lm (8719514420434)",
+   "brand": "Philips",
+   "type": "flexo",
+   "price_eur": 74.21,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Digital Bay ES), listado de categoría, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-functional-8719514420434-signify-negro-154891413.html",
+     "price": 74.21
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 150,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo Philips Functional de 150 lm; MediaMarkt apenas publica datos.",
+   "pros": [
+    "Marca fiable"
+   ],
+   "cons": [
+    "Pocos datos",
+    "Caro en marketplace"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-functional-8719514420434-signify-negro-154891413.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_160158278/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Philips Functional 80 lm (8719514420472)",
+   "brand": "Philips",
+   "type": "flexo",
+   "price_eur": 67.89,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por ASD ES), listado de categoría, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-functional-8719514420472-signify-blanco-154891288.html",
+     "price": 67.89
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 80,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo Philips Functional de solo 80 lm; luz de ambiente.",
+   "pros": [
+    "Marca fiable"
+   ],
+   "cons": [
+    "Solo 80 lm",
+    "Caro en marketplace"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-functional-8719514420472-signify-blanco-154891288.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_160158253/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Nedis MAGLE2WT con lupa",
+   "brand": "Nedis",
+   "type": "hobby",
+   "price_eur": 49.0,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Free-Click), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-magle2wt-nedis-blanco-146583879.html",
+     "price": 49.0
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 6500,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 6,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara con lupa y brazo flexible para electrónica, soldadura o maquetas.",
+   "pros": [
+    "Lupa integrada",
+    "Luz de día 6500 K"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "Dioptrías no publicadas"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-magle2wt-nedis-blanco-146583879.html",
+    "https://www.pccomponentes.com/lampara-de-escritorio-nedis-magle2wt-con-lupa-brazo-flexible-blanca"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_181104576/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Nedis LTLG3M1WT2 SmartLife",
+   "brand": "Nedis",
+   "type": "flexo",
+   "price_eur": 34.49,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Free-Click), ficha, 6-7 dic 2026; variante LTLG3M1WT4 a 34,66 €",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_m1wt2-nedis-89183774.html",
+     "price": 34.49
+    },
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_m1wt4-nedis-89183825.html",
+     "price": 34.66
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 62,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio USB de 5 W con app; luz cálida y pocos datos.",
+   "pros": [
+    "Control por app",
+    "USB"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "Luz cálida"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_m1wt2-nedis-89183774.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_89183776/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Nedis LTLGQ3MD1WT",
+   "brand": "Nedis",
+   "type": "flexo",
+   "price_eur": 76.95,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Tormino), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-ltlgq3md1wt-nedis-blanco-96863966.html",
+     "price": 76.95
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio Nedis; la ficha no publica datos de luz.",
+   "pros": [
+    "Marca conocida"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Cara"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-ltlgq3md1wt-nedis-blanco-96863966.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_96863967/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "INF lámpara LED recargable 18 LED (LED-OLT04B-12)",
+   "brand": "INF",
+   "type": "flexo",
+   "price_eur": 19.79,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por INF Company ES), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_-lampara-de-escritorio-led-regulable-de-abs-pc-blanco-inf-97972575.html",
+     "price": 19.79
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 39,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lamparita de escritorio con batería y 18 LED; solo luz de apoyo.",
+   "pros": [
+    "Muy barata",
+    "Batería USB"
+   ],
+   "cons": [
+    "Muy poca potencia",
+    "Sin lúmenes"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_-lampara-de-escritorio-led-regulable-de-abs-pc-blanco-inf-97972575.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_139749981/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Baseus lámpara plegable CRI 95 (DGZG-02)",
+   "brand": "Baseus",
+   "type": "flexo",
+   "price_eur": 53.67,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MORELE.NET SP. Z O. O. ES), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-dgzg-02-baseus-not-available-154892616.html",
+     "price": 53.67
+    }
+   ],
+   "cri": 95,
+   "r9": null,
+   "cct_min": 6000,
+   "cct_max": 6000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara plegable de Baseus con CRI 95 y luz fría; compacta para estudiar.",
+   "pros": [
+    "CRI 95",
+    "Plegable",
+    "Aluminio"
+   ],
+   "cons": [
+    "Lúmenes no publicados",
+    "No regulable según ficha"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-dgzg-02-baseus-not-available-154892616.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_154892619/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Baseus barra LED magnética recargable (DGXC-02)",
+   "brand": "Baseus",
+   "type": "flexo",
+   "price_eur": 28.83,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por You Get - Innovation and Technology), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-dgxc-02-baseus-blanco-96859423.html",
+     "price": 28.83
+    }
+   ],
+   "cri": 80,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 100,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 28.4,
+   "heads": 1,
+   "arm": "fijo",
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barra de luz recargable de 28 cm; para leer o iluminar un rincón.",
+   "pros": [
+    "Batería",
+    "Barra de 28 cm"
+   ],
+   "cons": [
+    "Solo 100 lm",
+    "CRI 80"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-dgxc-02-baseus-blanco-96859423.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_96859427/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Yeelight Z1 Pro",
+   "brand": "Yeelight",
+   "type": "flexo",
+   "price_eur": 68.79,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por INF Company ES), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-z1-pro-yeelight-blanco-160186507.html",
+     "price": 68.79
+    }
+   ],
+   "cri": 90,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 200,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara plegable con batería y CRI 90; 200 lm de luz neutra-fría.",
+   "pros": [
+    "Batería",
+    "CRI 90",
+    "Plegable"
+   ],
+   "cons": [
+    "Solo 200 lm",
+    "No regulable según ficha"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-z1-pro-yeelight-blanco-160186507.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_160186510/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Xiaomi lámpara flexible recargable",
+   "brand": "Xiaomi",
+   "type": "flexo",
+   "price_eur": 28.93,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MS2 Digital), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-inteligente-xiaomi-flexible-rechargeable-lamp-blanco-frio-blanco-calido-blanco-170233402.html",
+     "price": 28.93
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 5000,
+   "cct_max": 5000,
+   "lumens": 100,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 3.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lamparita con batería y cuello flexible; para leer, corta para estudiar.",
+   "pros": [
+    "Batería",
+    "Regulable"
+   ],
+   "cons": [
+    "Solo 100 lm"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-inteligente-xiaomi-flexible-rechargeable-lamp-blanco-frio-blanco-calido-blanco-170233402.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173768693/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Xiaomi Magnetic Reading Light Bar",
+   "brand": "Xiaomi",
+   "type": "flexo",
+   "price_eur": 15.1,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Casa de la Tinta), listado de categoría, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-inteligente-xiaomi-magnetic-reading-light-bar-blanco-149737826.html",
+     "price": 15.1
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "fijo",
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Barra de lectura magnética con batería; luz de apoyo.",
+   "pros": [
+    "Muy barata",
+    "Magnética"
+   ],
+   "cons": [
+    "Poca luz",
+    "MediaMarkt no publica datos"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-inteligente-xiaomi-magnetic-reading-light-bar-blanco-149737826.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173312035/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Logitech Litra Beam LX",
+   "brand": "Logitech",
+   "type": "flexo",
+   "price_eur": 173.42,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MercadoActual), listado de categoría, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_spotlight-para-streaming-spotlight-logitech-litra-beam-lx-logitech-g-negro-133475781.html",
+     "price": 173.42
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": 400,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Luz de videollamada con barra frontal y RGB trasero; 400 lm.",
+   "pros": [
+    "400 lm",
+    "RGB trasero"
+   ],
+   "cons": [
+    "Muy cara en marketplace",
+    "Pensada para cámara"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_spotlight-para-streaming-spotlight-logitech-litra-beam-lx-logitech-g-negro-133475781.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_173191125/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "BenQ WiT e-Reading",
+   "brand": "BenQ",
+   "type": "flexo",
+   "price_eur": 228.7,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por AGEM(ES)), listado de categoría, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-wit-e-reading-benq-azul-blanco-155056900.html",
+     "price": 228.7
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo BenQ de brazo largo para lectura y estudio, versión WiT.",
+   "pros": [
+    "Brazo largo",
+    "Tono regulable"
+   ],
+   "cons": [
+    "Muy cara",
+    "MediaMarkt publica pocos datos"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-wit-e-reading-benq-azul-blanco-155056900.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_160157713/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Colorway CW-DL02B-B",
+   "brand": "Colorway",
+   "type": "flexo",
+   "price_eur": 72.53,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MORELE.NET SP. Z O. O. ES), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-cw-dl02b-b-colorway-negro-149591371.html",
+     "price": 72.53
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3200,
+   "cct_max": 3200,
+   "lumens": 300,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 4,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 37,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo USB regulable de 300 lm con luz cálida; básico para escritorio.",
+   "pros": [
+    "Regulable",
+    "Cabezal inclinable"
+   ],
+   "cons": [
+    "Luz cálida 3200 K fija",
+    "Caro (marketplace)"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-cw-dl02b-b-colorway-negro-149591371.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_149591376/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Colorway CW-DL04FCB-W",
+   "brand": "Colorway",
+   "type": "flexo",
+   "price_eur": 59.26,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MORELE.NET SP. Z O. O. ES), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-cw-dl04fcb-w-colorway-blanco-134293591.html",
+     "price": 59.26
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 6000,
+   "cct_max": 6000,
+   "lumens": 115,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 1.5,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": null,
+   "mount": null,
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lamparita LED USB de 1,5 W; solo luz de apoyo.",
+   "pros": [
+    "USB",
+    "Regulable"
+   ],
+   "cons": [
+    "Solo 115 lm",
+    "Muy cara para lo que es"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-cw-dl04fcb-w-colorway-blanco-134293591.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134293592/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Unilux Baya Bamboo LED",
+   "brand": "Unilux",
+   "type": "flexo",
+   "price_eur": 129.45,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por MS2 Digital), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-baya-bamboo-unilux-bamboo-negro-134293206.html",
+     "price": 129.45
+    }
+   ],
+   "cri": 82,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 3000,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 12.6,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 40,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo de oficina Unilux de aluminio y bambú, 12,6 W y luz cálida.",
+   "pros": [
+    "Marca de oficina",
+    "Base pesada y estable"
+   ],
+   "cons": [
+    "Luz cálida 3000 K",
+    "CRI 82",
+    "Caro"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-baya-bamboo-unilux-bamboo-negro-134293206.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_134293211/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Activejet AJE-CERES RGB",
+   "brand": "Activejet",
+   "type": "flexo",
+   "price_eur": 20.19,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por ePolis), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-aje-ceres-rgb-activejet-blanco-154852820.html",
+     "price": 20.19
+    }
+   ],
+   "cri": 80,
+   "r9": null,
+   "cct_min": 6000,
+   "cct_max": 6000,
+   "lumens": 200,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 35,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de mesa con luz blanca de 200 lm y RGB con mando; más ambiente.",
+   "pros": [
+    "Barata",
+    "Mando a distancia"
+   ],
+   "cons": [
+    "Solo 200 lm",
+    "CRI 80"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-aje-ceres-rgb-activejet-blanco-154852820.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_154852825/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "EGLO 900958 LED",
+   "brand": "EGLO",
+   "type": "flexo",
+   "price_eur": 40.12,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por LeonLeds), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-900958-eglo-negro-capuchino-blanco-166901529.html",
+     "price": 40.12
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": 6500,
+   "lumens": 360,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 38,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED EGLO regulable con 3 tonos y 360 lm; batería o cable.",
+   "pros": [
+    "3 tonos de luz",
+    "Regulable",
+    "Batería"
+   ],
+   "cons": [
+    "360 lm justos",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-900958-eglo-negro-capuchino-blanco-166901529.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_166901532/fee_786_587_png",
+   "confidence": "media"
+  },
+  {
+   "name": "Avizar TX-9965 plegable",
+   "brand": "Avizar",
+   "type": "flexo",
+   "price_eur": 32.9,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Smartfun ES), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-tx-9965-avizar-blanco-169795368.html",
+     "price": 32.9
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 32,
+   "mount": "base",
+   "dimmable": false,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo LED plegable genérico; la ficha no da datos de luz.",
+   "pros": [
+    "Plegable"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "No regulable"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-tx-9965-avizar-blanco-169795368.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_169795376/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Avizar TX-9092 24 LED plegable",
+   "brand": "Avizar",
+   "type": "flexo",
+   "price_eur": 29.9,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Smartfun ES), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-tx-9092-avizar-blanco-169795460.html",
+     "price": 29.9
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 28,
+   "mount": "base",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Flexo plegable de 24 LED regulable; genérico y sin lúmenes.",
+   "pros": [
+    "Barato",
+    "Regulable"
+   ],
+   "cons": [
+    "Sin datos de luz"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-tx-9092-avizar-blanco-169795460.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_169795467/fee_786_587_png",
+   "confidence": "baja"
+  },
+  {
+   "name": "Platinet PTLAMPE002 con carga Qi",
+   "brand": "Platinet",
+   "type": "flexo",
+   "price_eur": 20.62,
+   "price_confidence": "alta",
+   "price_note": "MediaMarkt.es (marketplace, vendido por Bricoymas), ficha, 6-7 dic 2026",
+   "stores": [
+    {
+     "s": "MediaMarkt",
+     "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-ptlampe002-platinet-negro-175628022.html",
+     "price": 20.62
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": null,
+   "reach_cm": 32,
+   "mount": "base",
+   "dimmable": null,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": null,
+   "reviews": null,
+   "rating_source": null,
+   "summary": "Lámpara de escritorio con cargador Qi de 10 W; más gadget que flexo.",
+   "pros": [
+    "Muy barata",
+    "Carga Qi 10 W"
+   ],
+   "cons": [
+    "Sin datos de luz",
+    "Luz cálida"
+   ],
+   "spec_urls": [
+    "https://www.mediamarkt.es/es/product/_lampara-de-mesa-ptlampe002-platinet-negro-175628022.html"
+   ],
+   "image": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_175628054/fee_786_587_png",
+   "confidence": "baja"
+  }
+ ],
+ "extra_offers": [
+  {
+   "name": "Xiaomi Mi LED Desk Lamp 1S",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lampara-lampara-inteligente-para-escritorio-xiaomi-mi-led-desk-lamp-1s-xiaomi-blanco-134091182.html",
+   "price": 53.0
+  },
+  {
+   "name": "Xiaomi Mi LED Desk Lamp 1S",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lmpara-led-desk-lamp-1sxiaomi-95686595.html",
+   "price": 57.22
+  },
+  {
+   "name": "Xiaomi Mi Smart LED Desk Lamp Pro",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lampara-inteligente-xiaomi-mi-smart-led-desk-lamp-pro-control-por-voz-regulador-de-intensidad-4800-k-170233801.html",
+   "price": 90.18
+  },
+  {
+   "name": "Xiaomi Mi Smart LED Desk Lamp Pro",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lmpara-mi-smart-led-desk-lamp-proxiaomi-94002042.html",
+   "price": 105.91
+  },
+  {
+   "name": "Xiaomi LED Desk Lamp 2",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lampara-inteligente-xiaomi-led-desk-lamp-2-control-por-voz-blanco-149103433.html",
+   "price": 47.7
+  },
+  {
+   "name": "Xiaomi Desk Lamp Lite",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-desk-lamp-white-xiaomi-blanco-150229305.html",
+   "price": 23.67
+  },
+  {
+   "name": "Xiaomi Mi Monitor Light Bar",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_mi-computer-monitor-light-barxiaomi-94002108.html",
+   "price": 45.89
+  },
+  {
+   "name": "Philips Tilpa",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-8719514443839-philips-blanco-169806894.html",
+   "price": 28.63
+  },
+  {
+   "name": "Phoenix Helios Pro",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_barra-de-luz-para-monitor-heliospro-phoenix-technologies-black-171757484.html",
+   "price": 53.97
+  },
+  {
+   "name": "Logitech Litra Glow",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_luz-ideal-para-streaming-litraglow-logitech-negro-100268474.html",
+   "price": 72.82
+  },
+  {
+   "name": "Logitech G Litra Beam",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_negro-litrabeam-logitech-negro-100268586.html",
+   "price": 60.9
+  },
+  {
+   "name": "Elgato Key Light Neo",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_aro-de-luz-el-gato-tv-key-light-neo-15-w-modo-usb-wifi-opcional-sin-destellos-montura-ajustable-en-pantallas-blanco-1574143.html",
+   "price": 82.99
+  },
+  {
+   "name": "Baseus i-Wok Series (barra de monitor)",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_barra-de-luz-para-monitor-i-wok-series-baseus-negro-130328861.html",
+   "price": 61.45
+  },
+  {
+   "name": "Baseus i-wok 3",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lampara-i-wok-3-series-baseus-negro-147559146.html",
+   "price": 59.87
+  },
+  {
+   "name": "Savio LB-02 Lightbar",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_barra-de-luz-para-monitor-lb-02-lightbar-led-usb-monitor-lamp-5w-black-savio-negro-157771566.html",
+   "price": 21.09
+  },
+  {
+   "name": "INF lámpara LED cuello de cisne 3 niveles",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lampara-lampara-de-escritorio-led-de-cuello-de-cisne-flexible-3-niveles-de-lu-inf-blanco-95565328.html",
+   "price": 20.79
+  },
+  {
+   "name": "INF lámpara LED de pinza con brazo giratorio",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_-66898983-inf-97971389.html",
+   "price": 35.99
+  },
+  {
+   "name": "Nedis LTLGQ4M2BK con carga Qi",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lampara-ltlgq4m2bk-nedis-negro-141702155.html",
+   "price": 52.99
+  },
+  {
+   "name": "Yeelight 4-in-1 Rechargeable Desk Lamp (YLYTD-0011)",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lampara-de-mesa-ylytd-0011-yeelight-negro-153527639.html",
+   "price": 37.25
+  },
+  {
+   "name": "Ksix Stick Lamp",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lampara-de-lectura-stick-lamp-ksix-negro-97032529.html",
+   "price": 31.82
+  },
+  {
+   "name": "MAUL MAULiris LED lupa (8261290)",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lampara-8261290-maul-negro-84107635.html",
+   "price": 125.04
+  },
+  {
+   "name": "WiZ Portrait Desk Lamp",
+   "s": "MediaMarkt",
+   "u": "https://www.mediamarkt.es/es/product/_lampara-inteligente-flexo-wiz-wi-fi-ble-wfh-wiz-blanco-133473349.html",
+   "price": 99.99
+  },
+  {
+   "name": "Xiaomi Mi LED Desk Lamp 1S",
+   "s": "Worten Canarias",
+   "u": "https://canarias.worten.es/productos/lampara-de-mesa-xiaomi-led-desk-lamp-1s-7068494",
+   "price": 39.99
+  }
+ ],
+ "notes": [
+  "Worten: worten.es (península y Baleares) ha CERRADO la venta online en España; la web solo muestra un aviso de cierre. Solo queda Worten Canarias (canarias.worten.es, envío solo a Canarias). Las ofertas 'Worten' del catálogo deberían marcarse como Worten Canarias o retirarse.",
+  "Worten Canarias: los listados de categoría y la búsqueda cargan los productos por JavaScript tras la carga (API /worten-api/search-products) y Byparr devuelve la página sin productos; no se pudo barrer. La categoría 'Lámparas Oficina' sale vacía. Las fichas sueltas sí cargan (Xiaomi Mi LED Desk Lamp 1S a 39,99 € en canarias.worten.es, en stock).",
+  "Fnac.es: bloqueado por DataDome (CAPTCHA geo.captcha-delivery.com) incluso con Byparr, tanto en fichas como en búsqueda; no se intentó resolver.",
+  "MediaMarkt: las lámparas de trabajo están repartidas en 'Lámparas de mesa' (CAT 10995, 1079 productos, casi todo decorativo de marketplace), 'Lámparas de lectura' (10994, 27) y 'Luces inteligentes' (1099, 936, casi todo bombillas/tiras). Se barrió completa 'Lámparas de lectura' y, en las otras dos, las marcas con posibles lámparas de trabajo (filtro ?brand=, una marca por petición porque el filtro multimarca no funciona en la URL): MAUL, PHILIPS, HOMCOM, NEDIS, YEELIGHT, BASEUS, INF, XIAOMI, BENQ, DEMASLED, SBS, INNOVAGOODS, AVIZAR, KLACK, SYNTEK, PLATINET, ACTIVEJET, COLORWAY, LEXON, OLIGHT, UNILUX, HAMA, ANSMANN, BRENNENSTUHL, DAM, TM ELECTRON, EDM, KANLUX, TRIO, EGLO, SINKI; en Luces inteligentes: XIAOMI, YEELIGHT, LOGITECH, WONDERLAMP, LEPRO, EL GATO. La página de F-BRIGHT no cargó. Barras de monitor: solo hay 4 (Xiaomi, Savio LB-02, Baseus i-Wok, Phoenix HeliosPro), todas ya en catálogo.",
+  "MediaMarkt: NO se barrieron FABRILAMP (555 productos), ZMH (132), ALPINALUZ (53) ni MANTRA (43) en 'Lámparas de mesa': son casi todo lámparas decorativas y los títulos no permiten distinguir los flexos sin abrir cada ficha (habría hecho falta ~65 peticiones solo para Fabrilamp).",
+  "MediaMarkt: casi todo es marketplace; el vendedor va en price_note. Excluidos: MAULsirius/MAULsenja y MAUL 8258402/8258602/8257402 (lámparas de pie de oficina a 300-1400 €), Philips Frozen (infantil), Rinos de Wonderlamp (decorativa), KINSI/VIELLAN (luces de libro/cuello), Yeelight Beam RGBIC y Cube (ambiente), Philips 8721103148445/69 (portátil decorativa). Yeelight YLYTD-0014 y YLYTD-0015 no publican ningún dato de luz: no se incluyen. También fuera: HOMCOM (lámparas decorativas), Klack L4/KL4 y Activejet AJE-SOLO (altavoz/cargador), Hama 00176664 y Ansmann 1600-0531 (ambiente/luz de libro), Avizar TX-8596 y TX-39877, SBS PRFOLDLAMPW, EDM 32016 y Platinet PTLAMPE001 (sin datos o no son de trabajo), DEMASLED/TRIO/EGLO decorativas con E14/E27, Lexon y Olight (decorativas).",
+  "Nombres alineados con otros barridos del mismo día para facilitar la fusión: 'Wonderlamp Norima 5 W', 'Wonderlamp Litrobo 6 W', 'Wonderlamp Vader 5 W', 'Wonderlamp Amidala 3 W' (completo-carrefour-alcampo-action), 'MAUL MAULatlantic LED', 'MAUL 8201702 LED' (completo-leroy-bauhaus-brico), 'Nedis MAGLE2WT con lupa', 'Xiaomi lámpara flexible recargable', 'Xiaomi Magnetic Reading Light Bar', 'Philips LED Performance EyeComfort 14 W' (completo-pccomponentes-coolmod-eci; EAN 8719514430815, mismos 800 lm/14 W/CRI 80).",
+  "Equivalencias por EAN/especificaciones: MediaMarkt 'Desk Lamp White XIAOMI' (BHR8955EU, 3900 K, 7,5 W, CRI 90, 100 lm) = Xiaomi Desk Lamp Lite; Philips 8719514443839 (5000 K, 90 lm, batería) = Philips Tilpa.",
+  "Unas 135 peticiones a Byparr en total (el candado compartido con otros agentes hizo que cada una tardara 1-4 min). Casi ninguna ficha de MediaMarkt tiene valoraciones: rating/reviews a null."
+ ]
+}

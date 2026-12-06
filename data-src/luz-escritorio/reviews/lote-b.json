@@ -1,0 +1,144 @@
+[
+  {
+    "name": "KableRika doble cabezal con pinza",
+    "verdict": "Muy bien valorada: dos barras que cubren toda la mesa y luz abundante. Quejas menores por botones y blanco neutro poco neutro.",
+    "user_pros": ["Ilumina toda la mesa", "Mucha luz para su precio", "Pinza firme, no ocupa mesa", "Tonos e intensidad a elegir", "Buenos materiales"],
+    "user_cons": ["Botones táctiles algo torpes", "Solo 4 niveles de brillo", "Blanco neutro algo tintado", "Algún envío sin la pinza"],
+    "red_flags": [],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": "Sin mediciones independientes del modelo de 12 W; TechWalls probó el hermano de 24 W (cedido por la marca) y lo vio muy brillante y sin parpadeo."},
+    "rating": 4.6,
+    "reviews": 949,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/71HmlKsACeL._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B0CCP446PJ",
+      "https://www.techwalls.com/kablerika-led-desk-lamps-review-clamp-base-office",
+      "https://www.youtube.com/watch?v=Ic7x8isNYg4"
+    ],
+    "confidence": "media"
+  },
+  {
+    "name": "AmazLit 18W arquitecto CRI95",
+    "verdict": "Brazo de arquitecto sólido y con mucha luz (anuncia ~1100 lm). Un pintor de minis la ve válida, aunque no al nivel de una lámpara pro.",
+    "user_pros": ["Muchísima luz", "Brazo y pinza estables", "Táctil y temporizador", "Sirve para pintar minis", "Aguanta años de uso"],
+    "user_cons": ["Solo se fija con pinza", "Pocas articulaciones", "Pinza puede marcar el mueble", "Etiqueta energética confusa"],
+    "red_flags": [],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": null},
+    "rating": 4.6,
+    "reviews": 450,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/71a5Wf8MM1L._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B08LH89KG6",
+      "https://www.amazon.de/dp/B08LH89KG6"
+    ],
+    "confidence": "media"
+  },
+  {
+    "name": "SLATOR Flexo LED plegable",
+    "verdict": "Superventas barato y agradable para leer o estudiar, pero da poca luz (~500 lm) y hay quejas de fallos a los pocos meses.",
+    "user_pros": ["Muy barato", "Ocupa poco espacio", "Memoria y temporizador", "Puerto USB práctico", "Luz suave, no deslumbra"],
+    "user_cons": ["Poca luz para pintar", "Mucho plástico", "Fiabilidad irregular", "Conector USB-C frágil"],
+    "red_flags": ["Varias reseñas de unidades que dejan de encender a los pocos meses", "Toma USB-C de alimentación que se rompe (repetido en un mismo comprador)"],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": "Sin mediciones independientes; vídeos de YouTube citan 52 LED y 500 lm según la marca."},
+    "rating": 4.4,
+    "reviews": 11888,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/41hkXRPrNIL._AC_SL1100_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B07ZCY9XZ9",
+      "https://www.youtube.com/watch?v=8Q8XrYxjYTU"
+    ],
+    "confidence": "alta"
+  },
+  {
+    "name": "Honeywell H01 Pro",
+    "verdict": "Compacta, bonita y bien acabada con buen color (CRI 95), pero son solo 500 lm: más lámpara de lectura que de trabajo fino.",
+    "user_pros": ["Buen acabado y base pesada", "Color de luz agradable", "Sin parpadeo visible", "USB-A y USB-C en la base", "Ocupa muy poco"],
+    "user_cons": ["Poca potencia (500 lm)", "Apagado con pulsación larga", "Cabezal corto", "Altura justa para algunos"],
+    "red_flags": [],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": "Un revisor de YouTube no ve parpadeo ni a cámara; regulación a saltitos. Sin medición con instrumentos."},
+    "rating": 4.7,
+    "reviews": 961,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/51DL+RSJlbL._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B0D5LTNBSF",
+      "https://www.youtube.com/watch?v=NzNblwXu1Wc",
+      "https://mydeskgearlab.com/en/article/honeywell-h01-pro-desk-lamp-introduction"
+    ],
+    "confidence": "media"
+  },
+  {
+    "name": "Honeywell HJ2",
+    "verdict": "Pinza robusta y buena luz difusa, pero opiniones divididas: brillo justo (700 lm), cuello que cede y nota algo cara.",
+    "user_pros": ["Pinza muy firme", "Luz uniforme, sin sombras", "Mando magnético", "Recuerda el ajuste"],
+    "user_cons": ["Brillo justo para pintar", "El cuello cede en horizontal", "El cabezal se calienta", "Cruje al dilatarse", "Algo cara"],
+    "red_flags": ["Valoración más floja del grupo (4,2) con ~19 % de reseñas de 3 estrellas"],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": null},
+    "rating": 4.2,
+    "reviews": 110,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/61TN7B4Di6L._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B0G1RM8TMV",
+      "https://www.amazon.co.uk/dp/B0G1RM8TMV",
+      "https://www.youtube.com/watch?v=EIyolYawqjs"
+    ],
+    "confidence": "baja"
+  },
+  {
+    "name": "Honeywell HJ1 Sunturalux",
+    "verdict": "Barra doble de 80 cm y 1200 lm: luz amplia, sin sombras y pinza sólida; la elogian para dibujar y maquetas. Pocas reseñas en España.",
+    "user_pros": ["Mucha luz y muy amplia", "Doble barra, menos sombras", "Pinza sólida", "Buen color (CRI 97)", "No refleja en el monitor"],
+    "user_cons": ["Algo rígida de orientar", "Queda baja con monitor grande", "El pin de la pinza limita giros", "Más cara que la media"],
+    "red_flags": [],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": null},
+    "rating": 4.8,
+    "reviews": 53,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/71e8JeuHCAL._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B0DXKVG6WF",
+      "https://www.amazon.ca/dp/B0DFM7VQCZ",
+      "https://www.youtube.com/watch?v=d4hrD8iS-Rk"
+    ],
+    "confidence": "media"
+  },
+  {
+    "name": "Quntis lámpara 82,5 cm con radar",
+    "verdict": "Muy luminosa y ancha (1100 lm, 3 tramos) con radar y luz trasera; gusta mucho, pero hay pocas reseñas y el modelo es reciente.",
+    "user_pros": ["Mucha luz direccional", "Cubre escritorios enormes", "Luz trasera útil", "Mando y radar cómodos", "Fácil de montar"],
+    "user_cons": ["El radar la apaga si estás quieto", "Luz trasera solo cálida", "Poco bonita", "Pocas opiniones aún"],
+    "red_flags": [],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": "Solo reseñas con unidad cedida (Simon's Reviews): CRI >95 según la marca, sin medición propia."},
+    "rating": 4.6,
+    "reviews": 62,
+    "rating_source": "Amazon.es",
+    "image": "https://m.media-amazon.com/images/I/71Yh7A3YVQL._AC_SL1500_.jpg",
+    "review_urls": [
+      "https://www.amazon.es/dp/B0FCXCL6JJ",
+      "https://simons-reviews.com/quntis_3_stage_foldable_desk_lamp_82cm_review"
+    ],
+    "confidence": "baja"
+  },
+  {
+    "name": "IKEA RANARP + SOLHETTA E27 1521 lm",
+    "verdict": "RANARP: flexo metálico pesado y bonito, muy bien valorado. Con SOLHETTA da mucha luz, pero es cálida (2700 K, CRI 90) y de un solo foco.",
+    "user_pros": ["Metal pesado y estable", "Muy bonita y bien acabada", "Fácil de montar", "Bombilla con mucha luz", "Bombilla barata y sustituible"],
+    "user_cons": ["Luz cálida 2700 K para pintar", "Voluminosa, mide el sitio", "Sin regulación sin regulador", "Un solo foco: más sombras"],
+    "red_flags": [],
+    "measured": {"lumens": null, "cri": null, "flicker": null, "note": "Un vídeo de YouTube muestra parpadeo a cámara de la SOLHETTA regulable; sin medición con instrumentos."},
+    "rating": 4.7,
+    "reviews": 556,
+    "rating_source": "IKEA.es (RANARP; SOLHETTA 1521 lm: 4,4 con 89 reseñas)",
+    "image": "https://www.ikea.com/es/es/images/products/ranarp-lampara-flexo-trabajo-hueso__0610455_pe685514_s5.jpg",
+    "review_urls": [
+      "https://www.ikea.com/es/es/p/ranarp-lampara-flexo-trabajo-hueso-30231315/",
+      "https://www.ikea.com/es/es/p/solhetta-bombilla-led-e27-1521-lumenes-regulacion-intensidad-luminosa-globo-blanco-opalo-70591546/",
+      "https://www.youtube.com/watch?v=YJ1GHHTb7bo",
+      "https://www.reddit.com/r/minipainting/comments/4m2wuh/i_picked_up_this_desk_lamp_from_ikea_for_only_899"
+    ],
+    "confidence": "media"
+  }
+]

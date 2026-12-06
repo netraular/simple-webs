@@ -79,6 +79,12 @@ function scoreAjuste(d) {
   if (d.heads >= 2) s += 0.5;
   return clamp(s);
 }
+function scorePopular(d) {
+  if (!d.reviews) return 2.5;                      // sin opiniones publicadas: poco contrastada
+  let s = 0.5 + 2 * Math.log10(d.reviews);         // 10 → 2,5 · 100 → 4,5 · 1000 → 6,5 · 10 000 → 8,5
+  if (d.rating != null) s += (d.rating - 4.5) * 3;
+  return clamp(s, 1);
+}
 function scorePantalla(d) {
   let s = 5;
   if (d.screen_friendly || d.mount === "monitor") s += 2.5;
@@ -102,6 +108,13 @@ for (const f of readdirSync(rawDir).filter(f => f.endsWith(".json")).sort()) {
   list.forEach(p => products.push({ ...p, _src: f }));
   (j.extra_offers || []).forEach(o => offers.push({ ...o, _src: f }));
 }
+
+// opiniones revisadas a mano (reviews/*.json) y fotos (images.json, de fetch-images.mjs)
+const reviews = new Map();
+const revDir = join(here, "reviews");
+if (existsSync(revDir)) for (const f of readdirSync(revDir).filter(f => f.endsWith(".json")).sort())
+  for (const r of JSON.parse(readFileSync(join(revDir, f), "utf8"))) if (r && r.name) reviews.set(norm(r.name), r);
+const images = existsSync(join(here, "images.json")) ? JSON.parse(readFileSync(join(here, "images.json"), "utf8")) : {};
 
 const warn = [];
 const byKey = new Map();
@@ -136,17 +149,25 @@ for (const o of offers) {
 const out = [];
 const ids = new Set();
 for (const [key, p] of byKey) {
-  const storePrices = p.stores.map(s => s.price).filter(v => v != null);
-  const price = [p.price_eur, ...storePrices].filter(v => v != null && v > 0);
+  // price_eur es el precio del producto completo (p. ej. lámpara + bombilla); las tiendas pueden listar piezas sueltas
+  const storePrices = p.stores.map(s => s.price).filter(v => v != null && v > 0);
+  const price = p.price_eur > 0 ? [p.price_eur] : storePrices;
   if (!price.length) { warn.push(`sin precio, fuera: ${p.name}`); continue; }
   if (!p.stores.length) { warn.push(`sin tienda, fuera: ${p.name}`); continue; }
+  const rv = reviews.get(key) || reviews.get(norm(p.name));
+  if (rv) {
+    if (num(rv.reviews) && (!p.reviews || num(rv.reviews) > p.reviews)) { p.reviews = num(rv.reviews); p.rating = num(rv.rating) ?? p.rating; p.rating_source = rv.rating_source || p.rating_source; }
+    if (rv.measured && num(rv.measured.lumens)) p.lumens = num(rv.measured.lumens);   // medición independiente manda sobre la ficha
+    if (rv.measured && num(rv.measured.cri)) p.cri = num(rv.measured.cri);
+  }
   let id = slug(p.name); while (ids.has(id)) id += "-2"; ids.add(id);
   const adj = overrides.adjust[key] || {};
   const s = {
     color: round1(clamp(scoreColor(p) + (adj.color || 0))),
     luz: round1(clamp(scoreLuz(p) + (adj.luz || 0))),
     ajuste: round1(clamp(scoreAjuste(p) + (adj.ajuste || 0))),
-    pantalla: round1(clamp(scorePantalla(p) + (adj.pantalla || 0)))
+    pantalla: round1(clamp(scorePantalla(p) + (adj.pantalla || 0))),
+    popular: round1(clamp(scorePopular(p) - Math.min(2, (rv?.red_flags || []).filter(Boolean).length) + (adj.popular || 0)))
   };
   const e = effLumens(p);
   p.stores.sort((a, b) => (a.price ?? 1e9) - (b.price ?? 1e9));
@@ -161,7 +182,13 @@ for (const [key, p] of byKey) {
     bareBulb: !!p.bare_bulb, magnifier: !!p.magnifier, diopters: p.diopters || null,
     rating: p.rating, reviews: p.reviews, ratingSrc: p.rating_source || null,
     why: p.summary || "", pros: (p.pros || []).slice(0, 3), cons: (p.cons || []).slice(0, 3),
-    specUrls: (p.spec_urls || []).filter(u => /^https:\/\//.test(u)).slice(0, 3), conf: p.confidence || "media", s
+    specUrls: (p.spec_urls || []).filter(u => /^https:\/\//.test(u)).slice(0, 3), conf: p.confidence || "media", s,
+    image: [rv?.image, images[key], images[norm(p.name)]].find(u => /^https:\/\//.test(u || "")) || null,
+    review: rv ? {
+      verdict: rv.verdict || "", pros: (rv.user_pros || []).slice(0, 3), cons: (rv.user_cons || []).slice(0, 3),
+      flags: (rv.red_flags || []).filter(Boolean).slice(0, 3), note: rv.measured?.note || null,
+      urls: (rv.review_urls || []).filter(u => /^https:\/\//.test(u)).slice(0, 3), conf: rv.confidence || "media"
+    } : null
   });
 }
 

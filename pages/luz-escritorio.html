@@ -102,7 +102,7 @@ details summary{cursor:pointer;color:var(--mute);font-size:14px;font-weight:600;
 
 /* ---- list ---- */
 .list{display:grid;gap:12px}
-.card{display:grid;grid-template-columns:64px 1fr 230px;gap:4px 18px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow);scroll-margin-top:80px}
+.card{display:grid;grid-template-columns:56px 128px 1fr 230px;gap:4px 18px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow);scroll-margin-top:80px}
 .card.flash{animation:flash 1.4s}
 @keyframes flash{0%,40%{box-shadow:0 0 0 4px var(--glow)}}
 .rank{font-family:Fraunces,serif;font-weight:800;font-size:44px;line-height:1;color:var(--accent)}
@@ -160,15 +160,29 @@ td.best{font-weight:700;background:color-mix(in srgb,var(--glow) 22%,transparent
 .more p{font-size:14px;color:var(--mute);margin-top:6px}
 footer{margin-top:22px;font-size:13px;color:var(--mute)}
 
+.ph{position:relative;width:128px;height:128px;border-radius:14px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden}
+.ph img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);object-fit:contain}
+.ph .ph-ic{width:38px;height:38px;opacity:.5}
+.ph.sm{width:64px;height:64px;border-radius:10px;flex:none}.ph.sm .ph-ic{width:22px;height:22px}
+.pick-top{display:flex;gap:12px;align-items:center}
+th .ph.sm{margin-bottom:6px}
+.hint{font-size:13px;color:var(--mute)}
+.rev{font-size:14px;margin-top:8px;padding:8px 10px;border-radius:10px;background:var(--soft)}
+.flag{display:inline-block;margin:2px 0;font-size:12.5px;color:var(--bad);font-weight:600}
+.ficha{margin-top:8px}.ficha summary{font-size:13.5px}
+.ficha-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 18px;margin-top:6px}
+.ficha table{font-size:13px}.ficha th,.ficha td{padding:4px 6px}.ficha th{color:var(--mute);font-weight:600;width:48%}
+.ficha p{font-size:13.5px;margin-top:4px}
 @media (max-width:900px){
   .podium{grid-template-columns:1fr 1fr}.pick.first{grid-column:1/-1}
-  .card{grid-template-columns:48px 1fr}.side{grid-column:1/-1;border-left:0;border-top:1px dashed var(--line);padding:12px 0 0}
+  .card{grid-template-columns:40px 104px 1fr}.ph:not(.sm){width:104px;height:104px}.side{grid-column:1/-1;border-left:0;border-top:1px dashed var(--line);padding:12px 0 0}
+  .ficha-grid{grid-template-columns:1fr}
   .rank{font-size:34px}.stats{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:600px){
   main{padding:12px 14px 80px}.hero{grid-template-columns:1fr}.lampart{display:none}
   .podium{grid-template-columns:1fr}.pc{grid-template-columns:1fr}
-  .card{grid-template-columns:1fr}.rank{font-size:28px}
+  .card{grid-template-columns:auto 1fr}.card .body{grid-column:1/-1}.rank{font-size:28px}
   .count{margin-left:0}.ctl input[type=range]{width:110px}
   .controls{position:static}
 }
@@ -222,12 +236,14 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
 
 <div class="controls" role="region" aria-label="Ordenar y filtrar">
   <div class="seg" role="group" aria-label="Para qué la quieres sobre todo" id="profiles"></div>
+  <span class="hint" id="prof-hint"></span>
   <label class="ctl">Ordenar
     <select id="sort">
       <option value="score">Recomendadas</option>
       <option value="price">Más baratas</option>
       <option value="cri">Mejor color (CRI)</option>
       <option value="luz">Más luz</option>
+      <option value="pop">Más opiniones</option>
     </select>
   </label>
   <label class="ctl">Hasta <input type="range" id="budget" min="20" max="300" step="5"><output id="budget-out"></output></label>
@@ -254,7 +270,14 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
     <summary>Cómo se calcula la puntuación</summary>
     <p>Cada lámpara tiene una nota de 0 a 10 en cinco aspectos. La puntuación final (0–100) los pondera según el uso elegido arriba.</p>
     <div class="scroll"><table id="weights"></table></div>
-    <p>Precio: 10 puntos hasta 25 €, bajando hasta 2 puntos a partir de 300 €. Las notas de color, luz, ajuste y pantalla salen de las fichas técnicas y de reseñas; son una valoración, no una medición propia.</p>
+    <ul>
+      <li><b>Luz:</b> lúmenes publicados (o estimados por la potencia, con tope), +1 si tiene dos focos, menos si es lupa, barra de monitor o bombilla a la vista.</li>
+      <li><b>Opiniones:</b> número de opiniones y nota media; resta si las reseñas repiten fallos graves.</li>
+      <li><b>Precio:</b> en «Para ti», casi pleno hasta 60 €, baja hasta 100 € y se hunde después. En el resto, 10 hasta 25 € y 2 desde 300 €.</li>
+      <li><b>Color:</b> CRI (y R9 si se publica); resta si no llega a 5000 K.</li>
+      <li><b>Ajuste:</b> brazo, pinza y alcance. <b>Pantalla:</b> sin reflejos, sin parpadeo, luz cálida para la noche.</li>
+    </ul>
+    <p>Todo sale de fichas de tienda y reseñas, no de mediciones propias. Si falta un dato, la nota es prudente.</p>
   </details>
   <details>
     <summary>Fuentes</summary>
@@ -312,12 +335,18 @@ const SOURCES = [
   ["Precios: idealo.es, PcComponentes, Amazon.es y tiendas oficiales","https://www.idealo.es/"]
 ];
 
+const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+/* precio general: 10 hasta 25 €, 2 desde 300 € (escala logarítmica) */
+const priceGeneral = p => clamp(10 - 8 * Math.log(p/25) / Math.log(300/25), 2, 10);
+/* precio "para ti": casi pleno hasta 60 €, baja hasta 100 € y se hunde por encima */
+const priceTu = p => p <= 30 ? 10 : p <= 60 ? 10 - (p-30)/30 : p <= 100 ? 9 - (p-60)/40*4 : p <= 150 ? 5 - (p-100)/50*3.5 : 1;
 const PROFILES = {
-  todo:     {name:"Todo en uno",  w:{color:.25,luz:.25,ajuste:.2, pantalla:.15,precio:.15}},
-  mini:     {name:"Miniaturas",   w:{color:.35,luz:.3, ajuste:.2, pantalla:.05,precio:.1}},
-  pantalla: {name:"Ordenador y estudio", w:{color:.1, luz:.2, ajuste:.15,pantalla:.35,precio:.2}}
+  tu:       {name:"Para ti", hint:"Mucha luz, popular y barata (ideal < 60 €)", price:priceTu, w:{luz:.35,popular:.2,precio:.25,color:.1,ajuste:.1,pantalla:0}},
+  todo:     {name:"Todo en uno", hint:"Equilibrio entre color, luz, brazo, pantalla y precio", price:priceGeneral, w:{color:.2,luz:.25,ajuste:.15,pantalla:.15,precio:.15,popular:.1}},
+  mini:     {name:"Miniaturas", hint:"Color fiel y mucha luz por encima de todo", price:priceGeneral, w:{color:.35,luz:.25,ajuste:.2,pantalla:.05,precio:.1,popular:.05}},
+  pantalla: {name:"Ordenador y estudio", hint:"Sin reflejos en el monitor y cómoda para leer", price:priceGeneral, w:{color:.1,luz:.15,ajuste:.15,pantalla:.35,precio:.15,popular:.1}}
 };
-const CRIT = [["color","Color"],["luz","Luz"],["ajuste","Ajuste"],["pantalla","Pantalla"],["precio","Precio"]];
+const CRIT = [["luz","Luz"],["popular","Opiniones"],["precio","Precio"],["color","Color"],["ajuste","Ajuste"],["pantalla","Pantalla"]];
 
 const $ = s => document.querySelector(s);
 const norm = s => String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
@@ -325,15 +354,14 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt
 const eur = n => { const f = Number.isInteger(n) || n >= 100 ? 0 : 2; return n.toLocaleString("es-ES",{minimumFractionDigits:f,maximumFractionDigits:f}) + " €"; };
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 
-const priceScore = p => Math.max(2, Math.min(10, 10 - 8 * Math.log(p/25) / Math.log(300/25)));
-const subs = d => ({...d.s, precio: priceScore(d.price)});
+const subs = (d, prof = state.prof) => ({...d.s, precio: PROFILES[prof].price(d.price)});
 const scoreOf = (d, prof) => {
-  const w = PROFILES[prof].w, s = subs(d);
+  const w = PROFILES[prof].w, s = subs(d, prof);
   return Math.round(10 * Object.keys(w).reduce((a,k) => a + w[k]*s[k], 0));
 };
 
 const PAGE = 24;
-const state = {prof:"todo", sort:"score", budget:300, type:"", store:"", cri95:false, q:"", limit:PAGE, picked:new Set()};
+const state = {prof:"tu", sort:"score", budget:100, type:"", store:"", cri95:false, q:"", limit:PAGE, picked:new Set()};
 
 /* ---------- shapes ---------- */
 function shapeSVG(type, x, y, r, extra=""){
@@ -360,20 +388,25 @@ function renderOverview(){
     [eur(r[0].d.price), "cuesta la recomendada"]
   ].map(([b,s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
 
-  const first = r[0].d;
-  const second = r.map(x=>x.d).find(d => d.id !== first.id && d.price < 100) || r[1].d;
-  const alt = state.prof === "pantalla" ? "mini" : "pantalla";
-  const third = ranked(alt).map(x=>x.d).find(d => d.id !== first.id && d.id !== second.id);
-  const picks = [
-    [first, "La recomendada", "first"],
-    [second, second.price < 100 ? "Mejor por menos de 100 €" : "Segunda opción", ""],
-    [third, alt === "mini" ? "Mejor para pintar" : "Más cómoda con el ordenador", ""]
-  ];
+  const first = r[0].d, list = r.map(x => x.d);
+  let picks;
+  if (state.prof === "tu") {
+    const second = list.find(d => d.id !== first.id && d.price <= 60) || r[1].d;
+    const third = list.filter(d => d.id !== first.id && d.id !== second.id && d.price <= 100 && d.s.popular >= 5)
+      .sort((a,b) => b.s.luz - a.s.luz || scoreOf(b,"tu") - scoreOf(a,"tu"))[0] || r[2].d;
+    picks = [[first, "La recomendada", "first"], [second, first.price <= 60 ? "Otra buena por menos de 60 €" : "La mejor por menos de 60 €", ""], [third, "La más potente por menos de 100 €", ""]];
+  } else {
+    const second = list.find(d => d.id !== first.id && d.price < 100) || r[1].d;
+    const alt = state.prof === "pantalla" ? "mini" : "pantalla";
+    const third = ranked(alt).map(x=>x.d).find(d => d.id !== first.id && d.id !== second.id);
+    picks = [[first, "La recomendada", "first"], [second, second.price < 100 ? "Mejor por menos de 100 €" : "Segunda opción", ""], [third, alt === "mini" ? "Mejor para pintar" : "Más cómoda con el ordenador", ""]];
+  }
   $("#podium").innerHTML = picks.map(([d,tag,cls]) => `
     <article class="pick ${cls}">
-      <span class="tag">${tag}</span>
-      <h3>${esc(d.name)}</h3>
-      <p class="why">${esc(d.why)}</p>
+      <div class="pick-top">${photo(d, "sm")}<div><span class="tag">${tag}</span>
+      <h3>${esc(d.name)}</h3></div></div>
+      <p class="why">${esc(d.review?.verdict || d.why)}</p>
+      <p class="note">${[lightTxt(d), d.reviews ? `★ ${d.rating ?? "?"} · ${fmtN(d.reviews)} opiniones` : ""].filter(Boolean).map(esc).join(" · ")}</p>
       <div class="row"><span class="price">${eur(d.price)}</span><span class="score"><b style="font-size:26px">${scoreOf(d,state.prof)}</b><span>/100</span></span></div>
       <a class="go" href="#p-${d.id}" data-jump="${d.id}">Ver ficha &darr;</a>
     </article>`).join("");
@@ -438,6 +471,42 @@ function lightTxt(d){
   return a.join(" · ");
 }
 const sizeTxt = d => d.reach ? `alcance ${d.reach} cm` : d.headCm ? `cabezal ${d.headCm} cm` : "";
+function photo(d, size = ""){
+  const alt = esc(d.name);
+  return `<div class="ph ${size}">${d.image ? `<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${esc(d.image)}" alt="${alt}" onerror="this.remove()">` : ""}<svg class="ph-ic" viewBox="0 0 12 12" aria-hidden="true">${shapeSVG(d.type,6,6.4,4)}</svg></div>`;
+}
+const yn = v => v === true ? "Sí" : v === false ? "No" : "Sin dato";
+function ficha(d){
+  const rows = [
+    ["Temperatura de color", d.cct ? (d.cct[0]===d.cct[1] ? `${d.cct[0]} K` : `${d.cct[0]}–${d.cct[1]} K`) : "Sin dato"],
+    ["CRI (Ra) / R9", `${d.cri ?? "Sin dato"}${d.r9 != null ? ` / R9 ${d.r9}` : ""}`],
+    ["Lúmenes", d.lumens ? `${fmtN(d.lumens)} lm` : d.lmEst ? `~${fmtN(d.lmEst)} lm (estimado por potencia)` : "Sin dato"],
+    ["Iluminancia", d.lux ? `${fmtN(d.lux)} lx${d.luxCm ? ` a ${d.luxCm} cm` : ""}` : "Sin dato"],
+    ["Potencia", d.power ? `${d.power} W` : "Sin dato"],
+    ["Cabezal", `${d.headCm ? d.headCm + " cm" : "Sin dato"}${d.heads > 1 ? ` · ${d.heads} focos` : ""}`],
+    ["Brazo", ({"articulado":"Articulado","cuello-flexible":"Cuello flexible","fijo":"Fijo","ninguno":"—"})[d.arm] || "Sin dato"],
+    ["Alcance", d.reach ? `${d.reach} cm` : "Sin dato"],
+    ["Montaje", MOUNT[d.mount] || "Sin dato"],
+    ["Regulable", d.dimmable ? "Sí" : "No"],
+    ["Sin parpadeo", yn(d.flicker)],
+    ["Sin reflejos en pantalla", d.screen ? "Sí" : "No consta"],
+    ["Lupa", d.magnifier ? `Sí${d.diopters ? " (" + esc(d.diopters) + ")" : ""}` : "No"],
+    ["Valoración", d.rating ? `★ ${d.rating}${d.reviews ? ` · ${fmtN(d.reviews)} opiniones` : ""}${d.ratingSrc ? ` (${esc(d.ratingSrc)})` : ""}` : "Sin dato"],
+    ["Fiabilidad de los datos", ({alta:"Alta",media:"Media",baja:"Baja"})[d.conf] || "Media"]
+  ];
+  const rv = d.review;
+  const links = [...(rv?.urls || []).map(u => ["Opinión", u]), ...(d.specUrls || []).map(u => ["Ficha", u])];
+  return `<details class="ficha"><summary>Ficha completa${rv ? " y opiniones" : ""}</summary>
+    <div class="ficha-grid">
+      <table><tbody>${rows.map(([k,v]) => `<tr><th scope="row">${k}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table>
+      <div>${rv ? `<p><b>Usuarios:</b> ${esc(rv.verdict)}</p>
+        <div class="pc"><ul class="p">${rv.pros.map(x=>`<li>${esc(x)}</li>`).join("")}</ul><ul class="c">${rv.cons.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>
+        ${rv.note ? `<p class="note">Medición: ${esc(rv.note)}</p>` : ""}` : `<p class="note">Sin revisión de opiniones a fondo.</p>`}
+        ${d.priceNote ? `<p class="note">Precio: ${esc(d.priceNote)}</p>` : ""}
+        ${links.length ? `<p class="note">${links.map(([n,u],i) => `<a href="${esc(u)}" target="_blank" rel="noopener">${n} ${i+1}</a>`).join(" · ")}</p>` : ""}
+      </div>
+    </div></details>`;
+}
 const shortName = d => d.name.length > 24 ? d.name.slice(0, 22).trim() + "…" : d.name;
 function cctBar(d){
   if (!d.cct) return `<p class="note">Temperatura de color: sin dato</p>`;
@@ -463,7 +532,8 @@ function renderList(){
     score: (a,b) => b.sc - a.sc,
     price: (a,b) => a.d.price - b.d.price,
     cri:   (a,b) => (b.d.cri||0) - (a.d.cri||0) || b.sc - a.sc,
-    luz:   (a,b) => luzVal(b.d) - luzVal(a.d) || b.sc - a.sc
+    luz:   (a,b) => luzVal(b.d) - luzVal(a.d) || b.sc - a.sc,
+    pop:   (a,b) => (b.d.reviews||0) - (a.d.reviews||0) || b.sc - a.sc
   }[state.sort];
   rows.sort(by);
   $("#count").textContent = `${rows.length} de ${DATA.length}`;
@@ -487,12 +557,15 @@ function renderList(){
     const stores = d.stores.slice(0, 4).map(st => `<a href="${esc(st.u)}" target="_blank" rel="noopener nofollow">${esc(st.s)}${st.price ? ` <small>${eur(st.price)}</small>` : ""} ↗</a>`).join("");
     return `<article class="card" id="p-${d.id}">
       <div class="rank" aria-label="Puesto ${pos.get(d.id)}">${pos.get(d.id)}</div>
-      <div>
+      ${photo(d)}
+      <div class="body">
         <span class="kind">${swatch(d.type)} ${TYPES[d.type].name}</span>
         <h3>${esc(d.name)}</h3>
         <div class="chips">${chips}</div>
         ${cctBar(d)}
         <div class="pc"><ul class="p">${d.pros.map(p=>`<li>${esc(p)}</li>`).join("")}</ul><ul class="c">${d.cons.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>
+        ${d.review ? `<p class="rev"><b>Opiniones:</b> ${esc(d.review.verdict)}${d.review.flags.map(f => ` <span class="flag">⚠ ${esc(f)}</span>`).join("")}</p>` : ""}
+        ${ficha(d)}
       </div>
       <div class="side">
         <div class="score"><b>${sc}</b><span>/100 · ${PROFILES[state.prof].name}</span></div>
@@ -528,6 +601,8 @@ function openCompare(){
     ["Sin parpadeo", d => d.flicker === true ? "Sí" : d.flicker === false ? "No" : "?"],
     ["Tiendas", d => d.stores.map(x => x.s).join(", ")],
     ["Lupa", d => d.magnifier ? "Sí" : "No"],
+    ["Opiniones", d => d.reviews ? `★ ${d.rating ?? "?"} · ${fmtN(d.reviews)}` : "Sin dato"],
+    ["Qué dicen", d => d.review?.verdict || "—"],
     ["A favor", d => d.pros.join(" · ")],
     ["En contra", d => d.cons.join(" · ")]
   ];
@@ -537,7 +612,7 @@ function openCompare(){
     if (best) { const nums = vals.filter(v => typeof v === "number"); if (nums.length > 1 && new Set(nums).size > 1) target = best==="max" ? Math.max(...nums) : Math.min(...nums); }
     return `<tr><th scope="row">${label}</th>${vals.map(v => `<td class="${v===target?"best":""}">${esc(v==null?"?":(fmt?fmt(v):v))}</td>`).join("")}</tr>`;
   }).join("");
-  $("#dlg-body").innerHTML = `<table class="cmp-table"><thead><tr><th></th>${ds.map(d=>`<th>${swatch(d.type)} ${esc(d.name)}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table>`;
+  $("#dlg-body").innerHTML = `<table class="cmp-table"><thead><tr><th></th>${ds.map(d=>`<th>${photo(d,"sm")}${swatch(d.type)} ${esc(d.name)}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table>`;
   $("#dlg").showModal();
 }
 
@@ -576,6 +651,7 @@ async function init(){
     const b = e.target.closest("[data-prof]"); if (!b) return;
     state.prof = b.dataset.prof;
     document.querySelectorAll("[data-prof]").forEach(x => x.setAttribute("aria-pressed", x === b));
+    $("#prof-hint").textContent = PROFILES[state.prof].hint;
     renderAll();
   });
   try {
@@ -594,6 +670,7 @@ async function init(){
   $("#type").insertAdjacentHTML("beforeend", Object.entries(TYPES).filter(([k]) => DATA.some(d=>d.type===k)).map(([k,t]) => `<option value="${k}">${t.name}</option>`).join(""));
   $("#legend").innerHTML = Object.entries(TYPES).filter(([k]) => DATA.some(d=>d.type===k)).map(([k,t]) => `<span>${swatch(k)} ${t.name}</span>`).join("");
   $("#budget").value = state.budget; syncBudget();
+  $("#prof-hint").textContent = PROFILES[state.prof].hint;
   const refilter = () => { state.limit = PAGE; renderList(); renderCbar(); };
   $("#budget").addEventListener("input", e => { state.budget = +e.target.value; syncBudget(); refilter(); });
   $("#sort").addEventListener("change", e => { state.sort = e.target.value; refilter(); });

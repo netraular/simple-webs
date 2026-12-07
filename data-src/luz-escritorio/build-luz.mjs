@@ -76,10 +76,10 @@ function isBattery(d) {
 }
 function scoreLuz(d) {
   const e = effLumens(d);
+  // la nota de luz es sobre todo potencia creíble; la cobertura (dos focos, barra ancha) suma poco
   let s = e ? 3 + 2 * Math.log2(e.lm / 250) : 4.5;
-  if (e && e.est) s = Math.min(s, 7.5);          // estimada: no premiar más allá
-  if (d.heads >= 2) s += 1;
-  if (d.head_cm >= 55) s += 0.5;
+  if (e && e.est) s = Math.min(s - 0.5, 6.5);    // sin lúmenes publicados: estimación prudente
+  if (d.heads >= 2 || d.head_cm >= 55) s += 0.5;
   if (d.bare_bulb) s -= 1.5;
   if (d.magnifier) s -= 1.5;                      // luz concentrada en la lente
   if (d.mount === "monitor") s -= 1;              // cae delante del teclado, no se orienta
@@ -94,9 +94,18 @@ function scoreAjuste(d) {
   if (d.heads >= 2) s += 0.5;
   return clamp(s);
 }
+// AliExpress a menudo solo publica ventas ("5000+ vendidos"): ~1 opinión por cada 10 ventas
+function soldCount(d) {
+  const m = String(d.price_note || "").match(/(\d[\d.,]*)\s*(mil|k)?\s*\+?\s*vendid/i);
+  if (!m) return null;
+  let n = parseFloat(m[1].replace(/\./g, "").replace(",", "."));
+  if (m[2]) n *= 1000;
+  return isFinite(n) ? n : null;
+}
 function scorePopular(d) {
-  if (!d.reviews) return 2.5;                      // sin opiniones publicadas: poco contrastada
-  let s = 0.5 + 2 * Math.log10(d.reviews);         // 10 → 2,5 · 100 → 4,5 · 1000 → 6,5 · 10 000 → 8,5
+  const n = d.reviews || (soldCount(d) ? soldCount(d) / 10 : 0);
+  if (!n) return 2.5;                              // sin opiniones publicadas: poco contrastada
+  let s = 0.5 + 2 * Math.log10(n);                 // 10 → 2,5 · 100 → 4,5 · 1000 → 6,5 · 10 000 → 8,5
   if (d.rating != null) s += (d.rating - 4.5) * 3;
   return clamp(s, 1);
 }

@@ -297,7 +297,7 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
     <p>Cada lámpara tiene una nota de 0 a 10 en cinco aspectos. La puntuación final (0–100) los pondera según el uso elegido arriba.</p>
     <div class="scroll"><table id="weights"></table></div>
     <ul>
-      <li><b>Luz:</b> lúmenes publicados, comprobados con los vatios (más de 120 lm/W en un LED integrado no es creíble: cuenta W × 100). Sin vatios, cuentan un 15 % menos. +1 con dos focos; resta si es lupa, barra de monitor, bombilla a la vista o con batería.</li>
+      <li><b>Luz:</b> potencia creíble. Lúmenes publicados, comprobados con los vatios (más de 120 lm/W en un LED integrado no es creíble: cuenta W × 100). Sin vatios, cuentan un 15 % menos. Sin lúmenes, se estiman por los vatios a la baja. Dos focos o barra ancha: +0,5. Resta si es lupa, barra de monitor, bombilla a la vista o con batería.</li>
       <li><b>Opiniones:</b> número de opiniones y nota media; resta si las reseñas repiten fallos graves.</li>
       <li><b>Precio:</b> en «Para ti», casi pleno hasta 60 €, baja hasta 100 € y se hunde después. En el resto, 10 hasta 25 € y 2 desde 300 €.</li>
       <li><b>Color:</b> CRI (y R9 si se publica); resta si no llega a 5000 K.</li>
@@ -502,7 +502,7 @@ const ICON = {
   star: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>'
 };
 const kfmt = n => n >= 10000 ? Math.round(n/1000) + "k" : n >= 1000 ? (n/1000).toFixed(1).replace(".", ",") + "k" : String(n);
-const lmShort = d => d.lumens ? `${fmtN(d.lumens)} lm` : d.lmEst ? `~${fmtN(d.lmEst)} lm` : null;
+const lmShort = d => d.lumens ? `${fmtN(d.lumens)} lm` : d.lmEst ? `≈${fmtN(d.lmEst)} lm estim.` : null;
 function ring(sc){
   const c = 2*Math.PI*19;
   return `<svg class="ring" viewBox="0 0 46 46" role="img" aria-label="${sc} sobre 100"><circle class="disc" cx="23" cy="23" r="21"/><circle class="bg" cx="23" cy="23" r="19"/><circle class="fg" cx="23" cy="23" r="19" stroke-dasharray="${(sc/100*c).toFixed(1)} ${c.toFixed(1)}"/><text x="23" y="24">${sc}</text></svg>`;
@@ -510,7 +510,7 @@ function ring(sc){
 function metrics(d){
   const lm = lmShort(d);
   return `<div class="metrics">
-    <span class="m${lm ? "" : " no"}${d.lmCapped ? " sus" : ""}" title="${d.lmCapped ? `La ficha dice ${fmtN(d.lumens)} lm, pero con ${d.power} W lo creíble es ~${fmtN(d.lmCapped)} lm` : "Luz y consumo"}">${ICON.sun}${lm || "?"}${d.power ? ` · ${d.power} W` : ""}${d.lmCapped ? " ⚠" : ""}</span>
+    <span class="m${lm ? "" : " no"}${d.lmCapped ? " sus" : ""}" title="${d.lmCapped ? `La ficha dice ${fmtN(d.lumens)} lm, pero con ${d.power} W lo creíble es ~${fmtN(d.lmCapped)} lm` : d.lmEst ? "La marca no publica lúmenes: estimado por los vatios" : "Luz y consumo"}">${ICON.sun}${lm || "?"}${d.power ? ` · ${d.power} W` : ""}${d.lmCapped ? " ⚠" : ""}</span>
     ${d.battery ? `<span class="m" title="Funciona con batería">🔋</span>` : ""}
     <span class="m${d.cri ? "" : " no"}" title="Fidelidad de color (CRI)">${ICON.drop}${d.cri ? "CRI " + d.cri : "?"}</span>
     <span class="m${d.reviews ? "" : " no"}" title="Valoración">${ICON.star}${d.rating ? String(d.rating).replace(".", ",") : "?"}${d.reviews ? ` · ${kfmt(d.reviews)}` : ""}</span>

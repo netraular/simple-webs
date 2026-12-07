@@ -56,18 +56,32 @@ function scoreColor(d) {
 // Un LED de escritorio decente da ~80-110 lm/W. Si la ficha promete más de 120 lm/W,
 // se cuenta lo creíble (W × 100); si no publica vatios, sus lúmenes cuentan un 15 % menos.
 const LM_PER_W = 100;
+// Alimentada por USB (5 V): un cargador normal da 10-12 W como mucho (5 V × 2,4 A), así que
+// pasa de ~1200 lm no es creíble aunque la ficha lo diga. Un puerto USB de carga no cuenta.
+const USB_W = 12;
+function isUsbPowered(d) {
+  if (d.mount === "monitor") return true;          // las barras de monitor van todas por USB
+  const t = [d.name, d.summary, ...(d.pros || []), ...(d.cons || [])].join(" ").toLowerCase();
+  return /alimentaci[oó]n (por )?usb|por usb\b|usb 5 ?v|usb[- ]powered|(flexo|barra|pinza|luz|lamparita|l[aá]mpara(?: led)?)(?: de pinza| de escritorio)? usb/.test(t);
+}
 function effLumens(d) {
+  const usb = isUsbPowered(d);
+  const W = d.power_w && usb ? Math.min(d.power_w, USB_W) : d.power_w;
+  let e;
   if (d.lumens) {
     // las bombillas E27/E14/GU10 modernas sí llegan a 150-210 lm/W; los LED integrados rara vez pasan de 120
     const bulb = /\+|bombilla|\be27\b|\be14\b|\bgu10\b|solhetta|kajplats|lexman/i.test(d.name);
     const max = bulb ? 210 : 120, fair = bulb ? 160 : LM_PER_W;
-    if (d.power_w) return d.lumens > d.power_w * max ? { lm: d.power_w * fair, est: false, capped: true } : { lm: d.lumens, est: false };
-    return { lm: d.lumens * 0.85, est: false, unverified: true };
+    if (W) e = d.lumens > W * max ? { lm: W * fair, est: false, capped: true } : { lm: d.lumens, est: false };
+    else e = { lm: d.lumens * 0.85, est: false, unverified: true };
+  } else {
+    const ests = [];
+    if (d.lux) ests.push(d.lux * Math.pow((d.lux_cm || 45) / 100, 2) * 2.5);
+    if (W) ests.push(W * 60);
+    e = ests.length ? { lm: Math.max(...ests), est: true } : null;
   }
-  const ests = [];
-  if (d.lux) ests.push(d.lux * Math.pow((d.lux_cm || 45) / 100, 2) * 2.5);
-  if (d.power_w) ests.push(d.power_w * 60);
-  return ests.length ? { lm: Math.max(...ests), est: true } : null;
+  if (e && usb && e.lm > USB_W * LM_PER_W) e = { ...e, lm: USB_W * LM_PER_W, capped: !e.est, unverified: false, usb: true };
+  return e;
 }
 // Con batería: la luz suele ser más floja y baja al descargarse. El dueño prefiere enchufe.
 function isBattery(d) {
@@ -203,7 +217,7 @@ for (const [key, p] of byKey) {
     stores: p.stores, cri: p.cri, r9: p.r9,
     cct: p.cct_min != null && p.cct_max != null ? [p.cct_min, p.cct_max] : null,
     lumens: p.lumens, lmEst: e && e.est ? Math.round(e.lm / 50) * 50 : null,
-    lmCapped: e && e.capped ? Math.round(e.lm) : null, lmUnverified: !!(e && e.unverified), battery: isBattery(p), lux: p.lux, luxCm: p.lux_cm, power: p.power_w,
+    lmCapped: e && e.capped ? Math.round(e.lm) : null, lmUnverified: !!(e && e.unverified), battery: isBattery(p), usb: isUsbPowered(p), lmCapUsb: !!(e && e.usb), lux: p.lux, luxCm: p.lux_cm, power: p.power_w,
     headCm: p.head_cm, heads: p.heads, arm: p.arm || null, reach: p.reach_cm, mount: p.mount || null,
     dimmable: p.dimmable !== false, screen: !!(p.screen_friendly || p.mount === "monitor"), flicker: p.flicker_free ?? null,
     bareBulb: !!p.bare_bulb, magnifier: !!p.magnifier, diopters: p.diopters || null,

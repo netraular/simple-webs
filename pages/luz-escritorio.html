@@ -266,6 +266,9 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
   </div>
 </div>
 
+<section class="grid" id="list" aria-label="Lámparas"></section>
+<div class="morewrap"><button type="button" id="more" class="morebtn" hidden></button></div>
+
 <div class="more">
   <details>
     <summary>Qué mirar al comprar</summary>
@@ -347,6 +350,7 @@ const priceGeneral = p => clamp(10 - 8 * Math.log(p/25) / Math.log(300/25), 2, 1
 /* precio "para ti": casi pleno hasta 60 €, baja hasta 100 € y se hunde por encima */
 const priceTu = p => p <= 30 ? 10 : p <= 60 ? 10 - (p-30)/30 : p <= 100 ? 9 - (p-60)/40*4 : p <= 150 ? 5 - (p-100)/50*3.5 : 1;
 const PROFILES = {
+  all:      {name:"Todas", hint:"Todas las lámparas, sin filtros; puntuación equilibrada", price:priceGeneral, w:{color:.2,luz:.25,ajuste:.15,pantalla:.15,precio:.15,popular:.1}, f:{}},
   tu:       {name:"Para ti", hint:"Flexo de pinza sin batería, 1000+ lm y hasta 100 €; puntúa luz real, opiniones y precio (ideal < 60 €)", price:priceTu,
              f:{budget:100, type:"flexo", pinza:true, nobat:true, minlm:1000}, w:{luz:.35,popular:.2,precio:.25,color:.1,ajuste:.1,pantalla:0}},
   todo:     {name:"Todo en uno", hint:"Hasta 150 €, sin batería y 800+ lm; equilibrio entre color, luz, brazo, pantalla y precio", price:priceGeneral,
@@ -372,7 +376,7 @@ const scoreOf = (d, prof) => {
 
 const PAGE = 24;
 const NOFILTER = {budget:300, src:"", type:"", store:"", pinza:false, nobat:false, cri95:false, minlm:0, q:""};
-const state = {prof:"tu", sort:"score", ...NOFILTER, ...PROFILES.tu.f, limit:PAGE, picked:new Set()};
+const state = {prof:"all", sort:"score", ...NOFILTER, limit:PAGE, picked:new Set()};
 
 /* ---------- shapes ---------- */
 function shapeSVG(type, x, y, r, extra=""){

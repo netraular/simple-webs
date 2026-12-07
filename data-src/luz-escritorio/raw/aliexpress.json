@@ -1,0 +1,1819 @@
+{
+ "products": [
+  {
+   "name": "Flexo de pinza 10 W con brazo oscilante (Maintenance Tool Store)",
+   "brand": "Genérica",
+   "type": "flexo",
+   "price_eur": 16.39,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (Choice, envío gratis desde China, entrega 13-18 dic); 5.000+ vendidos; versión corta negra; la larga cuesta algo más",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010089262043.html",
+     "price": 16.39
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005011817675914.html",
+     "price": 18.39
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 10,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 1295,
+   "rating_source": "AliExpress",
+   "summary": "El flexo de pinza más vendido de AliExpress: 10 W, brazo de muelles y 3 tonos.",
+   "pros": [
+    "Muy popular (5.000+ ventas)",
+    "Brazo articulado con pinza",
+    "Barato"
+   ],
+   "cons": [
+    "Lúmenes y CRI no publicados",
+    "Alimentación USB 5 V"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005010089262043.html",
+    "https://es.aliexpress.com/item/1005011817675914.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S08a01e748918429ca791a8b5170152c7z.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "DBF flexo arquitecto de pinza 1 o 2 cabezales",
+   "brand": "DBF",
+   "type": "flexo",
+   "price_eur": 24.19,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (Choice, envío gratis desde China, entrega 13-18 dic); 1.000+ y 800+ vendidos en dos anuncios; 28,79 € el de doble cabezal",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005007398736675.html",
+     "price": 28.79
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005007329169877.html",
+     "price": 24.19
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 2,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.7,
+   "reviews": 310,
+   "rating_source": "AliExpress",
+   "summary": "Flexo de pinza con 1 o 2 cabezales en cuello de cisne y mando a distancia.",
+   "pros": [
+    "Doble cabezal opcional",
+    "Regulación continua y mando",
+    "Muy vendido"
+   ],
+   "cons": [
+    "Potencia y lúmenes sin publicar",
+    "Specs muy escasas"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005007398736675.html",
+    "https://es.aliexpress.com/item/1005007329169877.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6ed7d83867ef4c98972c0166a5e695f7y.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "newstyle flexo de pinza metálica doble cabezal",
+   "brand": "newstyle",
+   "type": "flexo",
+   "price_eur": 25.78,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (Choice, envío gratis desde China, entrega 13-18 dic); 1.000+ vendidos; precio variante doble cabezal blanca",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005012090102177.html",
+     "price": 25.78
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 2,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.7,
+   "reviews": 142,
+   "rating_source": "AliExpress",
+   "summary": "Pinza metálica con dos cabezales giratorios, 3 tonos y 10 niveles.",
+   "pros": [
+    "Doble cabezal",
+    "3 tonos y 10 niveles",
+    "1.000+ ventas"
+   ],
+   "cons": [
+    "Potencia y lúmenes no publicados",
+    "Sin CRI"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005012090102177.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S686f85bd1a284daea19b5e8fb11aefc9n.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "newstyle flexo de pinza 4 cabezales 24 W",
+   "brand": "newstyle",
+   "type": "flexo",
+   "price_eur": 49.21,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026: 49,21 € en el listado del anuncio original (485 vendidos); 54,99 € en la ficha newstyle Official Store (Choice, envío gratis desde China, entrega 13-18 dic; 900+ vendidos); 63,99 € con envío desde Polonia; variante 4 cabezales 24 W enchufe UE",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010064289746.html",
+     "price": 49.21
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010285234356.html",
+     "price": 54.99
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005012254276088.html",
+     "price": 63.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": 3000,
+   "cct_max": 6000,
+   "lumens": 2000,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 24,
+   "head_cm": null,
+   "heads": 4,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 242,
+   "rating_source": "AliExpress",
+   "summary": "Flexo de pinza de 4 cabezales y 24 W para iluminar un escritorio grande.",
+   "pros": [
+    "24 W y 2000 lm",
+    "4 cabezales orientables",
+    "Enchufe UE, temporizador"
+   ],
+   "cons": [
+    "2000 lm solo en un anuncio",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005010064289746.html",
+    "https://es.aliexpress.com/item/1005010285234356.html",
+    "https://es.aliexpress.com/item/1005012254276088.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S20b662872fc040f0bd18b757da4f69fbd.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "newstyle HY-003 flexo cuello de cisne 10 W Ra80",
+   "brand": "newstyle",
+   "type": "flexo",
+   "price_eur": 32.79,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha newstyle Official Store (Choice, envío gratis desde China, entrega 13-18 dic); 600+ y 254 vendidos en dos anuncios",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005011692628228.html",
+     "price": 33.39
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010273498115.html",
+     "price": 32.79
+    }
+   ],
+   "cri": 80,
+   "r9": null,
+   "cct_min": 3200,
+   "cct_max": 6500,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 10,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 110,
+   "rating_source": "AliExpress",
+   "summary": "Flexo de pinza con cuello de cisne de 66 LED, 10 W y 5 tonos.",
+   "pros": [
+    "5 tonos 3200-6500 K",
+    "Memoria al apagar",
+    "Pinza"
+   ],
+   "cons": [
+    "CRI 80",
+    "USB 5 V/2 A",
+    "Lúmenes no publicados"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005011692628228.html",
+    "https://es.aliexpress.com/item/1005010273498115.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1b1f0942bd9a4f4abccdab38818655bcX.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "newstyle flexo de pinza 2-3 cabezales 16 W",
+   "brand": "newstyle",
+   "type": "flexo",
+   "price_eur": 25.79,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha newstyle Official Store (Choice, envío gratis desde China, entrega 13-19 dic); 600+ vendidos el de 2 cabezales; 36,39 € el de 3",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010037267561.html",
+     "price": 25.79
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010795227757.html",
+     "price": 25.79
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005009796134496.html",
+     "price": 36.39
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 16,
+   "head_cm": null,
+   "heads": 2,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 151,
+   "rating_source": "AliExpress",
+   "summary": "Flexo de pinza con 2 o 3 cabezales de cuello de cisne, 16 W y 5 tonos.",
+   "pros": [
+    "16 W con 2-3 cabezales",
+    "5 tonos y 10 niveles",
+    "Versión con enchufe UE"
+   ],
+   "cons": [
+    "Lúmenes y CRI no publicados",
+    "Se anuncia «sin parpadeo» sin dato"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005010037267561.html",
+    "https://es.aliexpress.com/item/1005010795227757.html",
+    "https://es.aliexpress.com/item/1005009796134496.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S72af6f3664f043c0beddc294209fc60c5.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "NEWSTYLE flexo de pinza para monitor 1/2/3 cabezales",
+   "brand": "newstyle",
+   "type": "flexo",
+   "price_eur": 26.37,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha NEWSTYLE LED LIGHTING Store (Choice, envío gratis desde China, entrega 13-18 dic); 600+, 519 y 510 vendidos en tres anuncios; 29,19 € en ficha (2 cabezales USB), 26,37 € en listado",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005012089852843.html",
+     "price": 26.37
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005007009916202.html",
+     "price": 29.19
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010756113624.html",
+     "price": 27.19
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 2,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 71,
+   "rating_source": "AliExpress",
+   "summary": "Pinza para el borde de la mesa con 1, 2 o 3 cabezales de cuello de cisne.",
+   "pros": [
+    "Hasta 3 cabezales",
+    "Color ajustable",
+    "Barato"
+   ],
+   "cons": [
+    "Potencia y lúmenes no publicados",
+    "Specs escasas"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005012089852843.html",
+    "https://es.aliexpress.com/item/1005007009916202.html",
+    "https://es.aliexpress.com/item/1005010756113624.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2c7b2627a2e84dcfab1213b95b529e6bT.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "aiopp arquitecto 24 W con luz ambiental y autoatenuación",
+   "brand": "aiopp",
+   "type": "flexo",
+   "price_eur": 51.39,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha; 51,39 € con envío desde Europa; 64,83-66,69 € desde China (Choice, entrega 13-18 dic); 700+, 371 y 315 vendidos",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005008319431523.html",
+     "price": 51.39
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005005553113522.html",
+     "price": 64.83
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005007125836648.html",
+     "price": 66.69
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 24,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 168,
+   "rating_source": "AliExpress",
+   "summary": "Barra de arquitecto 24 W con pinza, sensor de autoatenuación y luz ambiental.",
+   "pros": [
+    "24 W, barra ancha",
+    "Autoatenuación por sensor",
+    "Envío desde Europa"
+   ],
+   "cons": [
+    "Lúmenes reales no publicados",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005008319431523.html",
+    "https://es.aliexpress.com/item/1005005553113522.html",
+    "https://es.aliexpress.com/item/1005007125836648.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S409c8dace73e494ebf7f820a636b038bk.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "aiopp arquitecto con pinza 4 modos de color",
+   "brand": "aiopp",
+   "type": "flexo",
+   "price_eur": 49.39,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (envío desde Alemania); 600+ vendidos; variante tipo A enchufe UE",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010149079948.html",
+     "price": 49.39
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 104,
+   "rating_source": "AliExpress",
+   "summary": "Lámpara de arquitecto con pinza y 4 modos de color, enviada desde Alemania.",
+   "pros": [
+    "Envío desde Alemania",
+    "Brazo de arquitecto",
+    "Enchufe UE"
+   ],
+   "cons": [
+    "Potencia y lúmenes no publicados",
+    "Sin CRI"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005010149079948.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S15444bd148fb4c7b9cb9e44aa0bf1d06t.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Mexllex arquitecto transformable 24 W 72 cm",
+   "brand": "Mexllex",
+   "type": "flexo",
+   "price_eur": 50.39,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (Choice, desde China; entrega estimada 15-20 ene); 219 vendidos",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005007139034153.html",
+     "price": 50.39
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 24,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 36,
+   "rating_source": "AliExpress",
+   "summary": "Arquitecto de pinza grande (28,2\") de 24 W con sensor de autoatenuación.",
+   "pros": [
+    "24 W, 230 V",
+    "Sensor de autoatenuación",
+    "Gran tamaño"
+   ],
+   "cons": [
+    "Pocas reseñas",
+    "Entrega lenta (enero)",
+    "Lúmenes no publicados"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005007139034153.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S35536b77f9bf4494854fb81ee77bab72S.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "super-cheese flexo de pinza doble cabezal",
+   "brand": "Genérica",
+   "type": "flexo",
+   "price_eur": 23.39,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (envío desde China, entrega 15-23 dic); 259 vendidos; precio 1 cabezal negro",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010153843849.html",
+     "price": 23.39
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 2,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.4,
+   "reviews": 43,
+   "rating_source": "AliExpress",
+   "summary": "Flexo de pinza de arquitecto con 1 o 2 cabezales y 3 tonos de luz.",
+   "pros": [
+    "1 o 2 cabezales",
+    "3 tonos",
+    "Barato"
+   ],
+   "cons": [
+    "Nota 4,4",
+    "Potencia y lúmenes no publicados"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005010153843849.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8aae51e102684b3cb3aa8ef8d8a1e85cp.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Barra de escritorio 120 cm espectro completo con pinza",
+   "brand": "Genérica",
+   "type": "flexo",
+   "price_eur": 59.81,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (Choice, desde China; entrega estimada 15-20 ene); 100 vendidos; variante 120 cm RGB",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010051031178.html",
+     "price": 59.81
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 120,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.6,
+   "reviews": null,
+   "rating_source": "AliExpress",
+   "summary": "Barra de 120 cm con pinza para iluminar escritorios dobles o varios monitores.",
+   "pros": [
+    "Barra de 120 cm",
+    "5 temperaturas de color",
+    "Espectro completo (anunciado)"
+   ],
+   "cons": [
+    "Potencia/lúmenes no publicados",
+    "Entrega lenta (enero)"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005010051031178.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scedc72f493124585bbf4913d1549e69eZ.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "HDSNH lámpara de trabajo 19\" brazo oscilante 117 LED",
+   "brand": "HDSNH",
+   "type": "hobby",
+   "price_eur": 65.69,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (envío desde China, entrega 15-23 dic); 1.000+ vendidos; elegir enchufe UE",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005007598556467.html",
+     "price": 65.69
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "ambos",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.7,
+   "reviews": 173,
+   "rating_source": "AliExpress",
+   "summary": "Lámpara de trabajo de brazo metálico de 19\" y luz bicolor, para uñas y manualidades.",
+   "pros": [
+    "117 LED, bicolor",
+    "Regulación 0-100 %",
+    "1.000+ ventas"
+   ],
+   "cons": [
+    "Pensada para estética",
+    "Lúmenes y CRI no publicados"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005007598556467.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1b70b9ef80284743910a7aa117e0ac8fv.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Baseus lámpara de pinza recargable (lectura)",
+   "brand": "Baseus",
+   "type": "flexo",
+   "price_eur": 12.27,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, listado (envío desde China); 5.000+ y 4.000+ vendidos en dos anuncios. Funciona con batería",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005006861795368.html",
+     "price": 12.27
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005005036874965.html",
+     "price": 13.78
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": null,
+   "rating_source": "AliExpress",
+   "summary": "Lamparita de pinza Baseus con batería y regulación táctil para leer.",
+   "pros": [
+    "Muy vendida",
+    "Regulación continua",
+    "Marca conocida"
+   ],
+   "cons": [
+    "Funciona con batería",
+    "Poca luz para trabajar",
+    "Specs no leídas (ficha bloqueada)"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005006861795368.html",
+    "https://es.aliexpress.com/item/1005005036874965.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S82b4e99f3fa84d5885897aab5b41c817U.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Flexo de pinza con aro LED y cuello de cisne USB",
+   "brand": "Genérica",
+   "type": "flexo",
+   "price_eur": 11.45,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, listado (Choice, desde China); 1.000+ vendidos",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005009384331140.html",
+     "price": 11.45
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": null,
+   "rating_source": "AliExpress",
+   "summary": "Aro LED con pinza y cuello de cisne, 3 tonos; para leer o uñas.",
+   "pros": [
+    "Muy barato",
+    "3 tonos",
+    "Pinza"
+   ],
+   "cons": [
+    "Potencia y lúmenes no publicados",
+    "Aro pequeño, USB"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005009384331140.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8ced40cdc06e4dbf932018bb2d9d745cr.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Arquitecto 24 W con pinza, autoatenuación y regulación continua",
+   "brand": "Genérica",
+   "type": "flexo",
+   "price_eur": 76.39,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, listado (desde China); 265 vendidos",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005009918546361.html",
+     "price": 76.39
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": 24,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.7,
+   "reviews": null,
+   "rating_source": "AliExpress",
+   "summary": "Barra de arquitecto de 24 W con pinza y sensor; alternativa más cara a la aiopp.",
+   "pros": [
+    "24 W",
+    "Autoatenuación",
+    "Regulación continua"
+   ],
+   "cons": [
+    "Más cara que la aiopp",
+    "Solo datos del listado"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005009918546361.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S90e8003fc83a4f3f8a92ca57442fc6bbe.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Flexo de pinza 360° cuello de cisne 3 tonos",
+   "brand": "Genérica",
+   "type": "flexo",
+   "price_eur": 24.99,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, listado (Choice, desde China); 362 vendidos; ficha bloqueada por captcha",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005009287239520.html",
+     "price": 24.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": null,
+   "rating_source": "AliExpress",
+   "summary": "Flexo de pinza con cuello de cisne y 3 tonos para estudio u oficina.",
+   "pros": [
+    "Pinza 360°",
+    "3 tonos regulables",
+    "4,9"
+   ],
+   "cons": [
+    "Potencia y lúmenes no publicados",
+    "Solo datos del listado"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005009287239520.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb89a79a08cc840929b3ac0be6b3e93e8b.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Lámpara lupa 72 LED 8X/10X USB",
+   "brand": "Genérica",
+   "type": "hobby",
+   "price_eur": 21.99,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha Optimization Synthesis Store (Choice, envío gratis desde China, entrega 13-18 dic); 5.000+ vendidos; versión corta blanca",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005006784595206.html",
+     "price": 21.99
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005006123458934.html",
+     "price": 23.79
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 1138,
+   "rating_source": "AliExpress",
+   "summary": "La lámpara lupa más vendida: anillo de 72 LED y lente 8X o 10X.",
+   "pros": [
+    "1.138 valoraciones, 4,9",
+    "3 tonos de luz",
+    "Barata"
+   ],
+   "cons": [
+    "USB, potencia no publicada",
+    "Lente de plástico probable"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005006784595206.html",
+    "https://es.aliexpress.com/item/1005006123458934.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa636cf6d36e9473bb0a66e15abbc29d17.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Lupa con luz y pinza 5X/10X 28/56 LED",
+   "brand": "Genérica",
+   "type": "hobby",
+   "price_eur": 13.89,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (Choice, envío gratis desde China, entrega 13-18 dic); 3.000+ vendidos; precio 5X 28 LED",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005012308536457.html",
+     "price": 13.89
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 670,
+   "rating_source": "AliExpress",
+   "summary": "Lupa de pinza con cuello de cisne, 3 tonos y 10 niveles; 5X o 10X.",
+   "pros": [
+    "670 valoraciones, 4,9",
+    "10 niveles de brillo",
+    "Muy barata"
+   ],
+   "cons": [
+    "Lente pequeña",
+    "Potencia no publicada"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005012308536457.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S08b843c6a19e4867a1e81dac81bf27cdg.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Lámpara lupa de brazo largo 3 secciones 3X",
+   "brand": "Genérica",
+   "type": "hobby",
+   "price_eur": 24.16,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (Choice, envío gratis desde China, entrega 13-18 dic); 900+ vendidos; precio versión 2 tramos 370 mm",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005009233075913.html",
+     "price": 24.16
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": 4.5,
+   "reviews": 180,
+   "rating_source": "AliExpress",
+   "summary": "Lupa 3X con brazo metálico de 3 tramos y luz de 3 tonos para soldar o reparar.",
+   "pros": [
+    "Brazo largo metálico",
+    "3 tonos de luz",
+    "900+ ventas"
+   ],
+   "cons": [
+    "Solo 3X",
+    "Potencia no publicada"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005009233075913.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S88ef4668c06a433a8fd43f909d0ea209N.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Lámpara lupa con brazo articulado y pinza T004",
+   "brand": "Genérica",
+   "type": "hobby",
+   "price_eur": 24.19,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha Dropshipping Factory Sales Store (Choice, envío gratis desde China, entrega 13-18 dic); 228 vendidos; variante 27 cm negra",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005012588767646.html",
+     "price": 24.19
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "articulado",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 40,
+   "rating_source": "AliExpress",
+   "summary": "Lupa de arquitecto con pinza, 3 tonos y regulación continua para precisión.",
+   "pros": [
+    "Brazo articulado",
+    "Regulación continua",
+    "Barata"
+   ],
+   "cons": [
+    "Aumento no publicado",
+    "Pocas reseñas"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005012588767646.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf5b8f8cf56a9425e8cd029f606b6680bC.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Lupa 10X de escritorio con luz LED 3 tonos",
+   "brand": "Genérica",
+   "type": "hobby",
+   "price_eur": 12.49,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, listado (Choice, desde China); 800+ vendidos",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010453336043.html",
+     "price": 12.49
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "cuello-flexible",
+   "reach_cm": null,
+   "mount": "pinza",
+   "dimmable": true,
+   "screen_friendly": false,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": true,
+   "diopters": null,
+   "rating": 4.8,
+   "reviews": null,
+   "rating_source": "AliExpress",
+   "summary": "Lupa 10X con luz de 3 tonos para leer, pintar y trabajos de cerca.",
+   "pros": [
+    "10X",
+    "3 tonos",
+    "Muy barata"
+   ],
+   "cons": [
+    "Specs solo del listado",
+    "Potencia no publicada"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005010453336043.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S63c2a984e93b42bf89499a0f52302c43f.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "FEICAN barra de monitor 30 cm USB",
+   "brand": "FEICAN",
+   "type": "barra",
+   "price_eur": 7.99,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha FEICAN Lighting Store (Choice, envío gratis desde China, entrega 13-18 dic); 10.000+, 5.000+ y 3.000+ vendidos en tres anuncios; precio 30 cm sin RGB",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005009582350684.html",
+     "price": 7.99
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005011743097337.html",
+     "price": 8.29
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010528821357.html",
+     "price": 9.19
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 30,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 1656,
+   "rating_source": "AliExpress",
+   "summary": "La barra de monitor más vendida: 30 cm, USB y táctil, con RGB opcional.",
+   "pros": [
+    "10.000+ ventas, 4,9",
+    "Precio mínimo",
+    "RGB trasero opcional"
+   ],
+   "cons": [
+    "Solo 30 cm",
+    "Poca luz (<250 lm, ficha)",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005009582350684.html",
+    "https://es.aliexpress.com/item/1005011743097337.html",
+    "https://es.aliexpress.com/item/1005010528821357.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9ab9627dfe674005afbbc82b4c3f949eF.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "GGBEE barra de monitor 33/50 cm USB",
+   "brand": "GGBEE",
+   "type": "barra",
+   "price_eur": 7.67,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (Choice, envío gratis desde China, entrega 13-18 dic); 3.000+ (50 cm, 12,99 €) y 1.000+ (33 cm, 7,67 €) vendidos",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005006904605256.html",
+     "price": 12.99
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005006737612429.html",
+     "price": 7.67
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 50,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.8,
+   "reviews": 411,
+   "rating_source": "AliExpress",
+   "summary": "Barra de monitor barata de 33 o 50 cm, USB, con regulación continua.",
+   "pros": [
+    "50 cm por 13 €",
+    "Regulación continua",
+    "Muy vendida"
+   ],
+   "cons": [
+    "Lúmenes y CRI no publicados",
+    "USB 5 V"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005006904605256.html",
+    "https://es.aliexpress.com/item/1005006737612429.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5814c0acf6004615bea3a8197c32321bv.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "KEMIGLEAM DT02-1P barra de monitor con mando",
+   "brand": "KEMIGLEAM",
+   "type": "barra",
+   "price_eur": 33.99,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha KEMIGLEAM Store (Choice, envío gratis desde China, entrega 13-18 dic); 900+ vendidos",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005013205560233.html",
+     "price": 33.99
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005012587576183.html",
+     "price": 34.39
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 106,
+   "rating_source": "AliExpress",
+   "summary": "Barra de monitor de marca KEMIGLEAM con mando inalámbrico.",
+   "pros": [
+    "Mando inalámbrico",
+    "Tienda de marca",
+    "900+ ventas"
+   ],
+   "cons": [
+    "Longitud y lúmenes no publicados",
+    "CRI no publicado"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005013205560233.html",
+    "https://es.aliexpress.com/item/1005012587576183.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdbcf969c027c4fc29fdc59e4a52ae254Y.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "RYSJM barra de monitor recta/curva con RGB",
+   "brand": "RYSJM",
+   "type": "barra",
+   "price_eur": 25.39,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (Choice, envío gratis desde China, entrega 14-19 dic); 700+ vendidos; variante recta 7 colores",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005006860813405.html",
+     "price": 25.39
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 122,
+   "rating_source": "AliExpress",
+   "summary": "Barra para monitor plano o curvo con luz trasera RGB y regulación gradual.",
+   "pros": [
+    "Para monitor curvo",
+    "RGB trasero",
+    "4,9 con 122 reseñas"
+   ],
+   "cons": [
+    "Lúmenes y CRI no publicados",
+    "Orientada a gaming"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005006860813405.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S5c334b878516405a9ce451d3b422e5d9D.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Xiaomi Mijia Monitor Light Bar 1S",
+   "brand": "Xiaomi",
+   "type": "barra",
+   "price_eur": 64.99,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha MIJIA Smart-Technology Store (envío desde China, entrega 14-19 dic); 600+ vendidos; versión china; 64,99-74,99 € según anuncio",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010348460388.html",
+     "price": 74.99
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005009037072995.html",
+     "price": 72.69
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005009719203217.html",
+     "price": 64.99
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 94,
+   "rating_source": "AliExpress",
+   "summary": "Sucesora de la barra Xiaomi: mando inalámbrico y alto CRI; versión china.",
+   "pros": [
+    "Xiaomi, mando inalámbrico",
+    "Alto CRI (anunciado)",
+    "Sin reflejos en pantalla"
+   ],
+   "cons": [
+    "Versión china (app/idioma)",
+    "Specs no publicadas en la ficha"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005010348460388.html",
+    "https://es.aliexpress.com/item/1005009037072995.html",
+    "https://es.aliexpress.com/item/1005009719203217.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sda716a8e8f614450ab800104fc376f3dw.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Yeelight Screen Light Bar Pro (RGB, Mi Home)",
+   "brand": "Yeelight",
+   "type": "barra",
+   "price_eur": 76.69,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha Youpin On-line Store (envío desde China); 1.000+ y 331 vendidos en dos anuncios",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005006863686997.html",
+     "price": 83.39
+    },
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005009304796568.html",
+     "price": 76.69
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 177,
+   "rating_source": "AliExpress",
+   "summary": "Barra Yeelight Pro con luz trasera RGB y control por app Mi Home, Alexa y Google.",
+   "pros": [
+    "Marca conocida",
+    "RGB trasero y app",
+    "1.000+ ventas"
+   ],
+   "cons": [
+    "Más cara que en otras tiendas",
+    "Specs no publicadas en la ficha"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005006863686997.html",
+    "https://es.aliexpress.com/item/1005009304796568.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S70c6a1d9d0d148fba588e2a570b5d671c.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "LYMAX L1 Plus barra de monitor con mando",
+   "brand": "LYMAX",
+   "type": "barra",
+   "price_eur": 35.24,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (Choice, envío gratis desde China, entrega 13-18 dic); 1.000+ vendidos; variante L1 Plus",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005009462480479.html",
+     "price": 35.24
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.8,
+   "reviews": 232,
+   "rating_source": "AliExpress",
+   "summary": "Barra de monitor Lymax (ecosistema Youpin) con mando inalámbrico.",
+   "pros": [
+    "Mando inalámbrico",
+    "232 reseñas, 4,8",
+    "Precio medio"
+   ],
+   "cons": [
+    "Lúmenes y CRI no publicados"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005009462480479.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdd96fe577d004c0d9c6fa23469f0192fm.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "VENUSWING barra de monitor RGB ritmo musical",
+   "brand": "VENUSWING",
+   "type": "barra",
+   "price_eur": 37.39,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha VENUSWING Store (Choice, entrega 14-19 dic); 500+ vendidos; desde 13,29 € la versión de portátil 18 cm, ~37 € la de monitor (listado)",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005009194082026.html",
+     "price": 37.39
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.9,
+   "reviews": 88,
+   "rating_source": "AliExpress",
+   "summary": "Barra de monitor con luz trasera RGB que sigue la música; para gaming.",
+   "pros": [
+    "RGB con ritmo musical",
+    "Versión para portátil",
+    "4,9"
+   ],
+   "cons": [
+    "Enfocada a decoración",
+    "Lúmenes y CRI no publicados"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005009194082026.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S1a86a23b05a8469ebbc7da95e5e8cf18U.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Mzvul barra de monitor curva USB",
+   "brand": "Mzvul",
+   "type": "barra",
+   "price_eur": 28.39,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, ficha (Choice, envío gratis desde China, entrega 13-18 dic); 173 vendidos; variante con RGB",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005008993422841.html",
+     "price": 28.39
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": null,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.6,
+   "reviews": 17,
+   "rating_source": "AliExpress",
+   "summary": "Barra para monitores curvos, sin reflejos, con regulación continua.",
+   "pros": [
+    "Para monitor curvo",
+    "Luz arriba y abajo",
+    "RGB opcional"
+   ],
+   "cons": [
+    "Pocas reseñas",
+    "Specs no publicadas"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005008993422841.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf1fd1fd04e424a549cd1e2e3ec1af08ck.jpg",
+   "confidence": "baja"
+  },
+  {
+   "name": "Barra de monitor 44 cm con RGB trasero",
+   "brand": "Genérica",
+   "type": "barra",
+   "price_eur": 8.34,
+   "price_confidence": "media",
+   "price_note": "AliExpress 7/12/2026, listado (Choice, desde China); 1.000+ vendidos",
+   "stores": [
+    {
+     "s": "AliExpress",
+     "u": "https://es.aliexpress.com/item/1005010452357827.html",
+     "price": 8.34
+    }
+   ],
+   "cri": null,
+   "r9": null,
+   "cct_min": null,
+   "cct_max": null,
+   "lumens": null,
+   "lux": null,
+   "lux_cm": null,
+   "power_w": null,
+   "head_cm": 44,
+   "heads": 1,
+   "arm": "ninguno",
+   "reach_cm": null,
+   "mount": "monitor",
+   "dimmable": true,
+   "screen_friendly": true,
+   "flicker_free": null,
+   "bare_bulb": false,
+   "magnifier": false,
+   "diopters": null,
+   "rating": 4.6,
+   "reviews": null,
+   "rating_source": "AliExpress",
+   "summary": "Barra de monitor de 44 cm muy barata con regulación continua y RGB.",
+   "pros": [
+    "44 cm por 8 €",
+    "RGB trasero",
+    "1.000+ ventas"
+   ],
+   "cons": [
+    "Solo datos del listado",
+    "Lúmenes y CRI no publicados"
+   ],
+   "spec_urls": [
+    "https://es.aliexpress.com/item/1005010452357827.html"
+   ],
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8e748d0848aa42c4905878b1c9fc485dh.png",
+   "confidence": "baja"
+  }
+ ],
+ "extra_offers": [
+  {
+   "name": "Xiaomi Mi Smart LED Desk Lamp Pro",
+   "s": "AliExpress",
+   "u": "https://es.aliexpress.com/item/1005012170970645.html",
+   "price": 99.99
+  },
+  {
+   "name": "Xiaomi Mi LED Desk Lamp 1S",
+   "s": "AliExpress",
+   "u": "https://es.aliexpress.com/item/33031924114.html",
+   "price": 49.39
+  },
+  {
+   "name": "Vention PDAB0",
+   "s": "AliExpress",
+   "u": "https://es.aliexpress.com/item/1005010398489850.html",
+   "price": 35.59
+  }
+ ],
+ "notes": [
+  "AliExpress (es.aliexpress.com) 7/12/2026: 25 búsquedas leídas con curl normal y cookie de España (ordenadas por más vendidos: flexo-led, lampara-escritorio-led, arquitecto, monitor-light-bar, barra-luz-monitor, doble cabezal, 24w, lupa, ra95, pinza y marcas Xiaomi/Mijia/Yeelight/Baseus/Quntis). Tras ~25 peticiones seguidas devolvió un reto (punish) unos minutos; luego volvió a funcionar.",
+  "Las fichas se cargan por JavaScript: leídas 38 con Byparr (precio, valoraciones, ventas, variantes, 3-6 atributos y a veces el 'resumen IA'). 6 fichas (casi todas al final de la tanda) devolvieron un captcha deslizante, no resuelto: Baseus de pinza, Mijia 1S lámpara, aro LED, flexo 360°, arquitecto 24 W de 76 € y un anuncio NEWSTYLE; para esas se usan los datos del listado. Tavily extract no devolvió contenido.",
+  "Las fichas de AliExpress casi nunca dan lúmenes, CRI ni Kelvin: el atributo 'Flujo luminoso 249-2000' es un rango de categoría y no se ha usado como dato. Solo se anotan lúmenes cuando el título los da (newstyle 24 W: 2000 lm, ~83 lm/W, plausible). Confianza de specs baja en casi todo.",
+  "Ventas ('N vendidos') y envío en price_note; 'reviews' = nº de valoraciones del JSON-LD de la ficha (null si solo hay listado). La mayoría son Choice con envío gratis desde China y entrega estimada 13-18 dic; aiopp (desde Europa/Alemania) y newstyle 24 W (desde Polonia) salen de almacén europeo.",
+  "Fusionados anuncios del mismo producto/vendedor (mismas fotos o mismo modelo): se listan varias URLs en 'stores'. Yeelight Screen Light Bar Pro con RGB puede ser la generación anterior a la 'Yeelight Libra 2 (Monitor Light Bar Pro)' del catálogo; la Mijia Monitor Light Bar 1S es un modelo nuevo (no la Mi Monitor Light Bar original). Si se consideran el mismo, mover a extra_offers.",
+  "Vistos y no incluidos por pocas ventas (<20): Mijia lámpara 1S Ra95 mejorada (77 €), Mijia 2026 de 60 cm Ra97 (74 €), GONEO 12 W Ra90 (34 €). Las búsquedas de Lepro, Ugreen y Lymax cayeron en el bloqueo temporal (Lymax L1 Plus salió por otra búsqueda); en la de Quntis no apareció ningún producto Quntis. Excluidas lámparas a pilas AAA, de mesita, decorativas, lupas de mano y de cabeza."
+ ]
+}

@@ -18,6 +18,13 @@ de lo que había a la venta ese día.
   - Carrefour cortó el acceso tras 42 de 60 páginas de su categoría de flexos.
   - Worten cerró la venta online en la península y Baleares; solo queda Worten Canarias.
   - Obramat no vende lámparas de escritorio.
+- `raw/aliexpress.json` (7 dic 2026) — lámparas populares de AliExpress: 32 nuevas (flexos,
+  barras de monitor y lupas) y ofertas de Xiaomi y Vention ya catalogadas. Búsquedas con
+  `curl` y cookie de España; fichas a través de Byparr. 6 fichas pidieron un captcha de
+  deslizar y se rellenaron con los datos del listado. Casi nunca publican lúmenes, CRI ni
+  Kelvin (el atributo "Flujo luminoso 249-2000" es un rango de categoría y no se usa):
+  confianza baja. Popularidad por opiniones o, si no hay, vendidos ÷ 10; su nota media se
+  rebaja 0,4 porque casi todas marcan 4,9.
 - `reviews/*.json` — opiniones revisadas a fondo para los candidatos de menos de 100 €
   (Amazon, Reddit, YouTube, blogs): veredicto, quejas repetidas, mediciones independientes.
 - `images.json` — enlace a la foto principal de cada ficha (`fetch-images.mjs`); la

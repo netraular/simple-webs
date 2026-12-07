@@ -124,7 +124,9 @@ function scorePopular(d) {
   const n = d.reviews || (soldCount(d) ? soldCount(d) / 10 : 0);
   if (!n) return 2.5;                              // sin opiniones publicadas: poco contrastada
   let s = 0.5 + 2 * Math.log10(n);                 // 10 → 2,5 · 100 → 4,5 · 1000 → 6,5 · 10 000 → 8,5
-  if (d.rating != null) s += (d.rating - 4.5) * 3;
+  // en AliExpress casi todo tiene 4,8-4,9: se descuentan 0,4 para que 4,9 valga como un 4,5 de Amazon
+  const rating = d.rating != null && /aliexpress/i.test(d.rating_source || "") ? d.rating - 0.4 : d.rating;
+  if (rating != null) s += (rating - 4.5) * 3;
   return clamp(s, 1);
 }
 function scorePantalla(d) {

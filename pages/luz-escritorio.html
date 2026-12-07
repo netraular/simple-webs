@@ -351,8 +351,8 @@ const priceGeneral = p => clamp(10 - 8 * Math.log(p/25) / Math.log(300/25), 2, 1
 const priceTu = p => p <= 30 ? 10 : p <= 60 ? 10 - (p-30)/30 : p <= 100 ? 9 - (p-60)/40*4 : p <= 150 ? 5 - (p-100)/50*3.5 : 1;
 const PROFILES = {
   all:      {name:"Todas", hint:"Todas las lámparas, sin filtros; puntuación equilibrada", price:priceGeneral, w:{color:.2,luz:.25,ajuste:.15,pantalla:.15,precio:.15,popular:.1}, f:{}},
-  tu:       {name:"Para ti", hint:"Flexo de pinza sin batería, 1000+ lm y hasta 100 €; puntúa luz real, opiniones y precio (ideal < 60 €)", price:priceTu,
-             f:{budget:100, type:"flexo", pinza:true, nobat:true, minlm:1000}, w:{luz:.35,popular:.2,precio:.25,color:.1,ajuste:.1,pantalla:0}},
+  tu:       {name:"Para ti", hint:"Flexo LED integrado de pinza sin batería, 1000+ lm y hasta 100 €; puntúa luz real, opiniones y precio (ideal < 60 €)", price:priceTu,
+             f:{budget:100, src:"led", type:"flexo", pinza:true, nobat:true, minlm:1000}, w:{luz:.35,popular:.2,precio:.25,color:.1,ajuste:.1,pantalla:0}},
   todo:     {name:"Todo en uno", hint:"Hasta 150 €, sin batería y 800+ lm; equilibrio entre color, luz, brazo, pantalla y precio", price:priceGeneral,
              f:{budget:150, nobat:true, minlm:800}, w:{color:.2,luz:.25,ajuste:.15,pantalla:.15,precio:.15,popular:.1}},
   mini:     {name:"Miniaturas", hint:"Hasta 150 €, sin batería y CRI 95+; color fiel y mucha luz por encima de todo", price:priceGeneral,

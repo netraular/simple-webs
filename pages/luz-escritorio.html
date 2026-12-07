@@ -180,7 +180,7 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
 .ph.sm{width:64px;height:64px;border-radius:10px;flex:none}.ph.sm .ph-ic{width:22px;height:22px}
 
 /* ---- filtros ---- */
-.filters{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:-4px 0 16px}
+.filters{flex-basis:100%;display:flex;flex-wrap:wrap;gap:10px 12px;align-items:center;padding:12px 14px;background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
 .seg.sm button{padding:6px 12px;font-size:13px}
 .chipf{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 13px;font-weight:600;font-size:13px;color:var(--mute);cursor:pointer}
 .chipf[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
@@ -188,7 +188,6 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
 .fbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;cursor:pointer}
 .fbtn[aria-expanded=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .fbtn .n{background:var(--accent);color:#fff;border-radius:999px;font-size:11px;padding:0 6px;line-height:17px}
-.fpanel{flex-basis:100%;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding-top:4px}
 
 @media (max-width:900px){
   .podium{grid-template-columns:1fr 1fr}.pick.first{grid-column:1/-1}
@@ -248,30 +247,24 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
     </select>
   </label>
   <label class="ctl">Hasta <input type="range" id="budget" min="20" max="300" step="5"><output id="budget-out"></output></label>
+  <button type="button" class="fbtn" id="fbtn" aria-expanded="false" aria-controls="fpanel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 5h18M6 12h12M10 19h4"/></svg>Filtros<span class="n" id="fcount" hidden></span></button>
   <span class="count" id="count" aria-live="polite"></span>
-</div>
-
-<div class="filters" role="group" aria-label="Filtros">
-  <div class="seg sm" role="group" aria-label="Fuente de luz" id="f-src">
-    <button type="button" data-v="" aria-pressed="true">Todas</button><button type="button" data-v="led" aria-pressed="false">LED integrado</button><button type="button" data-v="bulb" aria-pressed="false">Con bombilla</button>
-  </div>
-  <div class="seg sm" role="group" aria-label="Tipo" id="f-type"></div>
-  <button type="button" class="chipf" data-flag="pinza" aria-pressed="false">Con pinza</button>
-  <button type="button" class="chipf" data-flag="nobat" aria-pressed="false">Sin batería</button>
-  <button type="button" class="chipf" data-flag="cri95" aria-pressed="false">CRI 95+</button>
-  <label class="ctl" title="Lúmenes creíbles: si la ficha exagera para sus vatios, cuenta lo creíble; sin dato, el estimado">Luz mín.
-    <select id="minlm"><option value="0">Cualquiera</option><option value="500">500+ lm</option><option value="800">800+ lm</option><option value="1000">1000+ lm</option><option value="1500">1500+ lm</option><option value="2000">2000+ lm</option></select>
-  </label>
-  <button type="button" class="fbtn" id="fbtn" aria-expanded="false" aria-controls="fpanel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 5h18M6 12h12M10 19h4"/></svg>Tienda o modelo<span class="n" id="fcount" hidden></span></button>
-  <button type="button" class="chipf clear" id="fclear" hidden>✕ Quitar filtros</button>
-  <div class="fpanel" id="fpanel" hidden>
+  <div class="filters" id="fpanel" role="group" aria-label="Filtros" hidden>
+    <div class="seg sm" role="group" aria-label="Fuente de luz" id="f-src">
+      <button type="button" data-v="" aria-pressed="true">Todas</button><button type="button" data-v="led" aria-pressed="false">LED integrado</button><button type="button" data-v="bulb" aria-pressed="false">Con bombilla</button>
+    </div>
+    <div class="seg sm" role="group" aria-label="Tipo" id="f-type"></div>
+    <button type="button" class="chipf" data-flag="pinza" aria-pressed="false">Con pinza</button>
+    <button type="button" class="chipf" data-flag="nobat" aria-pressed="false">Sin batería</button>
+    <button type="button" class="chipf" data-flag="cri95" aria-pressed="false">CRI 95+</button>
+    <label class="ctl" title="Lúmenes creíbles: si la ficha exagera para sus vatios, cuenta lo creíble; sin dato, el estimado">Luz mín.
+      <select id="minlm"><option value="0">Cualquiera</option><option value="500">500+ lm</option><option value="800">800+ lm</option><option value="1000">1000+ lm</option><option value="1500">1500+ lm</option><option value="2000">2000+ lm</option></select>
+    </label>
     <label class="ctl">Tienda <select id="store"><option value="">Todas</option></select></label>
     <label class="ctl search"><span class="sr">Buscar</span><input type="search" id="q" placeholder="Buscar marca o modelo" autocomplete="off"></label>
+    <button type="button" class="chipf clear" id="fclear" hidden>✕ Quitar filtros</button>
   </div>
 </div>
-
-<section class="grid" id="list" aria-label="Lámparas"></section>
-<div class="morewrap"><button type="button" id="more" class="morebtn" hidden></button></div>
 
 <div class="more">
   <details>
@@ -354,10 +347,14 @@ const priceGeneral = p => clamp(10 - 8 * Math.log(p/25) / Math.log(300/25), 2, 1
 /* precio "para ti": casi pleno hasta 60 €, baja hasta 100 € y se hunde por encima */
 const priceTu = p => p <= 30 ? 10 : p <= 60 ? 10 - (p-30)/30 : p <= 100 ? 9 - (p-60)/40*4 : p <= 150 ? 5 - (p-100)/50*3.5 : 1;
 const PROFILES = {
-  tu:       {name:"Para ti", hint:"Mucha luz real (lúmenes y vatios), popular y barata (ideal < 60 €). Sin batería mejor", price:priceTu, w:{luz:.35,popular:.2,precio:.25,color:.1,ajuste:.1,pantalla:0}},
-  todo:     {name:"Todo en uno", hint:"Equilibrio entre color, luz, brazo, pantalla y precio", price:priceGeneral, w:{color:.2,luz:.25,ajuste:.15,pantalla:.15,precio:.15,popular:.1}},
-  mini:     {name:"Miniaturas", hint:"Color fiel y mucha luz por encima de todo", price:priceGeneral, w:{color:.35,luz:.25,ajuste:.2,pantalla:.05,precio:.1,popular:.05}},
-  pantalla: {name:"Ordenador y estudio", hint:"Sin reflejos en el monitor y cómoda para leer", price:priceGeneral, w:{color:.1,luz:.15,ajuste:.15,pantalla:.35,precio:.15,popular:.1}}
+  tu:       {name:"Para ti", hint:"Flexo de pinza sin batería, 1000+ lm y hasta 100 €; puntúa luz real, opiniones y precio (ideal < 60 €)", price:priceTu,
+             f:{budget:100, type:"flexo", pinza:true, nobat:true, minlm:1000}, w:{luz:.35,popular:.2,precio:.25,color:.1,ajuste:.1,pantalla:0}},
+  todo:     {name:"Todo en uno", hint:"Hasta 150 €, sin batería y 800+ lm; equilibrio entre color, luz, brazo, pantalla y precio", price:priceGeneral,
+             f:{budget:150, nobat:true, minlm:800}, w:{color:.2,luz:.25,ajuste:.15,pantalla:.15,precio:.15,popular:.1}},
+  mini:     {name:"Miniaturas", hint:"Hasta 150 €, sin batería y CRI 95+; color fiel y mucha luz por encima de todo", price:priceGeneral,
+             f:{budget:150, nobat:true, cri95:true}, w:{color:.35,luz:.25,ajuste:.2,pantalla:.05,precio:.1,popular:.05}},
+  pantalla: {name:"Ordenador y estudio", hint:"Hasta 150 €, sin batería y 500+ lm; sin reflejos en el monitor y cómoda para leer", price:priceGeneral,
+             f:{budget:150, nobat:true, minlm:500}, w:{color:.1,luz:.15,ajuste:.15,pantalla:.35,precio:.15,popular:.1}}
 };
 const CRIT = [["luz","Luz"],["popular","Opiniones"],["precio","Precio"],["color","Color"],["ajuste","Ajuste"],["pantalla","Pantalla"]];
 
@@ -374,7 +371,8 @@ const scoreOf = (d, prof) => {
 };
 
 const PAGE = 24;
-const state = {prof:"tu", sort:"score", budget:100, src:"", type:"", store:"", pinza:false, nobat:false, cri95:false, minlm:0, q:"", limit:PAGE, picked:new Set()};
+const NOFILTER = {budget:300, src:"", type:"", store:"", pinza:false, nobat:false, cri95:false, minlm:0, q:""};
+const state = {prof:"tu", sort:"score", ...NOFILTER, ...PROFILES.tu.f, limit:PAGE, picked:new Set()};
 
 /* ---------- shapes ---------- */
 function shapeSVG(type, x, y, r, extra=""){
@@ -390,21 +388,24 @@ function ranked(prof){
   return DATA.map(d => ({d, sc:scoreOf(d,prof)})).sort((a,b) => b.sc - a.sc || a.d.price - b.d.price);
 }
 function renderOverview(){
-  const r = ranked(state.prof);
+  const r = filtered();
+  if (!r.length) { $("#podium").innerHTML = `<p class="empty">Ninguna lámpara cumple los filtros.</p>`; return; }
 
   const first = r[0].d, list = r.map(x => x.d);
   let picks;
   if (state.prof === "tu") {
-    const second = list.find(d => d.id !== first.id && d.price <= 60) || r[1].d;
-    const third = list.filter(d => d.id !== first.id && d.id !== second.id && d.price <= 100 && d.s.popular >= 5)
-      .sort((a,b) => b.s.luz - a.s.luz || scoreOf(b,"tu") - scoreOf(a,"tu"))[0] || r[2].d;
+    const second = list.find(d => d.id !== first.id && d.price <= 60) || list[1];
+    const third = list.filter(d => d.id !== first.id && d.id !== second?.id && d.price <= 100 && d.s.popular >= 5)
+      .sort((a,b) => b.s.luz - a.s.luz || scoreOf(b,"tu") - scoreOf(a,"tu"))[0] || list.find(d => d.id !== first.id && d.id !== second?.id);
     picks = [[first, "La recomendada", "first"], [second, first.price <= 60 ? "Otra buena por menos de 60 €" : "La mejor por menos de 60 €", ""], [third, "La más potente por menos de 100 €", ""]];
   } else {
-    const second = list.find(d => d.id !== first.id && d.price < 100) || r[1].d;
+    const second = list.find(d => d.id !== first.id && d.price < 100) || list[1];
     const alt = state.prof === "pantalla" ? "mini" : "pantalla";
-    const third = ranked(alt).map(x=>x.d).find(d => d.id !== first.id && d.id !== second.id);
-    picks = [[first, "La recomendada", "first"], [second, second.price < 100 ? "Mejor por menos de 100 €" : "Segunda opción", ""], [third, alt === "mini" ? "Mejor para pintar" : "Más cómoda con el ordenador", ""]];
+    const ids = new Set(list.map(d => d.id));
+    const third = ranked(alt).map(x=>x.d).find(d => ids.has(d.id) && d.id !== first.id && d.id !== second?.id);
+    picks = [[first, "La recomendada", "first"], [second, second?.price < 100 ? "Mejor por menos de 100 €" : "Segunda opción", ""], [third, alt === "mini" ? "Mejor para pintar" : "Más cómoda con el ordenador", ""]];
   }
+  picks = picks.filter(([d]) => d);
   $("#podium").innerHTML = picks.map(([d,tag,cls]) => `
     <article class="pick ${cls}">
       ${photo(d)}
@@ -566,9 +567,9 @@ function renderCbar(){
   $("#cbar-txt").textContent = n === 1 ? "1 elegida · elige otra" : `${n} elegidas`;
   $("#cbar-go").disabled = n < 2;
   document.querySelectorAll("[data-pick]").forEach(b => { b.disabled = !state.picked.has(b.dataset.pick) && n >= 3; });
-  const f = [state.store, state.q].filter(Boolean).length;
+  const f = [state.src, state.type, state.pinza, state.nobat, state.cri95, state.minlm, state.store, state.q].filter(Boolean).length;
   $("#fcount").hidden = !f; $("#fcount").textContent = f;
-  $("#fclear").hidden = ![state.src, state.type, state.pinza, state.nobat, state.cri95, state.minlm, state.store, state.q].some(Boolean);
+  $("#fclear").hidden = !f && state.budget >= 300;
 }
 function openCompare(){
   const ds = [...state.picked].map(id => DATA.find(d => d.id === id));
@@ -602,6 +603,14 @@ function openCompare(){
 /* ---------- misc ---------- */
 const inBudget = d => state.budget >= 300 || d.price <= state.budget;
 function syncBudget(){ $("#budget-out").textContent = state.budget >= 300 ? "sin límite" : eur(state.budget); }
+// pone los controles a juego con el estado (al cambiar de perfil o quitar filtros)
+function syncFilters(){
+  document.querySelectorAll("#f-src [data-v]").forEach(x => x.setAttribute("aria-pressed", x.dataset.v === state.src));
+  document.querySelectorAll("#f-type [data-v]").forEach(x => x.setAttribute("aria-pressed", x.dataset.v === state.type));
+  document.querySelectorAll("[data-flag]").forEach(x => x.setAttribute("aria-pressed", !!state[x.dataset.flag]));
+  $("#minlm").value = String(state.minlm); $("#store").value = state.store; $("#q").value = state.q;
+  $("#budget").value = state.budget; syncBudget();
+}
 function renderAll(){ renderOverview(); renderList(); renderCbar(); }
 
 function setTheme(t){
@@ -621,7 +630,8 @@ async function init(){
     const b = e.target.closest("[data-prof]"); if (!b) return;
     state.prof = b.dataset.prof;
     document.querySelectorAll("[data-prof]").forEach(x => x.setAttribute("aria-pressed", x === b));
-    renderAll();
+    Object.assign(state, NOFILTER, {store: state.store, q: state.q}, PROFILES[state.prof].f, {limit: PAGE});
+    syncFilters(); renderAll();
   });
   try {
     const res = await fetch("data/luz-escritorio.json", {cache:"no-cache"});
@@ -638,8 +648,8 @@ async function init(){
   $("#store").insertAdjacentHTML("beforeend", [...storeCount].sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0])).map(([n,c]) => `<option value="${esc(n)}">${esc(n)} (${c})</option>`).join(""));
   const TSHORT = {flexo:"Flexo", hobby:"Hobby", barra:"Barra de monitor"};
   $("#f-type").innerHTML = `<button type="button" data-v="" aria-pressed="true">Todos</button>` + Object.keys(TYPES).filter(k => DATA.some(d=>d.type===k)).map(k => `<button type="button" data-v="${k}" aria-pressed="false" title="${TYPES[k].name}">${TSHORT[k] || TYPES[k].name}</button>`).join("");
-  $("#budget").value = state.budget; syncBudget();
-  const refilter = () => { state.limit = PAGE; renderList(); renderCbar(); };
+  syncFilters();
+  const refilter = () => { state.limit = PAGE; renderOverview(); renderList(); renderCbar(); };
   $("#budget").addEventListener("input", e => { state.budget = +e.target.value; syncBudget(); refilter(); });
   $("#sort").addEventListener("change", e => { state.sort = e.target.value; refilter(); });
   const segPick = (sel, key) => $(sel).addEventListener("click", e => {
@@ -653,13 +663,7 @@ async function init(){
     state[b.dataset.flag] = !state[b.dataset.flag]; b.setAttribute("aria-pressed", state[b.dataset.flag]); refilter();
   }));
   $("#minlm").addEventListener("change", e => { state.minlm = +e.target.value; refilter(); });
-  $("#fclear").addEventListener("click", () => {
-    Object.assign(state, {src:"", type:"", pinza:false, nobat:false, cri95:false, minlm:0, store:"", q:""});
-    document.querySelectorAll("#f-src [data-v], #f-type [data-v]").forEach(x => x.setAttribute("aria-pressed", x.dataset.v === ""));
-    document.querySelectorAll("[data-flag]").forEach(x => x.setAttribute("aria-pressed", "false"));
-    $("#store").value = ""; $("#q").value = ""; $("#minlm").value = "0";
-    refilter();
-  });
+  $("#fclear").addEventListener("click", () => { Object.assign(state, NOFILTER); syncFilters(); refilter(); });
   $("#store").addEventListener("change", e => { state.store = e.target.value; refilter(); });
   $("#q").addEventListener("input", e => { state.q = e.target.value.trim(); refilter(); });
   $("#more").addEventListener("click", () => { state.limit += PAGE; renderList(); renderCbar(); });

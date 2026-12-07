@@ -49,10 +49,6 @@ button,select,input{font:inherit;color:inherit}
 .lampart .beam{fill:var(--glow);opacity:.55}
 
 /* ---- overview ---- */
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
-.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.stat b{display:block;font-family:Fraunces,serif;font-size:28px;line-height:1.1}
-.stat span{color:var(--mute);font-size:13px}
 .podium{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:12px}
 .pick{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:12px 12px 16px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;min-width:0}
 .pick.first{background:linear-gradient(160deg,color-mix(in srgb,var(--glow) 30%,var(--paper)),var(--paper) 60%);border-color:color-mix(in srgb,var(--glow) 70%,var(--line))}
@@ -65,21 +61,6 @@ button,select,input{font:inherit;color:inherit}
 .price{font-family:Fraunces,serif;font-weight:700;font-size:24px}
 .pick a.go{font-weight:600;font-size:14px}
 
-/* ---- chart ---- */
-.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 18px;margin-top:16px}
-.panel-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
-.panel h2{font-size:22px}
-.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute)}
-.legend span{display:inline-flex;align-items:center;gap:6px}
-.chart{position:relative;margin-top:8px}
-.chart svg{width:100%;height:auto;display:block;overflow:visible}
-.chart text{fill:var(--mute);font-size:12px}
-.chart .lbl{fill:var(--ink);font-weight:600}
-.chart .dot{cursor:pointer;stroke:var(--paper);stroke-width:2}
-.chart .dot:hover,.chart .dot.on{stroke:var(--ink)}
-.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--paper);padding:7px 10px;border-radius:8px;font-size:13px;white-space:nowrap;transform:translate(-50%,calc(-100% - 12px));box-shadow:var(--shadow)}
-.tip small{opacity:.8;display:block}
-details.twin{margin-top:8px}
 details summary{cursor:pointer;color:var(--mute);font-size:14px;font-weight:600;padding:6px 0}
 
 /* ---- controls ---- */
@@ -198,7 +179,12 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
 .ph:has(img) .ph-ic{display:none}
 .ph.sm{width:64px;height:64px;border-radius:10px;flex:none}.ph.sm .ph-ic{width:22px;height:22px}
 
-/* ---- filtros plegables ---- */
+/* ---- filtros ---- */
+.filters{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin:-4px 0 16px}
+.seg.sm button{padding:6px 12px;font-size:13px}
+.chipf{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 13px;font-weight:600;font-size:13px;color:var(--mute);cursor:pointer}
+.chipf[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.chipf.clear{border-style:dashed}
 .fbtn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;cursor:pointer}
 .fbtn[aria-expanded=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .fbtn .n{background:var(--accent);color:#fff;border-radius:999px;font-size:11px;padding:0 6px;line-height:17px}
@@ -206,7 +192,6 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
 
 @media (max-width:900px){
   .podium{grid-template-columns:1fr 1fr}.pick.first{grid-column:1/-1}
-  .stats{grid-template-columns:repeat(2,1fr)}
   .det-top{grid-template-columns:160px 1fr}.det-top .ph{width:160px;height:160px}.det-grid{grid-template-columns:1fr}
 }
 @media (max-width:600px){
@@ -219,7 +204,6 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
   .controls{position:static}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.flash{animation:none;outline:3px solid var(--glow)}.tile{transition:none}}
-@media (forced-colors:active){.chart .dot{stroke:CanvasText}}
 </style>
 </head>
 <body>
@@ -249,17 +233,7 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
 
 <section aria-labelledby="h-over">
   <h2 id="h-over" hidden>Resumen</h2>
-  <div class="stats" id="stats"></div>
   <div class="podium" id="podium"></div>
-</section>
-
-<section class="panel" aria-labelledby="h-chart">
-  <div class="panel-head">
-    <h2 id="h-chart">Puntuación frente a precio</h2>
-    <div class="legend" id="legend"></div>
-  </div>
-  <div class="chart" id="chart"></div>
-  <details class="twin"><summary>Ver como tabla</summary><div class="scroll" id="twin"></div></details>
 </section>
 
 <div class="controls" role="region" aria-label="Ordenar y filtrar">
@@ -274,12 +248,21 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
     </select>
   </label>
   <label class="ctl">Hasta <input type="range" id="budget" min="20" max="300" step="5"><output id="budget-out"></output></label>
-  <button type="button" class="fbtn" id="fbtn" aria-expanded="false" aria-controls="fpanel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 5h18M6 12h12M10 19h4"/></svg>Filtros<span class="n" id="fcount" hidden></span></button>
   <span class="count" id="count" aria-live="polite"></span>
+</div>
+
+<div class="filters" role="group" aria-label="Filtros">
+  <div class="seg sm" role="group" aria-label="Fuente de luz" id="f-src">
+    <button type="button" data-v="" aria-pressed="true">Todas</button><button type="button" data-v="led" aria-pressed="false">LED integrado</button><button type="button" data-v="bulb" aria-pressed="false">Con bombilla</button>
+  </div>
+  <div class="seg sm" role="group" aria-label="Tipo" id="f-type"></div>
+  <button type="button" class="chipf" data-flag="pinza" aria-pressed="false">Con pinza</button>
+  <button type="button" class="chipf" data-flag="nobat" aria-pressed="false">Sin batería</button>
+  <button type="button" class="chipf" data-flag="cri95" aria-pressed="false">CRI 95+</button>
+  <button type="button" class="fbtn" id="fbtn" aria-expanded="false" aria-controls="fpanel"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 5h18M6 12h12M10 19h4"/></svg>Tienda o modelo<span class="n" id="fcount" hidden></span></button>
+  <button type="button" class="chipf clear" id="fclear" hidden>✕ Quitar filtros</button>
   <div class="fpanel" id="fpanel" hidden>
-    <label class="ctl">Tipo <select id="type"><option value="">Todos</option></select></label>
     <label class="ctl">Tienda <select id="store"><option value="">Todas</option></select></label>
-    <label class="ctl chk"><input type="checkbox" id="cri95"> CRI 95+</label>
     <label class="ctl search"><span class="sr">Buscar</span><input type="search" id="q" placeholder="Buscar marca o modelo" autocomplete="off"></label>
   </div>
 </div>
@@ -388,7 +371,7 @@ const scoreOf = (d, prof) => {
 };
 
 const PAGE = 24;
-const state = {prof:"tu", sort:"score", budget:100, type:"", store:"", cri95:false, q:"", limit:PAGE, picked:new Set()};
+const state = {prof:"tu", sort:"score", budget:100, src:"", type:"", store:"", pinza:false, nobat:false, cri95:false, q:"", limit:PAGE, picked:new Set()};
 
 /* ---------- shapes ---------- */
 function shapeSVG(type, x, y, r, extra=""){
@@ -405,14 +388,6 @@ function ranked(prof){
 }
 function renderOverview(){
   const r = ranked(state.prof);
-  const prices = DATA.map(d => d.price);
-  const hiCri = DATA.filter(d => (d.cri||0) >= 95).length;
-  $("#stats").innerHTML = [
-    [DATA.length, "lámparas"],
-    [new Set(DATA.flatMap(d => d.stores.map(s => s.s))).size, "tiendas"],
-    [`${Math.round(Math.min(...prices))}–${Math.round(Math.max(...prices))} €`, "precios"],
-    [hiCri, "con CRI 95+"]
-  ].map(([b,s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
 
   const first = r[0].d, list = r.map(x => x.d);
   let picks;
@@ -435,54 +410,6 @@ function renderOverview(){
       ${metrics(d)}
       <div class="row"><span class="price">${eur(d.price)}</span><span class="score"><b style="font-size:26px">${scoreOf(d,state.prof)}</b><span>/100</span></span></div>
     </article>`).join("");
-}
-
-/* ---------- chart ---------- */
-function renderChart(){
-  const W = 1040, H = 330, m = {l:44, r:20, t:14, b:40};
-  const lo = 15, hi = 400;
-  const x = p => m.l + (Math.log(p/lo)/Math.log(hi/lo)) * (W-m.l-m.r);
-  const ys = DATA.map(d => scoreOf(d,state.prof));
-  const yMin = Math.max(0, Math.floor((Math.min(...ys)-8)/10)*10), yMax = 100;
-  const y = v => m.t + (1-(v-yMin)/(yMax-yMin)) * (H-m.t-m.b);
-  let g = "";
-  for (let v=yMin; v<=yMax; v+=10){
-    g += `<line x1="${m.l}" x2="${W-m.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--grid)"/>`;
-    g += `<text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
-  }
-  [20,30,50,75,100,150,200,300].forEach(p => {
-    g += `<line x1="${x(p)}" x2="${x(p)}" y1="${H-m.b}" y2="${H-m.b+5}" stroke="var(--axis)"/>`;
-    g += `<text x="${x(p)}" y="${H-m.b+19}" text-anchor="middle">${p} €</text>`;
-  });
-  g += `<line x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}" stroke="var(--axis)"/>`;
-  g += `<text x="${W-m.r}" y="${H-4}" text-anchor="end">Precio (escala logarítmica)</text>`;
-  g += `<text x="${m.l}" y="${m.t-2}" text-anchor="start" dy="-2">Puntuación</text>`;
-  const r = ranked(state.prof), top = new Set(r.slice(0,3).map(o=>o.d.id));
-  // dibuja primero las de menos nota para que las mejores queden encima
-  const pts = r.slice().reverse().map(({d,sc}) => {
-    const cx = x(d.price), cy = y(sc);
-    let s = shapeSVG(d.type, cx, cy, top.has(d.id)?8:6.5, `class="dot" data-id="${d.id}" tabindex="0" role="button" aria-label="${esc(d.name)}: ${sc} puntos, ${eur(d.price)}"`);
-    if (top.has(d.id)) {
-      const right = cx < W*0.72;
-      s += `<text class="lbl" x="${cx + (right?13:-13)}" y="${cy+4}" text-anchor="${right?"start":"end"}">${esc(shortName(d))}</text>`;
-    }
-    return s;
-  }).join("");
-  $("#chart").innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Gráfico de dispersión: puntuación de cada lámpara frente a su precio">${g}${pts}</svg><div class="tip" hidden></div>`;
-  const tip = $("#chart .tip"), box = $("#chart");
-  const show = el => {
-    const d = DATA.find(o => o.id === el.dataset.id), b = el.getBoundingClientRect(), c = box.getBoundingClientRect();
-    tip.innerHTML = `<b>${esc(d.name)}</b><small>${scoreOf(d,state.prof)} puntos · ${eur(d.price)} · CRI ${d.cri ?? "?"}</small>`;
-    tip.style.left = (b.left + b.width/2 - c.left) + "px"; tip.style.top = (b.top - c.top) + "px"; tip.hidden = false;
-  };
-  box.querySelectorAll(".dot").forEach(el => {
-    el.addEventListener("mouseenter", () => show(el)); el.addEventListener("focus", () => show(el));
-    el.addEventListener("mouseleave", () => tip.hidden = true); el.addEventListener("blur", () => tip.hidden = true);
-    el.addEventListener("click", () => openDetail(el.dataset.id));
-    el.addEventListener("keydown", e => { if (e.key==="Enter"||e.key===" ") { e.preventDefault(); openDetail(el.dataset.id); } });
-  });
-  $("#twin").innerHTML = `<table><thead><tr><th>#</th><th>Lámpara</th><th>Tipo</th><th>Precio</th><th>Puntuación</th></tr></thead><tbody>${
-    r.map(({d,sc},i) => `<tr><td>${i+1}</td><td>${esc(d.name)}</td><td>${TYPES[d.type].name}</td><td>${eur(d.price)}</td><td>${sc}</td></tr>`).join("")}</tbody></table>`;
 }
 
 /* ---------- list ---------- */
@@ -543,7 +470,6 @@ function specTable(d){
   ];
   return `<table class="spec"><tbody>${rows.map(([k,v]) => `<tr><th scope="row">${k}</th><td>${esc(v)}</td></tr>`).join("")}</tbody></table>`;
 }
-const shortName = d => d.name.length > 24 ? d.name.slice(0, 22).trim() + "…" : d.name;
 function cctBar(d){
   if (!d.cct) return `<p class="note">Temperatura de color: sin dato</p>`;
   const lo = 2500, hi = 7000, pct = k => (Math.min(hi,Math.max(lo,k))-lo)/(hi-lo)*100;
@@ -555,7 +481,10 @@ function cctBar(d){
 function filtered(){
   const q = norm(state.q);
   return ranked(state.prof).filter(({d}) => inBudget(d)
+    && (!state.src || (state.src === "bulb") === !!d.bulb)
     && (!state.type || d.type === state.type)
+    && (!state.pinza || d.mount === "pinza" || d.mount === "ambos")
+    && (!state.nobat || !d.battery)
     && (!state.store || d.stores.some(s => s.s === state.store))
     && (!state.cri95 || (d.cri || 0) >= 95)
     && (!q || norm(d.name + " " + (d.brand || "")).includes(q)));
@@ -631,8 +560,9 @@ function renderCbar(){
   $("#cbar-txt").textContent = n === 1 ? "1 elegida · elige otra" : `${n} elegidas`;
   $("#cbar-go").disabled = n < 2;
   document.querySelectorAll("[data-pick]").forEach(b => { b.disabled = !state.picked.has(b.dataset.pick) && n >= 3; });
-  const f = [state.type, state.store, state.cri95, state.q].filter(Boolean).length;
+  const f = [state.store, state.q].filter(Boolean).length;
   $("#fcount").hidden = !f; $("#fcount").textContent = f;
+  $("#fclear").hidden = ![state.src, state.type, state.pinza, state.nobat, state.cri95, state.store, state.q].some(Boolean);
 }
 function openCompare(){
   const ds = [...state.picked].map(id => DATA.find(d => d.id === id));
@@ -666,7 +596,7 @@ function openCompare(){
 /* ---------- misc ---------- */
 const inBudget = d => state.budget >= 300 || d.price <= state.budget;
 function syncBudget(){ $("#budget-out").textContent = state.budget >= 300 ? "sin límite" : eur(state.budget); }
-function renderAll(){ renderOverview(); renderChart(); renderList(); renderCbar(); }
+function renderAll(){ renderOverview(); renderList(); renderCbar(); }
 
 function setTheme(t){
   document.documentElement.dataset.theme = t;
@@ -700,15 +630,30 @@ async function init(){
   const storeCount = new Map();
   DATA.forEach(d => new Set(d.stores.map(s => s.s)).forEach(s => storeCount.set(s, (storeCount.get(s)||0) + 1)));
   $("#store").insertAdjacentHTML("beforeend", [...storeCount].sort((a,b) => b[1]-a[1] || a[0].localeCompare(b[0])).map(([n,c]) => `<option value="${esc(n)}">${esc(n)} (${c})</option>`).join(""));
-  $("#type").insertAdjacentHTML("beforeend", Object.entries(TYPES).filter(([k]) => DATA.some(d=>d.type===k)).map(([k,t]) => `<option value="${k}">${t.name}</option>`).join(""));
-  $("#legend").innerHTML = Object.entries(TYPES).filter(([k]) => DATA.some(d=>d.type===k)).map(([k,t]) => `<span>${swatch(k)} ${t.name}</span>`).join("");
+  const TSHORT = {flexo:"Flexo", hobby:"Hobby", barra:"Barra de monitor"};
+  $("#f-type").innerHTML = `<button type="button" data-v="" aria-pressed="true">Todos</button>` + Object.keys(TYPES).filter(k => DATA.some(d=>d.type===k)).map(k => `<button type="button" data-v="${k}" aria-pressed="false" title="${TYPES[k].name}">${TSHORT[k] || TYPES[k].name}</button>`).join("");
   $("#budget").value = state.budget; syncBudget();
   const refilter = () => { state.limit = PAGE; renderList(); renderCbar(); };
   $("#budget").addEventListener("input", e => { state.budget = +e.target.value; syncBudget(); refilter(); });
   $("#sort").addEventListener("change", e => { state.sort = e.target.value; refilter(); });
-  $("#type").addEventListener("change", e => { state.type = e.target.value; refilter(); });
+  const segPick = (sel, key) => $(sel).addEventListener("click", e => {
+    const b = e.target.closest("[data-v]"); if (!b) return;
+    state[key] = b.dataset.v;
+    $(sel).querySelectorAll("[data-v]").forEach(x => x.setAttribute("aria-pressed", x === b));
+    refilter();
+  });
+  segPick("#f-src", "src"); segPick("#f-type", "type");
+  document.querySelectorAll("[data-flag]").forEach(b => b.addEventListener("click", () => {
+    state[b.dataset.flag] = !state[b.dataset.flag]; b.setAttribute("aria-pressed", state[b.dataset.flag]); refilter();
+  }));
+  $("#fclear").addEventListener("click", () => {
+    Object.assign(state, {src:"", type:"", pinza:false, nobat:false, cri95:false, store:"", q:""});
+    document.querySelectorAll("#f-src [data-v], #f-type [data-v]").forEach(x => x.setAttribute("aria-pressed", x.dataset.v === ""));
+    document.querySelectorAll("[data-flag]").forEach(x => x.setAttribute("aria-pressed", "false"));
+    $("#store").value = ""; $("#q").value = "";
+    refilter();
+  });
   $("#store").addEventListener("change", e => { state.store = e.target.value; refilter(); });
-  $("#cri95").addEventListener("change", e => { state.cri95 = e.target.checked; refilter(); });
   $("#q").addEventListener("input", e => { state.q = e.target.value.trim(); refilter(); });
   $("#more").addEventListener("click", () => { state.limit += PAGE; renderList(); renderCbar(); });
   $("#list").addEventListener("click", e => {

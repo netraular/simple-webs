@@ -59,6 +59,10 @@ const LM_PER_W = 100;
 // Alimentada por USB (5 V): un cargador normal da 10-12 W como mucho (5 V × 2,4 A), así que
 // pasa de ~1200 lm no es creíble aunque la ficha lo diga. Un puerto USB de carga no cuenta.
 const USB_W = 12;
+// Con bombilla (casquillo E27/E14/GU10) frente a LED integrado: se puede cambiar la bombilla
+const BULB_NAME = /\+|bombilla|\be27\b|\be14\b|\bgu10\b|solhetta|kajplats|lexman/i;
+const isBulb = d => BULB_NAME.test(d.name) || !!d.bare_bulb
+  || /para bombilla|bombilla no especificada|bombilla de hasta|casquillo e/i.test([d.summary, ...(d.pros || []), ...(d.cons || [])].join(" "));
 function isUsbPowered(d) {
   if (d.mount === "monitor") return true;          // las barras de monitor van todas por USB
   const t = [d.name, d.summary, ...(d.pros || []), ...(d.cons || [])].join(" ").toLowerCase();
@@ -70,7 +74,7 @@ function effLumens(d) {
   let e;
   if (d.lumens) {
     // las bombillas E27/E14/GU10 modernas sí llegan a 150-210 lm/W; los LED integrados rara vez pasan de 120
-    const bulb = /\+|bombilla|\be27\b|\be14\b|\bgu10\b|solhetta|kajplats|lexman/i.test(d.name);
+    const bulb = BULB_NAME.test(d.name);
     const max = bulb ? 210 : 120, fair = bulb ? 160 : LM_PER_W;
     if (W) e = d.lumens > W * max ? { lm: W * fair, est: false, capped: true } : { lm: d.lumens, est: false };
     else e = { lm: d.lumens * 0.85, est: false, unverified: true };
@@ -217,7 +221,7 @@ for (const [key, p] of byKey) {
     stores: p.stores, cri: p.cri, r9: p.r9,
     cct: p.cct_min != null && p.cct_max != null ? [p.cct_min, p.cct_max] : null,
     lumens: p.lumens, lmEst: e && e.est ? Math.round(e.lm / 50) * 50 : null,
-    lmCapped: e && e.capped ? Math.round(e.lm) : null, lmUnverified: !!(e && e.unverified), battery: isBattery(p), usb: isUsbPowered(p), lmCapUsb: !!(e && e.usb), lux: p.lux, luxCm: p.lux_cm, power: p.power_w,
+    lmCapped: e && e.capped ? Math.round(e.lm) : null, lmUnverified: !!(e && e.unverified), battery: isBattery(p), bulb: isBulb(p), usb: isUsbPowered(p), lmCapUsb: !!(e && e.usb), lux: p.lux, luxCm: p.lux_cm, power: p.power_w,
     headCm: p.head_cm, heads: p.heads, arm: p.arm || null, reach: p.reach_cm, mount: p.mount || null,
     dimmable: p.dimmable !== false, screen: !!(p.screen_friendly || p.mount === "monitor"), flicker: p.flicker_free ?? null,
     bareBulb: !!p.bare_bulb, magnifier: !!p.magnifier, diopters: p.diopters || null,

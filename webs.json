@@ -46,5 +46,9 @@
   "luz-escritorio.html": {
     "title": "Luz de mesa · Ordenador, estudio y miniaturas",
     "description": "Compara más de 300 lámparas de escritorio, flexos de hobby y barras de monitor de tiendas españolas (Amazon, MediaMarkt, IKEA, PcComponentes, Leroy Merlin, El Corte Inglés…). Ranking según el uso, con fotos, potencia, CRI, opiniones de usuarios y comparación lado a lado."
+  },
+  "algebra-lineal.html": {
+    "title": "Álgebra lineal · respuestas",
+    "description": "Soluciones de ejercicios de aplicaciones lineales: matrices, núcleo, imagen, valores propios, diagonalización y cambio de base."
   }
 }

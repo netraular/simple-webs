@@ -19,6 +19,23 @@ li.ok .m,.r .m{border-color:#4ade80}
 .n{color:#94a3b8;font-size:.82rem;margin:.6rem 0 0}
 .c.w{width:880px}
 .st{margin:1.4rem 0 .5rem;font-size:.95rem}
+.sheet h2{color:#e2e8f0;font-size:1rem;margin-bottom:.8rem}
+.options li{display:grid;grid-template-columns:.85rem 1ch minmax(0,1fr);gap:.25rem .45rem;color:#cbd5e1}
+.options li::before{content:"";width:.75rem;height:.75rem;border:1px solid #94a3b8;border-radius:50%;box-sizing:border-box}
+.options li.ok::before{border-color:#4ade80;background:radial-gradient(circle,#4ade80 48%,transparent 52%)}
+.options li b{width:auto}
+.options .correct{grid-column:3;color:#bbf7d0;font-size:.8rem;font-weight:600}
+.option-value,.equation{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .55rem}
+.equation{margin:.45rem 0 .8rem;font-family:ui-monospace,monospace}
+.term{display:inline-flex;align-items:center;gap:.25rem;white-space:nowrap}
+.fraction{display:inline-grid;text-align:center;line-height:1.25;font-family:ui-monospace,monospace}
+.fraction>span+span{border-top:1px solid currentColor}
+.slot{display:inline-grid;place-items:center;min-width:2.65rem;min-height:1.8rem;box-sizing:border-box;padding:.15rem .3rem;border:1px solid #4ade80;border-radius:4px;background:#14532d;color:#dcfce7;font-weight:700;line-height:1.2}
+.sheet .m.fields{grid-template-columns:repeat(3,2.65rem);gap:.25rem;padding:.25rem .35rem}
+.fields>span:not(.slot){display:grid;place-items:center}
+.work{margin-top:1rem;padding-top:.65rem;border-top:1px solid #475569}
+.work summary{cursor:pointer;color:#cbd5e1;font-size:.86rem;font-weight:600}
+@media(max-width:540px){.sheet{padding:1rem}.sheet .m:not(.fields){gap:.15rem .45rem;padding:.2rem .4rem}}
 </style></head><body>
 <h1>Álgebra lineal · respuestas</h1>
 
@@ -60,63 +77,80 @@ li.ok .m,.r .m{border-color:#4ade80}
 </div>
 
 
-<div class="c">
+<div class="c sheet">
 <h2>4 · Matriz en otra base</h2>
 <p class="e">Sea M la matriz de una aplicación lineal expresada en la base canónica:</p>
 <p class="e">M = <span class="m"><span>-3</span><span>-3</span><span>3</span><span>-1</span><span>2</span><span>0</span><span>-3</span><span>0</span><span>-3</span></span></p>
 <p class="e">Calcula la matriz de la aplicación lineal en la siguiente base:</p>
 <p class="e">B = {(−2,3,−1), (1,3,1), (−1,−1,2)}</p>
-<ul>
-<li><b>a</b> (ninguna de las otras)</li>
-<li><b>b</b> <span>1/(−25) · <span class="m"><span>-48</span><span>-90</span><span>37</span><span>-55</span><span>50</span><span>-40</span><span>-109</span><span>5</span><span>98</span></span></span></li>
-<li class="ok"><b>c</b> <span>1/(−25) · <span class="m"><span>-48</span><span>-90</span><span>81</span><span>-55</span><span>50</span><span>-40</span><span>-109</span><span>5</span><span>98</span></span></span></li>
-<li><b>d</b> <span>1/(−25) · <span class="m"><span>-48</span><span>-90</span><span>81</span><span>-55</span><span>50</span><span>-40</span><span>-109</span><span>-2</span><span>98</span></span></span></li>
-<li><b>e</b> <span>1/(−25) · <span class="m"><span>-48</span><span>-48</span><span>81</span><span>-55</span><span>50</span><span>-40</span><span>-109</span><span>5</span><span>98</span></span></span></li>
+<ul class="options" aria-label="Opciones del ejercicio 4">
+<li><b>a</b><span>(ninguna de las otras)</span></li>
+<li><b>b</b><span class="option-value"><span class="term"><span class="fraction" role="math" aria-label="uno dividido entre menos veinticinco"><span>1</span><span>−25</span></span> ·</span><span class="m"><span>−48</span><span>−90</span><span>37</span><span>−55</span><span>50</span><span>−40</span><span>−109</span><span>5</span><span>98</span></span></span></li>
+<li class="ok"><b>c</b><span class="option-value"><span class="term"><span class="fraction" role="math" aria-label="uno dividido entre menos veinticinco"><span>1</span><span>−25</span></span> ·</span><span class="m"><span>−48</span><span>−90</span><span>81</span><span>−55</span><span>50</span><span>−40</span><span>−109</span><span>5</span><span>98</span></span></span><span class="correct">Respuesta correcta</span></li>
+<li><b>d</b><span class="option-value"><span class="term"><span class="fraction" role="math" aria-label="uno dividido entre menos veinticinco"><span>1</span><span>−25</span></span> ·</span><span class="m"><span>−48</span><span>−90</span><span>81</span><span>−55</span><span>50</span><span>−40</span><span>−109</span><span>−2</span><span>98</span></span></span></li>
+<li><b>e</b><span class="option-value"><span class="term"><span class="fraction" role="math" aria-label="uno dividido entre menos veinticinco"><span>1</span><span>−25</span></span> ·</span><span class="m"><span>−48</span><span>−48</span><span>81</span><span>−55</span><span>50</span><span>−40</span><span>−109</span><span>5</span><span>98</span></span></span></li>
 </ul>
+<details class="work">
+<summary>Desarrollo</summary>
 <p class="n">La matriz P tiene como columnas los vectores de B en el orden dado:</p>
-<p class="e">P = <span class="m"><span>-2</span><span>1</span><span>-1</span><span>3</span><span>3</span><span>-1</span><span>-1</span><span>1</span><span>2</span></span></p>
+<p class="equation">P = <span class="m"><span>−2</span><span>1</span><span>−1</span><span>3</span><span>3</span><span>−1</span><span>−1</span><span>1</span><span>2</span></span></p>
 <p class="n">Como P convierte coordenadas de B a la base canónica, la matriz buscada es P⁻¹MP. Al multiplicar se obtiene la opción c.</p>
+</details>
 </div>
 
-<div class="c w">
+<div class="c w sheet">
 <h2>5 · Endomorfismo f: ℝ³ → ℝ³</h2>
 <p class="e">El endomorfismo f está definido en la base canónica por:</p>
-<p class="e">f(x,y,z) = (−75x+29y−23z, 183x−73y+57z, 475x−187y+147z)</p>
+<p class="equation"><span>f(x,y,z) =</span><span class="term">(−75x+29y−23z,</span><span class="term">183x−73y+57z,</span><span class="term">475x−187y+147z)</span></p>
 
 <p class="st">1. Calcula la matriz asociada a f usando la base canónica C₃ tanto en el dominio como en el codominio.</p>
-<p class="r">M(f | C₃, C₃) = <span class="m"><span>-75</span><span>29</span><span>-23</span><span>183</span><span>-73</span><span>57</span><span>475</span><span>-187</span><span>147</span></span></p>
+<p class="equation"><span>M(f | C₃, C₃) =</span><span class="m fields"><span class="slot">−75</span><span class="slot">29</span><span class="slot">−23</span><span class="slot">183</span><span class="slot">−73</span><span class="slot">57</span><span class="slot">475</span><span class="slot">−187</span><span class="slot">147</span></span></p>
 
 <p class="st">2. El vector (−1/7, 3/7, 1) es un vector propio de f. Calcula su valor propio asociado.</p>
-<p class="n">Al aplicar f al vector propio se obtiene (1/7, −3/7, −1), que es el opuesto del vector original.</p>
-<p class="r">Valor propio: −1.</p>
+<p class="equation"><span>Valor propio asociado =</span><span class="slot">−1</span></p>
 
 <p class="st">3. Calcula el polinomio característico mónico p(λ) = det(λI − M) y escribe sus cuatro coeficientes, de mayor a menor grado.</p>
-<p class="n">La traza de M es −1, la suma de sus menores principales de orden 2 es 168 − 100 − 72 = −4 y su determinante es 4.</p>
-<p class="r">p(λ) = λ³ + λ² − 4λ − 4<br>Coeficientes: 1, 1, −4, −4.</p>
+<p class="equation"><span>p(λ) =</span><span class="term"><span class="slot">1</span> λ³</span><span class="term">+ <span class="slot">1</span> λ²</span><span class="term">+ <span class="slot">−4</span> λ</span><span class="term">+ <span class="slot">−4</span></span></p>
 
 <p class="st">4. Calcula los valores propios y escríbelos en una lista de menor a mayor. Repite cada uno tantas veces como indique su multiplicidad algebraica.</p>
-<p class="n">Al factorizar, p(λ) = (λ + 1)(λ + 2)(λ − 2). Las tres raíces son simples.</p>
-<p class="r">{−2, −1, 2}</p>
+<p class="equation"><span class="term">{<span class="slot">−2</span>, <span class="slot">−1</span>, <span class="slot">2</span>}</span></p>
 <p class="n">Si algún resultado es una fracción, escríbelo en forma fraccionaria, no decimal (por ejemplo, 15/7 o −1/21).</p>
+<details class="work">
+<summary>Desarrollo</summary>
+<p class="n">1. Las filas de M contienen los coeficientes de x, y, z de cada componente de f.</p>
+<p class="n">2. Al aplicar f al vector propio se obtiene (1/7, −3/7, −1), que es el opuesto del vector original.</p>
+<p class="n">3. La traza de M es −1, la suma de sus menores principales de orden 2 es 168 − 100 − 72 = −4 y su determinante es 4. Por tanto, p(λ) = λ³ + λ² − 4λ − 4.</p>
+<p class="n">4. Al factorizar, p(λ) = (λ + 1)(λ + 2)(λ − 2). Las tres raíces son simples.</p>
+</details>
 </div>
 
-<div class="c w">
+<div class="c w sheet">
 <h2>6 · Diagonalización</h2>
 <p class="e">Sea f: ℝ³ → ℝ³ el endomorfismo cuya matriz asociada es:</p>
 <p class="e">A = <span class="m"><span>-3</span><span>0</span><span>-20</span><span>-30</span><span>3</span><span>-116</span><span>0</span><span>0</span><span>2</span></span></p>
 
 <p class="st">1. Sabiendo que 2 es un valor propio de A, calcula el vector propio asociado cuya coordenada x es −4.</p>
-<p class="n">De (A − 2I)v = 0, con x = −4, salen 20 − 20z = 0 y 120 + y − 116z = 0. Así, z = 1 e y = −4.</p>
-<p class="r">Vector propio: (−4, −4, 1).</p>
+<p class="equation"><span>Vector propio =</span><span class="term">(−4, <span class="slot">−4</span>, <span class="slot">1</span>)</span></p>
 
 <p class="st">2. Los vectores (1, 5, 0) y (0, 1, 0) son vectores propios de A con valores propios −3 y 3, respectivamente. Escribe A como P·D·P⁻¹ con D = diag(3, −3, 2).</p>
-<p class="n">Coloca los vectores propios como columnas de P, siguiendo el orden de los valores propios en D: 3, −3, 2.</p>
-<p class="r">P = <span class="m"><span>0</span><span>1</span><span>-4</span><span>1</span><span>5</span><span>-4</span><span>0</span><span>0</span><span>1</span></span><br>P⁻¹ = <span class="m"><span>-5</span><span>1</span><span>-16</span><span>1</span><span>0</span><span>4</span><span>0</span><span>0</span><span>1</span></span></p>
+<p class="equation"><span>A =</span>
+<span class="m fields"><span class="slot">0</span><span class="slot">1</span><span>−4</span><span class="slot">1</span><span class="slot">5</span><span class="slot">−4</span><span class="slot">0</span><span class="slot">0</span><span class="slot">1</span></span>
+<span class="term">· <span class="m"><span>3</span><span>0</span><span>0</span><span>0</span><span>−3</span><span>0</span><span>0</span><span>0</span><span>2</span></span></span>
+<span class="term">· <span class="m fields"><span class="slot">−5</span><span class="slot">1</span><span class="slot">−16</span><span class="slot">1</span><span class="slot">0</span><span class="slot">4</span><span class="slot">0</span><span class="slot">0</span><span class="slot">1</span></span></span></p>
 
 <p class="st">3. Calcula A⁴ mostrando el paso intermedio P·D⁴·P⁻¹.</p>
-<p class="n">En el producto se cancelan los factores P⁻¹P. Para calcular D⁴ basta elevar a la cuarta potencia cada entrada de su diagonal.</p>
-<p class="r">A⁴ = P·D⁴·P⁻¹<br>D⁴ = <span class="m"><span>81</span><span>0</span><span>0</span><span>0</span><span>81</span><span>0</span><span>0</span><span>0</span><span>16</span></span><br>A⁴ = <span class="m"><span>81</span><span>0</span><span>260</span><span>0</span><span>81</span><span>260</span><span>0</span><span>0</span><span>16</span></span></p>
+<p class="equation"><span>A⁴ =</span>
+<span class="m fields"><span class="slot">0</span><span class="slot">1</span><span class="slot">−4</span><span class="slot">1</span><span class="slot">5</span><span class="slot">−4</span><span class="slot">0</span><span class="slot">0</span><span class="slot">1</span></span>
+<span class="term">· <span class="m fields"><span class="slot">81</span><span>0</span><span>0</span><span>0</span><span class="slot">81</span><span>0</span><span>0</span><span>0</span><span class="slot">16</span></span></span>
+<span class="term">· <span class="m fields"><span class="slot">−5</span><span class="slot">1</span><span class="slot">−16</span><span class="slot">1</span><span class="slot">0</span><span class="slot">4</span><span class="slot">0</span><span class="slot">0</span><span class="slot">1</span></span></span></p>
+<p class="equation"><span>=</span><span class="m fields"><span class="slot">81</span><span class="slot">0</span><span class="slot">260</span><span class="slot">0</span><span class="slot">81</span><span class="slot">260</span><span class="slot">0</span><span class="slot">0</span><span class="slot">16</span></span></p>
 <p class="n">Si algún resultado es una fracción, escríbelo en forma fraccionaria, no decimal (por ejemplo, 15/7 o −1/21).</p>
+<details class="work">
+<summary>Desarrollo</summary>
+<p class="n">1. De (A − 2I)v = 0, con x = −4, salen 20 − 20z = 0 y 120 + y − 116z = 0. Así, z = 1 e y = −4.</p>
+<p class="n">2. Los vectores propios se colocan como columnas de P siguiendo el orden de los valores propios en D: 3, −3, 2.</p>
+<p class="n">3. Al elevar P·D·P⁻¹ a la cuarta potencia se cancelan los factores P⁻¹P. Para calcular D⁴ basta elevar a la cuarta potencia cada entrada de su diagonal.</p>
+</details>
 </div>
 
 

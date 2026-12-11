@@ -19,11 +19,6 @@ li.ok .m,.r .m{border-color:#4ade80}
 .n{color:#94a3b8;font-size:.82rem;margin:.6rem 0 0}
 .c.w{width:880px}
 .st{margin:1.4rem 0 .5rem;font-size:.95rem}
-.f{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;font-family:ui-monospace,monospace}
-.x{display:inline-block;min-width:3.2rem;padding:.2rem .5rem;text-align:center;background:#14532d;border:1px solid #4ade80;border-radius:6px;color:#4ade80;font:700 1rem ui-monospace,monospace}
-.g{display:inline-block;min-width:3.2rem;padding:.2rem .5rem;text-align:center;color:#94a3b8;font:1rem ui-monospace,monospace}
-.bm{display:inline-grid;grid-template-columns:repeat(3,auto);gap:.25rem;padding:.25rem .35rem;border-left:2px solid #94a3b8;border-right:2px solid #94a3b8;border-radius:4px}
-.bm .x{min-width:4rem}
 </style></head><body>
 <h1>Álgebra lineal · respuestas</h1>
 
@@ -71,14 +66,6 @@ li.ok .m,.r .m{border-color:#4ade80}
 <p class="e">M = <span class="m"><span>-3</span><span>-3</span><span>3</span><span>-1</span><span>2</span><span>0</span><span>-3</span><span>0</span><span>-3</span></span></p>
 <p class="e">Calcula la matriz de la aplicación lineal en la siguiente base:</p>
 <p class="e">B = {(−2,3,−1), (1,3,1), (−1,−1,2)}</p>
-<ul>
-<li><b>a</b> (ninguna de las otras)</li>
-<li><b>b</b> 1/−25 · <span class="m"><span>-48</span><span>-90</span><span>37</span><span>-55</span><span>50</span><span>-40</span><span>-109</span><span>5</span><span>98</span></span></li>
-<li class="ok"><b>c</b> 1/−25 · <span class="m"><span>-48</span><span>-90</span><span>81</span><span>-55</span><span>50</span><span>-40</span><span>-109</span><span>5</span><span>98</span></span></li>
-<li><b>d</b> 1/−25 · <span class="m"><span>-48</span><span>-90</span><span>81</span><span>-55</span><span>50</span><span>-40</span><span>-109</span><span>-2</span><span>98</span></span></li>
-<li><b>e</b> 1/−25 · <span class="m"><span>-48</span><span>-48</span><span>81</span><span>-55</span><span>50</span><span>-40</span><span>-109</span><span>5</span><span>98</span></span></li>
-</ul>
-<p class="n">M<sub>B</sub> = P⁻¹·M·P, P = vectores de B en columnas, det P = −25</p>
 </div>
 
 <div class="c w">
@@ -87,17 +74,12 @@ li.ok .m,.r .m{border-color:#4ade80}
 <p class="e">f(x,y,z) = (−75x+29y−23z, 183x−73y+57z, 475x−187y+147z)</p>
 
 <p class="st">1. Calcula la matriz asociada a f en la base canónica C₃.</p>
-<div class="f">M(f | C₃, C₃) = <span class="bm"><span class="x">-75</span><span class="x">29</span><span class="x">-23</span><span class="x">183</span><span class="x">-73</span><span class="x">57</span><span class="x">475</span><span class="x">-187</span><span class="x">147</span></span></div>
 
 <p class="st">2. El vector (−1/7, 3/7, 1) es un vector propio de f. Calcula su valor propio asociado.</p>
-<div class="f">valor propio asociado = <span class="x">-1</span></div>
 
-<p class="st">3. Calcula el polinomio característico p(λ) = det(λI − M). Escribe todos sus coeficientes, de mayor a menor grado.</p>
-<div class="f">p(λ) = <span class="x">1</span> λ³ + <span class="x">1</span> λ² + <span class="x">-4</span> λ + <span class="x">-4</span></div>
-<p class="n">Con la convención alternativa det(M − λI), los coeficientes son −1, −1, 4, 4. Los valores propios no cambian.</p>
+<p class="st">3. Calcula el polinomio característico mónico. Escribe todos sus coeficientes, de mayor a menor grado.</p>
 
 <p class="st">4. Calcula los valores propios y escríbelos de menor a mayor. Repite cada uno tantas veces como indique su multiplicidad algebraica.</p>
-<div class="f">{ <span class="x">-2</span> , <span class="x">-1</span> , <span class="x">2</span> }</div>
 <p class="n">Si algún resultado es una fracción, escríbelo en forma fraccionaria, no decimal (por ejemplo, 15/7 o −1/21).</p>
 </div>
 
@@ -107,14 +89,10 @@ li.ok .m,.r .m{border-color:#4ade80}
 <p class="e">A = <span class="m"><span>-3</span><span>0</span><span>-20</span><span>-30</span><span>3</span><span>-116</span><span>0</span><span>0</span><span>2</span></span></p>
 
 <p class="st">1. Sabiendo que 2 es un valor propio de A, calcula el vector propio asociado cuya coordenada x es −4.</p>
-<div class="f">vector propio = ( −4 , <span class="x">-4</span> , <span class="x">1</span> )</div>
 
 <p class="st">2. Los vectores (1, 5, 0) y (0, 1, 0) son vectores propios de A con valores propios −3 y 3, respectivamente. Escribe A como P·D·P⁻¹ con D = diag(3, −3, 2).</p>
-<div class="f">A = <span class="bm"><span class="x">0</span><span class="x">1</span><span class="g">-4</span><span class="x">1</span><span class="x">5</span><span class="x">-4</span><span class="x">0</span><span class="x">0</span><span class="x">1</span></span> <span class="m"><span>3</span><span>0</span><span>0</span><span>0</span><span>-3</span><span>0</span><span>0</span><span>0</span><span>2</span></span> <span class="bm"><span class="x">-5</span><span class="x">1</span><span class="x">-16</span><span class="x">1</span><span class="x">0</span><span class="x">4</span><span class="x">0</span><span class="x">0</span><span class="x">1</span></span></div>
 
-<p class="st">3. Calcula A⁴ mostrando el paso intermedio A⁴ = P·D⁴·P⁻¹.</p>
-<div class="f">A⁴ = <span class="bm"><span class="x">0</span><span class="x">1</span><span class="x">-4</span><span class="x">1</span><span class="x">5</span><span class="x">-4</span><span class="x">0</span><span class="x">0</span><span class="x">1</span></span> <span class="bm"><span class="x">81</span><span class="g">0</span><span class="g">0</span><span class="g">0</span><span class="x">81</span><span class="g">0</span><span class="g">0</span><span class="g">0</span><span class="x">16</span></span> <span class="bm"><span class="x">-5</span><span class="x">1</span><span class="x">-16</span><span class="x">1</span><span class="x">0</span><span class="x">4</span><span class="x">0</span><span class="x">0</span><span class="x">1</span></span></div>
-<div class="f" style="margin-top:.5rem">= <span class="bm"><span class="x">81</span><span class="x">0</span><span class="x">260</span><span class="x">0</span><span class="x">81</span><span class="x">260</span><span class="x">0</span><span class="x">0</span><span class="x">16</span></span></div>
+<p class="st">3. Calcula A⁴ e indica el paso intermedio.</p>
 <p class="n">Si algún resultado es una fracción, escríbelo en forma fraccionaria, no decimal (por ejemplo, 15/7 o −1/21).</p>
 </div>
 

@@ -20,6 +20,7 @@ form{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) auto;gap:14px;al
 label,dt,small{font-size:.85rem;color:var(--muted)}
 input,select,button{font:inherit;color:inherit;border:1px solid #adbdb6;border-radius:5px;background:white;padding:9px 12px;min-height:44px}
 input,select{width:100%;margin-top:5px;display:block}
+input[type=checkbox]{display:inline-block;width:18px;min-height:18px;vertical-align:middle;margin:0 6px 0 0;accent-color:var(--green)}
 button{cursor:pointer;font-weight:600}
 button:hover{border-color:var(--green)}
 button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
@@ -61,6 +62,7 @@ td img{height:105px;margin-bottom:8px}
     <label>Precio máx. (€)<input id="budget" type="number" min="0" step="any" placeholder="Sin límite"></label>
     <label>Ordenar por<select id="order"><option value="default">Selección</option><option value="price">Menor precio</option><option value="width">Menor ancho</option></select></label>
     <button type="reset">Restablecer</button>
+    <label style="grid-column:1/-1"><input type="checkbox" id="noDrawers">Ocultar modelos con cajones identificados</label>
   </form>
   <aside><strong>Antes de apretar:</strong> ningún fabricante consultado confirma este montaje. Una lámpara extendida puede volcar el conjunto aunque no exceda la carga vertical. Confirma la estabilidad, la profundidad de agarre y el apoyo plano de ambas zapatas. Si hay dudas, usa una base de sobremesa compatible con la lámpara.</aside>
   <div class="bar">
@@ -86,6 +88,9 @@ const media = 'https://www.mediamarkt.es/es/product/_';
 const assets = 'https://assets.mmsrg.com/isr/166325/c1/-/';
 const vida = 'https://www.vidaxl.es/e/vidaxl-soporte-';
 const photos = 'https://www.vidaxl.es/on/demandware.static/-/Sites-vidaxl-catalog-master-sku/default/';
+function vidaModel(name,width,depth,height,price,material,slug,photo,note,extra={}) {
+  return {brand:'vidaXL',name,width,depth,height,price,material,url:vida+slug,image:photos+photo,note,...extra};
+}
 const products = [
   {store:'PcComponentes',brand:'Vinsetto',name:'923-044',width:80,maxWidth:117,depth:23.5,height:10,gap:88,load:'15 kg',material:'MDF',price:30.99,
    note:'Vendido por Aosom. Los 88 mm corresponden al compartimento central. Los laterales se desplazan y giran: evita usarlos como anclaje.',
@@ -139,6 +144,18 @@ const products = [
   {store:'MediaMarkt',brand:'iggual',name:'EM2C',width:45.7,depth:33,height:'13–19',price:30.14,load:'30 kg',material:'Plástico',drawer:true,
    note:'Los dos cajones frontales y la ranura para dispositivos limitan las zonas de apoyo.',
    url:media+'soporte-para-monitor-iggual-em2c-157841058.html',image:assets+'ASSET_MP_191040657/fee_786_587_png'},
+  vidaModel('Pino alto 50',50,24,16,23.99,'Pino macizo sin tratar','para-monitor-madera-maciza-de-pino-50x24x16-cm/8720845579678.html','dw72b2341c/hi-res/222/2082/279/5489/813984/image_2_813984.jpg','Comprueba el espacio para el tornillo y si los 16 cm de elevación dejan la pantalla demasiado alta.'),
+  vidaModel('Compacto 42',42,24,13,15.99,'Madera de ingeniería','para-monitor-de-roble-negro-42x24x13-cm/8721158768254.html','dw47100577/hi-res/222/2082/279/5489/862407/image_2_862407.jpg','Mide cuánto borde queda libre junto a la peana en sus 42 cm de ancho.'),
+  vidaModel('Pino blanco 100',100,27,15,60.99,'Pino macizo','de-monitor-madera-maciza-de-pino-blanco-100x27x15-cm/8720286905685.html','dw7bfa5df7/hi-res/222/2082/279/5489/813930/image_2_813930.jpg','Eleva la pantalla 5 cm más que la versión de pino natural de 100 cm. Confirma la posición de los apoyos.'),
+  vidaModel('Roble negro 100',100,27,15,38.99,'Madera de ingeniería','para-monitor-roble-negro-100-x-27-x-15-cm/8721451226390.html','dwf71ac833/hi-res/222/2082/279/5489/8009605/image_1_8009605.jpg','Pesa 3,2 kg. La carga vertical indicada no mide su resistencia al vuelco.',{load:'20 kg'}),
+  vidaModel('Negro 50',50,27,15,22.99,'Madera de ingeniería','de-monitor-madera-ingenieria-negro-50x27x15-cm/8721158390318.html','dwf87621d6/hi-res/222/2082/279/5489/854743/image_2_854743.jpg','Mismas medidas que el pino blanco de 50 cm, pero distinto material. Pregunta por la resistencia al apriete.',{load:'25 kg'}),
+  vidaModel('Organizador 80',80,20,30,31.99,'Madera de ingeniería','monitor-organizador-escritorio-madera-ingenieria-blanco/8721158390219.html','dw1fde11ef/hi-res/222/2082/279/5489/854733/image_2_854733.jpg','La plataforma del monitor solo mide 55 × 20 × 9 cm. El resto corresponde al organizador.'),
+  vidaModel('Pino miel 81',81,20,30,26.99,'Pino macizo','para-monitor-madera-maciza-pino-marron-miel-81x20x30-cm/8720845579807.html','dw72693238/hi-res/222/2082/279/5489/813997/image_2_813997.jpg','Los 30 cm son la altura del conjunto. Confirma la altura del estante y si la base cabe en 20 cm de fondo.'),
+  vidaModel('Rinconero 49',49,28,'5,5 / 7,5 / 10,5',17.99,'Poliestireno HIPS','de-esquina-para-monitor-negro-49x28x105-cm/8720287167105.html','dw6ec96b39/hi-res/222/2082/279/5489/51723/image_2_51723.jpg','El contorno de esquina reduce el espacio útil. Busca una zona recta y plana.'),
+  vidaModel('Regulable 33,5',33.5,34,'5,5 / 7,5 / 10,5',11.99,'Poliestireno HIPS','para-monitor-negro-335x34x105-cm/8720287167082.html','dw79726a60/hi-res/436/457/51721/image_2_51721.jpg','El formato estrecho deja poco margen lateral. Comprueba la rigidez del plástico.'),
+  vidaModel('Compacto 37',37,28,11.5,23.99,'HIPS y metal','para-monitor-negro-37x28x115-cm/8720287167129.html','dw60a642fb/hi-res/436/457/51725/image_2_51725.jpg','Confirma qué parte es metálica y si hay un tramo plano sin nervios bajo el borde.'),
+  vidaModel('Cajón 43',43,30.5,13,25.99,'Poliestireno HIPS','para-monitor-negro-43x305x13-cm/8720287167099.html','dw84ea4452/hi-res/436/457/51722/image_2_51722.jpg','El cajón puede impedir que la zapata inferior toque la tapa.',{drawer:true}),
+  vidaModel('Cajones 100',100,27,15,51.99,'Madera de ingeniería','para-monitor-con-cajones-blanco-100x27x15-cm/8721158389589.html','dw95c6cd8a/hi-res/222/2082/279/5489/854670/image_2_854670.jpg','Comprueba si queda un tramo abierto entre los cajones y sus guías.',{drawer:true}),
   cockpit('Medium',74,179.90,'setup-cockpit-monitorerhoehung-medium','BA-SCM-NUS_clean_dekoriert.jpg?v=1737457366'),
   cockpit('Large',114,199.90,'setup-cockpit-large','BA-SCP-NUS_clean_dekoriert.jpg?v=1737456957'),
   {brand:'IKEA', name:'ELLOVEN', width:47, depth:26, height:10, price:19.99, load:'20 kg', material:'Acero y cajón de bambú', drawer:true,
@@ -156,7 +173,7 @@ const photoLink = product => `<a href="${product.url}" target="_blank" rel="noop
 const links = product => `<div class="offers">${product.offers.map(offer => `<a href="${offer.url}" target="_blank" rel="noopener">${offer.store}${product.offers.length > 1 ? ` · ${priceText(offer)}` : ''} ↗</a>`).join('')}</div>`;
 const measure = value => value.toLocaleString('es-ES');
 const details = {
-  'Ancho × fondo × alto': product => product.width ? `${product.width}${product.maxWidth ? `–${product.maxWidth}` : ''} × ${measure(product.depth)} × ${measure(product.height)} cm`.replace('.',',') : 'Sin datos',
+  'Ancho × fondo × alto': product => product.width ? `${measure(product.width)}${product.maxWidth ? `–${product.maxWidth}` : ''} × ${measure(product.depth)} × ${measure(product.height)} cm` : 'Sin datos',
   'Grosor': product => product.thickness ? `${product.estimated ? '≈ ' : ''}${product.thickness} mm` : 'Sin datos',
   'Hueco inferior': product => product.gap ? `${product.gap} mm` : product.drawer ? 'Con cajón' : 'Sin datos',
   'Carga vertical': product => product.load || 'Sin datos',
@@ -182,6 +199,7 @@ function render() {
   const store = byId('store').value;
   const visible = [];
   for (const product of products) {
+    if (byId('noDrawers').checked && product.drawer) continue;
     const offers = offersFor(product).filter(offer => (!store || offer.store === store) && (Number.isNaN(budget) || offer.price <= budget));
     if (offers.length) visible.push({...product, ...offers[0], offers});
   }

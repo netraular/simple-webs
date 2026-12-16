@@ -59,6 +59,9 @@ td img{height:105px;margin-bottom:8px}
     <h1>Elevadores de monitor</h1>
     <p>Para una lámpara con mordaza importan el grosor del canto y el espacio bajo el tablero. La altura total del elevador no indica cuánto sitio queda para girar el tornillo.</p>
   </header>
+  <div class="bar" role="group" aria-label="Colección">
+    <div><button id="favorites" aria-pressed="true">Mis favoritos</button> <button id="catalog" aria-pressed="false">Catálogo</button></div>
+  </div>
   <form id="filters">
     <label>Tienda<select id="store"><option value="">Todas</option></select></label>
     <label>Apertura máx. (mm)<input id="opening" type="number" min="0" step="any" placeholder="Mordaza"></label>
@@ -109,7 +112,7 @@ const products = [
   {store:'PcComponentes',brand:'Vinsetto',name:'923-044',width:80,maxWidth:117,depth:23.5,height:10,gap:88,load:'15 kg',material:'MDF',price:30.99,
    note:'Vendido por Aosom. Los 88 mm corresponden al compartimento central. Los laterales se desplazan y giran: evita usarlos como anclaje.',
    url:'https://www.pccomponentes.com/vinsetto-soporte-elevador-ajustable-para-2-monitores-80-117-x-235-x-10-cm-madera-negro',image:'https://thumb.pccomponentes.com/w-530-530/articles/1002/10025808/1913-vinsetto-soporte-elevador-ajustable-para-2-monitores-80-117-x-235-x-10-cm-madera-negro.jpg'},
-  {brand:'vidaXL', name:'Pino natural 100', width:100, depth:27, height:10, material:'Pino macizo sin tratar',
+  {favorite:true,brand:'vidaXL', name:'Pino natural 100', width:100, depth:27, height:10, material:'Pino macizo sin tratar',
   note:'Las fotos muestran dos huecos abiertos y una pata justo en el centro. Valora uno de los huecos y confirma el grosor: los 10 cm del plano incluyen el tablero.',
   image:'https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/8720845579326_1.jpg',
    offers:[
@@ -131,7 +134,7 @@ const products = [
   {store:'MediaMarkt',brand:'Kensington',name:'SmartFit Extra Wide',width:60,depth:26,height:10.9,price:36.37,load:'20 kg',material:'MDF, acero y goma',
    note:'Medidas de la plataforma según la ficha. Confirma que la base de acero no interfiera con el apoyo inferior.',
    url:media+'soporte-para-monitor-kensington-smartfit-extra-wide-106517446.html',image:assets+'ASSET_MP_144473771/fee_786_587_png'},
-  {brand:'vidaXL',name:'Roble Artisan 55',width:55,depth:23,height:14,price:18.99,material:'Madera de ingeniería',
+  {favorite:true,brand:'vidaXL',name:'Roble Artisan 55',width:55,depth:23,height:14,price:18.99,material:'Madera de ingeniería',
    note:'El soporte pesa 1,56 kg. Comprueba la estabilidad con el brazo extendido y la resistencia del canto a la presión.',
    url:vida+'para-monitor-roble-artisan-55-x-23-x-14-cm/8721288917492.html',image:photos+'dw72e490a0/hi-res/222/345/502990/5459/882182/image_1_882182.jpg'},
   {store:'MediaMarkt',brand:'Fellowes',name:'9169301',width:36,depth:35,height:8,price:25.99,load:'27 kg',material:'Plástico',
@@ -143,13 +146,13 @@ const products = [
   {store:'MediaMarkt',brand:'Digitus',name:'DA-90369',width:40,depth:21,height:6.3,price:48.64,load:'10 kg',material:'Aluminio',
    note:'Con menos de 63 mm útiles bajo la plataforma, el tornillo largo de una mordaza puede tocar el escritorio.',
    url:media+'soporte-para-monitor-digitus-da-90369-130262423.html',image:assets+'ASSET_MP_155138298/fee_786_587_png'},
-  {brand:'vidaXL',name:'Pino extensible',width:52,maxWidth:101,depth:22,height:14,price:26.99,material:'Pino macizo',
+  {favorite:true,brand:'vidaXL',name:'Pino extensible',width:52,maxWidth:101,depth:22,height:14,price:26.99,material:'Pino macizo',
    note:'Ancho ajustable entre 52 y 101 cm. Comprueba el solape de las piezas y si pueden desplazarse al mover la lámpara.',
    url:vida+'de-monitor-madera-maciza-pino-blanco-52-101x22x14-cm/8720845579982.html',image:photos+'dwc50dba99/hi-res/222/2082/279/5489/814015/image_2_814015.jpg'},
   {brand:'vidaXL',name:'Regulable 38',width:38,depth:24,height:'5,5 / 7,5 / 10,5',price:18.99,material:'Poliestireno HIPS',
    note:'Tres posiciones de altura. La resistencia a impactos del plástico no garantiza que soporte la presión de una mordaza.',
    url:vida+'para-monitor-negro-38x24x105-cm/8720287167112.html',image:photos+'dwbbfb3e67/hi-res/436/457/51724/image_2_51724.jpg'},
-  {brand:'vidaXL',name:'Roble con estante',width:100,depth:24,height:13,price:35.99,material:'Madera de ingeniería',
+  {favorite:true,brand:'vidaXL',name:'Roble con estante',width:100,depth:24,height:13,price:35.99,material:'Madera de ingeniería',
    note:'El estante de almacenamiento reduce la altura útil. Pide la distancia entre la tapa y el estante.',
    url:vida+'para-monitor-de-roble-artesanal-100x24x13-cm/8721158434203.html',image:photos+'dw5bf2af5f/hi-res/222/386/2027/403/4458/855825/image_2_855825.jpg'},
   {store:'ManoMano',brand:'Relaxdays',name:'Bambú 41',width:41,depth:28,height:10.5,material:'Bambú',load:'10 kg',
@@ -230,6 +233,9 @@ const products = [
    url:ikea+'p/elloven-soporte-monitor-con-cajon-antracita-00485101/', image:ikea+'images/products/elloven-soporte-monitor-con-cajon-antracita__0955983_pe804427_s5.jpg'}
 ];
 const byId = id => document.getElementById(id);
+const favorites = products.filter(product => product.favorite);
+byId('favorites').textContent = `Mis favoritos (${favorites.length})`;
+byId('catalog').textContent = `Catálogo (${products.length})`;
 const offersFor = product => product.offers ?? [{store:product.store ?? product.brand, price:product.price, url:product.url}];
 const storeNames = list => [...new Set(list.flatMap(offersFor).map(offer => offer.store))];
 const stores = storeNames(products).sort((first,second) => first.localeCompare(second,'es'));
@@ -303,7 +309,9 @@ function render() {
   const store = byId('store').value;
   const visible = [];
   const shortlist = comparing && selected.size > 0;
+  const favoritesOnly = byId('favorites').getAttribute('aria-pressed') === 'true';
   for (const [index,product] of products.entries()) {
+    if (!shortlist && favoritesOnly && !product.favorite) continue;
     if (shortlist ? !selected.has(index) : byId('noDrawers').checked && product.drawer) continue;
     const offers = offersFor(product).filter(offer => shortlist || ((!store || offer.store === store) && (Number.isNaN(budget) || offer.price <= budget)));
     if (offers.length) visible.push({...product, ...offers[0], offers, index, ...recommendation(product)});
@@ -312,7 +320,8 @@ function render() {
   const sortKey = order === 'default' ? 'rank' : order;
   visible.sort((first,second) => (first[sortKey] ?? Infinity) - (second[sortKey] ?? Infinity) || first.rank - second.rank);
   const shops = storeNames(visible);
-  byId('count').textContent = visible.length ? `${visible.length} de ${products.length} modelos · ${shops.length === 1 ? shops[0] : `${shops.length} tiendas`}` : 'Ningún modelo con estos filtros';
+  const total = shortlist ? selected.size : favoritesOnly ? favorites.length : products.length;
+  byId('count').textContent = visible.length ? `${visible.length} de ${total} modelos · ${shops.length === 1 ? shops[0] : `${shops.length} tiendas`}` : 'Ningún modelo con estos filtros';
   byId('sheet').hidden = !comparing || !visible.length;
   byId('cards').hidden = comparing;
   if (comparing) {
@@ -323,7 +332,7 @@ function render() {
     byId('sheet').innerHTML = `<table>${Object.entries(rows).map(([label,value]) => `<tr><th scope="row">${label}</th>${visible.map(product => `<td>${value(product)}</td>`).join('')}</tr>`).join('')}</table>`;
   } else {
     byId('cards').innerHTML = visible.map(product => `<article>
-      <strong>${product.label}</strong>
+      <strong>${product.favorite && !favoritesOnly ? 'Favorito · ' : ''}${product.label}</strong>
       ${photoLink(product)}<small>${product.store !== product.brand ? `${product.store} · ` : ''}${product.brand}</small>
       <div class="row"><h2>${product.name}</h2><strong class="price">${priceText(product)}</strong></div>
       <dl>${Object.entries(details).map(([label,value]) => `<dt>${label}</dt><dd>${value(product)}</dd>`).join('')}</dl>
@@ -349,6 +358,14 @@ byId('filters').addEventListener('reset',() => {
   selected.clear();
   requestAnimationFrame(() => byId('gallery').click());
 });
+for (const collection of ['favorites','catalog']) {
+  byId(collection).onclick = () => {
+    byId('favorites').setAttribute('aria-pressed',collection === 'favorites');
+    byId('catalog').setAttribute('aria-pressed',collection === 'catalog');
+    byId('store').value = '';
+    byId('gallery').click();
+  };
+}
 for (const mode of ['gallery','compare']) {
   byId(mode).onclick = () => {
     byId('gallery').setAttribute('aria-pressed',mode === 'gallery');

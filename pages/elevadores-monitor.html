@@ -28,6 +28,10 @@ button[aria-pressed=true]{background:var(--green);color:white;border-color:var(-
 #cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px}
 article{background:white;border:1px solid var(--line);border-radius:8px;padding:20px;display:flex;flex-direction:column;min-width:0}
 img{display:block;width:100%;height:190px;object-fit:contain;background:white}
+.footprint{display:grid;place-content:center;justify-items:center;gap:10px;height:190px;background:repeating-linear-gradient(0deg,#f3f7f5 0 19px,#e2ece6 19px 20px);font-size:.85rem;text-align:center}
+.footprint span{border:2px solid var(--green);background:#d6ebe3}
+td .footprint{height:140px;margin-bottom:8px}
+article label{margin-top:16px;cursor:pointer}
 article small{display:block;margin:12px 0 2px;font-weight:bold;text-transform:uppercase;color:var(--green)}
 h2{font-size:1.28rem;line-height:1.25}
 .price{font-size:1.1rem;white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -67,7 +71,7 @@ td img{height:105px;margin-bottom:8px}
   <aside><strong>Antes de apretar:</strong> ningún fabricante consultado confirma este montaje. Una lámpara extendida puede volcar el conjunto aunque no exceda la carga vertical. Confirma la estabilidad, la profundidad de agarre y el apoyo plano de ambas zapatas. Si hay dudas, usa una base de sobremesa compatible con la lámpara.</aside>
   <div class="bar">
     <strong id="count" aria-live="polite"></strong>
-    <div><button id="gallery" aria-pressed="true">Fotos</button> <button id="compare" aria-pressed="false">Comparar</button></div>
+    <div><button id="clear" hidden>Quitar selección</button> <button id="gallery" aria-pressed="true">Galería</button> <button id="compare" aria-pressed="false">Comparar</button></div>
   </div>
   <div id="cards"></div>
   <div id="sheet" tabindex="0" role="region" aria-label="Comparativa de elevadores" hidden></div>
@@ -96,6 +100,8 @@ function vidaModel(name,width,depth,height,price,material,slug,photo,note,extra=
   return {brand:'vidaXL',name,width,depth,height,price,material,url:vida+slug,image:photos+photo,note,...extra};
 }
 const products = [
+  {store:'Amazon',brand:'GRIFEMA',name:'GB1051',width:37,depth:23.5,price:8.83,load:'20 kg',material:'Metal',listing:true,
+   note:'Altura ajustable. Confirma la forma de la chapa por debajo y comprueba los gastos de envío.',url:'https://www.amazon.es/s?k=GRIFEMA+GB1051'},
   {brand:'Oakywood',name:'Desk Shelf',width:105,depth:23,height:11,thickness:18,gap:90,load:'100 kg',material:'Madera',price:139.30,
    note:'La ficha indica 72 cm entre patas. Comprueba el espacio para la zapata en profundidad y evita los accesorios inferiores.',
    url:oak+'desk-shelf-dual-monitor-stand',image:oakImages+'9_1800px_e99b1b77-dabb-4f23-b91a-44ce6d22432a.webp?v=1777897636'},
@@ -145,6 +151,26 @@ const products = [
   {brand:'vidaXL',name:'Roble con estante',width:100,depth:24,height:13,price:35.99,material:'Madera de ingeniería',
    note:'El estante de almacenamiento reduce la altura útil. Pide la distancia entre la tapa y el estante.',
    url:vida+'para-monitor-de-roble-artesanal-100x24x13-cm/8721158434203.html',image:photos+'dw5bf2af5f/hi-res/222/386/2027/403/4458/855825/image_2_855825.jpg'},
+  {store:'ManoMano',brand:'Relaxdays',name:'Bambú 41',width:41,depth:28,height:10.5,material:'Bambú',load:'10 kg',
+   note:'Tiene tres compartimentos. Comprueba que los separadores no interfieran con la zapata.',
+   url:'https://www.manomano.es/p/relaxdays-soporte-monitor-bamb-3-compartimentos-elevador-pantalla-ordenador-base-monitor-105x41x28cm-madera-natural-50241834',image:'https://cdn.manomano.com/pim-media/images/medium/d835fad5d977d193959afbeabbe817813bb5b9c0.jpg'},
+  {store:'Leroy Merlin',brand:'Cosy Homes',name:'CFW310778',width:60,depth:24,height:10.5,price:19.99,material:'Madera',listing:true,
+   note:'Soporte ajustable blanco. Confirma qué tramos son fijos y cuál es el grosor efectivo en la unión.',
+   url:'https://www.leroymerlin.es/productos/muebles-armarios-y-ordenacion/muebles-de-estudio-y-oficina/organizadores-y-accesorios-de-escritorio'},
+  {store:'Amazon',brand:'Amazon Basics',name:'B00X4SCCFG',width:40.9,depth:27.9,height:12.4,load:'10 kg',material:'ABS',
+   note:'Patas apilables. Los 27,94 cm de espacio inferior publicados son el ancho, no la altura libre.',url:'https://www.amazon.es/dp/B00X4SCCFG'},
+  {store:'Amazon',brand:'BONTEC',name:'B09LTQJQ2N',width:36.8,depth:23.1,height:14,load:'20 kg',material:'Acero aleado',
+   note:'Tres alturas. Confirma que el borde no tenga un pliegue que impida el contacto plano.',url:'https://www.amazon.es/dp/B09LTQJQ2N'},
+  {store:'Amazon',brand:'BONTEC',name:'Dos niveles 42',width:42,depth:23.5,height:14.2,load:'30 kg',material:'Madera',listing:true,
+   note:'El segundo nivel reduce el hueco y la ranura para el móvil limita el apoyo superior.',url:'https://www.amazon.es/s?k=BONTEC+W420+D235+H142'},
+  {store:'Amazon',brand:'Sin marca indicada',name:'Blanco 50 × 20',width:50,depth:20,height:8,price:40.59,material:'Madera',listing:true,
+   note:'La peana y la zapata deben compartir solo 20 cm de fondo. Confirma el modelo por sus medidas.',url:'https://www.amazon.es/s?k=soporte+elevador+monitor+50x20x8cm+madera+blanco'},
+  {store:'Amazon',brand:'Sin marca indicada',name:'PVC blanco 50',width:50,depth:18.5,height:8.5,price:37.39,material:'PVC',listing:true,
+   note:'El PVC puede deformarse con la presión. No aprietes una mordaza sin confirmación del fabricante.',url:'https://www.amazon.es/s?k=soporte+monitor+50x18%2C5x8%2C5cm+PVC'},
+  {store:'ManoMano',brand:'Relaxdays',name:'Bambú doble 107',width:107,depth:22,height:11,material:'Bambú',drawer:true,
+   note:'Modelo para dos monitores con cajón. Confirma el hueco disponible a ambos lados.',url:'https://www.manomano.es/p/relaxdays-soporte-2-monitores-elevador-pantalla-ordenador-con-cajn-bamb-base-laptop-11x107x22-cm-madera-natural-55374103'},
+  {store:'ManoMano',brand:'Relaxdays',name:'Bambú 54',width:54,depth:23,height:14,material:'Bambú',drawer:true,
+   note:'Dos cajones y soporte para móvil. Comprueba que el borde trasero sobresalga lo suficiente.',url:'https://www.manomano.es/p/soporte-para-monitor-de-bambu-2-cajones-soporte-movil-elevador-de-pantalla-escritorio-14x54x23-cm-natural-55423672'},
   {brand:'SoBuy',name:'BBF04-N',width:60,maxWidth:108,depth:22,height:11,price:56.95,load:'25 kg',material:'Madera',
    note:'El tablero se extiende y gira. Comprueba que las piezas no se deslicen y evita la zona solapada.',
    url:sobuy+'sobuy-bbf04-n-elevador-del-monitor-giratorio-ajuste-de-ancho-soporte-del-ordenador-portatil-60-108-x-22-x-11-cm-es',image:sobuyImages+'products/BBF04-N-Y005_1200x1200.jpg?v=1645761133'},
@@ -209,11 +235,15 @@ const stores = storeNames(products).sort((first,second) => first.localeCompare(s
 for (const store of stores) byId('store').add(new Option(store,store));
 const currency = new Intl.NumberFormat('es-ES',{style:'currency', currency:'EUR'});
 const priceText = product => product.price == null ? 'Consultar' : currency.format(product.price);
-const photoLink = product => `<a href="${product.url}" target="_blank" rel="noopener"><img loading="lazy" src="${product.image}" alt="${product.brand} ${product.name}" referrerpolicy="no-referrer"></a>`;
-const links = product => `<div class="offers">${product.offers.map(offer => `<a href="${offer.url}" target="_blank" rel="noopener">${offer.store}${product.offers.length > 1 ? ` · ${priceText(offer)}` : ''} ↗</a>`).join('')}</div>`;
+function photoLink(product) {
+  const visual = product.image ? `<img loading="lazy" src="${product.image}" alt="${product.brand} ${product.name}" referrerpolicy="no-referrer">` :
+    `<div class="footprint"><span style="width:${product.width * 1.45}px;height:${product.depth * 1.45}px"></span>Planta · ${measure(product.width)} × ${measure(product.depth)} cm</div>`;
+  return `<a href="${product.url}" target="_blank" rel="noopener">${visual}</a>`;
+}
+const links = product => `<div class="offers">${product.offers.map(offer => `<a href="${offer.url}" target="_blank" rel="noopener">${product.listing ? 'Listado de ' : ''}${offer.store}${product.offers.length > 1 ? ` · ${priceText(offer)}` : ''} ↗</a>`).join('')}</div>`;
 const measure = value => value.toLocaleString('es-ES');
 const details = {
-  'Ancho × fondo × alto': product => product.width ? `${measure(product.width)}${product.maxWidth ? `–${product.maxWidth}` : ''} × ${measure(product.depth)} × ${measure(product.height)} cm` : 'Sin datos',
+  'Ancho × fondo × alto': product => product.width ? `${measure(product.width)}${product.maxWidth ? `–${product.maxWidth}` : ''} × ${measure(product.depth)} × ${measure(product.height ?? '?')} cm` : 'Sin datos',
   'Grosor': product => product.thickness ? `${product.estimated ? '≈ ' : ''}${product.thickness} mm` : 'Sin datos',
   'Hueco inferior': product => product.gap ? `${product.gap} mm` : product.drawer ? 'Con cajón' : 'Sin datos',
   'Carga vertical': product => product.load || 'Sin datos',
@@ -235,20 +265,28 @@ function assessment(product) {
   } else if (product.thickness) message = 'Falta medir el hueco';
   return `<strong class="flag warn">${message}</strong>`;
 }
+const selected = new Set();
+function updateSelection() {
+  byId('clear').hidden = !selected.size;
+  byId('compare').textContent = selected.size ? `Comparar (${selected.size})` : 'Comparar todos';
+}
 function render() {
+  updateSelection();
+  const comparing = byId('compare').getAttribute('aria-pressed') === 'true';
   const budget = byId('budget').valueAsNumber;
   const order = byId('order').value;
   const store = byId('store').value;
   const visible = [];
-  for (const product of products) {
-    if (byId('noDrawers').checked && product.drawer) continue;
-    const offers = offersFor(product).filter(offer => (!store || offer.store === store) && (Number.isNaN(budget) || offer.price <= budget));
-    if (offers.length) visible.push({...product, ...offers[0], offers});
+  const shortlist = comparing && selected.size > 0;
+  for (const [index,product] of products.entries()) {
+    if (shortlist ? !selected.has(index) : byId('noDrawers').checked && product.drawer) continue;
+    const offers = offersFor(product).filter(offer => shortlist || ((!store || offer.store === store) && (Number.isNaN(budget) || offer.price <= budget)));
+    if (offers.length) visible.push({...product, ...offers[0], offers, index});
   }
+  for (const id of ['store','budget','noDrawers']) byId(id).disabled = shortlist;
   if (order !== 'default') visible.sort((first,second) => (first[order] ?? Infinity) - (second[order] ?? Infinity));
   const shops = storeNames(visible);
   byId('count').textContent = visible.length ? `${visible.length} de ${products.length} modelos · ${shops.length === 1 ? shops[0] : `${shops.length} tiendas`}` : 'Ningún modelo con estos filtros';
-  const comparing = byId('compare').getAttribute('aria-pressed') === 'true';
   byId('sheet').hidden = !comparing || !visible.length;
   byId('cards').hidden = comparing;
   if (comparing) {
@@ -264,12 +302,26 @@ function render() {
       <dl>${Object.entries(details).map(([label,value]) => `<dt>${label}</dt><dd>${value(product)}</dd>`).join('')}</dl>
       ${assessment(product)}<p>${product.note}</p>
       ${links(product)}
+      <label><input type="checkbox" value="${product.index}" ${selected.has(product.index) ? 'checked' : ''}>Comparar este modelo</label>
     </article>`).join('');
   }
 }
+byId('cards').addEventListener('change',event => {
+  const index = Number(event.target.value);
+  if (event.target.checked) selected.add(index);
+  else selected.delete(index);
+  updateSelection();
+});
+byId('clear').onclick = () => {
+  selected.clear();
+  byId('gallery').click();
+};
 byId('filters').addEventListener('input',render);
 byId('filters').addEventListener('submit',event => event.preventDefault());
-byId('filters').addEventListener('reset',() => requestAnimationFrame(render));
+byId('filters').addEventListener('reset',() => {
+  selected.clear();
+  requestAnimationFrame(() => byId('gallery').click());
+});
 for (const mode of ['gallery','compare']) {
   byId(mode).onclick = () => {
     byId('gallery').setAttribute('aria-pressed',mode === 'gallery');

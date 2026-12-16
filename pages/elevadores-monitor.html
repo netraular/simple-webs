@@ -64,10 +64,11 @@ td img{height:105px;margin-bottom:8px}
     <label>Apertura máx. (mm)<input id="opening" type="number" min="0" step="any" placeholder="Mordaza"></label>
     <label>Espacio inferior necesario (mm)<input id="clearance" type="number" min="0" step="any" placeholder="Tornillo y pomo"></label>
     <label>Precio máx. (€)<input id="budget" type="number" min="0" step="any" placeholder="Sin límite"></label>
-    <label>Ordenar por<select id="order"><option value="default">Selección</option><option value="price">Menor precio</option><option value="width">Menor ancho</option></select></label>
+    <label>Ordenar por<select id="order"><option value="default">Recomendación</option><option value="price">Menor precio</option><option value="width">Menor ancho</option></select></label>
     <button type="reset">Restablecer</button>
     <label style="grid-column:1/-1"><input type="checkbox" id="noDrawers">Ocultar modelos con cajones identificados</label>
   </form>
+  <p>Prioridad: canto accesible, medidas documentadas y tablero fijo. Después, precio y espacio para la peana. Los modelos sin margen según tus medidas quedan al final.</p>
   <aside><strong>Antes de apretar:</strong> ningún fabricante consultado confirma este montaje. Una lámpara extendida puede volcar el conjunto aunque no exceda la carga vertical. Confirma la estabilidad, la profundidad de agarre y el apoyo plano de ambas zapatas. Si hay dudas, usa una base de sobremesa compatible con la lámpara.</aside>
   <div class="bar">
     <strong id="count" aria-live="polite"></strong>
@@ -103,14 +104,14 @@ const products = [
   {store:'Amazon',brand:'GRIFEMA',name:'GB1051',width:37,depth:23.5,price:8.83,load:'20 kg',material:'Metal',listing:true,
    note:'Altura ajustable. Confirma la forma de la chapa por debajo y comprueba los gastos de envío.',url:'https://www.amazon.es/s?k=GRIFEMA+GB1051'},
   {brand:'Oakywood',name:'Desk Shelf',width:105,depth:23,height:11,thickness:18,gap:90,load:'100 kg',material:'Madera',price:139.30,
-   note:'La ficha indica 72 cm entre patas. Comprueba el espacio para la zapata en profundidad y evita los accesorios inferiores.',
+  note:'Sin accesorios se ve el centro despejado y la ficha confirma 18 mm de tablero, 90 mm libres y 72 cm entre patas. Falta confirmar el fondo de agarre.',
    url:oak+'desk-shelf-dual-monitor-stand',image:oakImages+'9_1800px_e99b1b77-dabb-4f23-b91a-44ce6d22432a.webp?v=1777897636'},
   {store:'PcComponentes',brand:'Vinsetto',name:'923-044',width:80,maxWidth:117,depth:23.5,height:10,gap:88,load:'15 kg',material:'MDF',price:30.99,
    note:'Vendido por Aosom. Los 88 mm corresponden al compartimento central. Los laterales se desplazan y giran: evita usarlos como anclaje.',
    url:'https://www.pccomponentes.com/vinsetto-soporte-elevador-ajustable-para-2-monitores-80-117-x-235-x-10-cm-madera-negro',image:'https://thumb.pccomponentes.com/w-530-530/articles/1002/10025808/1913-vinsetto-soporte-elevador-ajustable-para-2-monitores-80-117-x-235-x-10-cm-madera-negro.jpg'},
   {brand:'vidaXL', name:'Pino natural 100', width:100, depth:27, height:10, material:'Pino macizo sin tratar',
-   note:'Deja espacio para el teclado. Mide el hueco justo donde irá el tornillo: los 10 cm incluyen el tablero. En Carrefour vende Hogar Arte.',
-   image:photos+'dw134f0541/hi-res/222/2082/279/5489/813949/image_2_813949.jpg',
+  note:'Las fotos muestran dos huecos abiertos y una pata justo en el centro. Valora uno de los huecos y confirma el grosor: los 10 cm del plano incluyen el tablero.',
+  image:'https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/8720845579326_1.jpg',
    offers:[
      {store:'Carrefour',price:30.96,url:'https://www.carrefour.es/soporte-para-monitor-madera-maciza-de-pino-100x27x10-cm-vidaxl/8720845579326/p'},
      {store:'vidaXL',price:30.99,url:vida+'para-monitor-madera-maciza-de-pino-100x27x10-cm/8720845579326.html'}
@@ -125,7 +126,7 @@ const products = [
    note:'Las dos piezas se pueden separar. Comprueba en tienda el canto recto y el hueco de una sola pieza; los 14 cm corresponden al conjunto.',
    url:ikea+'p/vattenkar-soporte-monitor-abedul-80541565/', image:ikea+'images/products/vattenkar-soporte-monitor-abedul__1149392_pe884019_s5.jpg'},
   {brand:'Phoenix', name:'Harmony blanco', thickness:18, material:'Madera laminada',
-   note:'Phoenix indica 18 mm de grosor. Pide la medida libre desde el borde hasta la bandeja inferior y confirma que el pomo pueda girar.',
+  note:'La foto muestra una bandeja a la derecha y un tramo abierto a la izquierda. El tablero mide 18 mm. Confirma cuánto espacio queda para girar el pomo en el lado abierto.',
    url:'https://phoenixtechnologies.es/producto/harmony-blanco-harmony-w', image:'https://phoenixtechnologies.es/uploads/products/HARMONY-W_1.jpg'},
   {store:'MediaMarkt',brand:'Kensington',name:'SmartFit Extra Wide',width:60,depth:26,height:10.9,price:36.37,load:'20 kg',material:'MDF, acero y goma',
    note:'Medidas de la plataforma según la ficha. Confirma que la base de acero no interfiera con el apoyo inferior.',
@@ -152,7 +153,7 @@ const products = [
    note:'El estante de almacenamiento reduce la altura útil. Pide la distancia entre la tapa y el estante.',
    url:vida+'para-monitor-de-roble-artesanal-100x24x13-cm/8721158434203.html',image:photos+'dw5bf2af5f/hi-res/222/386/2027/403/4458/855825/image_2_855825.jpg'},
   {store:'ManoMano',brand:'Relaxdays',name:'Bambú 41',width:41,depth:28,height:10.5,material:'Bambú',load:'10 kg',
-   note:'Tiene tres compartimentos. Comprueba que los separadores no interfieran con la zapata.',
+  note:'Se ve un hueco abierto entre los laterales, pero las ranuras de la cara superior pueden impedir que la zapata asiente plana.',
    url:'https://www.manomano.es/p/relaxdays-soporte-monitor-bamb-3-compartimentos-elevador-pantalla-ordenador-base-monitor-105x41x28cm-madera-natural-50241834',image:'https://cdn.manomano.com/pim-media/images/medium/d835fad5d977d193959afbeabbe817813bb5b9c0.jpg'},
   {store:'Leroy Merlin',brand:'Cosy Homes',name:'CFW310778',width:60,depth:24,height:10.5,price:19.99,material:'Madera',listing:true,
    note:'Soporte ajustable blanco. Confirma qué tramos son fijos y cuál es el grosor efectivo en la unión.',
@@ -249,21 +250,45 @@ const details = {
   'Carga vertical': product => product.load || 'Sin datos',
   'Material': product => product.material || 'Sin datos'
 };
-function assessment(product) {
+function fitLimit(product) {
   const opening = byId('opening').valueAsNumber;
   const clearance = byId('clearance').valueAsNumber;
+  if (product.thickness >= opening) {
+    if (product.estimated) return 'El canto estimado no deja margen';
+    return product.thickness === opening ? 'Sin margen de apertura' : 'La mordaza no abre lo suficiente';
+  }
+  if (product.gap <= clearance) return product.gap === clearance ? 'Sin margen para el tornillo' : 'Hueco inferior insuficiente';
+  if (typeof product.height === 'number' && product.height * 10 <= clearance) return 'Altura total insuficiente para el tornillo';
+  return '';
+}
+function assessment(product) {
   let message = 'Falta medir el canto';
-  if (product.thickness > opening) message = product.estimated ? 'El canto estimado supera la apertura' : 'La mordaza no abre lo suficiente';
+  if (product.limit) message = product.limit;
   else if (product.drawer) message = 'Poco aconsejable con cajón';
-  else if (product.gap < clearance) message = 'Hueco inferior insuficiente';
-  else if (product.gap === clearance) message = 'Sin margen para el tornillo';
   else if (product.estimated) message = 'Grosor estimado, pendiente de medir';
-  else if (opening === product.thickness) message = 'Sin margen de apertura';
   else if (product.thickness && product.gap) {
-    message = product.thickness < opening && product.gap > clearance ? 'Ambas medidas dejan margen' : 'Grosor y hueco publicados';
+    message = product.thickness < byId('opening').valueAsNumber && product.gap > byId('clearance').valueAsNumber ? 'Ambas medidas dejan margen' : 'Grosor y hueco publicados';
     return `<strong class="flag">${message}</strong>`;
   } else if (product.thickness) message = 'Falta medir el hueco';
   return `<strong class="flag warn">${message}</strong>`;
+}
+const priorities = [
+  ['Primera opción', ['Desk Shelf']],
+  ['Alternativa económica', ['Pino natural 100']],
+  ['Buen candidato', ['Harmony blanco','Cockpit Medium','Cockpit Large','Bambú 41','SmartFit Extra Wide']],
+  ['Comprobar el canto', ['Pino alto 50','Pino blanco 50','Roble Artisan 55','Negro 50','Roble negro 100','Pino blanco 100','Compacto 42','H80001','VATTENKAR','DA-90369','GB1051','B09LTQJQ2N','Blanco 50 × 20']],
+  ['Más limitaciones', ['923-044','Pino extensible','BBF04-N','Roble negro ajustable','CFW310778','Roble con estante','Dos niveles 42','Organizador 80','Pino miel 81','DM06-2','Compacto 37','Breyta 100016561','9169301','B00X4SCCFG','Regulable 38','Regulable 33,5','Rinconero 49']],
+  ['No lo elegiría para la lámpara', ['Desk Shelf Pro','Bambú doble 107','Cajones 100','Designer Suites','Desk Shelf Mini','BBF11-WN','Bambú 54','FRG198-N','BBF02-W','EM2C','Cajón 43','ELLOVEN','PVC blanco 50','DM06-1']]
+];
+const ranking = new Map();
+for (const [label,names] of priorities) {
+  for (const name of names) ranking.set(name,{rank:ranking.size,label});
+}
+function recommendation(product) {
+  const {rank,label} = ranking.get(product.name) ?? {rank:products.length,label:'Sin valorar'};
+  const limit = fitLimit(product);
+  if (limit) return {rank:rank + products.length + 1,label:'Sin margen',limit};
+  return {rank,label};
 }
 const selected = new Set();
 function updateSelection() {
@@ -281,10 +306,11 @@ function render() {
   for (const [index,product] of products.entries()) {
     if (shortlist ? !selected.has(index) : byId('noDrawers').checked && product.drawer) continue;
     const offers = offersFor(product).filter(offer => shortlist || ((!store || offer.store === store) && (Number.isNaN(budget) || offer.price <= budget)));
-    if (offers.length) visible.push({...product, ...offers[0], offers, index});
+    if (offers.length) visible.push({...product, ...offers[0], offers, index, ...recommendation(product)});
   }
   for (const id of ['store','budget','noDrawers']) byId(id).disabled = shortlist;
-  if (order !== 'default') visible.sort((first,second) => (first[order] ?? Infinity) - (second[order] ?? Infinity));
+  const sortKey = order === 'default' ? 'rank' : order;
+  visible.sort((first,second) => (first[sortKey] ?? Infinity) - (second[sortKey] ?? Infinity) || first.rank - second.rank);
   const shops = storeNames(visible);
   byId('count').textContent = visible.length ? `${visible.length} de ${products.length} modelos · ${shops.length === 1 ? shops[0] : `${shops.length} tiendas`}` : 'Ningún modelo con estos filtros';
   byId('sheet').hidden = !comparing || !visible.length;
@@ -292,11 +318,12 @@ function render() {
   if (comparing) {
     const rows = {
       Modelo: product => `${photoLink(product)}<a href="${product.url}" target="_blank" rel="noopener">${product.brand} ${product.name} ↗</a>`,
-      Tienda: links, Precio: priceText, Mordaza: assessment, ...details, Observaciones: product => product.note
+      Recomendación: product => product.label, Tienda: links, Precio: priceText, Mordaza: assessment, ...details, Observaciones: product => product.note
     };
     byId('sheet').innerHTML = `<table>${Object.entries(rows).map(([label,value]) => `<tr><th scope="row">${label}</th>${visible.map(product => `<td>${value(product)}</td>`).join('')}</tr>`).join('')}</table>`;
   } else {
     byId('cards').innerHTML = visible.map(product => `<article>
+      <strong>${product.label}</strong>
       ${photoLink(product)}<small>${product.store !== product.brand ? `${product.store} · ` : ''}${product.brand}</small>
       <div class="row"><h2>${product.name}</h2><strong class="price">${priceText(product)}</strong></div>
       <dl>${Object.entries(details).map(([label,value]) => `<dt>${label}</dt><dd>${value(product)}</dd>`).join('')}</dl>

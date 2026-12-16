@@ -103,7 +103,33 @@ const sobuyImages = 'https://sobuy.es/cdn/shop/';
 function vidaModel(name,width,depth,height,price,material,slug,photo,note,extra={}) {
   return {brand:'vidaXL',name,width,depth,height,price,material,url:vida+slug,image:photos+photo,note,...extra};
 }
+function leroy(slug) {
+  const reference = slug.split('-').pop();
+  return {favorite:true,image:`data/elevadores-monitor/${reference}.webp`,store:'Leroy Merlin',url:`https://www.leroymerlin.es/productos/${slug}.html`};
+}
+function woodStand(name,width,slug,ean,price) {
+  const item = leroy(slug);
+  const note = width === 105 ? 'El apoyo central divide el hueco en dos. Comprueba el perfil negro bajo el tablero antes de apretar.' :
+    'El centro queda libre entre las patas, pero el perfil negro bajo el canto puede estorbar a la zapata. Confirma la distancia al borde.';
+  const stand = {...item,name,width,depth:23,height:width === 55 ? 14 : 15.5,material:'Madera de ingeniería',note};
+  if (!ean) return {...stand,brand:'CFW310778',note:`Foto orientativa de vidaXL del mismo tamaño y acabado. ${note}`};
+  return {...stand,brand:'vidaXL',alternative:{store:'vidaXL',url:`https://www.vidaxl.es/e/${ean}.html`,price}};
+}
 const products = [
+  woodStand('Roble Artisan 55',55,'soporte-para-monitor-roble-artisan-55-x-23-x-14-cm-vidaxl-98386135','8721288917492',18.99),
+  woodStand('Madera envejecida 55',55,'soporte-para-monitor-madera-envejecida-55-x-23-x-14-cm-vidaxl-98376579','8721288917485',18.99),
+  woodStand('Gris Sonoma 55',55,'soporte-de-monitor-soporte-de-pantalla-madera-ingenieria-gris-sonoma-55x23x14-cm-cfw310778-93855521'),
+  {...leroy('soporte-elevador-para-monitor-de-acero-y-mdf-para-escritorio-tamano-xl-15-x-55-x-23-cm-diseno-industrial-marron-y-negro-relaxdays-90743415'),
+   brand:'Relaxdays',name:'XL marrón y negro',width:55,depth:23,height:15,gap:130,load:'20 kg',material:'Acero y MDF',
+   note:'Relaxdays indica un hueco de 49,5 × 22 × 13 cm entre los marcos laterales. Confirma el grosor y el apoyo de la mordaza en el centro.'},
+  {...leroy('soporte-para-monitor-tamano-xl-elevador-de-pantalla-para-escritorio-en-mdf-y-hierro-15-x-55-x-23-cm-estilo-industrial-natural-y-negro-relaxdays-93228928'),
+   brand:'Relaxdays',name:'XL natural y negro',width:55,depth:23,height:15,material:'Hierro y MDF',
+   note:'La foto muestra dos marcos laterales y el centro abierto. Confirma el hueco de esta versión natural y el grosor del tablero.'},
+  woodStand('Gris Sonoma 85',85,'soporte-de-monitor-soporte-de-pantalla-madera-ingenieria-gris-sonoma-85x23x15-5-cm-cfw310778-93855443'),
+  woodStand('Roble Artisan 85',85,'soporte-para-monitor-roble-artisan-85-x-23-x-15-5-cm-vidaxl-98376758','8721288917522',26.99),
+  woodStand('Madera envejecida 105',105,'soporte-para-monitor-madera-envejecida-105-x-23-x-15-5-cm-vidaxl-98386128','8721288917546',31.99),
+  woodStand('Roble negro 105',105,'soporte-para-monitor-roble-negro-105-x-23-x-15-5-cm-vidaxl-98376574','8721288917560',27.99),
+  woodStand('Roble Artisan 105',105,'soporte-para-monitor-roble-artisan-105-x-23-x-15-5-cm-vidaxl-98386107','8721288917553',29.99),
   {store:'Amazon',brand:'GRIFEMA',name:'GB1051',width:37,depth:23.5,price:8.83,load:'20 kg',material:'Metal',listing:true,
    note:'Altura ajustable. Confirma la forma de la chapa por debajo y comprueba los gastos de envío.',url:'https://www.amazon.es/s?k=GRIFEMA+GB1051'},
   {brand:'Oakywood',name:'Desk Shelf',width:105,depth:23,height:11,thickness:18,gap:90,load:'100 kg',material:'Madera',price:139.30,
@@ -114,7 +140,7 @@ const products = [
    url:'https://www.pccomponentes.com/vinsetto-soporte-elevador-ajustable-para-2-monitores-80-117-x-235-x-10-cm-madera-negro',image:'https://thumb.pccomponentes.com/w-530-530/articles/1002/10025808/1913-vinsetto-soporte-elevador-ajustable-para-2-monitores-80-117-x-235-x-10-cm-madera-negro.jpg'},
   {favorite:true,brand:'vidaXL', name:'Pino natural 100', width:100, depth:27, height:10, material:'Pino macizo sin tratar',
   note:'Las fotos muestran dos huecos abiertos y una pata justo en el centro. Valora uno de los huecos y confirma el grosor: los 10 cm del plano incluyen el tablero.',
-  image:'https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/8720845579326_1.jpg',
+  image:'data/elevadores-monitor/8720845579326.webp',
    offers:[
      {store:'Carrefour',price:30.96,url:'https://www.carrefour.es/soporte-para-monitor-madera-maciza-de-pino-100x27x10-cm-vidaxl/8720845579326/p'},
      {store:'vidaXL',price:30.99,url:vida+'para-monitor-madera-maciza-de-pino-100x27x10-cm/8720845579326.html'}
@@ -134,9 +160,6 @@ const products = [
   {store:'MediaMarkt',brand:'Kensington',name:'SmartFit Extra Wide',width:60,depth:26,height:10.9,price:36.37,load:'20 kg',material:'MDF, acero y goma',
    note:'Medidas de la plataforma según la ficha. Confirma que la base de acero no interfiera con el apoyo inferior.',
    url:media+'soporte-para-monitor-kensington-smartfit-extra-wide-106517446.html',image:assets+'ASSET_MP_144473771/fee_786_587_png'},
-  {favorite:true,brand:'vidaXL',name:'Roble Artisan 55',width:55,depth:23,height:14,price:18.99,material:'Madera de ingeniería',
-   note:'El soporte pesa 1,56 kg. Comprueba la estabilidad con el brazo extendido y la resistencia del canto a la presión.',
-   url:vida+'para-monitor-roble-artisan-55-x-23-x-14-cm/8721288917492.html',image:photos+'dw72e490a0/hi-res/222/345/502990/5459/882182/image_1_882182.jpg'},
   {store:'MediaMarkt',brand:'Fellowes',name:'9169301',width:36,depth:35,height:8,price:25.99,load:'27 kg',material:'Plástico',
    note:'Superficie casi cuadrada. Verifica si la cara inferior es plana o tiene nervios de refuerzo.',
    url:media+'soporte-para-monitor-fellowes-9169301-hasta-27-kilos-o-17-pulgadas-pl%C3%A1stico-1228702.html',image:assets+'pixelboxx-mss-79421891/fee_786_587_png'},
@@ -146,15 +169,15 @@ const products = [
   {store:'MediaMarkt',brand:'Digitus',name:'DA-90369',width:40,depth:21,height:6.3,price:48.64,load:'10 kg',material:'Aluminio',
    note:'Con menos de 63 mm útiles bajo la plataforma, el tornillo largo de una mordaza puede tocar el escritorio.',
    url:media+'soporte-para-monitor-digitus-da-90369-130262423.html',image:assets+'ASSET_MP_155138298/fee_786_587_png'},
-  {favorite:true,brand:'vidaXL',name:'Pino extensible',width:52,maxWidth:101,depth:22,height:14,price:26.99,material:'Pino macizo',
+  {...leroy('soporte-de-monitor-madera-maciza-pino-blanco-52-101-x22x14-cm-vidaxl-89330016'),brand:'vidaXL',name:'Pino extensible',width:52,maxWidth:101,depth:22,height:14,material:'Pino macizo blanco',
    note:'Ancho ajustable entre 52 y 101 cm. Comprueba el solape de las piezas y si pueden desplazarse al mover la lámpara.',
-   url:vida+'de-monitor-madera-maciza-pino-blanco-52-101x22x14-cm/8720845579982.html',image:photos+'dwc50dba99/hi-res/222/2082/279/5489/814015/image_2_814015.jpg'},
+  alternative:{store:'vidaXL',price:26.99,url:vida+'de-monitor-madera-maciza-pino-blanco-52-101x22x14-cm/8720845579982.html'}},
   {brand:'vidaXL',name:'Regulable 38',width:38,depth:24,height:'5,5 / 7,5 / 10,5',price:18.99,material:'Poliestireno HIPS',
    note:'Tres posiciones de altura. La resistencia a impactos del plástico no garantiza que soporte la presión de una mordaza.',
    url:vida+'para-monitor-negro-38x24x105-cm/8720287167112.html',image:photos+'dwbbfb3e67/hi-res/436/457/51724/image_2_51724.jpg'},
-  {favorite:true,brand:'vidaXL',name:'Roble con estante',width:100,depth:24,height:13,price:35.99,material:'Madera de ingeniería',
+  {...leroy('soporte-para-monitor-de-roble-artesanal-100-x-24-x-13-cm-madera-de-ingenieria-vidaxl-93646397'),brand:'vidaXL',name:'Roble con estante',width:100,depth:24,height:13,material:'Madera de ingeniería',
    note:'El estante de almacenamiento reduce la altura útil. Pide la distancia entre la tapa y el estante.',
-   url:vida+'para-monitor-de-roble-artesanal-100x24x13-cm/8721158434203.html',image:photos+'dw5bf2af5f/hi-res/222/386/2027/403/4458/855825/image_2_855825.jpg'},
+  alternative:{store:'vidaXL',price:35.99,url:vida+'para-monitor-de-roble-artesanal-100x24x13-cm/8721158434203.html'}},
   {store:'ManoMano',brand:'Relaxdays',name:'Bambú 41',width:41,depth:28,height:10.5,material:'Bambú',load:'10 kg',
   note:'Se ve un hueco abierto entre los laterales, pero las ranuras de la cara superior pueden impedir que la zapata asiente plana.',
    url:'https://www.manomano.es/p/relaxdays-soporte-monitor-bamb-3-compartimentos-elevador-pantalla-ordenador-base-monitor-105x41x28cm-madera-natural-50241834',image:'https://cdn.manomano.com/pim-media/images/medium/d835fad5d977d193959afbeabbe817813bb5b9c0.jpg'},
@@ -236,12 +259,18 @@ const byId = id => document.getElementById(id);
 const favorites = products.filter(product => product.favorite);
 byId('favorites').textContent = `Mis favoritos (${favorites.length})`;
 byId('catalog').textContent = `Catálogo (${products.length})`;
-const offersFor = product => product.offers ?? [{store:product.store ?? product.brand, price:product.price, url:product.url}];
+const offersFor = product => product.offers ?? [{store:product.store ?? product.brand, price:product.price, url:product.url},product.alternative].filter(Boolean);
 const storeNames = list => [...new Set(list.flatMap(offersFor).map(offer => offer.store))];
-const stores = storeNames(products).sort((first,second) => first.localeCompare(second,'es'));
-for (const store of stores) byId('store').add(new Option(store,store));
+function populateStores() {
+  const collection = byId('favorites').getAttribute('aria-pressed') === 'true' ? favorites : products;
+  const stores = storeNames(collection).sort((first,second) => first.localeCompare(second,'es'));
+  byId('store').replaceChildren(new Option('Todas',''));
+  for (const store of stores) byId('store').add(new Option(store,store));
+}
 const currency = new Intl.NumberFormat('es-ES',{style:'currency', currency:'EUR'});
 const priceText = product => product.price == null ? 'Consultar' : currency.format(product.price);
+const displayedPrice = product => product.priceStore && product.priceStore !== product.store
+  ? `${product.priceStore} · ${priceText(product)}` : priceText(product);
 function photoLink(product) {
   const visual = product.image ? `<img loading="lazy" src="${product.image}" alt="${product.brand} ${product.name}" referrerpolicy="no-referrer">` :
     `<div class="footprint"><span style="width:${product.width * 1.45}px;height:${product.depth * 1.45}px"></span>Planta · ${measure(product.width)} × ${measure(product.depth)} cm</div>`;
@@ -281,8 +310,9 @@ function assessment(product) {
 const priorities = [
   ['Primera opción', ['Desk Shelf']],
   ['Alternativa económica', ['Pino natural 100']],
-  ['Buen candidato', ['Harmony blanco','Cockpit Medium','Cockpit Large','Bambú 41','SmartFit Extra Wide']],
-  ['Comprobar el canto', ['Pino alto 50','Pino blanco 50','Roble Artisan 55','Negro 50','Roble negro 100','Pino blanco 100','Compacto 42','H80001','VATTENKAR','DA-90369','GB1051','B09LTQJQ2N','Blanco 50 × 20']],
+  ['Buen candidato', ['XL marrón y negro','XL natural y negro','Harmony blanco','Cockpit Medium','Cockpit Large','Bambú 41','SmartFit Extra Wide']],
+  ['Comprobar el perfil inferior', ['Roble Artisan 85','Gris Sonoma 85','Roble Artisan 55','Madera envejecida 55','Gris Sonoma 55','Roble Artisan 105','Roble negro 105','Madera envejecida 105']],
+  ['Comprobar el canto', ['Pino alto 50','Pino blanco 50','Negro 50','Roble negro 100','Pino blanco 100','Compacto 42','H80001','VATTENKAR','DA-90369','GB1051','B09LTQJQ2N','Blanco 50 × 20']],
   ['Más limitaciones', ['923-044','Pino extensible','BBF04-N','Roble negro ajustable','CFW310778','Roble con estante','Dos niveles 42','Organizador 80','Pino miel 81','DM06-2','Compacto 37','Breyta 100016561','9169301','B00X4SCCFG','Regulable 38','Regulable 33,5','Rinconero 49']],
   ['No lo elegiría para la lámpara', ['Desk Shelf Pro','Bambú doble 107','Cajones 100','Designer Suites','Desk Shelf Mini','BBF11-WN','Bambú 54','FRG198-N','BBF02-W','EM2C','Cajón 43','ELLOVEN','PVC blanco 50','DM06-1']]
 ];
@@ -314,7 +344,10 @@ function render() {
     if (!shortlist && favoritesOnly && !product.favorite) continue;
     if (shortlist ? !selected.has(index) : byId('noDrawers').checked && product.drawer) continue;
     const offers = offersFor(product).filter(offer => shortlist || ((!store || offer.store === store) && (Number.isNaN(budget) || offer.price <= budget)));
-    if (offers.length) visible.push({...product, ...offers[0], offers, index, ...recommendation(product)});
+    if (offers.length) {
+      const priced = offers.find(offer => offer.price != null);
+      visible.push({...product, ...offers[0], price:priced?.price, priceStore:priced?.store, offers, index, ...recommendation(product)});
+    }
   }
   for (const id of ['store','budget','noDrawers']) byId(id).disabled = shortlist;
   const sortKey = order === 'default' ? 'rank' : order;
@@ -327,14 +360,14 @@ function render() {
   if (comparing) {
     const rows = {
       Modelo: product => `${photoLink(product)}<a href="${product.url}" target="_blank" rel="noopener">${product.brand} ${product.name} ↗</a>`,
-      Recomendación: product => product.label, Tienda: links, Precio: priceText, Mordaza: assessment, ...details, Observaciones: product => product.note
+      Recomendación: product => product.label, Tienda: links, Precio: displayedPrice, Mordaza: assessment, ...details, Observaciones: product => product.note
     };
     byId('sheet').innerHTML = `<table>${Object.entries(rows).map(([label,value]) => `<tr><th scope="row">${label}</th>${visible.map(product => `<td>${value(product)}</td>`).join('')}</tr>`).join('')}</table>`;
   } else {
     byId('cards').innerHTML = visible.map(product => `<article>
       <strong>${product.favorite && !favoritesOnly ? 'Favorito · ' : ''}${product.label}</strong>
       ${photoLink(product)}<small>${product.store !== product.brand ? `${product.store} · ` : ''}${product.brand}</small>
-      <div class="row"><h2>${product.name}</h2><strong class="price">${priceText(product)}</strong></div>
+      <div class="row"><h2>${product.name}</h2><strong class="price">${displayedPrice(product)}</strong></div>
       <dl>${Object.entries(details).map(([label,value]) => `<dt>${label}</dt><dd>${value(product)}</dd>`).join('')}</dl>
       ${assessment(product)}<p>${product.note}</p>
       ${links(product)}
@@ -362,7 +395,7 @@ for (const collection of ['favorites','catalog']) {
   byId(collection).onclick = () => {
     byId('favorites').setAttribute('aria-pressed',collection === 'favorites');
     byId('catalog').setAttribute('aria-pressed',collection === 'catalog');
-    byId('store').value = '';
+    populateStores();
     byId('gallery').click();
   };
 }
@@ -373,6 +406,7 @@ for (const mode of ['gallery','compare']) {
     render();
   };
 }
+populateStores();
 render();
 </script>
 </body>

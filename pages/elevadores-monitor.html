@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elevadores de monitor para lámparas con mordaza</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192d29;--green:#006653;--line:#d4dcd7;--muted:#52635d;--paper:#f6f8f5;--rust:#953e19}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 'Avenir Next','Segoe UI',sans-serif}
+main{width:min(1180px,92%);margin:auto;padding-bottom:3rem}
+nav,.bar,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav,footer{padding:20px 0;color:var(--muted);font-size:.87rem}
+nav{border-bottom:1px solid var(--line)}
+a{color:var(--green);font-weight:650;text-underline-offset:4px}
+h1,h2,p,dl,dd{margin:0}
+h1{font:normal 3.4rem/1.1 Georgia,serif;margin:32px 0 12px}
+header p{max-width:78ch;color:var(--muted)}
+form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:14px;align-items:end;margin:26px 0 18px}
+label,dt,small{font-size:.85rem;color:var(--muted)}
+input,select,button{font:inherit;color:inherit;border:1px solid #adbdb6;border-radius:5px;background:white;padding:9px 12px;min-height:44px}
+input,select{width:100%;margin-top:5px;display:block}
+button{cursor:pointer;font-weight:600}
+button:hover{border-color:var(--green)}
+button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+.bar{margin:20px 0 14px}.bar button{font-size:.9rem}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:18px}
+article{background:white;border:1px solid var(--line);border-radius:8px;padding:20px;display:flex;flex-direction:column;min-width:0}
+img{display:block;width:100%;height:190px;object-fit:contain;background:white}
+article small{display:block;margin:12px 0 2px;font-weight:bold;text-transform:uppercase;color:var(--green)}
+h2{font-size:1.28rem;line-height:1.25}
+.price{font-size:1.1rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+dl{display:grid;grid-template-columns:1fr auto;gap:6px;margin:16px 0;border-block:1px solid var(--line);padding:14px 0}
+dd{font-size:.9rem;font-weight:600;text-align:right}
+article p,td{font-size:.93rem}
+article p{margin:6px 0 20px;color:var(--muted)}
+article>a:last-child{margin-top:auto;align-self:flex-start}
+.flag{color:var(--green);font-size:.92rem}.warn{color:var(--rust)}
+aside{border-left:4px solid #dc8957;background:#fff1e4;padding:14px 18px;margin-top:22px;font-size:.94rem}
+#sheet{overflow:auto}
+table{border-collapse:collapse;background:white;width:100%;min-width:760px}
+th,td{text-align:left;padding:13px;border-bottom:1px solid var(--line);vertical-align:top;min-width:190px;max-width:270px}
+th{min-width:130px;position:sticky;left:0;background:#e8efeb;font-size:.86rem}
+td img{height:105px;margin-bottom:8px}
+[hidden]{display:none!important}
+@media(max-width:850px){form{grid-template-columns:1fr 1fr}form button{grid-column:1/-1}h1{font-size:2.5rem}}
+@media(max-width:480px){h1{font-size:2.15rem}form{gap:10px}label{font-size:.8rem}select{padding-inline:6px}article{padding:16px}th{min-width:100px;padding:9px}}
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="../">← Todas las webs</a><span>Escritorio · 16 dic 2026</span></nav>
+  <header>
+    <h1>Elevadores de monitor</h1>
+    <p>Para una lámpara con mordaza importan el grosor del canto y el espacio bajo el tablero. La altura total del elevador no indica cuánto sitio queda para girar el tornillo.</p>
+  </header>
+  <form id="filters">
+    <label>Apertura máx. (mm)<input id="opening" type="number" min="0" step="any" placeholder="Mordaza"></label>
+    <label>Espacio inferior necesario (mm)<input id="clearance" type="number" min="0" step="any" placeholder="Tornillo y pomo"></label>
+    <label>Precio máx. (€)<input id="budget" type="number" min="0" step="any" placeholder="Sin límite"></label>
+    <label>Ordenar por<select id="order"><option value="default">Selección</option><option value="price">Menor precio</option><option value="width">Menor ancho</option></select></label>
+    <button type="reset">Restablecer</button>
+  </form>
+  <aside><strong>Antes de apretar:</strong> ningún fabricante consultado confirma este montaje. Una lámpara extendida puede volcar el conjunto aunque no exceda la carga vertical. Confirma la estabilidad, la profundidad de agarre y el apoyo plano de ambas zapatas. Si hay dudas, usa una base de sobremesa compatible con la lámpara.</aside>
+  <div class="bar">
+    <strong id="count" aria-live="polite"></strong>
+    <div><button id="gallery" aria-pressed="true">Fotos</button> <button id="compare" aria-pressed="false">Comparar</button></div>
+  </div>
+  <div id="cards"></div>
+  <div id="sheet" tabindex="0" role="region" aria-label="Comparativa de elevadores" hidden></div>
+  <footer>Precios orientativos sin envío. El límite de precio excluye modelos sin precio confirmado. Las medidas desconocidas se mantienen para revisión.</footer>
+</main>
+<script>
+const ikea = 'https://www.ikea.com/es/es/';
+const balolo = 'https://www.balolo.de/';
+function cockpit(size, width, price, slug, photo) {
+  return {
+    brand:'BALOLO', name:`Cockpit ${size}`, width, depth:23, height:12, price,
+    thickness:20, estimated:true, gap:100, load:'25 kg repartidos', material:'Nogal y abedul',
+    note:'Canto estimado: 120 mm de altura menos 100 mm libres. Confirma el grosor real y evita los herrajes inferiores y las patas.',
+    url:balolo+'products/'+slug, image:balolo+'cdn/shop/files/'+photo+'&width=800'
+  };
+}
+const products = [
+  {brand:'IKEA', name:'VATTENKAR', width:52, depth:26, height:14, price:19.99, material:'Chapa de abedul y fibras',
+   note:'Las dos piezas se pueden separar. Comprueba en tienda el canto recto y el hueco de una sola pieza; los 14 cm corresponden al conjunto.',
+   url:ikea+'p/vattenkar-soporte-monitor-abedul-80541565/', image:ikea+'images/products/vattenkar-soporte-monitor-abedul__1149392_pe884019_s5.jpg'},
+  {brand:'Phoenix', name:'Harmony blanco', thickness:18, material:'Madera laminada',
+   note:'Phoenix indica 18 mm de grosor. Pide la medida libre desde el borde hasta la bandeja inferior y confirma que el pomo pueda girar.',
+   url:'https://phoenixtechnologies.es/producto/harmony-blanco-harmony-w', image:'https://phoenixtechnologies.es/uploads/products/HARMONY-W_1.jpg'},
+  cockpit('Medium',74,179.90,'setup-cockpit-monitorerhoehung-medium','BA-SCM-NUS_clean_dekoriert.jpg?v=1737457366'),
+  cockpit('Large',114,199.90,'setup-cockpit-large','BA-SCP-NUS_clean_dekoriert.jpg?v=1737456957'),
+  {brand:'IKEA', name:'ELLOVEN', width:47, depth:26, height:10, price:19.99, load:'20 kg', material:'Acero y cajón de bambú', drawer:true,
+   note:'El cajón ocupa el espacio justo bajo la tapa. El hueco para el teclado no sirve para sujetar directamente la mordaza a la tapa.',
+   url:ikea+'p/elloven-soporte-monitor-con-cajon-antracita-00485101/', image:ikea+'images/products/elloven-soporte-monitor-con-cajon-antracita__0955983_pe804427_s5.jpg'}
+];
+const byId = id => document.getElementById(id);
+const currency = new Intl.NumberFormat('es-ES',{style:'currency', currency:'EUR'});
+const priceText = product => product.price == null ? 'Consultar' : currency.format(product.price);
+const photoLink = product => `<a href="${product.url}" target="_blank" rel="noopener"><img src="${product.image}" alt="${product.brand} ${product.name}" referrerpolicy="no-referrer"></a>`;
+const details = {
+  'Ancho × fondo × alto': product => product.width ? `${product.width} × ${product.depth} × ${product.height} cm` : 'Sin datos',
+  'Grosor': product => product.thickness ? `${product.estimated ? '≈ ' : ''}${product.thickness} mm` : 'Sin datos',
+  'Hueco inferior': product => product.gap ? `${product.gap} mm` : product.drawer ? 'Con cajón' : 'Sin datos',
+  'Carga vertical': product => product.load || 'Sin datos',
+  'Material': product => product.material
+};
+function assessment(product) {
+  const opening = byId('opening').valueAsNumber;
+  const clearance = byId('clearance').valueAsNumber;
+  let message = 'Falta medir el canto';
+  if (product.drawer) message = 'Poco aconsejable con cajón';
+  else if (product.gap < clearance) message = 'Hueco inferior insuficiente';
+  else if (product.thickness > opening) message = product.estimated ? 'El canto estimado supera la apertura' : 'La mordaza no abre lo suficiente';
+  else if (product.estimated) message = 'Grosor estimado, pendiente de medir';
+  else if (product.thickness) {
+    message = Number.isNaN(opening) ? 'Grosor publicado' : opening === product.thickness ? 'Sin margen de apertura' : 'Apertura suficiente, falta medir el hueco';
+    if (opening !== product.thickness) return `<strong class="flag">${message}</strong>`;
+  }
+  return `<strong class="flag warn">${message}</strong>`;
+}
+function render() {
+  const budget = byId('budget').valueAsNumber;
+  const order = byId('order').value;
+  const visible = products.filter(product => Number.isNaN(budget) || product.price <= budget);
+  if (order !== 'default') visible.sort((first,second) => (first[order] ?? Infinity) - (second[order] ?? Infinity));
+  byId('count').textContent = visible.length ? `${visible.length} de ${products.length} modelos` : 'Ningún modelo dentro del presupuesto';
+  const comparing = byId('compare').getAttribute('aria-pressed') === 'true';
+  byId('sheet').hidden = !comparing || !visible.length;
+  byId('cards').hidden = comparing;
+  if (comparing) {
+    const rows = {
+      Modelo: product => `${photoLink(product)}<a href="${product.url}" target="_blank" rel="noopener">${product.brand} ${product.name} ↗</a>`,
+      Precio: priceText, Mordaza: assessment, ...details, Observaciones: product => product.note
+    };
+    byId('sheet').innerHTML = `<table>${Object.entries(rows).map(([label,value]) => `<tr><th scope="row">${label}</th>${visible.map(product => `<td>${value(product)}</td>`).join('')}</tr>`).join('')}</table>`;
+  } else {
+    byId('cards').innerHTML = visible.map(product => `<article>
+      ${photoLink(product)}<small>${product.brand}</small>
+      <div class="row"><h2>${product.name}</h2><strong class="price">${priceText(product)}</strong></div>
+      <dl>${Object.entries(details).map(([label,value]) => `<dt>${label}</dt><dd>${value(product)}</dd>`).join('')}</dl>
+      ${assessment(product)}<p>${product.note}</p>
+      <a href="${product.url}" target="_blank" rel="noopener">Ver en ${product.brand} ↗</a>
+    </article>`).join('');
+  }
+}
+byId('filters').addEventListener('input',render);
+byId('filters').addEventListener('submit',event => event.preventDefault());
+byId('filters').addEventListener('reset',() => requestAnimationFrame(render));
+for (const mode of ['gallery','compare']) {
+  byId(mode).onclick = () => {
+    byId('gallery').setAttribute('aria-pressed',mode === 'gallery');
+    byId('compare').setAttribute('aria-pressed',mode === 'compare');
+    render();
+  };
+}
+render();
+</script>
+</body>
+</html>

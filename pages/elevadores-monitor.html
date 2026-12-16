@@ -88,10 +88,17 @@ const media = 'https://www.mediamarkt.es/es/product/_';
 const assets = 'https://assets.mmsrg.com/isr/166325/c1/-/';
 const vida = 'https://www.vidaxl.es/e/vidaxl-soporte-';
 const photos = 'https://www.vidaxl.es/on/demandware.static/-/Sites-vidaxl-catalog-master-sku/default/';
+const oak = 'https://www.oakywood.shop/products/';
+const oakImages = 'https://cdn.shopify.com/s/files/1/2447/0423/files/';
+const sobuy = 'https://www.sobuy.es/products/';
+const sobuyImages = 'https://sobuy.es/cdn/shop/';
 function vidaModel(name,width,depth,height,price,material,slug,photo,note,extra={}) {
   return {brand:'vidaXL',name,width,depth,height,price,material,url:vida+slug,image:photos+photo,note,...extra};
 }
 const products = [
+  {brand:'Oakywood',name:'Desk Shelf',width:105,depth:23,height:11,thickness:18,gap:90,load:'100 kg',material:'Madera',price:139.30,
+   note:'La ficha indica 72 cm entre patas. Comprueba el espacio para la zapata en profundidad y evita los accesorios inferiores.',
+   url:oak+'desk-shelf-dual-monitor-stand',image:oakImages+'9_1800px_e99b1b77-dabb-4f23-b91a-44ce6d22432a.webp?v=1777897636'},
   {store:'PcComponentes',brand:'Vinsetto',name:'923-044',width:80,maxWidth:117,depth:23.5,height:10,gap:88,load:'15 kg',material:'MDF',price:30.99,
    note:'Vendido por Aosom. Los 88 mm corresponden al compartimento central. Los laterales se desplazan y giran: evita usarlos como anclaje.',
    url:'https://www.pccomponentes.com/vinsetto-soporte-elevador-ajustable-para-2-monitores-80-117-x-235-x-10-cm-madera-negro',image:'https://thumb.pccomponentes.com/w-530-530/articles/1002/10025808/1913-vinsetto-soporte-elevador-ajustable-para-2-monitores-80-117-x-235-x-10-cm-madera-negro.jpg'},
@@ -138,9 +145,42 @@ const products = [
   {brand:'vidaXL',name:'Roble con estante',width:100,depth:24,height:13,price:35.99,material:'Madera de ingeniería',
    note:'El estante de almacenamiento reduce la altura útil. Pide la distancia entre la tapa y el estante.',
    url:vida+'para-monitor-de-roble-artesanal-100x24x13-cm/8721158434203.html',image:photos+'dw5bf2af5f/hi-res/222/386/2027/403/4458/855825/image_2_855825.jpg'},
-  {store:'El Corte Inglés',brand:'Fellowes',name:'Designer Suites',width:40.64,depth:23.81,height:'11 / 13 / 15',load:'18 kg',
+  {brand:'SoBuy',name:'BBF04-N',width:60,maxWidth:108,depth:22,height:11,price:56.95,load:'25 kg',material:'Madera',
+   note:'El tablero se extiende y gira. Comprueba que las piezas no se deslicen y evita la zona solapada.',
+   url:sobuy+'sobuy-bbf04-n-elevador-del-monitor-giratorio-ajuste-de-ancho-soporte-del-ordenador-portatil-60-108-x-22-x-11-cm-es',image:sobuyImages+'products/BBF04-N-Y005_1200x1200.jpg?v=1645761133'},
+  {brand:'Duronic',name:'DM06-1',width:63,depth:30,height:'Por confirmar',load:'10 kg',material:'Metacrilato',
+   note:'Las alturas publicadas no coinciden. Hay 57 cm entre patas. No aprietes sobre metacrilato sin autorización del fabricante.',
+   image:'https://duronic.es/cdn/shop/files/812sAQPJTzL._AC_SL1500_1200x1158.jpg?v=1722943642',offers:[
+    {store:'Duronic',price:36.99,url:'https://duronic.es/products/duronic-dm06-1-soporte-monitor-con-base-fija-y-superficie-de-63x30cm'},
+    {store:'MediaMarkt',price:36.99,url:media+'elevador-para-pantalla-dm06-1-duronic-107482455.html'}]},
+  {brand:'Duronic',name:'DM06-2',width:82,depth:30,height:'Por confirmar',price:41.99,
+   note:'76 cm entre patas. La ficha da cifras distintas de altura y carga: confirma ambas antes de elegirlo.',
+   url:'https://duronic.es/products/duronic-dm06-2-soporte-monitor-x2-elevador-pantalla-con-superficie-de-82-x-30cm',image:'https://duronic.es/cdn/shop/files/81W5O1iCztS._AC_SL1500_1200x888.jpg?v=1722943659'},
+  {brand:'Fellowes',store:'MediaMarkt',name:'Breyta 100016561',width:35.4,depth:30.4,height:'8,2 / 11,6 / 15,1',price:29.53,load:'15 kg',
+   note:'La ranura delantera puede impedir un apoyo plano. Confirma las medidas de la versión blanca antes de comprar.',
+   url:media+'soporte-para-monitor-fellowes-100016561-145790421.html',image:assets+'ASSET_MP_145790422/fee_786_587_png'},
+  {brand:'SoBuy',name:'BBF02-W',width:47,depth:18,height:11,price:47.95,drawer:true,material:'MDF',load:'10 kg',
+   note:'Los dos cajones y los 18 cm de fondo dejan poco margen para la peana y la lámpara.',
+   url:sobuy+'sobuy-supporto-per-monitor-pc-scrivania-organizer-scrivania-rialzo-monitor-bianco-con-2-cassetti-bbf02-w',image:sobuyImages+'files/BBF02-W-S002_1200x1200.jpg?v=1715824927'},
+  {brand:'SoBuy',name:'BBF11-WN',width:60,depth:22,height:11,price:51.95,drawer:true,load:'10 kg en la tapa',
+   note:'Tres cajones. Los 14 kg anunciados para el conjunto no corresponden a la tapa.',
+   url:sobuy+'sobuy-bbf11-wn-soporte-para-monitor-con-3-cajones-blanco-y-natural',image:sobuyImages+'files/BBF11-WN-S005_1200x1200.jpg?v=1718778411'},
+  {brand:'SoBuy',name:'FRG198-N',width:47,depth:18,height:11,drawer:true,material:'Madera',
+   note:'Dos cajones bajo la plataforma. Verifica si queda borde libre en la parte trasera.',
+   image:sobuyImages+'files/FRG198-N-S005_1200x1200.jpg?v=1712733837',offers:[
+    {store:'SoBuy',price:42.95,url:sobuy+'supporto-monitor-pc-da-scrivania-con-due-cassetti-frg198-n'},
+    {store:'MediaMarkt',price:42.95,url:media+'soporte-para-monitor-sobuy-frg198-n-188782380.html'}]},
+  {brand:'Oakywood',name:'Desk Shelf Mini',width:46,depth:23,height:11,price:174.30,drawer:true,load:'100 kg',material:'Madera',
+   note:'El bloque inferior mide 36 × 21,4 cm. Comprueba el vuelo real de la tapa antes de elegir el lateral.',
+   url:oak+'desk-shelf-mini',image:oakImages+'deskshelfmini-oak-black-single-3.webp?v=1762440127'},
+  {brand:'Oakywood',name:'Desk Shelf Pro',width:105,depth:23,height:11,price:319.20,drawer:true,thickness:18,load:'100 kg',material:'Madera',
+   note:'El tablero mide 18 mm, pero los cajones modulares reducen el espacio accesible frente a la versión sin cajones.',
+   url:oak+'desk-shelf-pro',image:oakImages+'deskshelfpro-oak-single-black-03.webp?v=1762440306'},
+  {brand:'Fellowes',name:'Designer Suites',width:40.64,depth:23.81,height:'11 / 13 / 15',load:'18 kg',
    note:'Modelo 8038101. La bandeja de almacenamiento puede bloquear el acceso por debajo incluso en la posición más alta.',
-   url:'https://www.elcorteingles.es/electronica/A32549743-0043859528042-pr-soporte-para-monitor-fellowes-designer-suites-negro/',image:'https://dam.elcorteingles.es/producto/www-001028638803727-00.jpg'},
+  image:'https://dam.elcorteingles.es/producto/www-001028638803727-00.jpg',offers:[
+   {store:'MediaMarkt',price:37.68,url:media+'soporte-para-monitor-fellowes-8038101-97005695.html'},
+   {store:'El Corte Inglés',url:'https://www.elcorteingles.es/electronica/A32549743-0043859528042-pr-soporte-para-monitor-fellowes-designer-suites-negro/'}]},
   {store:'MediaMarkt',brand:'iggual',name:'EM2C',width:45.7,depth:33,height:'13–19',price:30.14,load:'30 kg',material:'Plástico',drawer:true,
    note:'Los dos cajones frontales y la ranura para dispositivos limitan las zonas de apoyo.',
    url:media+'soporte-para-monitor-iggual-em2c-157841058.html',image:assets+'ASSET_MP_191040657/fee_786_587_png'},
@@ -183,14 +223,16 @@ function assessment(product) {
   const opening = byId('opening').valueAsNumber;
   const clearance = byId('clearance').valueAsNumber;
   let message = 'Falta medir el canto';
-  if (product.drawer) message = 'Poco aconsejable con cajón';
+  if (product.thickness > opening) message = product.estimated ? 'El canto estimado supera la apertura' : 'La mordaza no abre lo suficiente';
+  else if (product.drawer) message = 'Poco aconsejable con cajón';
   else if (product.gap < clearance) message = 'Hueco inferior insuficiente';
-  else if (product.thickness > opening) message = product.estimated ? 'El canto estimado supera la apertura' : 'La mordaza no abre lo suficiente';
+  else if (product.gap === clearance) message = 'Sin margen para el tornillo';
   else if (product.estimated) message = 'Grosor estimado, pendiente de medir';
-  else if (product.thickness) {
-    message = Number.isNaN(opening) ? 'Grosor publicado' : opening === product.thickness ? 'Sin margen de apertura' : 'Apertura suficiente, falta medir el hueco';
-    if (opening !== product.thickness) return `<strong class="flag">${message}</strong>`;
-  }
+  else if (opening === product.thickness) message = 'Sin margen de apertura';
+  else if (product.thickness && product.gap) {
+    message = product.thickness < opening && product.gap > clearance ? 'Ambas medidas dejan margen' : 'Grosor y hueco publicados';
+    return `<strong class="flag">${message}</strong>`;
+  } else if (product.thickness) message = 'Falta medir el hueco';
   return `<strong class="flag warn">${message}</strong>`;
 }
 function render() {

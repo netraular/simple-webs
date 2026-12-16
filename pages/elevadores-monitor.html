@@ -34,7 +34,7 @@ dl{display:grid;grid-template-columns:1fr auto;gap:6px;margin:16px 0;border-bloc
 dd{font-size:.9rem;font-weight:600;text-align:right}
 article p,td{font-size:.93rem}
 article p{margin:6px 0 20px;color:var(--muted)}
-article>a:last-child{margin-top:auto;align-self:flex-start}
+.offers{margin-top:auto;display:grid;gap:6px;justify-items:start}
 .flag{color:var(--green);font-size:.92rem}.warn{color:var(--rust)}
 aside{border-left:4px solid #dc8957;background:#fff1e4;padding:14px 18px;margin-top:22px;font-size:.94rem}
 #sheet{overflow:auto}
@@ -82,13 +82,60 @@ function cockpit(size, width, price, slug, photo) {
     url:balolo+'products/'+slug, image:balolo+'cdn/shop/files/'+photo+'&width=800'
   };
 }
+const media = 'https://www.mediamarkt.es/es/product/_';
+const assets = 'https://assets.mmsrg.com/isr/166325/c1/-/';
+const vida = 'https://www.vidaxl.es/e/vidaxl-soporte-';
+const photos = 'https://www.vidaxl.es/on/demandware.static/-/Sites-vidaxl-catalog-master-sku/default/';
 const products = [
+  {brand:'vidaXL', name:'Pino natural 100', width:100, depth:27, height:10, material:'Pino macizo sin tratar',
+   note:'Deja espacio para el teclado. Mide el hueco justo donde irá el tornillo: los 10 cm incluyen el tablero. En Carrefour vende Hogar Arte.',
+   image:photos+'dw134f0541/hi-res/222/2082/279/5489/813949/image_2_813949.jpg',
+   offers:[
+     {store:'Carrefour',price:30.96,url:'https://www.carrefour.es/soporte-para-monitor-madera-maciza-de-pino-100x27x10-cm-vidaxl/8720845579326/p'},
+     {store:'vidaXL',price:30.99,url:vida+'para-monitor-madera-maciza-de-pino-100x27x10-cm/8720845579326.html'}
+   ]},
+  {store:'MediaMarkt',brand:'Holmios',name:'H80001',width:56,depth:21,height:8,price:22.35,
+   note:'Solo 21 cm de fondo. Comprueba que la peana del monitor deje sitio para la zapata superior.',
+   url:media+'soporte-monitor-sobremesa-elevador-negro-holmi-88357212.html',image:assets+'ASSET_MP_88357213/fee_786_587_png'},
+  {brand:'vidaXL',name:'Pino blanco 50',width:50,depth:27,height:15,price:26.99,material:'Pino macizo',
+   note:'Más alto que el de 100 cm. Confirma si hay un estante intermedio en la zona donde quieres apretar.',
+   url:vida+'de-monitor-madera-maciza-de-pino-blanco-50x27x15-cm/8720286905630.html',image:photos+'dwabe525b5/hi-res/436/457/813925/image_2_813925.jpg'},
   {brand:'IKEA', name:'VATTENKAR', width:52, depth:26, height:14, price:19.99, material:'Chapa de abedul y fibras',
    note:'Las dos piezas se pueden separar. Comprueba en tienda el canto recto y el hueco de una sola pieza; los 14 cm corresponden al conjunto.',
    url:ikea+'p/vattenkar-soporte-monitor-abedul-80541565/', image:ikea+'images/products/vattenkar-soporte-monitor-abedul__1149392_pe884019_s5.jpg'},
   {brand:'Phoenix', name:'Harmony blanco', thickness:18, material:'Madera laminada',
    note:'Phoenix indica 18 mm de grosor. Pide la medida libre desde el borde hasta la bandeja inferior y confirma que el pomo pueda girar.',
    url:'https://phoenixtechnologies.es/producto/harmony-blanco-harmony-w', image:'https://phoenixtechnologies.es/uploads/products/HARMONY-W_1.jpg'},
+  {store:'MediaMarkt',brand:'Kensington',name:'SmartFit Extra Wide',width:60,depth:26,height:10.9,price:36.37,load:'20 kg',material:'MDF, acero y goma',
+   note:'Medidas de la plataforma según la ficha. Confirma que la base de acero no interfiera con el apoyo inferior.',
+   url:media+'soporte-para-monitor-kensington-smartfit-extra-wide-106517446.html',image:assets+'ASSET_MP_144473771/fee_786_587_png'},
+  {brand:'vidaXL',name:'Roble Artisan 55',width:55,depth:23,height:14,price:18.99,material:'Madera de ingeniería',
+   note:'El soporte pesa 1,56 kg. Comprueba la estabilidad con el brazo extendido y la resistencia del canto a la presión.',
+   url:vida+'para-monitor-roble-artisan-55-x-23-x-14-cm/8721288917492.html',image:photos+'dw72e490a0/hi-res/222/345/502990/5459/882182/image_1_882182.jpg'},
+  {store:'MediaMarkt',brand:'Fellowes',name:'9169301',width:36,depth:35,height:8,price:25.99,load:'27 kg',material:'Plástico',
+   note:'Superficie casi cuadrada. Verifica si la cara inferior es plana o tiene nervios de refuerzo.',
+   url:media+'soporte-para-monitor-fellowes-9169301-hasta-27-kilos-o-17-pulgadas-pl%C3%A1stico-1228702.html',image:assets+'pixelboxx-mss-79421891/fee_786_587_png'},
+  {brand:'vidaXL',name:'Roble negro ajustable',width:60,depth:24,height:10.5,price:13.99,load:'40 kg',material:'Madera de ingeniería',
+   note:'Ángulo y longitud variables. El módulo pequeño mide 30 × 24 × 9 cm. Evita apretar sobre la unión móvil.',
+   url:vida+'para-monitor-ajustable-roble-negro-60x24x105-cm/8721158890252.html',image:photos+'dw809d82bb/hi-res/222/2082/279/5489/868082/image_2_868082.jpg'},
+  {store:'MediaMarkt',brand:'Digitus',name:'DA-90369',width:40,depth:21,height:6.3,price:48.64,load:'10 kg',material:'Aluminio',
+   note:'Con menos de 63 mm útiles bajo la plataforma, el tornillo largo de una mordaza puede tocar el escritorio.',
+   url:media+'soporte-para-monitor-digitus-da-90369-130262423.html',image:assets+'ASSET_MP_155138298/fee_786_587_png'},
+  {brand:'vidaXL',name:'Pino extensible',width:52,maxWidth:101,depth:22,height:14,price:26.99,material:'Pino macizo',
+   note:'Ancho ajustable entre 52 y 101 cm. Comprueba el solape de las piezas y si pueden desplazarse al mover la lámpara.',
+   url:vida+'de-monitor-madera-maciza-pino-blanco-52-101x22x14-cm/8720845579982.html',image:photos+'dwc50dba99/hi-res/222/2082/279/5489/814015/image_2_814015.jpg'},
+  {brand:'vidaXL',name:'Regulable 38',width:38,depth:24,height:'5,5 / 7,5 / 10,5',price:18.99,material:'Poliestireno HIPS',
+   note:'Tres posiciones de altura. La resistencia a impactos del plástico no garantiza que soporte la presión de una mordaza.',
+   url:vida+'para-monitor-negro-38x24x105-cm/8720287167112.html',image:photos+'dwbbfb3e67/hi-res/436/457/51724/image_2_51724.jpg'},
+  {brand:'vidaXL',name:'Roble con estante',width:100,depth:24,height:13,price:35.99,material:'Madera de ingeniería',
+   note:'El estante de almacenamiento reduce la altura útil. Pide la distancia entre la tapa y el estante.',
+   url:vida+'para-monitor-de-roble-artesanal-100x24x13-cm/8721158434203.html',image:photos+'dw5bf2af5f/hi-res/222/386/2027/403/4458/855825/image_2_855825.jpg'},
+  {store:'El Corte Inglés',brand:'Fellowes',name:'Designer Suites',width:40.64,depth:23.81,height:'11 / 13 / 15',load:'18 kg',
+   note:'Modelo 8038101. La bandeja de almacenamiento puede bloquear el acceso por debajo incluso en la posición más alta.',
+   url:'https://www.elcorteingles.es/electronica/A32549743-0043859528042-pr-soporte-para-monitor-fellowes-designer-suites-negro/',image:'https://dam.elcorteingles.es/producto/www-001028638803727-00.jpg'},
+  {store:'MediaMarkt',brand:'iggual',name:'EM2C',width:45.7,depth:33,height:'13–19',price:30.14,load:'30 kg',material:'Plástico',drawer:true,
+   note:'Los dos cajones frontales y la ranura para dispositivos limitan las zonas de apoyo.',
+   url:media+'soporte-para-monitor-iggual-em2c-157841058.html',image:assets+'ASSET_MP_191040657/fee_786_587_png'},
   cockpit('Medium',74,179.90,'setup-cockpit-monitorerhoehung-medium','BA-SCM-NUS_clean_dekoriert.jpg?v=1737457366'),
   cockpit('Large',114,199.90,'setup-cockpit-large','BA-SCP-NUS_clean_dekoriert.jpg?v=1737456957'),
   {brand:'IKEA', name:'ELLOVEN', width:47, depth:26, height:10, price:19.99, load:'20 kg', material:'Acero y cajón de bambú', drawer:true,
@@ -96,18 +143,21 @@ const products = [
    url:ikea+'p/elloven-soporte-monitor-con-cajon-antracita-00485101/', image:ikea+'images/products/elloven-soporte-monitor-con-cajon-antracita__0955983_pe804427_s5.jpg'}
 ];
 const byId = id => document.getElementById(id);
-const shop = product => product.store ?? product.brand;
-const stores = [...new Set(products.map(shop))].sort((first,second) => first.localeCompare(second,'es'));
+const offersFor = product => product.offers ?? [{store:product.store ?? product.brand, price:product.price, url:product.url}];
+const storeNames = list => [...new Set(list.flatMap(offersFor).map(offer => offer.store))];
+const stores = storeNames(products).sort((first,second) => first.localeCompare(second,'es'));
 for (const store of stores) byId('store').add(new Option(store,store));
 const currency = new Intl.NumberFormat('es-ES',{style:'currency', currency:'EUR'});
 const priceText = product => product.price == null ? 'Consultar' : currency.format(product.price);
-const photoLink = product => `<a href="${product.url}" target="_blank" rel="noopener"><img src="${product.image}" alt="${product.brand} ${product.name}" referrerpolicy="no-referrer"></a>`;
+const photoLink = product => `<a href="${product.url}" target="_blank" rel="noopener"><img loading="lazy" src="${product.image}" alt="${product.brand} ${product.name}" referrerpolicy="no-referrer"></a>`;
+const links = product => `<div class="offers">${product.offers.map(offer => `<a href="${offer.url}" target="_blank" rel="noopener">${offer.store}${product.offers.length > 1 ? ` · ${priceText(offer)}` : ''} ↗</a>`).join('')}</div>`;
+const measure = value => value.toLocaleString('es-ES');
 const details = {
-  'Ancho × fondo × alto': product => product.width ? `${product.width} × ${product.depth} × ${product.height} cm` : 'Sin datos',
+  'Ancho × fondo × alto': product => product.width ? `${product.width}${product.maxWidth ? `–${product.maxWidth}` : ''} × ${measure(product.depth)} × ${measure(product.height)} cm`.replace('.',',') : 'Sin datos',
   'Grosor': product => product.thickness ? `${product.estimated ? '≈ ' : ''}${product.thickness} mm` : 'Sin datos',
   'Hueco inferior': product => product.gap ? `${product.gap} mm` : product.drawer ? 'Con cajón' : 'Sin datos',
   'Carga vertical': product => product.load || 'Sin datos',
-  'Material': product => product.material
+  'Material': product => product.material || 'Sin datos'
 };
 function assessment(product) {
   const opening = byId('opening').valueAsNumber;
@@ -127,25 +177,30 @@ function render() {
   const budget = byId('budget').valueAsNumber;
   const order = byId('order').value;
   const store = byId('store').value;
-  const visible = products.filter(product => (!store || shop(product) === store) && (Number.isNaN(budget) || product.price <= budget));
+  const visible = [];
+  for (const product of products) {
+    const offers = offersFor(product).filter(offer => (!store || offer.store === store) && (Number.isNaN(budget) || offer.price <= budget));
+    if (offers.length) visible.push({...product, ...offers[0], offers});
+  }
   if (order !== 'default') visible.sort((first,second) => (first[order] ?? Infinity) - (second[order] ?? Infinity));
-  byId('count').textContent = visible.length ? `${visible.length} de ${products.length} modelos · ${store || `${new Set(visible.map(shop)).size} tiendas`}` : 'Ningún modelo con estos filtros';
+  const shops = storeNames(visible);
+  byId('count').textContent = visible.length ? `${visible.length} de ${products.length} modelos · ${shops.length === 1 ? shops[0] : `${shops.length} tiendas`}` : 'Ningún modelo con estos filtros';
   const comparing = byId('compare').getAttribute('aria-pressed') === 'true';
   byId('sheet').hidden = !comparing || !visible.length;
   byId('cards').hidden = comparing;
   if (comparing) {
     const rows = {
       Modelo: product => `${photoLink(product)}<a href="${product.url}" target="_blank" rel="noopener">${product.brand} ${product.name} ↗</a>`,
-      Tienda: shop, Precio: priceText, Mordaza: assessment, ...details, Observaciones: product => product.note
+      Tienda: links, Precio: priceText, Mordaza: assessment, ...details, Observaciones: product => product.note
     };
     byId('sheet').innerHTML = `<table>${Object.entries(rows).map(([label,value]) => `<tr><th scope="row">${label}</th>${visible.map(product => `<td>${value(product)}</td>`).join('')}</tr>`).join('')}</table>`;
   } else {
     byId('cards').innerHTML = visible.map(product => `<article>
-      ${photoLink(product)}<small>${product.store ? `${product.store} · ` : ''}${product.brand}</small>
+      ${photoLink(product)}<small>${product.store !== product.brand ? `${product.store} · ` : ''}${product.brand}</small>
       <div class="row"><h2>${product.name}</h2><strong class="price">${priceText(product)}</strong></div>
       <dl>${Object.entries(details).map(([label,value]) => `<dt>${label}</dt><dd>${value(product)}</dd>`).join('')}</dl>
       ${assessment(product)}<p>${product.note}</p>
-      <a href="${product.url}" target="_blank" rel="noopener">Ver en ${shop(product)} ↗</a>
+      ${links(product)}
     </article>`).join('');
   }
 }

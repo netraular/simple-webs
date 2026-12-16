@@ -16,7 +16,7 @@ a{color:var(--green);font-weight:650;text-underline-offset:4px}
 h1,h2,p,dl,dd{margin:0}
 h1{font:normal 3.4rem/1.1 Georgia,serif;margin:32px 0 12px}
 header p{max-width:78ch;color:var(--muted)}
-form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) auto;gap:14px;align-items:end;margin:26px 0 18px}
+form{display:grid;grid-template-columns:repeat(5,minmax(0,1fr)) auto;gap:14px;align-items:end;margin:26px 0 18px}
 label,dt,small{font-size:.85rem;color:var(--muted)}
 input,select,button{font:inherit;color:inherit;border:1px solid #adbdb6;border-radius:5px;background:white;padding:9px 12px;min-height:44px}
 input,select{width:100%;margin-top:5px;display:block}
@@ -43,7 +43,7 @@ th,td{text-align:left;padding:13px;border-bottom:1px solid var(--line);vertical-
 th{min-width:130px;position:sticky;left:0;background:#e8efeb;font-size:.86rem}
 td img{height:105px;margin-bottom:8px}
 [hidden]{display:none!important}
-@media(max-width:850px){form{grid-template-columns:1fr 1fr}form button{grid-column:1/-1}h1{font-size:2.5rem}}
+@media(max-width:1050px){form{grid-template-columns:1fr 1fr}h1{font-size:2.5rem}}
 @media(max-width:480px){h1{font-size:2.15rem}form{gap:10px}label{font-size:.8rem}select{padding-inline:6px}article{padding:16px}th{min-width:100px;padding:9px}}
 </style>
 </head>
@@ -55,6 +55,7 @@ td img{height:105px;margin-bottom:8px}
     <p>Para una lámpara con mordaza importan el grosor del canto y el espacio bajo el tablero. La altura total del elevador no indica cuánto sitio queda para girar el tornillo.</p>
   </header>
   <form id="filters">
+    <label>Tienda<select id="store"><option value="">Todas</option></select></label>
     <label>Apertura máx. (mm)<input id="opening" type="number" min="0" step="any" placeholder="Mordaza"></label>
     <label>Espacio inferior necesario (mm)<input id="clearance" type="number" min="0" step="any" placeholder="Tornillo y pomo"></label>
     <label>Precio máx. (€)<input id="budget" type="number" min="0" step="any" placeholder="Sin límite"></label>
@@ -95,6 +96,9 @@ const products = [
    url:ikea+'p/elloven-soporte-monitor-con-cajon-antracita-00485101/', image:ikea+'images/products/elloven-soporte-monitor-con-cajon-antracita__0955983_pe804427_s5.jpg'}
 ];
 const byId = id => document.getElementById(id);
+const shop = product => product.store ?? product.brand;
+const stores = [...new Set(products.map(shop))].sort((first,second) => first.localeCompare(second,'es'));
+for (const store of stores) byId('store').add(new Option(store,store));
 const currency = new Intl.NumberFormat('es-ES',{style:'currency', currency:'EUR'});
 const priceText = product => product.price == null ? 'Consultar' : currency.format(product.price);
 const photoLink = product => `<a href="${product.url}" target="_blank" rel="noopener"><img src="${product.image}" alt="${product.brand} ${product.name}" referrerpolicy="no-referrer"></a>`;
@@ -122,25 +126,26 @@ function assessment(product) {
 function render() {
   const budget = byId('budget').valueAsNumber;
   const order = byId('order').value;
-  const visible = products.filter(product => Number.isNaN(budget) || product.price <= budget);
+  const store = byId('store').value;
+  const visible = products.filter(product => (!store || shop(product) === store) && (Number.isNaN(budget) || product.price <= budget));
   if (order !== 'default') visible.sort((first,second) => (first[order] ?? Infinity) - (second[order] ?? Infinity));
-  byId('count').textContent = visible.length ? `${visible.length} de ${products.length} modelos` : 'Ningún modelo dentro del presupuesto';
+  byId('count').textContent = visible.length ? `${visible.length} de ${products.length} modelos · ${store || `${new Set(visible.map(shop)).size} tiendas`}` : 'Ningún modelo con estos filtros';
   const comparing = byId('compare').getAttribute('aria-pressed') === 'true';
   byId('sheet').hidden = !comparing || !visible.length;
   byId('cards').hidden = comparing;
   if (comparing) {
     const rows = {
       Modelo: product => `${photoLink(product)}<a href="${product.url}" target="_blank" rel="noopener">${product.brand} ${product.name} ↗</a>`,
-      Precio: priceText, Mordaza: assessment, ...details, Observaciones: product => product.note
+      Tienda: shop, Precio: priceText, Mordaza: assessment, ...details, Observaciones: product => product.note
     };
     byId('sheet').innerHTML = `<table>${Object.entries(rows).map(([label,value]) => `<tr><th scope="row">${label}</th>${visible.map(product => `<td>${value(product)}</td>`).join('')}</tr>`).join('')}</table>`;
   } else {
     byId('cards').innerHTML = visible.map(product => `<article>
-      ${photoLink(product)}<small>${product.brand}</small>
+      ${photoLink(product)}<small>${product.store ? `${product.store} · ` : ''}${product.brand}</small>
       <div class="row"><h2>${product.name}</h2><strong class="price">${priceText(product)}</strong></div>
       <dl>${Object.entries(details).map(([label,value]) => `<dt>${label}</dt><dd>${value(product)}</dd>`).join('')}</dl>
       ${assessment(product)}<p>${product.note}</p>
-      <a href="${product.url}" target="_blank" rel="noopener">Ver en ${product.brand} ↗</a>
+      <a href="${product.url}" target="_blank" rel="noopener">Ver en ${shop(product)} ↗</a>
     </article>`).join('');
   }
 }

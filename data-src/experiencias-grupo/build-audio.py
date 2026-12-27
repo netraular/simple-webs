@@ -52,3 +52,12 @@ for number, (story, text) in enumerate(texts.items(), 1):
     HASHES.write_text(json.dumps(hashes, indent=1) + "\n")
     words = len(" ".join(paragraphs).split())
     print(f"{number}/{len(texts)} {story} {seconds:.0f}s {words / seconds * 60:.0f} wpm", flush=True)
+
+# The page shows the player only for rows marked with "audio":true.
+PAGE = ROOT / "pages/experiencias-grupo.html"
+lines = PAGE.read_text().split("\n")
+for index, line in enumerate(lines):
+    row = re.match(r'\{"id":"(\w+)",.*\}(?=,?$)', line)
+    if row and '"audio":true' not in line and (OUT / f"{row[1]}.mp3").exists():
+        lines[index] = f'{row[0][:-1]},"audio":true}}{line[row.end():]}'
+PAGE.write_text("\n".join(lines))

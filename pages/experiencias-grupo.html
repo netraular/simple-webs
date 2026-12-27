@@ -38,7 +38,7 @@ details.about{margin-top:32px;padding-top:14px;border-top:1px solid var(--line)}
 dialog{width:min(720px,calc(100% - 24px));max-height:92vh;padding:18px;overflow:auto;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px}
 dialog::backdrop{background:#000a}
 dialog h2{font-size:22px;line-height:1.25;margin:12px 0 8px}
-dialog audio{display:block;width:100%;margin:12px 0}
+dialog audio{display:block;width:100%;margin:12px 0}dialog audio[hidden]{display:none}
 #reader-text p{max-width:68ch;margin-top:12px;font-size:17px;line-height:1.6}
 #reader-comments{margin-top:24px;padding-top:14px;border-top:1px solid var(--line)}#reader-comments h3{font-size:18px}
 .comment{margin-top:14px}.comment .comment{margin-left:6px;padding-left:12px;border-left:2px solid var(--line)}
@@ -70,7 +70,7 @@ dialog audio{display:block;width:100%;margin:12px 0}
   <div class="top"><a id="reader-link" target="_blank" rel="noopener noreferrer">Open on Reddit, with comments</a><button type="button" id="close">Close</button></div>
   <h2 id="reader-title"></h2>
   <p class="muted" id="reader-meta"></p>
-  <audio id="audio" controls preload="none" aria-label="Listen to the story"></audio>
+  <audio id="audio" controls preload="metadata" aria-label="Listen to the story"></audio>
   <div id="reader-text"></div>
   <p class="muted" style="margin-top:16px">Retold from the original post, not a word-for-word copy.</p>
   <section id="reader-comments"></section>
@@ -190,7 +190,7 @@ function comment({by, score, text, replies = []}) {
 
 async function showComments(story) {
   const box = $("reader-comments");
-  box.replaceChildren(make("h3", "Comments"));
+  box.hidden = true;
   try {
     if (!threads) {
       const response = await fetch(folder + "comments.json");
@@ -198,12 +198,16 @@ async function showComments(story) {
       threads = await response.json();
     }
   } catch {
-    if (current === story) box.append(make("p", "The comments could not be loaded."));
+    if (current === story) {
+      box.replaceChildren(make("p", "The comments could not be loaded."));
+      box.hidden = false;
+    }
     return;
   }
-  if (current !== story) return;
-  const thread = threads[story.id] || [];
-  box.append(...(thread.length ? thread.map(comment) : [make("p", "Comments for this story are not saved here yet.", "muted")]));
+  const thread = threads[story.id];
+  if (current !== story || !thread) return;
+  box.replaceChildren(make("h3", "Comments"), ...thread.map(comment));
+  box.hidden = false;
 }
 
 async function openReader(story) {
@@ -212,6 +216,7 @@ async function openReader(story) {
   showComments(story);
   $("reader-title").textContent = story.title;
   $("reader-link").href = "https://www.reddit.com" + path(story);
+  $("audio").hidden = false;
   $("audio").src = `${folder}${story.id}.mp3`;
   $("reader-text").replaceChildren(make("p", "Loading…"));
   $("reader").showModal();
@@ -231,6 +236,7 @@ async function openReader(story) {
 
 $("close").addEventListener("click", () => $("reader").close());
 $("reader").addEventListener("close", () => $("audio").pause());
+$("audio").addEventListener("error", () => { $("audio").hidden = true; });
 
 function labelTheme() {
   $("theme").textContent = document.documentElement.dataset.theme === "dark" ? "Light mode" : "Dark mode";

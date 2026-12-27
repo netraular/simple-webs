@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Reddit stories about threesomes, swinging, couple swaps and open relationships that went wrong or raised doubts, retold with audio and grouped by type.">
+<meta name="description" content="Reddit stories about threesomes, swinging, couple swaps and open relationships that went wrong or raised doubts, retold and grouped by type.">
 <title>When it doesn't go well · Threesomes, swinging and swaps</title>
 <script>
 (() => {
@@ -30,15 +30,14 @@ button{min-height:40px;padding:6px 12px;cursor:pointer}button:hover{border-color
 .group{margin-top:26px}.group>h2{font-size:22px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:14px;margin:12px 0 0;padding:0;list-style:none}
 .card{display:flex;flex-direction:column;gap:8px;padding:16px;background:var(--paper);border:1px solid var(--line);border-radius:8px}
-.card h3{font-size:19px;line-height:1.25}.card h3 a{text-decoration:none}.card h3 a:hover{text-decoration:underline}
+.card h3{font-size:19px;line-height:1.25}.card h3 button{min-height:0;padding:0;border:0;background:none;color:var(--accent);font-weight:inherit;text-align:left}.card h3 button:hover{text-decoration:underline}
 .type{font-size:13px;font-weight:600;color:var(--accent)}
-.meta{margin-top:auto;padding-top:6px;font-size:13px;color:var(--mute)}.card button{align-self:flex-start}
+.meta{margin-top:auto;padding-top:6px;font-size:13px;color:var(--mute)}
 details.about{margin-top:32px;padding-top:14px;border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:600}
 .about p{max-width:72ch;margin-top:8px;font-size:14px;color:var(--mute)}
 dialog{width:min(720px,calc(100% - 24px));max-height:92vh;padding:18px;overflow:auto;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px}
 dialog::backdrop{background:#000a}
 dialog h2{font-size:22px;line-height:1.25;margin:12px 0 8px}
-dialog audio{display:block;width:100%;margin:12px 0}
 #reader-text p{max-width:68ch;margin-top:12px;font-size:17px;line-height:1.6}
 </style>
 </head>
@@ -56,7 +55,7 @@ dialog audio{display:block;width:100%;margin:12px 0}
 <div id="list"></div>
 <details class="about">
   <summary>How these were chosen</summary>
-  <p>First-person posts with at least three comments, read before being included. Two from r/openmarriageregret were shared there by someone other than the author. Each story is retold here in different words, without the explicit parts. The original stays on Reddit. The audio uses a synthetic voice.</p>
+  <p>First-person posts with at least three comments, read before being included. Two from r/openmarriageregret were shared there by someone other than the author. Each story is retold here in different words, without the explicit parts. The original stays on Reddit.</p>
   <p>Posts that seemed invented or written as erotica were left out, as were those involving minors. Nobody can guarantee that an anonymous story is true, and the comments were not checked for accusations of fakery.</p>
   <p>In December 2026 Reddit still listed every post with its author. That check cannot detect posts removed by moderators or closed to new comments. Votes and comments come from an archive copy and may differ from today's.</p>
 </details>
@@ -66,7 +65,6 @@ dialog audio{display:block;width:100%;margin:12px 0}
 <dialog id="reader" aria-labelledby="reader-title">
   <div class="top"><a id="reader-link" target="_blank" rel="noopener noreferrer">Open on Reddit, with comments</a><button type="button" id="close">Close</button></div>
   <h2 id="reader-title"></h2>
-  <audio id="audio" controls preload="none"></audio>
   <div id="reader-text"></div>
   <p class="muted" style="margin-top:16px">Retold from the original post, not a word-for-word copy.</p>
 </dialog>
@@ -148,12 +146,11 @@ let texts, current;
 function card(story, showType) {
   const item = make("li", "", "card");
   const heading = make("h3");
-  heading.append(Object.assign(make("a", story.title), {href: "https://www.reddit.com" + path(story), target: "_blank", rel: "noopener noreferrer"}));
-  const read = Object.assign(make("button", "Read or listen here"), {type: "button"});
-  read.setAttribute("aria-label", `Read or listen here: ${story.title}`);
-  read.addEventListener("click", () => openReader(story));
+  const open = Object.assign(make("button", story.title), {type: "button"});
+  open.addEventListener("click", () => openReader(story));
+  heading.append(open);
   if (showType) item.append(make("p", story.type, "type"));
-  item.append(heading, make("p", story.text), make("p", `r/${story.sub} · ${plural(story.score, "vote")} · ${plural(story.comments, "comment")} · ${month.format(new Date(story.date + "-01"))}`, "meta"), read);
+  item.append(heading, make("p", story.text), make("p", `r/${story.sub} · ${plural(story.score, "vote")} · ${plural(story.comments, "comment")} · ${month.format(new Date(story.date + "-01"))}`, "meta"));
   return item;
 }
 
@@ -179,7 +176,6 @@ async function openReader(story) {
   current = story;
   $("reader-title").textContent = story.title;
   $("reader-link").href = "https://www.reddit.com" + path(story);
-  $("audio").src = `${folder}${story.id}.mp3`;
   $("reader-text").replaceChildren(make("p", "Loading…"));
   $("reader").showModal();
   let paragraphs;
@@ -197,7 +193,6 @@ async function openReader(story) {
 }
 
 $("close").addEventListener("click", () => $("reader").close());
-$("reader").addEventListener("close", () => $("audio").pause());
 
 function labelTheme() {
   $("theme").textContent = document.documentElement.dataset.theme === "dark" ? "Light mode" : "Dark mode";

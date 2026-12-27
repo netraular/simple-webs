@@ -281,7 +281,7 @@ footer{margin-top:22px;font-size:13px;color:var(--mute)}
     <ul>
       <li><b>Light:</b> credible output. Published lumens, checked against the wattage (more than 120 lm/W from an integrated LED is not credible: W × 100 counts instead). Without wattage, they count 15% less. USB (5 V) does not exceed ~12 W, so ~1,200 lm counts at most. Without lumens, they are estimated conservatively from the wattage. Two light heads or a wide bar: +0.5. Points are deducted for a magnifier, a monitor light bar, an exposed bulb or battery power.</li>
       <li><b>Reviews:</b> number of reviews (on AliExpress, units sold ÷ 10 if there are no reviews) and average rating; AliExpress ratings count 0.4 less because almost all of them are 4.9. Points are deducted if reviews repeatedly mention serious faults.</li>
-      <li><b>Price:</b> in “For you”, almost full marks up to 60 €, falling up to 100 € and plunging after that. In the others, 10 up to 25 € and 2 from 300 €.</li>
+      <li><b>Price:</b> in “For you”, almost full marks up to €60, falling up to €100 and plunging after that. In the others, 10 up to €25 and 2 from €300.</li>
       <li><b>Colour:</b> CRI (and R9 if published); points are deducted if it does not reach 5,000 K.</li>
       <li><b>Adjustment:</b> arm, clamp and reach. <b>Screen:</b> no glare, no flicker, warm light for the evening.</li>
     </ul>
@@ -351,13 +351,13 @@ const priceGeneral = p => clamp(10 - 8 * Math.log(p/25) / Math.log(300/25), 2, 1
 const priceTu = p => p <= 30 ? 10 : p <= 60 ? 10 - (p-30)/30 : p <= 100 ? 9 - (p-60)/40*4 : p <= 150 ? 5 - (p-100)/50*3.5 : 1;
 const PROFILES = {
   all:      {name:"All", hint:"All lamps, no filters; balanced score", price:priceGeneral, w:{color:.2,luz:.25,ajuste:.15,pantalla:.15,precio:.15,popular:.1}, f:{}},
-  tu:       {name:"For you", hint:"Clamp-on desk lamp with integrated LED and no battery, 1,000+ lm and up to 100 €; scores real light, reviews and price (ideally < 60 €)", price:priceTu,
+  tu:       {name:"For you", hint:"Clamp-on desk lamp with integrated LED and no battery, 1,000+ lm and up to €100; scores real light, reviews and price (ideally < €60)", price:priceTu,
              f:{budget:100, src:"led", type:"flexo", pinza:true, nobat:true, minlm:1000}, w:{luz:.35,popular:.2,precio:.25,color:.1,ajuste:.1,pantalla:0}},
-  todo:     {name:"All-in-one", hint:"Up to 150 €, no battery and 800+ lm; a balance of colour, light, arm, screen and price", price:priceGeneral,
+  todo:     {name:"All-in-one", hint:"Up to €150, no battery and 800+ lm; a balance of colour, light, arm, screen and price", price:priceGeneral,
              f:{budget:150, nobat:true, minlm:800}, w:{color:.2,luz:.25,ajuste:.15,pantalla:.15,precio:.15,popular:.1}},
-  mini:     {name:"Miniatures", hint:"Up to 150 €, no battery and CRI 95+; faithful colour and plenty of light above all", price:priceGeneral,
+  mini:     {name:"Miniatures", hint:"Up to €150, no battery and CRI 95+; faithful colour and plenty of light above all", price:priceGeneral,
              f:{budget:150, nobat:true, cri95:true}, w:{color:.35,luz:.25,ajuste:.2,pantalla:.05,precio:.1,popular:.05}},
-  pantalla: {name:"Computer and study", hint:"Up to 150 €, no battery and 500+ lm; no glare on the monitor and comfortable for reading", price:priceGeneral,
+  pantalla: {name:"Computer and study", hint:"Up to €150, no battery and 500+ lm; no glare on the monitor and comfortable for reading", price:priceGeneral,
              f:{budget:150, nobat:true, minlm:500}, w:{color:.1,luz:.15,ajuste:.15,pantalla:.35,precio:.15,popular:.1}}
 };
 const CRIT = [["luz","Light"],["popular","Reviews"],["precio","Price"],["color","Colour"],["ajuste","Adjustment"],["pantalla","Screen"]];
@@ -365,7 +365,7 @@ const CRIT = [["luz","Light"],["popular","Reviews"],["precio","Price"],["color",
 const $ = s => document.querySelector(s);
 const norm = s => String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const eur = n => { const f = Number.isInteger(n) || n >= 100 ? 0 : 2; return n.toLocaleString("en-GB",{minimumFractionDigits:f,maximumFractionDigits:f}) + " €"; };
+const eur = n => { const f = Number.isInteger(n) || n >= 100 ? 0 : 2; return "€" + n.toLocaleString("en-GB",{minimumFractionDigits:f,maximumFractionDigits:f}); };
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 
 const subs = (d, prof = state.prof) => ({...d.s, precio: PROFILES[prof].price(d.price)});
@@ -401,13 +401,13 @@ function renderOverview(){
     const second = list.find(d => d.id !== first.id && d.price <= 60) || list[1];
     const third = list.filter(d => d.id !== first.id && d.id !== second?.id && d.price <= 100 && d.s.popular >= 5)
       .sort((a,b) => b.s.luz - a.s.luz || scoreOf(b,"tu") - scoreOf(a,"tu"))[0] || list.find(d => d.id !== first.id && d.id !== second?.id);
-    picks = [[first, "Recommended", "first"], [second, first.price <= 60 ? "Another good one under 60 €" : "The best under 60 €", ""], [third, "The most powerful under 100 €", ""]];
+    picks = [[first, "Recommended", "first"], [second, first.price <= 60 ? "Another good one under €60" : "The best under €60", ""], [third, "The most powerful under €100", ""]];
   } else {
     const second = list.find(d => d.id !== first.id && d.price < 100) || list[1];
     const alt = state.prof === "pantalla" ? "mini" : "pantalla";
     const ids = new Set(list.map(d => d.id));
     const third = ranked(alt).map(x=>x.d).find(d => ids.has(d.id) && d.id !== first.id && d.id !== second?.id);
-    picks = [[first, "Recommended", "first"], [second, second?.price < 100 ? "Best under 100 €" : "Second choice", ""], [third, alt === "mini" ? "Best for painting" : "Most comfortable with a computer", ""]];
+    picks = [[first, "Recommended", "first"], [second, second?.price < 100 ? "Best under €100" : "Second choice", ""], [third, alt === "mini" ? "Best for painting" : "Most comfortable with a computer", ""]];
   }
   picks = picks.filter(([d]) => d);
   $("#podium").innerHTML = picks.map(([d,tag,cls]) => `

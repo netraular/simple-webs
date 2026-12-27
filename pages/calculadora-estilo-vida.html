@@ -148,11 +148,11 @@
 
 <div class="totalbar">
   <div class="inner">
-    <div class="box"><div class="k">Monthly total</div><div class="v m" id="totMes">0 €</div></div>
-    <div class="box"><div class="k">Annual total</div><div class="v a" id="totAnio">0 €</div></div>
-    <div class="box"><div class="k">Per day</div><div class="v d" id="totDia">0 €</div></div>
-    <div class="box"><div class="k">Per person</div><div class="v" id="totPers" style="color:#fff">0 €</div></div>
-    <div class="box" id="boxSobra" style="display:none"><div class="k">Left over</div><div class="v" id="totSobra">0 €</div></div>
+    <div class="box"><div class="k">Monthly total</div><div class="v m" id="totMes">€0</div></div>
+    <div class="box"><div class="k">Annual total</div><div class="v a" id="totAnio">€0</div></div>
+    <div class="box"><div class="k">Per day</div><div class="v d" id="totDia">€0</div></div>
+    <div class="box"><div class="k">Per person</div><div class="v" id="totPers" style="color:#fff">€0</div></div>
+    <div class="box" id="boxSobra" style="display:none"><div class="k">Left over</div><div class="v" id="totSobra">€0</div></div>
     <div class="box"><div class="k">Active lines</div><div class="v" id="totLineas" style="color:var(--txt)">0</div></div>
   </div>
 </div>
@@ -363,8 +363,8 @@ function save(){
 
 /* ---- Render ---- */
 const escAttr = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const fmt = n => Math.round(n).toLocaleString('en-GB') + ' €';
-const fmt2 = n => (Math.round(n*100)/100).toLocaleString('en-GB',{minimumFractionDigits:0,maximumFractionDigits:2}) + ' €';
+const fmt = n => Math.round(n).toLocaleString('en-GB',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+const fmt2 = n => (Math.round(n*100)/100).toLocaleString('en-GB',{style:'currency',currency:'EUR',minimumFractionDigits:0,maximumFractionDigits:2});
 
 function periodOptions(sel){
   return PERIODS.map(p=>`<option value="${p.v}"${p.v===sel?' selected':''}>${p.label}</option>`).join('');
@@ -391,7 +391,7 @@ function rowHTML(catId, it, custom){
       <input class="p" type="number" min="0" step="any" value="${p}" aria-label="Unit price: ${a}">
       <select class="per" aria-label="Frequency: ${a}">${periodOptions(per)}</select>
     </div>
-    <span class="m">0 €</span>
+    <span class="m">€0</span>
     ${del}
   </div>`;
 }
@@ -408,7 +408,7 @@ function render(){
            aria-controls="body-${cat.id}" aria-label="Collapse or expand ${escAttr(cat.name)}">
         <span class="ico" aria-hidden="true">${cat.ico}</span>
         <h2>${cat.name}</h2>
-        <span class="sub" data-sub="${cat.id}">0 €/month</span>
+        <span class="sub" data-sub="${cat.id}">€0/month</span>
       </div>
       <div class="cat-body" id="body-${cat.id}" style="${collapsed?'display:none':''}">
         ${rows}${customRows}

@@ -239,6 +239,21 @@ for (const [key, p] of byKey) {
   });
 }
 
+// Se traduce al final: las reglas de arriba buscan palabras en español.
+const english = Object.assign({}, ...readdirSync(join(here, "english")).sort().map(f => JSON.parse(readFileSync(join(here, "english", f), "utf8"))));
+const untranslated = new Set();
+const en = v => {
+  if (Array.isArray(v)) return v.map(en);
+  if (typeof v !== "string" || !v.trim()) return v;
+  if (!Object.hasOwn(english, v)) { untranslated.add(v); return v; }
+  return english[v].replace(/(\d[\d.,]*)\s?€(?!\d)/g, "€$1");
+};
+for (const d of out) {
+  for (const k of ["name", "priceNote", "ratingSrc", "pros", "cons"]) d[k] = en(d[k]);
+  if (d.review) for (const k of ["verdict", "pros", "cons", "flags", "note"]) d.review[k] = en(d.review[k]);
+}
+if (untranslated.size) warn.push(`${untranslated.size} textos sin traducir en english/: ${[...untranslated].slice(0, 10).join(" | ")}`);
+
 writeFileSync(OUT, JSON.stringify({ checked: CHECKED, count: out.length, products: out }, null, 0) + "\n");
 console.log(`${out.length} productos → ${OUT}`);
 const byType = out.reduce((a, d) => (a[d.type] = (a[d.type] || 0) + 1, a), {});

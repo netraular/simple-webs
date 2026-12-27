@@ -9,27 +9,27 @@
   },
   "comparador-paises.html": {
     "title": "Brújula · Dónde vivir",
-    "description": "Compara dónde retirarte en Europa con una cartera indexada: impuestos, coste de vida y margen mensual. Incluye una vista de ahorro trabajando."
+    "description": "Compara dónde retirarte en Europa con una cartera indexada: impuestos, coste de vida y margen mensual."
   },
   "salarios-europa.html": {
     "title": "Salarios en Europa",
-    "description": "Compara salarios mínimos, distribuciones, niveles de precios y poder adquisitivo en Europa. Incluye mapa interactivo, tabla por país y estimación de percentiles."
+    "description": "Compara salarios mínimos, distribución salarial y poder adquisitivo en Europa, con mapa y tabla por país."
   },
   "donde-vivir-barcelona.html": {
-    "title": "Where Can I Live? · A Barcelona Housing, Commute & Neighbourhood Explorer",
-    "description": "Filter 164 zones — 91 municipalities plus Barcelona broken into its 73 neighbourhoods — by whatever matters to you. Any of 57 measures can become a range filter with its own histogram, and any filter can be left blank on either side so it shows you the number without ruling anyone out: purchase price, rent, mortgage payment, door-to-door commute, distance to the nearest Rodalies or FGC station, fare zone, water price, daytime and night-time noise, density, altitude, schools, food shops, pharmacies, bus stops per km², distance to the nearest health centre, sports facilities, green space, pre-1960 housing, vacant shopfronts, citizen reports to the council, income, unemployment, recorded crime and the region of nationality of its residents. Five 0-100 grades — housing, transport, services, safety, environment — average the percentiles of each area, and you can open any of them to see which indicators it came from; there is deliberately no overall grade, because weighting safety against price is your call. Criteria live in one bar across the top, each active one a chip you can reopen or drop; map, table and scatter are one linked view that all of them govern. Hover a zone and it lights up everywhere, click it for a card with a data-generated summary and percentile bars, pin up to four to compare side by side against the area median. The table is the comparison surface: add any measure as a column and every numeric cell carries its percentile. Commute times are routed over official timetables; drop up to four named points of your own for an estimate. Nothing is invented: where a source stops publishing, the zone goes grey and the page says how many are missing and why."
+    "title": "Where Can I Live? · Barcelona Area Explorer",
+    "description": "Compare 164 neighbourhoods and towns around Barcelona by housing cost, commute, services, safety and environment."
   },
   "sp500-rendimientos.html": {
     "title": "Does the S&P 500 Really Return 10 % a Year?",
-    "description": "155 years of monthly data put the claim to the test: every calendar year, every rolling window, lump sum or monthly contributions, inflation stripped out and costs subtracted — next to gold, US housing and world equities. Shiller, FRED, Eurostat and S&P sources, nothing estimated."
+    "description": "155 years of data put the claim to the test, after inflation and costs, next to gold, US housing and world equities."
   },
   "invertir-ya-o-esperar.html": {
     "title": "Invest Now or Wait for the Right Moment?",
-    "description": "Lump sum versus spreading it over months, waiting for a dip, and a clairvoyant who buys every year at the cheapest month — tested against every month of the S&P 500 since 1934, plus developed-market equities. Waiting cash earns Treasury bills, and the page shows where the rule of thumb fails."
+    "description": "Lump sum, monthly instalments or waiting for a dip, tested against every month of the S&P 500 since 1934."
   },
   "gpus-cex.html": {
     "title": "GPUs CeX · Rendimiento por euro",
-    "description": "Compara 102 ofertas de tarjetas gráficas de segunda mano en CeX España por rendimiento PassMark por euro, con filtros de presupuesto y memoria, comparación de hasta tres GPU y fuentes fechadas. Benchmark sintético, no FPS en juegos."
+    "description": "Compara 102 tarjetas gráficas de segunda mano de CeX España por rendimiento PassMark por euro, presupuesto y memoria."
   },
   "elevadores-monitor.html": {
     "title": "Elevadores de monitor",
@@ -45,11 +45,11 @@
   },
   "auroras.html": {
     "title": "Abisko · Cuándo viajar para ver auroras",
-    "description": "Meses y año orientativos para buscar auroras en Abisko durante el siguiente ciclo solar, dentro del horizonte aproximado de 2035–2036. Combina historial geomagnético y oscuridad, con límites claros: es un escenario, no una fecha confirmada ni una garantía de auroras intensas. Datos de GFZ, Kyoto, SILSO y NOAA."
+    "description": "Meses y año orientativos para ver auroras en Abisko en el próximo ciclo solar, según actividad geomagnética y oscuridad."
   },
   "luz-escritorio.html": {
     "title": "Luz de mesa · Ordenador, estudio y miniaturas",
-    "description": "Compara más de 300 lámparas de escritorio, flexos de hobby y barras de monitor de tiendas españolas (Amazon, MediaMarkt, IKEA, PcComponentes, Leroy Merlin, El Corte Inglés…). Ranking según el uso, con fotos, potencia, CRI, opiniones de usuarios y comparación lado a lado."
+    "description": "Compara más de 300 lámparas de escritorio, flexos y barras de monitor de tiendas españolas, con ranking según el uso."
   },
   "algebra-lineal.html": {
     "title": "Álgebra lineal · respuestas",

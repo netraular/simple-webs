@@ -52,7 +52,10 @@
 
   .body{padding:1.1rem 1.25rem 1.4rem}
   .body h2{font-size:1.05rem;font-weight:650;letter-spacing:-.01em}
-  .body p{color:var(--muted);font-size:.9rem;margin-top:.35rem}
+  .body p{
+    color:var(--muted);font-size:.9rem;margin-top:.35rem;overflow:hidden;
+    display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;line-clamp:4;
+  }
 
   .state{text-align:center;color:var(--muted);padding:3rem 1rem;font-size:.95rem}
 

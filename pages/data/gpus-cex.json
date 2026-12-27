@@ -6,7 +6,7 @@
   "metric": "PassMark G3D Mark",
   "totalResults": 89,
   "source": "https://es.webuy.com/search/?categoryIds=887&categoryName=tarjetas-graficas-pci-e",
-  "catalogueNote": "Captura de las seis páginas del catálogo con productos agotados ocultos. No se verificó el envío ni el stock individual de todas las ofertas.",
+  "catalogueNote": "Capture of the six catalogue pages with out-of-stock products hidden. Delivery and individual stock were not verified for every offer.",
   "offers": [
     {
       "id": "SGRAAMDRX5808GB",
@@ -19,7 +19,7 @@
       "score": 8782,
       "benchmarkName": "Radeon RX 580",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20RX%20580&id=3736",
-      "matchNote": "Referencia agrupada: Radeon RX 580; no separa memorias o revisiones."
+      "matchNote": "Grouped reference: Radeon RX 580; does not separate memory sizes or revisions."
     },
     {
       "id": "SGRANVI2060RTX6GBA",
@@ -32,7 +32,7 @@
       "score": 14071,
       "benchmarkName": "GeForce RTX 2060",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%202060&id=4037",
-      "matchNote": "Referencia: GeForce RTX 2060; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 2060; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVI1660SGTX6GB",
@@ -45,7 +45,7 @@
       "score": 12656,
       "benchmarkName": "GeForce GTX 1660 SUPER",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201660%20SUPER&id=4159",
-      "matchNote": "Referencia: GeForce GTX 1660 SUPER; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 1660 SUPER; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAAMDRADRX5708GB",
@@ -58,7 +58,7 @@
       "score": 7906,
       "benchmarkName": "Radeon RX 470/570",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20RX%20470%2F570&id=3558",
-      "matchNote": "Referencia agrupada: Radeon RX 470/570; no separa memorias o revisiones."
+      "matchNote": "Grouped reference: Radeon RX 470/570; does not separate memory sizes or revisions."
     },
     {
       "id": "SGRANVI1050TIGTX4GBA",
@@ -71,7 +71,7 @@
       "score": 6368,
       "benchmarkName": "GeForce GTX 1050 Ti",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201050%20Ti&id=3595",
-      "matchNote": "Referencia: GeForce GTX 1050 Ti; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 1050 Ti; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVI2070SUP8GBFEA",
@@ -84,7 +84,7 @@
       "score": 18122,
       "benchmarkName": "GeForce RTX 2070 SUPER",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%202070%20SUPER&id=4116",
-      "matchNote": "Referencia: GeForce RTX 2070 SUPER; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 2070 SUPER; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVIGTX10808G",
@@ -97,7 +97,7 @@
       "score": 15606,
       "benchmarkName": "GeForce GTX 1080",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201080&id=3502",
-      "matchNote": "Referencia: GeForce GTX 1080; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 1080; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVI1660TIGTX6GB",
@@ -110,7 +110,7 @@
       "score": 12555,
       "benchmarkName": "GeForce GTX 1660 Ti",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201660%20Ti&id=4045",
-      "matchNote": "Referencia: GeForce GTX 1660 Ti; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 1660 Ti; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAAMDRX5700XT8GB01",
@@ -123,7 +123,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAGIG306012G08",
@@ -136,7 +136,7 @@
       "score": 16699,
       "benchmarkName": "GeForce RTX 3060 12GB",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%203060%2012GB&id=4345",
-      "matchNote": "Referencia: GeForce RTX 3060 12GB; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 3060 12GB; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVI960GTX2A",
@@ -149,7 +149,7 @@
       "score": 6150,
       "benchmarkName": "GeForce GTX 960",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%20960&id=3114",
-      "matchNote": "Referencia agrupada: GeForce GTX 960; no separa memorias o revisiones."
+      "matchNote": "Grouped reference: GeForce GTX 960; does not separate memory sizes or revisions."
     },
     {
       "id": "SGRANVIGTX1080TI11G",
@@ -162,7 +162,7 @@
       "score": 18597,
       "benchmarkName": "GeForce GTX 1080 Ti",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201080%20Ti&id=3699",
-      "matchNote": "Referencia: GeForce GTX 1080 Ti; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 1080 Ti; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVI1650GTX4GBG6",
@@ -175,7 +175,7 @@
       "score": 7867,
       "benchmarkName": "GeForce GTX 1650",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201650&id=4078",
-      "matchNote": "Referencia agrupada: GeForce GTX 1650; no separa memorias o revisiones."
+      "matchNote": "Grouped reference: GeForce GTX 1650; does not separate memory sizes or revisions."
     },
     {
       "id": "SGRASAP6500XT4G01",
@@ -188,7 +188,7 @@
       "score": 9615,
       "benchmarkName": "Radeon RX 6500 XT",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20RX%206500%20XT&id=4488",
-      "matchNote": "Referencia: Radeon RX 6500 XT; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: Radeon RX 6500 XT; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVI970GTX4GBA",
@@ -201,7 +201,7 @@
       "score": 9637,
       "benchmarkName": "GeForce GTX 970",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%20970&id=2954",
-      "matchNote": "Referencia: GeForce GTX 970; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 970; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVI1060GTX6GBA",
@@ -214,7 +214,7 @@
       "score": 10016,
       "benchmarkName": "GeForce GTX 1060",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201060&id=3548",
-      "matchNote": "Referencia: GeForce GTX 1060; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 1060; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAXFXSQ2106500XT01",
@@ -227,7 +227,7 @@
       "score": 9615,
       "benchmarkName": "Radeon RX 6500 XT",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20RX%206500%20XT&id=4488",
-      "matchNote": "Referencia: Radeon RX 6500 XT; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: Radeon RX 6500 XT; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAGIG306012G04",
@@ -240,7 +240,7 @@
       "score": 16699,
       "benchmarkName": "GeForce RTX 3060 12GB",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%203060%2012GB&id=4345",
-      "matchNote": "Referencia: GeForce RTX 3060 12GB; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 3060 12GB; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAMSI3060TIVENOC",
@@ -253,7 +253,7 @@
       "score": 20211,
       "benchmarkName": "GeForce RTX 3060 Ti",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%203060%20Ti&id=4318",
-      "matchNote": "Referencia: GeForce RTX 3060 Ti; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 3060 Ti; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVI1650GTX4GB",
@@ -266,7 +266,7 @@
       "score": 7867,
       "benchmarkName": "GeForce GTX 1650",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201650&id=4078",
-      "matchNote": "Referencia agrupada: GeForce GTX 1650; no separa memorias o revisiones."
+      "matchNote": "Grouped reference: GeForce GTX 1650; does not separate memory sizes or revisions."
     },
     {
       "id": "SGRANVI1050GTX2GBA",
@@ -279,7 +279,7 @@
       "score": 5053,
       "benchmarkName": "GeForce GTX 1050",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201050&id=3596",
-      "matchNote": "Referencia: GeForce GTX 1050; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 1050; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVIGTX750TIA",
@@ -292,7 +292,7 @@
       "score": 3901,
       "benchmarkName": "GeForce GTX 750 Ti",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%20750%20Ti&id=2815",
-      "matchNote": "Referencia: GeForce GTX 750 Ti; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 750 Ti; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVI1660GTX6GB",
@@ -305,7 +305,7 @@
       "score": 11610,
       "benchmarkName": "GeForce GTX 1660",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201660&id=4062",
-      "matchNote": "Referencia: GeForce GTX 1660; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 1660; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVI1070GTX8GBA",
@@ -318,7 +318,7 @@
       "score": 13511,
       "benchmarkName": "GeForce GTX 1070",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201070&id=3521",
-      "matchNote": "Referencia: GeForce GTX 1070; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 1070; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAAMDRADRX5504GB",
@@ -331,7 +331,7 @@
       "score": 2701,
       "benchmarkName": "Radeon RX 550",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20RX%20550&id=3761",
-      "matchNote": "Referencia agrupada: Radeon RX 550; no separa memorias o revisiones."
+      "matchNote": "Grouped reference: Radeon RX 550; does not separate memory sizes or revisions."
     },
     {
       "id": "SGRANVIGTS4501",
@@ -344,7 +344,7 @@
       "score": 1355,
       "benchmarkName": "GeForce GTS 450",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTS%20450&id=1",
-      "matchNote": "Referencia agrupada: GeForce GTS 450; no separa memorias o revisiones."
+      "matchNote": "Grouped reference: GeForce GTS 450; does not separate memory sizes or revisions."
     },
     {
       "id": "SGRANVI950GTX2GA",
@@ -357,7 +357,7 @@
       "score": 5357,
       "benchmarkName": "GeForce GTX 950",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%20950&id=3295",
-      "matchNote": "Referencia: GeForce GTX 950; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 950; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAAMDRX4804GB",
@@ -370,7 +370,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRANVI2070",
@@ -383,7 +383,7 @@
       "score": 16051,
       "benchmarkName": "GeForce RTX 2070",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%202070&id=4001",
-      "matchNote": "Referencia: GeForce RTX 2070; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 2070; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAMSI30608G01",
@@ -396,7 +396,7 @@
       "score": 15211,
       "benchmarkName": "GeForce RTX 3060 8GB",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%203060%208GB&id=4966",
-      "matchNote": "Referencia: GeForce RTX 3060 8GB; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 3060 8GB; result for the GPU, not the card maker."
     },
     {
       "id": "STARAMDRADRX5908GB",
@@ -409,7 +409,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAMSI30508GB04",
@@ -422,7 +422,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAGEFOR7402GBA",
@@ -435,7 +435,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRANVI960GTX4A",
@@ -448,7 +448,7 @@
       "score": 6150,
       "benchmarkName": "GeForce GTX 960",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%20960&id=3114",
-      "matchNote": "Referencia agrupada: GeForce GTX 960; no separa memorias o revisiones."
+      "matchNote": "Grouped reference: GeForce GTX 960; does not separate memory sizes or revisions."
     },
     {
       "id": "SGRANVI1060GTX3GBA",
@@ -461,7 +461,7 @@
       "score": 9859,
       "benchmarkName": "GeForce GTX 1060 3GB",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201060%203GB&id=3566",
-      "matchNote": "Referencia: GeForce GTX 1060 3GB; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 1060 3GB; result for the GPU, not the card maker."
     },
     {
       "id": "STARNVIGTX650TI1GB",
@@ -474,7 +474,7 @@
       "score": 2537,
       "benchmarkName": "GeForce GTX 650 Ti",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%20650%20Ti&id=2177",
-      "matchNote": "Referencia: GeForce GTX 650 Ti; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 650 Ti; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAMSI50608G01",
@@ -487,7 +487,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAGEFOR7404GBA",
@@ -500,7 +500,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAAMDRADRX5704GB",
@@ -513,7 +513,7 @@
       "score": 7906,
       "benchmarkName": "Radeon RX 470/570",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20RX%20470%2F570&id=3558",
-      "matchNote": "Referencia agrupada: Radeon RX 470/570; no separa memorias o revisiones."
+      "matchNote": "Grouped reference: Radeon RX 470/570; does not separate memory sizes or revisions."
     },
     {
       "id": "SGRANVI2080SUP8GBFEA",
@@ -526,7 +526,7 @@
       "score": 19387,
       "benchmarkName": "GeForce RTX 2080 SUPER",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%202080%20SUPER&id=4123",
-      "matchNote": "Referencia: GeForce RTX 2080 SUPER; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 2080 SUPER; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAGEF2101GA",
@@ -539,7 +539,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRANVI980GTX4GBA",
@@ -552,7 +552,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAATIR92904GB",
@@ -565,7 +565,7 @@
       "score": 8132,
       "benchmarkName": "Radeon R9 290",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20R9%20290&id=4259",
-      "matchNote": "Referencia: Radeon R9 290; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: Radeon R9 290; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAAGT5201GB",
@@ -578,7 +578,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "STARRADR77701GB",
@@ -591,7 +591,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAATIR9280X3GB",
@@ -604,7 +604,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAAMDRX4602GB",
@@ -617,7 +617,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "STARATI3650512A",
@@ -630,7 +630,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAZOT40608G01",
@@ -643,7 +643,7 @@
       "score": 19481,
       "benchmarkName": "GeForce RTX 4060",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%204060&id=4850",
-      "matchNote": "Referencia: GeForce RTX 4060; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 4060; result for the GPU, not the card maker."
     },
     {
       "id": "SGRARADHD5770A",
@@ -656,7 +656,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRANVI220GT1GB",
@@ -669,7 +669,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAGIG407012G03",
@@ -682,7 +682,7 @@
       "score": 31510,
       "benchmarkName": "GeForce RTX 4070 Ti",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%204070%20Ti&id=4699",
-      "matchNote": "Referencia: GeForce RTX 4070 Ti; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 4070 Ti; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAGIG3070TI8G05",
@@ -695,7 +695,7 @@
       "score": 23159,
       "benchmarkName": "GeForce RTX 3070 Ti",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%203070%20Ti&id=4413",
-      "matchNote": "Referencia: GeForce RTX 3070 Ti; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 3070 Ti; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAASUDGRTX5060OC01",
@@ -708,7 +708,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAATISAP78502GB",
@@ -721,7 +721,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAATIHD77501GB",
@@ -734,7 +734,7 @@
       "score": 1702,
       "benchmarkName": "Radeon HD 7750",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20HD%207750&id=321",
-      "matchNote": "Referencia agrupada: Radeon HD 7750; no separa memorias o revisiones."
+      "matchNote": "Grouped reference: Radeon HD 7750; does not separate memory sizes or revisions."
     },
     {
       "id": "SGRA86FGH5AB",
@@ -747,7 +747,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "STARATIR7260X2GB",
@@ -760,7 +760,7 @@
       "score": 3205,
       "benchmarkName": "Radeon R7 260X",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20R7%20260X&id=2701",
-      "matchNote": "Referencia: Radeon R7 260X; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: Radeon R7 260X; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAGFGT7102",
@@ -773,7 +773,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRANVI1650SGTX4GB",
@@ -786,7 +786,7 @@
       "score": 10190,
       "benchmarkName": "GeForce GTX 1650 SUPER",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%201650%20SUPER&id=4167",
-      "matchNote": "Referencia: GeForce GTX 1650 SUPER; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 1650 SUPER; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAZOT306012G02",
@@ -799,7 +799,7 @@
       "score": 16699,
       "benchmarkName": "GeForce RTX 3060 12GB",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%203060%2012GB&id=4345",
-      "matchNote": "Referencia: GeForce RTX 3060 12GB; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 3060 12GB; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAGFGT710A",
@@ -812,7 +812,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAMSI6600XT8G01",
@@ -825,7 +825,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAATIR9380X4GB",
@@ -838,7 +838,7 @@
       "score": 6131,
       "benchmarkName": "Radeon R9 380X",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20R9%20380X&id=3266",
-      "matchNote": "Referencia: Radeon R9 380X; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: Radeon R9 380X; result for the GPU, not the card maker."
     },
     {
       "id": "STARNVIGT5302G",
@@ -851,7 +851,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "STARNGFGTX6603G",
@@ -864,7 +864,7 @@
       "score": 4042,
       "benchmarkName": "GeForce GTX 660",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%20660&id=2152",
-      "matchNote": "Referencia agrupada: GeForce GTX 660; no separa memorias o revisiones."
+      "matchNote": "Grouped reference: GeForce GTX 660; does not separate memory sizes or revisions."
     },
     {
       "id": "SGRAPAL30508GB03",
@@ -877,7 +877,7 @@
       "score": 10740,
       "benchmarkName": "GeForce RTX 3050 6GB",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%203050%206GB&id=5069",
-      "matchNote": "Referencia: GeForce RTX 3050 6GB; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 3050 6GB; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVIGTX6702GB",
@@ -890,7 +890,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRANVI95001GB",
@@ -903,7 +903,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRANVIGTX7502GB",
@@ -916,7 +916,7 @@
       "score": 3281,
       "benchmarkName": "GeForce GTX 750",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%20750&id=2825",
-      "matchNote": "Referencia: GeForce GTX 750; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 750; result for the GPU, not the card maker."
     },
     {
       "id": "STARNGFGTX660TI2G",
@@ -929,7 +929,7 @@
       "score": 4416,
       "benchmarkName": "GeForce GTX 660 Ti",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%20660%20Ti&id=88",
-      "matchNote": "Referencia: GeForce GTX 660 Ti; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 660 Ti; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAGTX7604GB",
@@ -942,7 +942,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "813567021513",
@@ -955,7 +955,7 @@
       "score": 13615,
       "benchmarkName": "GeForce GTX 980 Ti",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%20980%20Ti&id=3218",
-      "matchNote": "Referencia: GeForce GTX 980 Ti; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 980 Ti; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAXFXRX6600XSSWFT1",
@@ -968,7 +968,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAXFX66008G01",
@@ -981,7 +981,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAATIR73702GB",
@@ -994,7 +994,7 @@
       "score": 4483,
       "benchmarkName": "Radeon R7 370",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20R7%20370&id=3471",
-      "matchNote": "Referencia: Radeon R7 370; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: Radeon R7 370; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAATIR93804GB",
@@ -1007,7 +1007,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "STARATI43501G",
@@ -1020,7 +1020,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRANVIGTX760TI2GA",
@@ -1033,7 +1033,7 @@
       "score": 5307,
       "benchmarkName": "GeForce GTX 760 Ti",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%20760%20Ti&id=2801",
-      "matchNote": "Referencia: GeForce GTX 760 Ti; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 760 Ti; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVIGTX7602GA",
@@ -1046,7 +1046,7 @@
       "score": 4824,
       "benchmarkName": "GeForce GTX 760",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20GTX%20760&id=2561",
-      "matchNote": "Referencia: GeForce GTX 760; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce GTX 760; result for the GPU, not the card maker."
     },
     {
       "id": "SGRANVIGT6302GB",
@@ -1059,7 +1059,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRANVI2080SUP8GBWCA",
@@ -1072,7 +1072,7 @@
       "score": 19387,
       "benchmarkName": "GeForce RTX 2080 SUPER",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%202080%20SUPER&id=4123",
-      "matchNote": "Referencia: GeForce RTX 2080 SUPER; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 2080 SUPER; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAGIGAMDRX64004G01",
@@ -1085,7 +1085,7 @@
       "score": 7757,
       "benchmarkName": "Radeon RX 6400",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20RX%206400&id=4536",
-      "matchNote": "Referencia: Radeon RX 6400; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: Radeon RX 6400; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAGIG6500XT02",
@@ -1098,7 +1098,7 @@
       "score": 9615,
       "benchmarkName": "Radeon RX 6500 XT",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20RX%206500%20XT&id=4488",
-      "matchNote": "Referencia: Radeon RX 6500 XT; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: Radeon RX 6500 XT; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAGIG3060TI8G03",
@@ -1111,7 +1111,7 @@
       "score": 20211,
       "benchmarkName": "GeForce RTX 3060 Ti",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=GeForce%20RTX%203060%20Ti&id=4318",
-      "matchNote": "Referencia: GeForce RTX 3060 Ti; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: GeForce RTX 3060 Ti; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAATURADR7250X2GBA",
@@ -1124,7 +1124,7 @@
       "score": 2269,
       "benchmarkName": "Radeon R7 250X",
       "benchmarkUrl": "https://www.videocardbenchmark.net/gpu.php?gpu=Radeon%20R7%20250X&id=3286",
-      "matchNote": "Referencia: Radeon R7 250X; resultado de la GPU, no del ensamblador."
+      "matchNote": "Reference: Radeon R7 250X; result for the GPU, not the card maker."
     },
     {
       "id": "SGRAATIRADR52301GB",
@@ -1137,7 +1137,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     },
     {
       "id": "SGRAASUROGXGGC34R",
@@ -1150,7 +1150,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "GPU externa o móvil: sin referencia comparable de sobremesa."
+      "matchNote": "External or mobile GPU: no comparable desktop reference."
     },
     {
       "id": "SGRAASU409024G03",
@@ -1163,7 +1163,7 @@
       "score": null,
       "benchmarkName": null,
       "benchmarkUrl": null,
-      "matchNote": "Sin correspondencia verificada en la captura de PassMark."
+      "matchNote": "No verified match in the PassMark capture."
     }
   ]
 }

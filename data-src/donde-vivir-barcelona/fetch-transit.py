@@ -441,13 +441,13 @@ def main():
                        "maxim 30 min de cami abans de la primera parada i despres de "
                        "l'ultima. Nomes horari programat, sense temps real."),
             "font": "https://api.transitous.org/api/v1/plan (MOTIS / Transitous)",
-            "hora_referencia": (f"arribada a les {ARRIBADA_LOCAL} de dimarts {DIA} "
-                                "(hora local CEST, UTC+2); dia feiner sense festius"),
-            "hora_punta": ("sortides_hora_punta = nombre de sortides diferents de transport "
-                           "public entre les 07:00 i les 09:00 locals que porten a placa de "
-                           "Catalunya en un trajecte optim de Pareto (sortir mes tard / "
-                           "arribar mes aviat). Mesura la frequencia util, no el total de "
-                           "circulacions."),
+            "hora_referencia": (f"arrival at {ARRIBADA_LOCAL} on Tuesday {DIA} "
+                                "(CEST local time, UTC+2); a working day with no public holidays"),
+            "hora_punta": ("sortides_hora_punta (peak-hour departures) = number of different "
+                           "public transport departures between 07:00 and 09:00 local time "
+                           "that reach Plaça de Catalunya on a Pareto-optimal journey "
+                           "(leaving later / arriving earlier). It measures useful "
+                           "frequency, not the total number of services."),
             "desglos": ("Cada desti porta el trajecte partit en les parts que es viuen "
                         "diferent: a_peu_acces (portal -> primera parada), a_peu_transbord, "
                         "a_peu_final (ultima parada -> desti), a_peu (la suma dels tres), "

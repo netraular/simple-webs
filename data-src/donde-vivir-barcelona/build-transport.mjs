@@ -120,8 +120,8 @@ const destins = DESTINS.map(id => {
 });
 // Nombres para los destinos que no son POI de la página antigua.
 const NOMS = {
-  "castelldefels": ["Castelldefels (estació)", "estación de Rodalies"],
-  "sant-cugat-estacio": ["Sant Cugat (estació FGC)", "centro de Sant Cugat"],
+  "castelldefels": ["Castelldefels (station)", "estación de Rodalies"],
+  "sant-cugat-estacio": ["Sant Cugat (FGC station)", "centro de Sant Cugat"],
 };
 for (const d of destins) {
   if (NOMS[d.id]) { d.nom = NOMS[d.id][0]; d.tipus ||= NOMS[d.id][1]; }
@@ -752,6 +752,13 @@ function comptaBus() {
   };
 }
 
+// La fuente da el periodo en catalán y la página, en inglés, lo cita tal cual.
+const MESOS = { gener: "January", febrer: "February", "març": "March", abril: "April",
+  maig: "May", juny: "June", juliol: "July", agost: "August", setembre: "September",
+  octubre: "October", novembre: "November", desembre: "December" };
+const periodeEnAngles = (p) => p == null ? p
+  : p.replace(/[a-zç]+/g, m => MESOS[m] ?? m).replace(" - ", " to ");
+
 const meta = {
   generat: new Date().toISOString().slice(0, 10),
   escala: "zones",
@@ -760,10 +767,11 @@ const meta = {
   radi_km: pisos.meta?.radi_km ?? 30,
   // El porqué del grano desigual, para que la página lo pueda citar en vez de
   // dejar al lector pensando que es un descuido.
-  nota_gra: "Barcelona va desglosada en sus 73 barrios; el resto del área, por "
-          + "municipio. No es una elección: Incasòl, Idescat e INE publican precio "
-          + "y padrón por municipio, y solo el Ayuntamiento de Barcelona publica "
-          + "por barrio. Fuera de la ciudad no hay dato sub-municipal que cruzar.",
+  nota_gra: "Barcelona is broken down into its 73 neighbourhoods; the rest of the area, by "
+          + "municipality. This is not a choice: Incasòl, Idescat and INE publish prices "
+          + "and register figures by municipality, and only Barcelona City Council publishes "
+          + "by neighbourhood. Outside the city there are no figures below municipality "
+          + "level to cross-reference.",
   destins,
   // Qué indicadores lleva cada zona y hasta dónde llegan. La página pinta la
   // advertencia de cobertura a partir de esto, no de una frase escrita a mano
@@ -781,19 +789,19 @@ const meta = {
       municipis: zones.filter(z => z.tipus === "municipi" && z.ind[camp] != null).length,
       barris: zones.filter(z => z.tipus === "barri" && z.ind[camp] != null).length,
     })),
-    nota_estrangera: "«Población extranjera» es 100 menos el porcentaje de "
-      + "población con nacionalidad española que publica el INE. Es "
-      + "nacionalidad, no lugar de nacimiento: quien se ha nacionalizado "
-      + "cuenta como español.",
-    nota_barris: "Gini, paro, estudios superiores, vivienda en alquiler, "
-      + "coches por habitante, índice socioeconómico, altitud, parque de "
-      + "vivienda principal, presión estacional, crecimiento de población, "
-      + "zona tarifaria y precio del agua existen solo por municipio. Al "
-      + "colorear por uno de ellos, los 73 barrios de Barcelona se quedan en "
-      + "gris: el dato no se publica por debajo del municipio y repartir el de "
-      + "la ciudad entre sus barrios sería inventárselo. El ruido va justo al "
-      + "revés —solo barrios— y los delitos solo cubren la mitad de los "
-      + "municipios.",
+    nota_estrangera: "“Foreign population” is 100 minus the percentage of the "
+      + "population with Spanish nationality published by INE. It is "
+      + "nationality, not place of birth: anyone who has been naturalised "
+      + "counts as Spanish.",
+    nota_barris: "Gini, unemployment, higher education, rented housing, "
+      + "cars per resident, socioeconomic index, altitude, main-residence "
+      + "housing stock, seasonal pressure, population growth, fare zone and "
+      + "water price exist only by municipality. When you colour by one of "
+      + "them, Barcelona's 73 neighbourhoods stay grey: the figure is not "
+      + "published below municipality level, and sharing out the city's figure "
+      + "among its neighbourhoods would be making it up. Noise is exactly the "
+      + "other way round (neighbourhoods only), and crime figures cover only "
+      + "half of the municipalities.",
     serveis: serveis ? {
       font: "© colaboradores de OpenStreetMap, ODbL · vía Overpass",
       generat: serveis.generat,
@@ -823,16 +831,16 @@ const meta = {
       zona_verda_any: segur.zona_verda?.any ?? null,
       // Encaja detrás de dos puntos en la metodología de la página, así que
       // empieza en minúscula y no repite el sujeto.
-      nota: "el Ministerio solo desglosa los de más de 20.000 habitantes, y "
-        + "los Mossos publican por Área Básica Policial —en Barcelona, 10 "
-        + "distritos—. No hay cifra de delitos por barrio, ni para los "
-        + "municipios pequeños.",
-      nota_lloc: "Los delitos se cuentan donde ocurren, no donde vive quien "
-        + "los sufre. Un municipio con aeropuerto, puerto, polígono o mucho "
-        + "turismo sale alto sin que sus vecinos vivan peor: el Prat de "
-        + "Llobregat encabeza la lista por el aeropuerto. Los robos en "
-        + "domicilio son la única de las tres cifras que mide algo que le "
-        + "pasa a quien vive allí.",
+      nota: "the Ministry only breaks down those with more than 20,000 residents, "
+        + "and the Mossos publish by Área Básica Policial (basic police area), "
+        + "which in Barcelona means 10 districts. There is no crime figure by "
+        + "neighbourhood, nor for the small municipalities.",
+      nota_lloc: "Crimes are counted where they happen, not where the victim "
+        + "lives. A municipality with an airport, a port, an industrial estate "
+        + "or a lot of tourism comes out high without its residents being any "
+        + "worse off: el Prat de Llobregat tops the list because of the "
+        + "airport. Home burglaries are the only one of the three figures that "
+        + "measures something that happens to the people who live there.",
     } : null,
     // Las fuentes que entran por su cuenta. Cada una lleva su año y su aviso
     // de cobertura para que la página los pueda citar sin escribirlos a mano.
@@ -895,11 +903,12 @@ const meta = {
     } : null,
     estacions: {
       font: "OpenStreetMap via Overpass · fetch-estacions.mjs",
-      nota: "La distancia a la estación es en línea recta desde el punto de "
-        + "referencia de la zona —el núcleo urbano del municipio o el "
-        + "centroide del barrio—, no andando y no desde tu portal. En un "
-        + "municipio grande describe el centro, no sus urbanizaciones. "
-        + "«Al tren» cuenta solo Rodalies y FGC; la otra, también el metro.",
+      nota: "The distance to the station is in a straight line from the area's "
+        + "reference point (the municipality's urban centre or the "
+        + "neighbourhood's centroid), not on foot and not from your front "
+        + "door. In a large municipality it describes the centre, not its "
+        + "outlying housing estates. “To the train” counts only Rodalies and "
+        + "FGC; the other one counts the metro too.",
     },
   },
   transit: {
@@ -918,10 +927,13 @@ const meta = {
   // quedar escrita a mano: se desfasaría en cuanto cambiara el etiquetado.
   bus: comptaBus(),
   geo: { tolerancia_m: TOL_GEO_M,
-         nota: `Polígonos simplificados con Douglas-Peucker a ${TOL_GEO_M} m. `
-             + "Las fronteras son las oficiales, redibujadas con menos vértices; "
-             + "no uses este fichero para medir superficies ni para lindes." },
-  periodes: pisos.meta?.periodes ?? null,
+         nota: `Polygons simplified with Douglas-Peucker at ${TOL_GEO_M} m. `
+             + "The boundaries are the official ones, redrawn with fewer vertices; "
+             + "do not use this file to measure areas or to settle property boundaries." },
+  periodes: pisos.meta?.periodes ? {
+    ...pisos.meta.periodes,
+    compra: periodeEnAngles(pisos.meta.periodes.compra),
+  } : null,
   casa: pisos.meta?.casa ?? null,
   fonts: pisos.meta?.fonts ?? null,
 };

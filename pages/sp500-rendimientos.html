@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>¿El S&P 500 renta un 10 % al año? · 155 años de datos</title>
-<meta name="description" content="La frase 'el S&P 500 ha dado un 10 % anual' contrastada con los datos mensuales de Shiller desde 1871: año a año, ventanas móviles, inflación descontada y comparación con el oro, la vivienda y la bolsa mundial.">
+<title>Does the S&amp;P 500 Really Return 10% a Year? · 155 Years of Data</title>
+<meta name="description" content="The claim that 'the S&amp;P 500 has returned 10% a year' checked against Shiller's monthly data since 1871: year by year, rolling windows, after inflation, and compared with gold, housing and world equities.">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f9f9f7">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0d0d">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>📈</text></svg>">
@@ -253,37 +253,37 @@ footer a{color:var(--muted-txt)}
 
 <div class="wrap">
   <header>
-    <span class="eyebrow">Datos reales · 1871 – 2026</span>
-    <h1>¿De verdad el S&amp;P 500 renta un 10&nbsp;% al año?</h1>
-    <p class="lede">Sí, más o menos, si uno mide desde 1928, en dólares, sin descontar la inflación,
-      reinvirtiendo cada dividendo y sin pagar comisiones ni impuestos. Casi ninguna de esas
-      condiciones describe a un inversor real.</p>
-    <p class="stamp" id="stamp">Cargando datos…</p>
+    <span class="eyebrow">Real data · 1871 – 2026</span>
+    <h1>Does the S&amp;P 500 really return 10% a year?</h1>
+    <p class="lede">Yes, more or less, if you measure from 1928, in dollars, without deducting inflation,
+      reinvesting every dividend and paying no fees or taxes. Almost none of those
+      conditions describes a real investor.</p>
+    <p class="stamp" id="stamp">Loading data…</p>
   </header>
 </div>
 
 <div class="filters">
   <div class="wrap filters-inner">
     <div class="field">
-      <span class="lbl" id="lbl-forma">Forma de invertir</span>
+      <span class="lbl" id="lbl-forma">How you invest</span>
       <div class="btn-group" role="group" aria-labelledby="lbl-forma">
-        <button class="btn" id="op-dca" aria-pressed="true">Aportación mensual</button>
-        <button class="btn" id="op-golpe" aria-pressed="false">Todo de golpe</button>
+        <button class="btn" id="op-dca" aria-pressed="true">Monthly contributions</button>
+        <button class="btn" id="op-golpe" aria-pressed="false">Lump sum</button>
       </div>
     </div>
     <div class="field">
-      <span class="lbl" id="lbl-optica">Cómo se mide</span>
+      <span class="lbl" id="lbl-optica">How it is measured</span>
       <div class="btn-group" role="group" aria-labelledby="lbl-optica">
-        <button class="btn" id="op-real" aria-pressed="true">Real (sin inflación)</button>
+        <button class="btn" id="op-real" aria-pressed="true">Real (after inflation)</button>
         <button class="btn" id="op-nom" aria-pressed="false">Nominal</button>
       </div>
     </div>
     <div class="field">
-      <label for="coste">Coste anual %</label>
+      <label for="coste">Annual cost %</label>
       <input type="number" id="coste" min="0" max="5" step="0.05" value="0.1" inputmode="decimal">
     </div>
-    <p class="hint">Estos tres mandos gobiernan toda la página. Real descuenta el IPC de
-      EE.&nbsp;UU.; el coste anual se resta mes a mes.</p>
+    <p class="hint">These three controls govern the whole page. Real deducts US CPI inflation;
+      the annual cost is subtracted month by month.</p>
   </div>
 </div>
 
@@ -297,28 +297,28 @@ footer a{color:var(--muted-txt)}
 
   <!-- ====================== 2 · año a año ====================== -->
   <div class="sec-head">
-    <h2>Un 10&nbsp;% de media, pero casi ningún año del 10&nbsp;%</h2>
+    <h2>10% on average, but hardly any 10% years</h2>
   </div>
   <section id="anual">
     <div class="card">
       <div class="card-head">
         <div>
-          <h3 id="t-anual">Rentabilidad de cada año natural</h3>
+          <h3 id="t-anual">Return in each calendar year</h3>
           <p class="sub" id="s-anual"></p>
         </div>
       </div>
       <div class="chart" id="ch-anual"></div>
       <div class="legend" id="lg-anual"></div>
-      <details class="tbl"><summary>Ver los datos en tabla</summary>
+      <details class="tbl"><summary>View the data as a table</summary>
         <div class="table-scroll" id="tb-anual"></div>
       </details>
     </div>
     <div class="card">
-      <h3>La misma serie, ordenada por tramos</h3>
+      <h3>The same series, sorted into bands</h3>
       <p class="sub" id="s-hist-anual"></p>
       <div class="chart" id="ch-hist-anual"></div>
       <div class="legend" id="lg-hist-anual"></div>
-      <details class="tbl"><summary>Ver el reparto en tabla</summary>
+      <details class="tbl"><summary>View the distribution as a table</summary>
         <div class="table-scroll" id="tb-hist-anual"></div>
       </details>
     </div>
@@ -326,38 +326,38 @@ footer a{color:var(--muted-txt)}
 
   <!-- ====================== 3 · ventanas móviles ====================== -->
   <div class="sec-head">
-    <h2>Lo que importa no es la media: es cuándo entraste y cuándo saliste</h2>
+    <h2>What matters is not the average: it is when you got in and when you got out</h2>
   </div>
   <section id="ventanas">
     <div class="card">
       <div class="card-head">
         <div>
-          <h3 id="h-vent">Rentabilidad anualizada según el mes de entrada</h3>
+          <h3 id="h-vent">Annualised return by month of entry</h3>
           <p class="sub" id="s-vent"></p>
         </div>
         <div class="field">
-          <label for="horizonte">Años aguantando</label>
+          <label for="horizonte">Years held</label>
           <div class="btn-group" style="align-items:center;gap:10px">
             <input type="range" id="horizonte" min="1" max="40" step="1" value="20"
-                   aria-valuetext="20 años" style="width:190px;accent-color:var(--series-1)">
-            <b id="horizonte-val" style="font-variant-numeric:tabular-nums;min-width:62px">20 años</b>
+                   aria-valuetext="20 years" style="width:190px;accent-color:var(--series-1)">
+            <b id="horizonte-val" style="font-variant-numeric:tabular-nums;min-width:62px">20 years</b>
           </div>
         </div>
       </div>
       <div class="filters-inner" style="margin:2px 0 6px">
         <div class="field">
-          <label for="vent-desde">Entradas desde</label>
+          <label for="vent-desde">Entries from</label>
           <select id="vent-desde"></select>
         </div>
         <div class="field">
-          <label for="vent-hasta">hasta</label>
+          <label for="vent-hasta">to</label>
           <select id="vent-hasta"></select>
         </div>
         <div class="field">
-          <span class="lbl" id="lbl-curso">Entradas sin cumplir el plazo</span>
+          <span class="lbl" id="lbl-curso">Entries short of the full term</span>
           <div class="btn-group" role="group" aria-labelledby="lbl-curso">
-            <button class="btn btn-sm" id="vt-curso" aria-pressed="true">Incluirlas</button>
-            <button class="btn btn-sm" id="vt-completas" aria-pressed="false">Solo completas</button>
+            <button class="btn btn-sm" id="vt-curso" aria-pressed="true">Include them</button>
+            <button class="btn btn-sm" id="vt-completas" aria-pressed="false">Complete only</button>
           </div>
         </div>
       </div>
@@ -367,13 +367,13 @@ footer a{color:var(--muted-txt)}
       <div class="note" id="nota-vent"></div>
     </div>
     <div class="card">
-      <h3>La misma información, como reparto</h3>
+      <h3>The same information, as a distribution</h3>
       <p class="sub" id="s-hist-vent"></p>
       <div class="chart" id="ch-hist-vent"></div>
-      <details class="tbl"><summary>Ver el reparto en tabla</summary>
+      <details class="tbl"><summary>View the distribution as a table</summary>
         <div class="table-scroll" id="tb-hist-vent"></div>
       </details>
-      <details class="tbl"><summary>Ver todos los horizontes en tabla</summary>
+      <details class="tbl"><summary>View all time horizons as a table</summary>
         <div class="table-scroll" id="tb-horizontes"></div>
       </details>
     </div>
@@ -381,21 +381,21 @@ footer a{color:var(--muted-txt)}
 
   <!-- ====================== 4 · simulador ====================== -->
   <div class="sec-head">
-    <h2>Ponle tu fecha y tu dinero</h2>
+    <h2>Enter your own date and money</h2>
   </div>
   <section id="simulador">
     <div class="card">
       <div class="filters-inner" style="margin-bottom:6px">
         <div class="field">
-          <label for="sim-ano">Año de entrada</label>
+          <label for="sim-ano">Year of entry</label>
           <select id="sim-ano"></select>
         </div>
         <div class="field">
-          <label for="sim-anos">Años invertido</label>
+          <label for="sim-anos">Years invested</label>
           <input type="number" id="sim-anos" min="1" max="155" step="1" value="20">
         </div>
         <div class="field">
-          <label for="sim-importe" id="lbl-importe">Aportación mensual $</label>
+          <label for="sim-importe" id="lbl-importe">Monthly contribution $</label>
           <input type="number" id="sim-importe" min="1" step="100" value="200">
         </div>
       </div>
@@ -404,7 +404,7 @@ footer a{color:var(--muted-txt)}
       <div class="chart" id="ch-sim"></div>
       <div class="legend" id="lg-sim"></div>
       <div class="note" id="nota-sim"></div>
-      <details class="tbl"><summary>Ver la evolución año a año en tabla</summary>
+      <details class="tbl"><summary>View the year-by-year progress as a table</summary>
         <div class="table-scroll" id="tb-sim"></div>
       </details>
 
@@ -413,14 +413,14 @@ footer a{color:var(--muted-txt)}
 
   <!-- ====================== 5 · comparativa ====================== -->
   <div class="sec-head">
-    <h2>¿Y comparado con qué?</h2>
-    <p>Escala logarítmica: la misma pendiente es la misma rentabilidad.</p>
+    <h2>And compared with what?</h2>
+    <p>Logarithmic scale: the same slope means the same return.</p>
   </div>
   <section id="comparativa">
     <div class="card">
       <div class="filters-inner" style="margin-bottom:2px">
         <div class="field">
-          <label for="cmp-mes">Desde</label>
+          <label for="cmp-mes">Since</label>
           <select id="cmp-mes"></select>
         </div>
         <div class="btn-group" id="cmp-presets"></div>
@@ -431,7 +431,7 @@ footer a{color:var(--muted-txt)}
       <div class="chart" id="ch-comp"></div>
       <div class="legend" id="lg-comp"></div>
       <div class="note warn" id="nota-comp"></div>
-      <details class="tbl" open><summary>Ver los datos en tabla</summary>
+      <details class="tbl" open><summary>View the data as a table</summary>
         <div class="table-scroll" id="tb-comp"></div>
       </details>
     </div>
@@ -439,65 +439,65 @@ footer a{color:var(--muted-txt)}
 
   <!-- ====================== 6 · el sesgo ====================== -->
   <div class="sec-head">
-    <h2>El país que salió bien</h2>
+    <h2>The country that turned out well</h2>
   </div>
   <section id="sesgo">
     <div class="grid-2">
       <div class="card">
-        <h3>Japón: comprar en el máximo de 1989</h3>
+        <h3>Japan: buying at the 1989 peak</h3>
         <p class="sub" id="s-nikkei"></p>
         <div class="chart" id="ch-nikkei"></div>
         <div class="legend" id="lg-nikkei"></div>
-      <details class="tbl"><summary>Ver los datos en tabla</summary>
+      <details class="tbl"><summary>View the data as a table</summary>
         <div class="table-scroll" id="tb-nikkei"></div>
       </details>
       </div>
       <div class="card">
-        <h3>El resto del mundo desarrollado</h3>
+        <h3>The rest of the developed world</h3>
         <p class="sub" id="s-exus"></p>
         <div class="chart" id="ch-exus"></div>
         <div class="legend" id="lg-exus"></div>
-      <details class="tbl"><summary>Ver los datos en tabla</summary>
+      <details class="tbl"><summary>View the data as a table</summary>
         <div class="table-scroll" id="tb-exus"></div>
       </details>
       </div>
     </div>
     <div class="card">
-      <h3>Y desde España: en euros y con el IPC español</h3>
+      <h3>And from Spain: in euros and with Spanish CPI inflation</h3>
       <p class="sub" id="s-euros"></p>
       <div class="chart" id="ch-euros"></div>
       <div class="legend" id="lg-euros"></div>
       <div class="note" id="nota-euros"></div>
-      <details class="tbl"><summary>Ver los datos en tabla</summary>
+      <details class="tbl"><summary>View the data as a table</summary>
         <div class="table-scroll" id="tb-euros"></div>
       </details>
 
     </div>
     <div class="card prose">
-      <h3 style="margin-top:0">Y el dato que no sale de esta página</h3>
-      <p>Dimson, Marsh y Staunton (<i>Global Investment Returns Yearbook</i>, UBS), 1900–2024:
-        la bolsa <b>mundial</b> rindió un <b>5,2&nbsp;% real anual</b>; los bonos, un 1,7&nbsp;%.
-        Para 1900–2023, <b>EE.&nbsp;UU. es el más alto de los 21 países</b> con serie continua
-        (6,5&nbsp;% real), con Japón en el 4,4&nbsp;% y la mediana cerca del 4,5&nbsp;%.</p>
+      <h3 style="margin-top:0">And the figure that does not come from this page</h3>
+      <p>Dimson, Marsh and Staunton (<i>Global Investment Returns Yearbook</i>, UBS), 1900–2024:
+        <b>world</b> equities returned <b>5.2% a year in real terms</b>; bonds, 1.7%.
+        For 1900–2023, <b>the US is the highest of the 21 countries</b> with a continuous series
+        (6.5% real), with Japan at 4.4% and the median close to 4.5%.</p>
     </div>
   </section>
 
   <!-- ====================== 7 · método ====================== -->
   <section id="metodo">
     <details class="tbl">
-      <summary>Qué hay detrás de estos números: fuentes, método y lo que no está contado</summary>
+      <summary>What lies behind these numbers: sources, method and what is not counted</summary>
       <div class="card prose" id="prosa-metodo" style="margin-top:12px"></div>
     </details>
   </section>
 
 </main>
 
-<div class="state" id="cargando">Cargando 1.868 meses de datos…</div>
+<div class="state" id="cargando">Loading 1,868 months of data…</div>
 <div class="state" id="error" hidden></div>
 
 <footer>
   <p id="pie-fuentes"></p>
-  <p style="margin-top:8px">Página estática, sin seguimiento ni peticiones a terceros ·
+  <p style="margin-top:8px">Static page, no tracking or third-party requests ·
     <a href="/">webs.raular.com</a></p>
 </footer>
 </div>
@@ -511,21 +511,21 @@ const $  = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
 /* ---------- formato ---------- */
-const nf = (d = 1) => new Intl.NumberFormat("es-ES", { minimumFractionDigits: d, maximumFractionDigits: d });
-const pct  = (x, d = 1) => (x == null || !isFinite(x) ? "—" : `${x >= 0 ? "" : "−"}${nf(d).format(Math.abs(x))} %`);
-const pctS = (x, d = 1) => (x == null || !isFinite(x) ? "—" : `${x >= 0 ? "+" : "−"}${nf(d).format(Math.abs(x))} %`);
+const nf = (d = 1) => new Intl.NumberFormat("en-GB", { minimumFractionDigits: d, maximumFractionDigits: d });
+const pct  = (x, d = 1) => (x == null || !isFinite(x) ? "—" : `${x >= 0 ? "" : "−"}${nf(d).format(Math.abs(x))}%`);
+const pctS = (x, d = 1) => (x == null || !isFinite(x) ? "—" : `${x >= 0 ? "+" : "−"}${nf(d).format(Math.abs(x))}%`);
 const mult = (x) => {
   if (x == null || !isFinite(x)) return "—";
   // Por debajo de 1 hacen falta cifras significativas, no decimales fijos: con
   // un coste anual alto y la inflación descontada, el oro desde 1871 queda en
   // ×0,0012, y "×0" sería mentira.
   const d = x >= 100 ? 0 : x >= 10 ? 1 : x >= 1 ? 2 : Math.min(6, 2 - Math.floor(Math.log10(x)));
-  return `×${new Intl.NumberFormat("es-ES", { maximumFractionDigits: d }).format(x)}`;
+  return `×${new Intl.NumberFormat("en-GB", { maximumFractionDigits: d }).format(x)}`;
 };
 const dinero = (x) => (x == null || !isFinite(x) ? "—" :
-  new Intl.NumberFormat("es-ES", { maximumFractionDigits: 0 }).format(Math.round(x)));
-const MESES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
-const mesLargo = (k) => `${MESES[+k.slice(5, 7) - 1]} de ${k.slice(0, 4)}`;
+  new Intl.NumberFormat("en-GB", { maximumFractionDigits: 0 }).format(Math.round(x)));
+const MESES = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const mesLargo = (k) => `${MESES[+k.slice(5, 7) - 1]} ${k.slice(0, 4)}`;
 const mesCorto = (k) => `${k.slice(5, 7)}/${k.slice(0, 4)}`;
 
 /* ---------- datos ---------- */
@@ -536,9 +536,9 @@ try {
   $("#cargando").hidden = true;
   const err = $("#error");
   err.hidden = false;
-  err.innerHTML = `No se han podido cargar los datos (<code>data/mercados.json</code>).<br>
-    Si has abierto el archivo con doble clic, el navegador bloquea la lectura por CORS:
-    sírvelo por HTTP o ábrelo en <a href="https://webs.raular.com/pages/sp500-rendimientos.html">webs.raular.com</a>.`;
+  err.innerHTML = `The data could not be loaded (<code>data/mercados.json</code>).<br>
+    If you opened the file by double-clicking it, the browser blocks the read because of CORS:
+    serve it over HTTP or open it at <a href="https://webs.raular.com/pages/sp500-rendimientos.html">webs.raular.com</a>.`;
   throw e;
 }
 M = D.meses;
@@ -630,15 +630,15 @@ function rango(v) {
 
 /* ---------- catálogo de activos: el color sigue a la entidad ---------- */
 const ACTIVOS = [
-  { id: "sp500_tr",   c: "var(--series-1)", corto: "S&P 500", nota: "con dividendos" },
-  { id: "oro",        c: "var(--series-2)", corto: "Oro", nota: "precio del metal" },
-  { id: "vivienda_us",c: "var(--series-4)", corto: "Vivienda EE. UU.", nota: "solo precio" },
+  { id: "sp500_tr",   c: "var(--series-1)", corto: "S&P 500", nota: "with dividends" },
+  { id: "oro",        c: "var(--series-2)", corto: "Gold", nota: "metal price" },
+  { id: "vivienda_us",c: "var(--series-4)", corto: "US housing", nota: "price only" },
   // MSCI World y MSCI EAFE son el mismo tono a propósito: la paleta tiene ocho
   // ranuras validadas para daltonismo y un noveno tono inventado no lo estaría.
   // Se distinguen por el trazo (continuo / discontinuo), que es codificación
   // compuesta y no depende del color.
-  { id: "mundo_exus", c: "var(--series-7)", corto: "Mundo sin EE. UU.", nota: "con dividendos" },
-  { id: "mundo",      c: "var(--series-7)", rayada: true, corto: "Mundo (MSCI World)", nota: "con dividendos" },
+  { id: "mundo_exus", c: "var(--series-7)", corto: "World ex-US", nota: "with dividends" },
+  { id: "mundo",      c: "var(--series-7)", rayada: true, corto: "World (MSCI World)", nota: "with dividends" },
 ];
 const META = (id) => D.series[id];
 /**
@@ -773,7 +773,7 @@ function hoverLineas(g, { a, b, x, y, series, titulo }) {
   const dots = series.map((s) => g.add(el("circle", { r: 4.5, class: "dot", fill: s.color, opacity: 0 })));
   const hit = g.add(el("rect", {
     x: g.x0, y: g.y0, width: g.x1 - g.x0, height: g.y1 - g.y0, class: "hit",
-    tabindex: "0", role: "application", "aria-label": titulo || "Gráfico interactivo",
+    tabindex: "0", role: "application", "aria-label": titulo || "Interactive chart",
   }));
   let cur = null;
   const pinta = (i) => {
@@ -871,7 +871,7 @@ function tabla(host, cabeceras, filas, caption = "") {
 function hoverDiscreto(g, items, { titulo } = {}) {
   const hit = g.add(el("rect", {
     x: g.x0, y: g.y0, width: g.x1 - g.x0, height: g.y1 - g.y0, class: "hit",
-    tabindex: "0", role: "application", "aria-label": titulo || "Gráfico interactivo",
+    tabindex: "0", role: "application", "aria-label": titulo || "Interactive chart",
   }));
   let cur = null;
   const pinta = (k) => {
@@ -946,22 +946,22 @@ function histograma(host, datos, { paso = 5, titulo, etiqueta, tabla: hostTabla 
     }));
     items.push({
       nodo, cx: x + w / 2,
-      html: `<b>${pctS(b.a, 0)} a ${pctS(b.b, 0)}</b>` +
+      html: `<b>${pctS(b.a, 0)} to ${pctS(b.b, 0)}</b>` +
         `<div class="row"><span>${etiqueta}</span><b>${b.n}</b></div>` +
-        `<div class="row"><span>del total</span><b>${nf(1).format((b.n / datos.length) * 100)} %</b></div>`,
+        `<div class="row"><span>of the total</span><b>${nf(1).format((b.n / datos.length) * 100)}%</b></div>`,
     });
     if (k % Math.ceil(nb / nEtiquetas(g, 46)) === 0) {
-      g.add(el("text", { x, y: g.y1 + 16, "text-anchor": "middle" })).textContent = pctS(b.a, 0).replace(" %", "");
+      g.add(el("text", { x, y: g.y1 + 16, "text-anchor": "middle" })).textContent = pctS(b.a, 0).replace("%", "");
     }
   });
   g.add(el("line", { x1: g.x0, x2: g.x1, y1: g.y1, y2: g.y1, class: "ax" }));
   g.add(el("text", { x: (g.x0 + g.x1) / 2, y: g.y1 + 31, "text-anchor": "middle", class: "lbl" }))
-    .textContent = "rentabilidad anualizada (%)";
+    .textContent = "annualised return (%)";
   hoverDiscreto(g, items, { titulo });
   if (hostTabla) {
-    tabla(hostTabla, ["Tramo", etiqueta.replace(/^\w/, (c) => c.toUpperCase()), "% del total"],
-      bins.map((b) => [`${pctS(b.a, 0)} a ${pctS(b.b, 0)}`, String(b.n),
-        `${nf(1).format((b.n / datos.length) * 100)} %`]), titulo);
+    tabla(hostTabla, ["Band", etiqueta.replace(/^\w/, (c) => c.toUpperCase()), "% of the total"],
+      bins.map((b) => [`${pctS(b.a, 0)} to ${pctS(b.b, 0)}`, String(b.n),
+        `${nf(1).format((b.n / datos.length) * 100)}%`]), titulo);
   }
   return bins;
 }
@@ -979,7 +979,7 @@ function tablaSerie(host, caption, series, i, fin) {
   const sel = puntos.filter((_, k) => k % paso === 0 || k === puntos.length - 1);
   tabla(
     host,
-    ["Mes", ...series.map((s) => s.nombre)],
+    ["Month", ...series.map((s) => s.nombre)],
     sel.map((j) => [mesCorto(M[j]), ...series.map((s) => (s.v[j] == null ? "—" : s.fmt(s.v[j], j)))]),
     caption,
   );
@@ -1009,23 +1009,23 @@ function añosNaturales(id) {
 registra(function titular() {
   const v = serie("sp500_tr");
   const [a, b] = rango(v);
-  const optica = S.real ? "real, descontada la inflación" : "en dólares corrientes";
+  const optica = S.real ? "in real terms, after inflation" : "in current dollars";
 
   $("#tiles-hero").innerHTML = `
     <div class="tile hero">
-      <div class="k">S&P 500 con dividendos · ${M[a].slice(0, 4)} – ${M[b].slice(0, 4)}</div>
+      <div class="k">S&P 500 with dividends · ${M[a].slice(0, 4)} – ${M[b].slice(0, 4)}</div>
       <div class="v">${pct(cagr(v, a, b), 1)}</div>
-      <div class="s">al año, ${optica}.</div>
+      <div class="s">a year, ${optica}.</div>
     </div>
     <div class="tile">
-      <div class="k">Desde 1928</div>
+      <div class="k">Since 1928</div>
       <div class="v">${pct(cagr(v, i0("1928-01"), b))}</div>
-      <div class="s">El periodo que suele citarse.</div>
+      <div class="s">The period usually quoted.</div>
     </div>
     <div class="tile">
-      <div class="k">Últimos 30 años</div>
+      <div class="k">Last 30 years</div>
       <div class="v">${pct(cagr(v, b - 360, b))}</div>
-      <div class="s">Desde ${mesLargo(M[b - 360])}.</div>
+      <div class="s">Since ${mesLargo(M[b - 360])}.</div>
     </div>`;
 });
 
@@ -1034,7 +1034,7 @@ registra(function titular() {
 registra(function anual() {
   const años = añosNaturales("sp500_tr");
   const host = $("#ch-anual");
-  const g = marco(host, { h: 330, ml: 46, mb: 30, mt: 18, titulo: "Rentabilidad del S&P 500 en cada año natural" });
+  const g = marco(host, { h: 330, ml: 46, mb: 30, mt: 18, titulo: "S&P 500 return in each calendar year" });
 
   const min = Math.min(...años.map((d) => d.r), -10);
   const max = Math.max(...años.map((d) => d.r), 15);
@@ -1066,9 +1066,9 @@ registra(function anual() {
     }));
     items.push({
       nodo, cx,
-      html: `<b>${d.y}</b><div class="row"><span>S&P 500 con dividendos</span><b>${pctS(d.r)}</b></div>` +
-        `<div class="row"><span>frente a la media de ${pctS(media)}</span><b>${
-          d.r < 0 ? "en pérdidas" : d.r < media ? "por debajo" : "por encima"}</b></div>`,
+      html: `<b>${d.y}</b><div class="row"><span>S&P 500 with dividends</span><b>${pctS(d.r)}</b></div>` +
+        `<div class="row"><span>against the average of ${pctS(media)}</span><b>${
+          d.r < 0 ? "at a loss" : d.r < media ? "below" : "above"}</b></div>`,
     });
     // Etiquetas directas solo en los dos extremos: el resto lo cuenta el eje.
     // La del año malo se coloca justo debajo de la línea del cero, no al final
@@ -1085,37 +1085,37 @@ registra(function anual() {
     const k = años.findIndex((d) => d.y === +M[i].slice(0, 4));
     return g.x0 + (Math.max(0, k) + 0.5) * bw;
   }, nEtiquetas(g)));
-  hoverDiscreto(g, items, { titulo: "Rentabilidad del S&P 500 por año natural" });
+  hoverDiscreto(g, items, { titulo: "S&P 500 return by calendar year" });
 
   const bajos = años.filter((d) => d.r >= 0 && d.r < media).length;
   const negativos = años.filter((d) => d.r < 0).length;
-  $("#t-anual").textContent = `Rentabilidad de cada año natural (${años[0].y}–${años.at(-1).y})`;
+  $("#t-anual").textContent = `Return in each calendar year (${años[0].y}–${años.at(-1).y})`;
   $("#s-anual").innerHTML =
-    `${años.length} años · ${años.length - bajos - negativos} por encima de la media · ` +
-    `${bajos} en positivo por debajo · ${negativos} en pérdidas`;
+    `${años.length} years · ${años.length - bajos - negativos} above average · ` +
+    `${bajos} positive but below average · ${negativos} at a loss`;
   leyenda($("#lg-anual"), [
-    { nombre: `Por encima de la media (${pctS(media)})`, color: "var(--pos)" },
-    { nombre: "En positivo, por debajo de la media", color: "var(--pos-baja)" },
-    { nombre: "En pérdidas", color: "var(--neg)" },
-    { nombre: "Media de largo plazo", dash: true },
+    { nombre: `Above average (${pctS(media)})`, color: "var(--pos)" },
+    { nombre: "Positive, below average", color: "var(--pos-baja)" },
+    { nombre: "At a loss", color: "var(--neg)" },
+    { nombre: "Long-term average", dash: true },
   ]);
 
-  tabla($("#tb-anual"), ["Año", "Rentabilidad", `Frente a la media (${pctS(media)})`],
+  tabla($("#tb-anual"), ["Year", "Return", `Against the average (${pctS(media)})`],
     años.slice().reverse().map((d) => [
-      String(d.y), pctS(d.r), d.r < 0 ? "en pérdidas" : d.r < media ? "por debajo" : "por encima",
+      String(d.y), pctS(d.r), d.r < 0 ? "at a loss" : d.r < media ? "below" : "above",
     ]),
-    "Rentabilidad del S&P 500 en cada año natural");
+    "S&P 500 return in each calendar year");
 
   // Histograma de los mismos años, con el mismo corte de color.
   histograma($("#ch-hist-anual"), años.map((d) => d.r), {
-    paso: 5, etiqueta: "años", titulo: "Reparto de las rentabilidades anuales",
+    paso: 5, etiqueta: "years", titulo: "Distribution of annual returns",
     tabla: $("#tb-hist-anual"), umbral: media,
   });
-  $("#s-hist-anual").innerHTML = `Cuántos años cayeron en cada tramo de cinco puntos.`;
+  $("#s-hist-anual").innerHTML = `How many years fell into each five-point band.`;
   leyenda($("#lg-hist-anual"), [
-    { nombre: `Por encima de la media (${pctS(media)})`, color: "var(--pos)" },
-    { nombre: "En positivo, por debajo", color: "var(--pos-baja)" },
-    { nombre: "En pérdidas", color: "var(--neg)" },
+    { nombre: `Above average (${pctS(media)})`, color: "var(--pos)" },
+    { nombre: "Positive, below average", color: "var(--pos-baja)" },
+    { nombre: "At a loss", color: "var(--neg)" },
   ]);
 });
 
@@ -1270,7 +1270,7 @@ const añoDe = (i) => +M[i].slice(0, 4);
 
 registra(function rolling() {
   const años = +$("#horizonte").value;
-  const etiquetaAños = `${años} ${años === 1 ? "año" : "años"}`;
+  const etiquetaAños = `${años} ${años === 1 ? "year" : "years"}`;
   $("#horizonte-val").textContent = etiquetaAños;
   $("#horizonte").setAttribute("aria-valuetext", etiquetaAños);
   const dca = S.dca;
@@ -1287,8 +1287,8 @@ registra(function rolling() {
     $("#s-vent").textContent = "";
     $("#tiles-vent").innerHTML = "";
     $("#ch-rolling").innerHTML =
-      `<p class="note" style="margin-top:0">No hay ninguna ventana de ${etiquetaAños} que se pueda
-       calcular con los datos disponibles en este modo.</p>`;
+      `<p class="note" style="margin-top:0">No window of ${etiquetaAños} can be
+       calculated with the data available in this mode.</p>`;
     $("#lg-rolling").innerHTML = ""; $("#nota-vent").innerHTML = "";
     $("#ch-hist-vent").innerHTML = ""; $("#s-hist-vent").innerHTML = ""; $("#tb-hist-vent").innerHTML = "";
     return;
@@ -1311,28 +1311,28 @@ registra(function rolling() {
     $("#s-vent").textContent = "";
     $("#tiles-vent").innerHTML = "";
     $("#ch-rolling").innerHTML =
-      `<p class="note" style="margin-top:0">Entre ${VENT.desde} y ${VENT.hasta} no hay ninguna entrada
-       con datos para un plazo de ${etiquetaAños}. Amplía el rango de años.</p>`;
+      `<p class="note" style="margin-top:0">Between ${VENT.desde} and ${VENT.hasta} there are no entries
+       with data for a term of ${etiquetaAños}. Widen the range of years.</p>`;
     $("#lg-rolling").innerHTML = ""; $("#nota-vent").innerHTML = "";
     $("#ch-hist-vent").innerHTML = ""; $("#s-hist-vent").innerHTML = ""; $("#tb-hist-vent").innerHTML = "";
     return;
   }
   const rs = vs.map((d) => d.r);
-  const empezar = dca ? "Empezando a aportar en" : "Entrando en";
-  const nEs = (n) => new Intl.NumberFormat("es-ES").format(n);
+  const empezar = dca ? "Starting contributions in" : "Entering in";
+  const nEs = (n) => new Intl.NumberFormat("en-GB").format(n);
 
   $("#h-vent").textContent = dca
-    ? "TIR anualizada según el mes en que se empezó a aportar"
-    : "Rentabilidad anualizada según el mes de entrada";
+    ? "Annualised IRR by month in which contributions started"
+    : "Annualised return by month of entry";
   $("#s-vent").innerHTML = vs.length
-    ? `${nEs(vs.length)} ventanas completas de ${etiquetaAños}, ` +
+    ? `${nEs(vs.length)} complete windows of ${etiquetaAños}, ` +
       (dca
-        ? `una por cada mes en que se pudo empezar a aportar, entre ${mesLargo(M[vs[0].i])} y ${mesLargo(M[vs.at(-1).i])}`
-        : `una por cada mes de entrada entre ${mesLargo(M[vs[0].i])} y ${mesLargo(M[vs.at(-1).i])}`) +
-      (cur.length ? `, más ${nEs(cur.length)} en curso` : "") +
-      `, ${S.real ? "con la inflación descontada" : "en dólares corrientes"}.`
-    : `Ninguna ventana de ${etiquetaAños} ha llegado a cumplirse en este rango: solo hay
-       ${nEs(cur.length)} en curso, ${S.real ? "con la inflación descontada" : "en dólares corrientes"}.`;
+        ? `one for each month in which contributions could have started, between ${mesLargo(M[vs[0].i])} and ${mesLargo(M[vs.at(-1).i])}`
+        : `one for each month of entry between ${mesLargo(M[vs[0].i])} and ${mesLargo(M[vs.at(-1).i])}`) +
+      (cur.length ? `, plus ${nEs(cur.length)} in progress` : "") +
+      `, ${S.real ? "after inflation" : "in current dollars"}.`
+    : `No window of ${etiquetaAños} has run its full term in this range: there are only
+       ${nEs(cur.length)} in progress, ${S.real ? "after inflation" : "in current dollars"}.`;
 
   // Las cifras resumen se calculan SOLO con las ventanas completas: mezclar en
   // la misma mediana un plazo de 20 años y otro de 3 sería comparar dos cosas
@@ -1342,39 +1342,39 @@ registra(function rolling() {
     const mejor = vs.reduce((p, c) => (c.r > p.r ? c : p));
     const negativas = vs.filter((d) => d.r < 0).length;
     $("#tiles-vent").innerHTML = `
-      <div class="tile"><div class="k">Peor ${dca ? "arranque" : "entrada"}</div>
+      <div class="tile"><div class="k">Worst ${dca ? "start" : "entry"}</div>
         <div class="v ${peor.r < 0 ? "neg" : ""}">${pctS(peor.r)}</div>
         <div class="s">${empezar} ${mesLargo(M[peor.i])}.</div></div>
-      <div class="tile"><div class="k">Mediana</div>
+      <div class="tile"><div class="k">Median</div>
         <div class="v">${pctS(mediana(rs))}</div>
-        <div class="s">La mitad de ${dca ? "los planes" : "las entradas"} lo hizo mejor; la otra mitad, peor.</div></div>
-      <div class="tile"><div class="k">Mejor ${dca ? "arranque" : "entrada"}</div>
+        <div class="s">Half of the ${dca ? "plans" : "entries"} did better; the other half did worse.</div></div>
+      <div class="tile"><div class="k">Best ${dca ? "start" : "entry"}</div>
         <div class="v">${pctS(mejor.r)}</div>
         <div class="s">${empezar} ${mesLargo(M[mejor.i])}.</div></div>
-      <div class="tile"><div class="k">Acabaron perdiendo</div>
-        <div class="v ${negativas ? "neg" : ""}">${nf(negativas / vs.length >= 0.1 ? 0 : 1).format((negativas / vs.length) * 100)} %</div>
-        <div class="s">${nEs(negativas)} de ${nEs(vs.length)} ventanas completas
-          terminaron por debajo de lo ${dca ? "aportado" : "invertido"}.</div></div>
-      ${dca ? `<div class="tile"><div class="k">Sobre lo aportado</div>
+      <div class="tile"><div class="k">Ended up losing</div>
+        <div class="v ${negativas ? "neg" : ""}">${nf(negativas / vs.length >= 0.1 ? 0 : 1).format((negativas / vs.length) * 100)}%</div>
+        <div class="s">${nEs(negativas)} of ${nEs(vs.length)} complete windows
+          ended below the amount ${dca ? "contributed" : "invested"}.</div></div>
+      ${dca ? `<div class="tile"><div class="k">Relative to contributions</div>
         <div class="v">${mult(mediana(vs.map((d) => d.x)))}</div>
-        <div class="s">La ventana mediana, sin anualizar: por cada ${S.real ? "dólar de poder de compra" : "dólar"} puesto.</div></div>` : ""}
-      ${cur.length ? `<div class="tile"><div class="k">En curso ahora mismo</div>
+        <div class="s">The median window, not annualised: for every ${S.real ? "dollar of purchasing power" : "dollar"} put in.</div></div>` : ""}
+      ${cur.length ? `<div class="tile"><div class="k">In progress right now</div>
         <div class="v">${pctS(mediana(cur.map((d) => d.r)))}</div>
-        <div class="s">Mediana de las ${nEs(cur.length)} entradas que aún no han cumplido el plazo
-          (llevan de ${nf(1).format(Math.min(...cur.map((d) => d.m)) / 12)} a ${nf(1).format(Math.max(...cur.map((d) => d.m)) / 12)} años).</div></div>` : ""}`;
+        <div class="s">Median of the ${nEs(cur.length)} entries that have not yet reached the full term
+          (${nf(1).format(Math.min(...cur.map((d) => d.m)) / 12)} to ${nf(1).format(Math.max(...cur.map((d) => d.m)) / 12)} years so far).</div></div>` : ""}`;
   } else {
     $("#tiles-vent").innerHTML = `
-      <div class="tile"><div class="k">En curso ahora mismo</div>
+      <div class="tile"><div class="k">In progress right now</div>
         <div class="v">${pctS(mediana(cur.map((d) => d.r)))}</div>
-        <div class="s">Mediana de las ${nEs(cur.length)} entradas que aún no han cumplido el plazo.</div></div>`;
+        <div class="s">Median of the ${nEs(cur.length)} entries that have not yet reached the full term.</div></div>`;
   }
 
   const host = $("#ch-rolling");
   const g = marco(host, {
     h: 300, ml: 46, mb: 30, mt: 14,
     titulo: dca
-      ? `TIR anualizada de aportar cada mes durante ${años} años, según el mes de arranque, comparada con poner todo de golpe`
-      : `Rentabilidad anualizada a ${años} años según el mes de entrada`,
+      ? `Annualised IRR of contributing every month for ${etiquetaAños}, by starting month, compared with investing a lump sum`
+      : `Annualised return over ${etiquetaAños} by month of entry`,
   });
   // Las dos curvas comparten eje: son la misma pregunta con dos formas de poner
   // el dinero. Aquí el color no distingue activos (solo hay uno), sino modos.
@@ -1425,38 +1425,38 @@ registra(function rolling() {
     // ahí; si pasa, se calla y lo cuenta la leyenda, que ya lleva la referencia.
     const cola = [...vs, ...cur].filter((d) => x(d.i) > g.x1 - 130);
     if (!cola.some((d) => Math.abs(y(d.r) - y(10)) < 14)) {
-      g.add(el("text", { x: g.x1 - 4, y: y(10) - 6, "text-anchor": "end" })).textContent = "el 10 % de la frase";
+      g.add(el("text", { x: g.x1 - 4, y: y(10) - 6, "text-anchor": "end" })).textContent = "the quoted 10%";
     }
   }
   ejeX(g, ticksTiempo(a, b, x, nEtiquetas(g)));
   g.add(el("text", { x: (g.x0 + g.x1) / 2, y: g.y1 + 30, "text-anchor": "middle", class: "lbl" }))
-    .textContent = dca ? "mes de la primera aportación" : "mes de entrada";
+    .textContent = dca ? "month of first contribution" : "month of entry";
   const salida = (v, i) =>
     `${pctS(v)} <span style="color:var(--muted-txt);font-weight:400">→ ${mesCorto(M[Math.min(N - 1, i + meses)])}</span>`;
   const mesesCurso = new Map(cur.map((d) => [d.i, d.m]));
   const salidaCurso = (v, i) => {
     const m = mesesCurso.get(i);
     return `${pctS(v)} <span style="color:var(--muted-txt);font-weight:400">` +
-      (m ? `lleva ${nf(1).format(m / 12)} años` : "en curso") + `</span>`;
+      (m ? `${nf(1).format(m / 12)} years so far` : "in progress") + `</span>`;
   };
-  const nomActivo = dca ? `Aportando cada mes ${etiquetaAños}` : `De golpe, ${etiquetaAños}`;
-  const nomOtro = dca ? `De golpe, ${etiquetaAños}` : `Aportando cada mes ${etiquetaAños}`;
+  const nomActivo = dca ? `Contributing monthly, ${etiquetaAños}` : `Lump sum, ${etiquetaAños}`;
+  const nomOtro = dca ? `Lump sum, ${etiquetaAños}` : `Contributing monthly, ${etiquetaAños}`;
   hoverLineas(g, {
     a, b, x, y,
     titulo: dca
-      ? `TIR de aportar cada mes durante ${años} años, según el mes de arranque`
-      : `Rentabilidad anualizada a ${años} años según el mes de entrada`,
+      ? `IRR of contributing every month for ${etiquetaAños}, by starting month`
+      : `Annualised return over ${etiquetaAños} by month of entry`,
     series: [
       { nombre: nomActivo, color: "var(--series-1)", v: serieV, fmt: salida },
-      ...(cur.length ? [{ nombre: "Todavía en curso", color: "var(--series-1)", v: serieC, fmt: salidaCurso }] : []),
+      ...(cur.length ? [{ nombre: "Still in progress", color: "var(--series-1)", v: serieC, fmt: salidaCurso }] : []),
       { nombre: nomOtro, color: "var(--series-2)", v: serieO, fmt: salida },
     ],
   });
   leyenda($("#lg-rolling"), [
-    { nombre: `${nomActivo} (S&P 500 con dividendos)`, color: "var(--series-1)" },
-    ...(cur.length ? [{ nombre: "Todavía en curso: anualizado sobre lo transcurrido", color: "var(--series-1)", rayada: true }] : []),
-    { nombre: `${nomOtro}, para comparar`, color: "var(--series-2)" },
-    ...(hayRef ? [{ nombre: "El 10 % de la frase", dash: true }] : []),
+    { nombre: `${nomActivo} (S&P 500 with dividends)`, color: "var(--series-1)" },
+    ...(cur.length ? [{ nombre: "Still in progress: annualised over the time elapsed", color: "var(--series-1)", rayada: true }] : []),
+    { nombre: `${nomOtro}, for comparison`, color: "var(--series-2)" },
+    ...(hayRef ? [{ nombre: "The quoted 10%", dash: true }] : []),
   ]);
 
   const dif = rs.length ? Math.max(...rs) - Math.min(...rs) : null;
@@ -1464,30 +1464,30 @@ registra(function rolling() {
   const huecoIpc = S.real && D.ipc.indexOf(null, i0("2000-01")) > 0;
   $("#nota-vent").innerHTML =
     (dif != null
-      ? `Abanico de las completas: <b>${nf(1).format(dif)} puntos</b> ${dca ? "aportando cada mes" : "de golpe"}` +
-        (difOtro != null ? ` · ${nf(1).format(difOtro)} ${dca ? "de golpe" : "aportando cada mes"}` : "")
+      ? `Spread of the complete windows: <b>${nf(1).format(dif)} points</b> ${dca ? "contributing monthly" : "as a lump sum"}` +
+        (difOtro != null ? ` · ${nf(1).format(difOtro)} ${dca ? "as a lump sum" : "contributing monthly"}` : "")
       : "") +
-    (cur.length ? `${dif != null ? " · " : ""}Las de trazo discontinuo no han cumplido el plazo: su cifra
-      está anualizada sobre el tiempo que llevan, y por eso salta más.` : "") +
-    (recorte ? ` · Solo entradas de ${VENT.desde} a ${VENT.hasta}.` : "") +
-    (huecoIpc ? ` · Sin IPC de octubre de 2025, las series reales llevan ahí un hueco de un mes.` : "");
+    (cur.length ? `${dif != null ? " · " : ""}Those with a dashed line have not reached the full term: their figure
+      is annualised over the time elapsed so far, which is why it jumps around more.` : "") +
+    (recorte ? ` · Only entries from ${VENT.desde} to ${VENT.hasta}.` : "") +
+    (huecoIpc ? ` · With no CPI figure for October 2025, the real series have a one-month gap there.` : "");
 
   // El reparto es de las ventanas COMPLETAS: un histograma que mezclara plazos
   // distintos no repartiría nada comparable.
   if (rs.length) {
     histograma($("#ch-hist-vent"), rs, {
-      paso: 1, etiqueta: "ventanas",
+      paso: 1, etiqueta: "windows",
       titulo: dca
-        ? `Reparto de las ventanas de aportación mensual de ${años} años`
-        : `Reparto de las ventanas de ${años} años`,
+        ? `Distribution of the monthly contribution windows of ${etiquetaAños}`
+        : `Distribution of the windows of ${etiquetaAños}`,
       tabla: $("#tb-hist-vent"),
     });
   } else {
     $("#ch-hist-vent").innerHTML = ""; $("#tb-hist-vent").innerHTML = "";
   }
   $("#s-hist-vent").innerHTML = rs.length
-    ? `Las mismas ${nEs(rs.length)} ventanas completas, punto a punto.`
-    : `Sin ventanas completas en este rango de años: no hay reparto que enseñar.`;
+    ? `The same ${nEs(rs.length)} complete windows, point by point.`
+    : `No complete windows in this range of years: there is no distribution to show.`;
 
   // Tabla resumen de todos los horizontes, que es la vista accesible del mando:
   // enseña los dos modos a la vez, que es justo lo que el gráfico compara.
@@ -1495,19 +1495,19 @@ registra(function rolling() {
     if (!ws.length) return ["—", "—", "—"];
     const r2 = ws.map((d) => d.r);
     const neg = ws.filter((d) => d.r < 0).length;
-    return [pctS(Math.min(...r2)), pctS(mediana(r2)), `${nf(1).format((neg / ws.length) * 100)} %`];
+    return [pctS(Math.min(...r2)), pctS(mediana(r2)), `${nf(1).format((neg / ws.length) * 100)}%`];
   };
   const filas = [1, 2, 3, 5, 10, 15, 20, 25, 30, 40].map((h) => {
     const u = resumen(ventanas("sp500_tr", h * 12));
     const d = resumen(ventanasDca("sp500_tr", h * 12));
-    return [`${h} ${h === 1 ? "año" : "años"}`, u[0], d[0], u[1], d[1], u[2], d[2]];
+    return [`${h} ${h === 1 ? "year" : "years"}`, u[0], d[0], u[1], d[1], u[2], d[2]];
   });
   tabla($("#tb-horizontes"),
-    ["Plazo", "Peor de golpe", "Peor aportando", "Mediana de golpe", "Mediana aportando",
-      "En pérdidas de golpe", "En pérdidas aportando"],
+    ["Term", "Worst, lump sum", "Worst, monthly", "Median, lump sum", "Median, monthly",
+      "At a loss, lump sum", "At a loss, monthly"],
     filas,
-    `Resumen de todas las ventanas para cada plazo, poniendo el dinero de golpe o aportando cada mes` +
-    ` (${S.real ? "con la inflación descontada" : "en dólares corrientes"})`);
+    `Summary of all the windows for each term, investing a lump sum or contributing every month` +
+    ` (${S.real ? "after inflation" : "in current dollars"})`);
 });
 
 $("#horizonte").addEventListener("input", () => pintarTodo());
@@ -1563,11 +1563,11 @@ function tir(flujos) {
 
 const SIM = { mes: "2000-08" };
 const PRESETS = [
-  ["1929-09", "Septiembre de 1929", "el crac"],
-  ["1966-01", "Enero de 1966", "los 16 años planos"],
-  ["2000-08", "Agosto de 2000", "la burbuja puntocom"],
-  ["2007-10", "Octubre de 2007", "antes de la crisis"],
-  ["2021-12", "Diciembre de 2021", "el último máximo largo"],
+  ["1929-09", "September 1929", "the crash"],
+  ["1966-01", "January 1966", "the 16 flat years"],
+  ["2000-08", "August 2000", "the dot-com bubble"],
+  ["2007-10", "October 2007", "before the crisis"],
+  ["2021-12", "December 2021", "the last long-lasting peak"],
 ];
 
 registra(function simulador() {
@@ -1644,65 +1644,65 @@ registra(function simulador() {
     if (valor[j] < aportado[j]) bajoAgua++;
   }
 
-  $("#lbl-importe").textContent = dca ? "Aportación mensual $" : "Importe inicial $";
+  $("#lbl-importe").textContent = dca ? "Monthly contribution $" : "Initial amount $";
   $("#tiles-sim").innerHTML = `
     <div class="tile hero">
-      <div class="k">${dca ? `${dinero(importe)} $ al mes durante ${h} ${h === 1 ? "año" : "años"}` : `${dinero(importe)} $ en ${mesLargo(SIM.mes)}`}</div>
-      <div class="v">${final == null ? "—" : dinero(final) + " $"}</div>
-      <div class="s">En ${mesLargo(M[fin])}, tras poner ${dinero(puesto)} $ en total.
-        ${S.real ? "En poder de compra de " + mesLargo(SIM.mes) + "." : "En dólares corrientes."}</div>
+      <div class="k">${dca ? `$${dinero(importe)} a month for ${h} ${h === 1 ? "year" : "years"}` : `$${dinero(importe)} in ${mesLargo(SIM.mes)}`}</div>
+      <div class="v">${final == null ? "—" : "$" + dinero(final)}</div>
+      <div class="s">In ${mesLargo(M[fin])}, after putting in $${dinero(puesto)} in total.
+        ${S.real ? "In " + mesLargo(SIM.mes) + " purchasing power." : "In current dollars."}</div>
     </div>
-    <div class="tile"><div class="k">${dca ? "TIR anual" : "Rentabilidad anual"}</div>
+    <div class="tile"><div class="k">${dca ? "Annual IRR" : "Annual return"}</div>
       <div class="v ${rend < 0 ? "neg" : ""}">${pctS(rend)}</div>
-      <div class="s">${S.real ? "Real, descontada la inflación." : "Nominal."} ${S.coste > 0 ? `Ya restado el ${nf(2).format(S.coste)} % de costes.` : ""}</div></div>
-    <div class="tile"><div class="k">Multiplicó por</div>
+      <div class="s">${S.real ? "Real, after inflation." : "Nominal."} ${S.coste > 0 ? `Costs of ${nf(2).format(S.coste)}% already deducted.` : ""}</div></div>
+    <div class="tile"><div class="k">Multiplied by</div>
       <div class="v">${mult(final == null ? null : final / puesto)}</div>
-      <div class="s">Sobre el dinero puesto, sin anualizar.</div></div>
-    <div class="tile"><div class="k">Peor caída del índice</div>
+      <div class="s">Relative to the money put in, not annualised.</div></div>
+    <div class="tile"><div class="k">Worst fall in the index</div>
       <div class="v ${caida < 0 ? "neg" : ""}">${pct(caida * 100)}</div>
-      <div class="s">De ${mesCorto(M[mesPico])} a ${mesCorto(M[mesValle])}, sin sacar el dinero.
-        Es la caída del índice, no la de tu cartera.</div></div>
-    <div class="tile"><div class="k">Meses en pérdidas</div>
+      <div class="s">From ${mesCorto(M[mesPico])} to ${mesCorto(M[mesValle])}, without taking the money out.
+        This is the fall in the index, not in your portfolio.</div></div>
+    <div class="tile"><div class="k">Months at a loss</div>
       <div class="v">${bajoAgua}</div>
-      <div class="s">De ${evaluados} meses, los que la cartera valía menos que lo aportado
-        (${nf(0).format((bajoAgua / Math.max(1, evaluados)) * 100)} % del tiempo).</div></div>`;
+      <div class="s">Out of ${evaluados} months, those when the portfolio was worth less than the amount contributed
+        (${nf(0).format((bajoAgua / Math.max(1, evaluados)) * 100)}% of the time).</div></div>`;
 
-  const g = marco($("#ch-sim"), { h: 280, ml: 62, mb: 30, titulo: "Evolución de la cartera frente al dinero aportado" });
+  const g = marco($("#ch-sim"), { h: 280, ml: 62, mb: 30, titulo: "Portfolio value over time against the money contributed" });
   const vals = [];
   for (let k = 0; k <= n; k++) if (valor[i + k] != null) vals.push(valor[i + k], aportado[i + k]);
   const min = 0, max = Math.max(...vals) * 1.06;
   const x = (j) => g.x0 + ((j - i) / Math.max(1, n)) * (g.x1 - g.x0);
   const y = (val) => g.y1 - ((val - min) / (max - min)) * (g.y1 - g.y0);
-  ejeY(g, ticksLineal(min, max, 5), y, (val) => (val >= 1e6 ? `${nf(1).format(val / 1e6)} M` : dinero(val)));
+  ejeY(g, ticksLineal(min, max, 5), y, (val) => (val >= 1e6 ? `${nf(1).format(val / 1e6)}M` : dinero(val)));
   g.add(el("path", { d: camino(aportado, i, fin, x, y), class: "ln-ref" }));
   g.add(el("path", { d: camino(valor, i, fin, x, y), class: "ln", stroke: "var(--series-1)" }));
   if (valor[fin] != null) {
     g.add(el("circle", { cx: x(fin), cy: y(valor[fin]), r: 4.5, class: "dot", fill: "var(--series-1)" }));
     g.add(el("text", { x: x(fin) - 6, y: y(valor[fin]) - 10, "text-anchor": "end", class: "lbl" }))
-      .textContent = `${dinero(valor[fin])} $`;
+      .textContent = `$${dinero(valor[fin])}`;
   }
   ejeX(g, ticksTiempo(i, fin, x, nEtiquetas(g)));
   hoverLineas(g, {
-    a: i, b: fin, x, y, titulo: "Evolución de la cartera",
+    a: i, b: fin, x, y, titulo: "Portfolio value over time",
     series: [
-      { nombre: "Valor de la cartera", color: "var(--series-1)", v: valor, fmt: (val) => `${dinero(val)} $` },
-      { nombre: "Dinero aportado", color: "var(--ref)", v: aportado, fmt: (val) => `${dinero(val)} $` },
+      { nombre: "Portfolio value", color: "var(--series-1)", v: valor, fmt: (val) => `$${dinero(val)}` },
+      { nombre: "Money contributed", color: "var(--ref)", v: aportado, fmt: (val) => `$${dinero(val)}` },
     ],
   });
   leyenda($("#lg-sim"), [
-    { nombre: "Valor de la cartera", color: "var(--series-1)" },
-    { nombre: "Dinero aportado", dash: true },
+    { nombre: "Portfolio value", color: "var(--series-1)" },
+    { nombre: "Money contributed", dash: true },
   ]);
 
   const finIpc = ultimoCon(D.ipc, i, fin);
   $("#nota-sim").innerHTML =
-    (finIpc ? `Inflación en el periodo: <b>${pct(cagr(ipc, i, finIpc))} anual</b> (${mult(raz(ipc, i, finIpc))} los precios). ` : "") +
-    (recortado ? `Plazo recortado a ${mesLargo(M[fin])}: el mes pedido no tiene dato publicado. ` : "") +
-    `Sin impuestos.`;
+    (finIpc ? `Inflation over the period: <b>${pct(cagr(ipc, i, finIpc))} a year</b> (prices ${mult(raz(ipc, i, finIpc))}). ` : "") +
+    (recortado ? `Term cut short to ${mesLargo(M[fin])}: the month requested has no published figure. ` : "") +
+    `Taxes not included.`;
 
-  tablaSerie($("#tb-sim"), "Evolución de la cartera y del dinero aportado, año a año", [
-    { nombre: "Valor de la cartera ($)", v: valor, fmt: (x) => dinero(x) },
-    { nombre: "Aportado ($)", v: aportado, fmt: (x) => dinero(x) },
+  tablaSerie($("#tb-sim"), "Portfolio value and money contributed, year by year", [
+    { nombre: "Portfolio value ($)", v: valor, fmt: (x) => dinero(x) },
+    { nombre: "Contributed ($)", v: aportado, fmt: (x) => dinero(x) },
   ], i, fin);
 });
 
@@ -1749,13 +1749,13 @@ registra(function comparativa() {
   const primerDato = (v) => { for (let j = i; j <= fin; j++) if (v[j] != null) return j; return null; };
   const base = new Map(ACTIVOS.map((act) => [act.id, sinReal(act.id) ? null : primerDato(serie(act.id))]));
   const porQue = (act) => sinReal(act.id)
-    ? `No hay IPC de ${META(act.id).moneda === "JPY" ? "Japón" : "su país"} en los datos: no se puede pasar a términos reales`
-    : `Sin datos después de ${mesLargo(CMP.mes)}`;
+    ? `There is no CPI for ${META(act.id).moneda === "JPY" ? "Japan" : "its country"} in the data: it cannot be converted to real terms`
+    : `No data after ${mesLargo(CMP.mes)}`;
   $("#cmp-picks").innerHTML = ACTIVOS.map((act) => {
     const b = base.get(act.id);
     const on = b != null && CMP.activos.has(act.id);
     const tit = b == null ? porQue(act)
-      : META(act.id).nombre + (b > i ? ` · en estos datos, desde ${mesLargo(M[b])}` : "");
+      : META(act.id).nombre + (b > i ? ` · in this data, since ${mesLargo(M[b])}` : "");
     return `<button class="pick" data-id="${act.id}" aria-pressed="${on}" ${b == null ? "disabled" : ""}
       style="--c:${act.c}${b == null ? ";opacity:.4;cursor:not-allowed" : ""}"
       title="${esc(tit)}">
@@ -1798,18 +1798,18 @@ registra(function comparativa() {
   }
 
   $("#h-comp").textContent = dca
-    ? `Aportando ${CUOTA} $ cada mes desde ${mesLargo(CMP.mes)}`
-    : `100 $ puestos de una vez en ${mesLargo(CMP.mes)}`;
+    ? `Contributing $${CUOTA} every month since ${mesLargo(CMP.mes)}`
+    : `$100 invested all at once in ${mesLargo(CMP.mes)}`;
   $("#s-comp").innerHTML = (dca
-    ? `Cuánto vale la cartera por cada dólar aportado; ×1 es no ganar ni perder sobre lo puesto`
-    : `Veces el dinero inicial`) + (S.real ? `, con la inflación descontada.` : `.`);
+    ? `What the portfolio is worth per dollar contributed; ×1 means neither gaining nor losing on the money put in`
+    : `Multiple of the initial money`) + (S.real ? `, after inflation.` : `.`);
 
   if (!lineas.length) {
     $("#ch-comp").innerHTML =
-      `<p class="note" style="margin-top:0">No queda nada que dibujar: ${S.real
-        ? `el único activo elegido no tiene IPC de su moneda en estos datos, así que no se puede pasar
-           a términos reales. Vuelve a <b>Nominal</b> o elige otro activo.`
-        : `ningún activo elegido tiene datos después de ${mesLargo(CMP.mes)}.`}</p>`;
+      `<p class="note" style="margin-top:0">There is nothing left to draw: ${S.real
+        ? `the only asset selected has no CPI for its currency in this data, so it cannot be converted
+           to real terms. Go back to <b>Nominal</b> or choose another asset.`
+        : `none of the selected assets has data after ${mesLargo(CMP.mes)}.`}</p>`;
     $("#lg-comp").innerHTML = ""; $("#tb-comp").innerHTML = ""; $("#nota-comp").innerHTML = "";
     return;
   }
@@ -1819,8 +1819,8 @@ registra(function comparativa() {
     // y con el margen por defecto se salían del gráfico.
     h: 400, ml: 58, mr: 52, mb: 34,
     titulo: dca
-      ? `Valor por cada dólar aportado, aportando cada mes desde ${mesLargo(CMP.mes)}`
-      : `Evolución de 100 $ desde ${mesLargo(CMP.mes)} en cada activo`,
+      ? `Value per dollar contributed, contributing every month since ${mesLargo(CMP.mes)}`
+      : `Growth of $100 since ${mesLargo(CMP.mes)} in each asset`,
   });
   let lo = Infinity, hi = -Infinity;
   for (const L of [...lineas.map((l) => l.v), refIpc].filter(Boolean)) {
@@ -1832,7 +1832,7 @@ registra(function comparativa() {
   const x = (j) => g.x0 + ((j - i) / Math.max(1, fin - i)) * (g.x1 - g.x0);
   const y = (val) => g.y1 - ((Math.log10(val) - Math.log10(lo)) / (Math.log10(hi) - Math.log10(lo))) * (g.y1 - g.y0);
   ejeY(g, ticksLog(lo, hi), y, (val) => mult(val / 100));
-  g.add(el("text", { x: g.x0 - 8, y: g.y0 - 4, "text-anchor": "end", class: "lbl" })).textContent = "×veces";
+  g.add(el("text", { x: g.x0 - 8, y: g.y0 - 4, "text-anchor": "end", class: "lbl" })).textContent = "multiple";
 
   // La base no es cero: es el dinero puesto, ×1.
   g.add(el("line", { x1: g.x0, x2: g.x1, y1: y(100), y2: y(100), class: "ax" }));
@@ -1848,7 +1848,7 @@ registra(function comparativa() {
   });
   if (!cercaDelUno) {
     g.add(el("text", { x: g.x1 - 4, y: y(100) - 6, "text-anchor": "end", class: "lbl" }))
-      .textContent = dca ? (S.real ? "lo aportado (poder de compra)" : "lo aportado") : "el punto de partida";
+      .textContent = dca ? (S.real ? "contributed (purchasing power)" : "contributed") : "the starting point";
   }
   if (refIpc) g.add(el("path", { d: camino(refIpc, i, fin, x, y), class: "ln-ref" }));
   for (const L of lineas) {
@@ -1878,18 +1878,18 @@ registra(function comparativa() {
   }
   ejeX(g, ticksTiempo(i, fin, x, nEtiquetas(g)));
   hoverLineas(g, {
-    a: i, b: fin, x, y, titulo: dca ? "Aportando cada mes" : "Comparación de activos",
+    a: i, b: fin, x, y, titulo: dca ? "Contributing every month" : "Asset comparison",
     series: [
       ...lineas.map((L) => ({ nombre: L.nombre, color: L.color, v: L.v, fmt: (val) => mult(val / 100) })),
       ...(refIpc ? [{
-        nombre: dca ? "Seguir a la inflación" : "Inflación EE. UU.",
+        nombre: dca ? "Tracking inflation" : "US inflation",
         color: "var(--ref)", v: refIpc, fmt: (val) => mult(val / 100),
       }] : []),
     ],
   });
   leyenda($("#lg-comp"), [
     ...lineas.map((L) => ({ nombre: L.nombre, color: L.color, rayada: L.rayada })),
-    ...(refIpc ? [{ nombre: dca ? "Seguir a la inflación (referencia)" : "Inflación EE. UU. (referencia)", dash: true }] : []),
+    ...(refIpc ? [{ nombre: dca ? "Tracking inflation (reference)" : "US inflation (reference)", dash: true }] : []),
   ]);
 
   // El aviso de "solo precio" vale para lo que reparte rentas y aquí no se
@@ -1899,17 +1899,17 @@ registra(function comparativa() {
   const oroPatron = puestos.some((act) => act.id === "oro") && CMP.mes < "1968-04";
   $("#nota-comp").innerHTML =
     (tarde.length
-      ? `<b>${tarde.map((act) => `${act.corto} (desde ${mesLargo(M[base.get(act.id)])})`).join(", ")}</b>
-         empieza${tarde.length > 1 ? "n" : ""} más tarde: su ×1 es su propio primer mes, no
-         ${mesLargo(CMP.mes)}, así que su altura no se puede comparar con la del resto.
-         Para compararlas de verdad, pon la fecha de arranque en la más tardía. `
+      ? `<b>${tarde.map((act) => `${act.corto} (since ${mesLargo(M[base.get(act.id)])})`).join(", ")}</b>
+         start${tarde.length > 1 ? "" : "s"} later: ${tarde.length > 1 ? "their" : "its"} ×1 is ${tarde.length > 1 ? "their" : "its"} own first month, not
+         ${mesLargo(CMP.mes)}, so ${tarde.length > 1 ? "their" : "its"} height cannot be compared with the rest.
+         For a true comparison, set the start date to the latest one. `
       : "") +
     (sinRentas.length
-      ? `${sinRentas.map((a2) => a2.corto).join(", ")}: <b>solo precio</b>, sin las rentas que fue pagando. `
+      ? `${sinRentas.map((a2) => a2.corto).join(", ")}: <b>price only</b>, without the income paid along the way. `
       : "") +
-    (oroPatron ? `El oro antes de 1968 no es precio de mercado: lo fijaba el patrón oro. ` : "") +
-    (sinIpc.length ? `Fuera del modo real: ${sinIpc.map((act) => act.corto).join(", ")}. ` : "") +
-    `Sin impuestos.`;
+    (oroPatron ? `Gold before 1968 is not a market price: it was fixed by the gold standard. ` : "") +
+    (sinIpc.length ? `Excluded from real mode: ${sinIpc.map((act) => act.corto).join(", ")}. ` : "") +
+    `Taxes not included.`;
 
   // Cada fila se cierra en el último mes con dato de SU serie (la vivienda
   // acaba dos meses antes que el resto), y la tabla lo dice en vez de callarlo.
@@ -1925,29 +1925,29 @@ registra(function comparativa() {
     `<i class="dot-inline" style="${rayada ? `border:2px dashed ${color}` : `background:${color}`}"></i>${esc(nombre)}`,
     p.tir == null ? "—" : pctS(p.tir),
     mult(p.x),
-    `${dinero(p.aportes * CUOTA)} $`,
-    `${dinero(p.x * p.aportes * CUOTA)} $`,
+    `$${dinero(p.aportes * CUOTA)}`,
+    `$${dinero(p.x * p.aportes * CUOTA)}`,
     mesCorto(M[desde]), mesCorto(M[p.fin]),
     esc(nota),
   ];
-  const cola = ` (${S.real ? "con la inflación descontada" : "en dólares corrientes"})`;
+  const cola = ` (${S.real ? "after inflation" : "in current dollars"})`;
   if (dca) {
     tabla($("#tb-comp"),
-      [`Aportando ${CUOTA} $/mes`, "TIR anual", "Veces lo aportado", "Total aportado", "Valor final",
-        "Desde", "Hasta", "Qué mide"],
+      [`Contributing $${CUOTA}/month`, "Annual IRR", "Multiple of contributions", "Total contributed", "Final value",
+        "From", "To", "What it measures"],
       [
         ...lineas.map((L) => plan(L.nombre, L.color, L.p, L.act.nota, L.rayada, L.desde)),
-        ...(planIpc ? [plan("Seguir a la inflación", "var(--ref)", planIpc, "IPC, no es un activo")] : []),
+        ...(planIpc ? [plan("Tracking inflation", "var(--ref)", planIpc, "CPI, not an asset")] : []),
       ],
-      `Resultado de aportar ${CUOTA} $ al mes en cada activo desde ${mesLargo(CMP.mes)}${cola}`);
+      `Result of contributing $${CUOTA} a month to each asset since ${mesLargo(CMP.mes)}${cola}`);
   } else {
     tabla($("#tb-comp"),
-      [`Desde ${mesLargo(CMP.mes)}`, "Anualizado", "Multiplicó por", "Desde", "Hasta", "Qué mide", "Moneda"],
+      [`Since ${mesLargo(CMP.mes)}`, "Annualised", "Multiplied by", "From", "To", "What it measures", "Currency"],
       [
         ...puestos.map((act) => punto(act.corto, act.c, serie(act.id), act.nota, META(act.id).moneda, act.rayada, base.get(act.id))),
-        ...(S.real ? [] : [punto("Inflación EE. UU.", "var(--ref)", ipc, "IPC, no es un activo", "USD", false, primerDato(ipc) ?? i)]),
+        ...(S.real ? [] : [punto("US inflation", "var(--ref)", ipc, "CPI, not an asset", "USD", false, primerDato(ipc) ?? i)]),
       ],
-      `Rentabilidad de cada activo desde ${mesLargo(CMP.mes)}${cola}`);
+      `Return of each asset since ${mesLargo(CMP.mes)}${cola}`);
   }
 });
 
@@ -2011,7 +2011,7 @@ function lineasIndexadas(host, hostLeyenda, { desde, series, alto = 260, ref = n
   }
   ejeX(g, ticksTiempo(i, fin, x, nEtiquetas(g)));
   hoverLineas(g, {
-    a: i, b: fin, x, y, titulo: "Comparación",
+    a: i, b: fin, x, y, titulo: "Comparison",
     series: [
       ...norm.map((s) => ({ nombre: s.nombre, color: s.color, v: s.n, fmt: (val) => mult(val / 100) })),
       ...(refN ? [{ nombre: ref.nombre, color: "var(--ref)", v: refN, fmt: (val) => mult(val / 100) }] : []),
@@ -2022,7 +2022,7 @@ function lineasIndexadas(host, hostLeyenda, { desde, series, alto = 260, ref = n
     ...(ref ? [{ nombre: ref.nombre, dash: true }] : []),
   ]);
   if (hostTabla) {
-    tablaSerie(hostTabla, titulo || "Datos del gráfico", [
+    tablaSerie(hostTabla, titulo || "Chart data", [
       ...norm.map((s) => ({ nombre: `${s.nombre} (×)`, v: s.n, fmt: (x) => mult(x / 100) })),
       ...(refN ? [{ nombre: `${ref.nombre} (×)`, v: refN, fmt: (x) => mult(x / 100) }] : []),
     ], i, fin);
@@ -2042,10 +2042,10 @@ registra(function sesgo() {
   const px = serie("sp500_px", { real: false, coste: 0 });
   lineasIndexadas($("#ch-nikkei"), $("#lg-nikkei"), {
     desde: desdeJP, alto: 250, tabla: $("#tb-nikkei"),
-    titulo: "Nikkei 225 y S&P 500 desde el máximo japonés de diciembre de 1989",
+    titulo: "Nikkei 225 and S&P 500 since the Japanese peak of December 1989",
     series: [
-      { nombre: "Nikkei 225 (yenes)", color: COLOR("nikkei"), v: nk },
-      { nombre: "S&P 500 sin dividendos", color: COLOR("sp500_tr"), v: px },
+      { nombre: "Nikkei 225 (yen)", color: COLOR("nikkei"), v: nk },
+      { nombre: "S&P 500 without dividends", color: COLOR("sp500_tr"), v: px },
     ],
   });
   const jp = i0(desdeJP);
@@ -2055,26 +2055,26 @@ registra(function sesgo() {
   for (let j = jp + 1; j <= finNk; j++) if (nk[j] != null && nk[j] >= nk[jp]) { recupera = j; break; }
   $("#s-nikkei").innerHTML =
     (recupera
-      ? `<b>${Math.round((recupera - jp) / 12)} años</b> en recuperar el máximo (${mesCorto(M[recupera])})`
-      : "Todavía por debajo del máximo") +
-    ` · ${pctS(cagr(nk, jp, finNk))} anual frente al ${pctS(cagr(px, jp, finNk))} del S&P 500 ·
-      solo precio, sin inflación ni costes (este panel ignora los mandos de arriba)`;
+      ? `<b>${Math.round((recupera - jp) / 12)} years</b> to regain the peak (${mesCorto(M[recupera])})`
+      : "Still below the peak") +
+    ` · ${pctS(cagr(nk, jp, finNk))} a year against ${pctS(cagr(px, jp, finNk))} for the S&P 500 ·
+      price only, with no inflation or costs applied (this panel ignores the controls above)`;
 
   /* --- El resto de desarrollados --- */
   const ex = serie("mundo_exus"), tr = serie("sp500_tr");
   const desdeEx = META("mundo_exus").desde;
   lineasIndexadas($("#ch-exus"), $("#lg-exus"), {
     desde: desdeEx, alto: 250, tabla: $("#tb-exus"),
-    titulo: "Bolsa desarrollada sin EE. UU. frente al S&P 500",
+    titulo: "Developed equities excluding the US against the S&P 500",
     series: [
-      { nombre: "Mundo desarrollado sin EE. UU.", color: COLOR("mundo_exus"), v: ex },
-      { nombre: "S&P 500 con dividendos", color: COLOR("sp500_tr"), v: tr },
+      { nombre: "Developed world ex-US", color: COLOR("mundo_exus"), v: ex },
+      { nombre: "S&P 500 with dividends", color: COLOR("sp500_tr"), v: tr },
     ],
   });
   const ie = i0(desdeEx), [, finEx] = rango(ex);
   $("#s-exus").innerHTML =
-    `Desde ${mesLargo(desdeEx)}: <b>${pctS(cagr(ex, ie, finEx))}</b> contra
-     <b>${pctS(cagr(tr, ie, finEx))}</b> anual · ${mult(raz(ex, ie, finEx))} el dinero frente a
+    `Since ${mesLargo(desdeEx)}: <b>${pctS(cagr(ex, ie, finEx))}</b> against
+     <b>${pctS(cagr(tr, ie, finEx))}</b> a year · money ${mult(raz(ex, ie, finEx))} against
      ${mult(raz(tr, ie, finEx))}`;
 
   /* --- Desde España: en euros, y con el IPC de aquí --- */
@@ -2090,18 +2090,18 @@ registra(function sesgo() {
   const ipcEs = serie("ipc_es");
   lineasIndexadas($("#ch-euros"), $("#lg-euros"), {
     desde: desdeEu, alto: 280, tabla: $("#tb-euros"),
-    titulo: "S&P 500 en euros frente al IBEX 35",
+    titulo: "S&P 500 in euros against the IBEX 35",
     series: [
-      { nombre: "S&P 500 sin dividendos, en euros", color: COLOR("sp500_tr"), v: pxEur },
-      { nombre: "IBEX 35 (sin dividendos, en euros)", color: COLOR("ibex"), v: ib },
+      { nombre: "S&P 500 without dividends, in euros", color: COLOR("sp500_tr"), v: pxEur },
+      { nombre: "IBEX 35 (without dividends, in euros)", color: COLOR("ibex"), v: ib },
     ],
-    ref: S.real ? null : { nombre: "Inflación de España (IPC armonizado)", v: ipcEs },
+    ref: S.real ? null : { nombre: "Spanish inflation (harmonised CPI)", v: ipcEs },
   });
   const [, finEu] = rango(ib);
   const cagrUsd = cagr(trNom, ieu, finEu), cagrEur = cagr(trEur, ieu, finEu);
   $("#s-euros").innerHTML =
-    `Desde que existe el euro, ${S.real ? "descontando el IPC español" : "en euros corrientes"} ·
-     los dos <b>sin dividendos</b>, porque del IBEX 35 no hay serie pública con ellos`;
+    `Since the euro came into existence, ${S.real ? "after Spanish CPI inflation" : "in current euros"} ·
+     both <b>without dividends</b>, because there is no public IBEX 35 series that includes them`;
   // El efecto divisa en el largo plazo casi se cancela; lo interesante es
   // cuánto pesa dentro de una década concreta, que es el plazo de la gente.
   let peorDec = { dif: Infinity, j: null }, mejorDec = { dif: -Infinity, j: null };
@@ -2117,91 +2117,91 @@ registra(function sesgo() {
   const minC = cambios.reduce((p, c) => (c[0] < p[0] ? c : p));
   const maxC = cambios.reduce((p, c) => (c[0] > p[0] ? c : p));
   $("#nota-euros").innerHTML =
-    `Efecto divisa: S&P 500 con dividendos, ${pctS(cagrUsd)} anual en dólares y ${pctS(cagrEur)} en euros.
-     A diez años llegó a restar <b>${nf(1).format(Math.abs(peorDec.dif))} puntos anuales</b>
-     (desde ${mesCorto(M[peorDec.j])}) y a sumar ${nf(1).format(mejorDec.dif)} (desde ${mesCorto(M[mejorDec.j])}).
-     IPC español en el periodo: ${pct(cagr(ipcEs, ieu, finEu))} anual.`;
+    `Currency effect: S&P 500 with dividends, ${pctS(cagrUsd)} a year in dollars and ${pctS(cagrEur)} in euros.
+     Over ten years it subtracted as much as <b>${nf(1).format(Math.abs(peorDec.dif))} points a year</b>
+     (from ${mesCorto(M[peorDec.j])}) and added as much as ${nf(1).format(mejorDec.dif)} (from ${mesCorto(M[mejorDec.j])}).
+     Spanish CPI over the period: ${pct(cagr(ipcEs, ieu, finEu))} a year.`;
 });
 
 /* ---------------------------------------------------------- 7 · método --- */
 
 $("#prosa-metodo").innerHTML = `
-  <h3>De dónde sale cada número</h3>
+  <h3>Where each number comes from</h3>
   <ul>
-    <li><b>S&P 500, 1871–2026.</b> Precio medio mensual y dividendos de la serie de
-      <a href="https://shillerdata.com/" rel="noopener">Robert Shiller</a> (Yale). La rentabilidad total
-      se construye reinvirtiendo cada mes un doceavo del dividendo anual:
-      <code>TR_t = TR_{t-1} × (P_t + D_{t-1}/12) / P_{t-1}</code>. Desde julio de 2023, donde la serie de
-      dividendos se acaba, se encadena el índice oficial <b>S&P 500 Total Return</b>. En los 35 años en
-      que conviven las dos fuentes, el método da 10,67 % anual y el índice oficial 10,74 %.</li>
-    <li><b>Bono del Tesoro a 10 años.</b> No es el tipo de interés: es una cartera de vencimiento
-      constante que cada mes compra un bono a la par y lo revende un mes después al tipo nuevo, así que
-      incluye las pérdidas de precio cuando los tipos suben. Mismo criterio que usa Damodaran (NYU).</li>
-    <li><b>Inflación</b>: IPC de EE.&nbsp;UU. (CPI-U sin desestacionalizar) de la Reserva Federal de
-      St. Louis, y el IPC armonizado de España de Eurostat para la parte en euros.</li>
-    <li><b>Letras a 3 meses, vivienda (Case-Shiller) y tipo de cambio</b>: FRED.
-      <b>Oro</b>: precio en dólares por onza (fijado por el patrón oro hasta 1968, mercado libre después).
-      <b>Nikkei 225, IBEX 35, MSCI World y MSCI EAFE</b>: Yahoo Finance.</li>
-    <li><b>Aportación mensual (DCA).</b> Se pone la misma cantidad el primer día de cada mes y se
-      liquida al final del tramo. La cifra anual que se enseña es la <b>TIR</b>: el tipo
-      <code>r</code> que cumple <code>V = Σ c·(1+r)^(m−k)</code> sobre todas las aportaciones, resuelto
-      por bisección. No es la rentabilidad del índice y no se puede comparar con ella sin más: cada
-      aportación estuvo invertida un tiempo distinto, y las últimas casi no dieron tiempo a nada. En
-      modo real la aportación es constante <b>en poder de compra</b> (un recibo que sube con el IPC),
-      que es la única forma de sumar dinero de años distintos sin mezclar peras con manzanas.</li>
-    <li><b>Ventanas en curso.</b> Con un plazo de 20 años, la última ventana <i>completa</i> arranca en
-      2006: de ahí en adelante no ha pasado el tiempo suficiente. Esas entradas se dibujan igual, con
-      trazo discontinuo y anualizadas sobre los meses que llevan de verdad (mínimo doce; por debajo,
-      anualizar un vaivén de tres meses da cifras de tres dígitos que no significan nada). No entran en
-      la mediana, ni en el reparto, ni en el “acabaron perdiendo”: eso se calcula solo con las
-      completas, porque mezclar 20 años con 3 no repartiría nada comparable.</li>
-    <li><b>Series que empiezan más tarde.</b> En el comparador, un activo sin datos en la fecha elegida
-      ya no se retira: se dibuja vacío hasta su primer mes y su ×1 es <b>ese</b> mes, no el del resto.
-      Así se ve el MSCI World (2012) junto al S&P&nbsp;500, pero sus alturas no se pueden comparar entre
-      sí: para eso hay que llevar la fecha de arranque a la serie más tardía.</li>
+    <li><b>S&P 500, 1871–2026.</b> Average monthly price and dividends from the series by
+      <a href="https://shillerdata.com/" rel="noopener">Robert Shiller</a> (Yale). The total return
+      is built by reinvesting one twelfth of the annual dividend each month:
+      <code>TR_t = TR_{t-1} × (P_t + D_{t-1}/12) / P_{t-1}</code>. From July 2023, where the dividend
+      series ends, the official <b>S&P 500 Total Return</b> index is chained on. Over the 35 years in
+      which the two sources overlap, the method gives 10.67% a year and the official index 10.74%.</li>
+    <li><b>10-year Treasury bond.</b> This is not the interest rate: it is a constant-maturity
+      portfolio that buys a bond at par each month and resells it a month later at the new rate, so it
+      includes the price losses when rates rise. The same approach as Damodaran (NYU).</li>
+    <li><b>Inflation</b>: US CPI (CPI-U, not seasonally adjusted) from the Federal Reserve Bank of
+      St. Louis, and Eurostat's harmonised CPI for Spain for the part in euros.</li>
+    <li><b>3-month bills, housing (Case-Shiller) and exchange rate</b>: FRED.
+      <b>Gold</b>: price in dollars per ounce (fixed by the gold standard until 1968, free market afterwards).
+      <b>Nikkei 225, IBEX 35, MSCI World and MSCI EAFE</b>: Yahoo Finance.</li>
+    <li><b>Monthly contributions (DCA).</b> The same amount is put in on the first day of each month and
+      cashed in at the end of the period. The annual figure shown is the <b>IRR</b> (internal rate of return): the rate
+      <code>r</code> that satisfies <code>V = Σ c·(1+r)^(m−k)</code> over all the contributions, solved
+      by bisection. It is not the return of the index and cannot simply be compared with it: each
+      contribution was invested for a different length of time, and the last ones had hardly any time to do anything. In
+      real mode the contribution is constant <b>in purchasing power</b> (a payment that rises with CPI),
+      which is the only way to add up money from different years without mixing apples and oranges.</li>
+    <li><b>Windows in progress.</b> With a term of 20 years, the last <i>complete</i> window starts in
+      2006: from then on, not enough time has passed. Those entries are drawn all the same, with a
+      dashed line and annualised over the months they have actually run (twelve at least; below that,
+      annualising a three-month swing gives three-digit figures that mean nothing). They do not count towards
+      the median, the distribution or “ended up losing”: those are calculated only from the
+      complete windows, because mixing 20 years with 3 would not give a comparable distribution.</li>
+    <li><b>Series that start later.</b> In the comparison, an asset with no data on the chosen date
+      is no longer removed: it is drawn empty until its first month and its ×1 is <b>that</b> month, not that of the rest.
+      This lets you see the MSCI World (2012) alongside the S&P&nbsp;500, but their heights cannot be compared with each
+      other: for that, the start date has to be moved to that of the latest series.</li>
   </ul>
-  <p>Todo el detalle, con las URL exactas y las comprobaciones de empalme, está en
-    <code>data-src/mercados/mercados.SOURCES.md</code> del repositorio. El fichero que lee esta página es
-    <code>pages/data/mercados.json</code> y se regenera con un solo comando.</p>
+  <p>Full details, with the exact URLs and the splice checks, are in
+    <code>data-src/mercados/mercados.SOURCES.md</code> in the repository. The file this page reads is
+    <code>pages/data/mercados.json</code>, and it is regenerated with a single command.</p>
 
-  <h3>Qué no está en estos números</h3>
+  <h3>What is not in these numbers</h3>
   <ul>
-    <li><b>Impuestos.</b> Ninguno. En España, las plusvalías y los dividendos tributan al 19–30 %, y los
-      dividendos de acciones estadounidenses llevan además retención en origen. Un fondo de acumulación
-      difiere lo primero, no lo segundo.</li>
-    <li><b>Comisiones</b>, salvo las que pongas arriba. El campo “coste anual” resta lo que le indiques
-      cada mes: un 0,20 % es un indexado barato de hoy; un 1,5 % era lo normal hace veinte años y sigue
-      siendo lo normal en muchos bancos. Pruébalo: en 30 años, un 1 % anual se come una cuarta parte
-      del capital final.</li>
-    <li><b>La posibilidad de comprar el índice.</b> El primer fondo indexado se lanzó en 1976. Todo lo
-      anterior es lo que habría dado el índice, no lo que nadie obtuvo.</li>
-    <li><b>El inversor.</b> Estas series suponen que nadie vendió nunca: ni en 1932, ni en 1974, ni en
-      marzo de 2020. El simulador enseña cuántos meses habría estado en pérdidas.</li>
-    <li><b>El sesgo de supervivencia.</b> EE.&nbsp;UU. es el mercado que mejor salió del siglo XX, y la
-      frase del 10 % existe porque miramos precisamente ese. Japón, el resto de desarrollados y el IBEX
-      están en la página por eso.</li>
+    <li><b>Taxes.</b> None. In Spain, capital gains and dividends are taxed at 19–30%, and
+      dividends from US shares are also subject to withholding tax at source. An accumulating fund
+      defers the former, not the latter.</li>
+    <li><b>Fees</b>, apart from those you enter above. The “annual cost” field deducts whatever you specify
+      each month: 0.20% is a cheap index fund today; 1.5% was normal twenty years ago and is still
+      normal at many banks. Try it: over 30 years, 1% a year eats up a quarter
+      of the final capital.</li>
+    <li><b>The possibility of buying the index.</b> The first index fund was launched in 1976. Everything
+      before that is what the index would have returned, not what anyone actually got.</li>
+    <li><b>The investor.</b> These series assume that nobody ever sold: not in 1932, not in 1974, not in
+      March 2020. The simulator shows how many months they would have spent at a loss.</li>
+    <li><b>Survivorship bias.</b> The US is the market that came out of the 20th century best, and the
+      10% claim exists because we look at precisely that one. Japan, the other developed markets and the IBEX
+      are on the page for that reason.</li>
   </ul>
 
-  <h3>Para ir más lejos</h3>
+  <h3>Further reading</h3>
   <ul>
-    <li>Elroy Dimson, Paul Marsh y Mike Staunton, <i>UBS Global Investment Returns Yearbook</i>
-      (<a href="https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry-2025-summary-public.pdf" rel="noopener">resumen público de la edición 2025, en PDF</a>):
-      125 años de bolsa, bonos y letras en 35 mercados. La referencia para no mirar solo a EE.&nbsp;UU.</li>
+    <li>Elroy Dimson, Paul Marsh and Mike Staunton, <i>UBS Global Investment Returns Yearbook</i>
+      (<a href="https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry-2025-summary-public.pdf" rel="noopener">public summary of the 2025 edition, PDF</a>):
+      125 years of equities, bonds and bills in 35 markets. The reference for not looking only at the US.</li>
     <li>Aswath Damodaran (NYU Stern),
       <a href="https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html" rel="noopener">Annual Returns on Stock, T.Bonds and T.Bills: 1928 – Current</a>:
-      la tabla anual contra la que se han contrastado las series de esta página.</li>
+      the annual table against which the series on this page have been checked.</li>
     <li>Edward F. McQuarrie, “Stocks for the Long Run? Sometimes Yes, Sometimes No”,
-      <i>Financial Analysts Journal</i> 80(1), 2024: rehace las series del siglo XIX y concluye que
-      la prima de la bolsa sobre los bonos va y viene por regímenes de décadas. Es la réplica
-      académica al libro que popularizó la frase.</li>
+      <i>Financial Analysts Journal</i> 80(1), 2024: rebuilds the 19th-century series and concludes that
+      the equity premium over bonds comes and goes in regimes lasting decades. It is the academic
+      reply to the book that popularised the claim.</li>
   </ul>
 
-  <h3>Entonces, ¿es verdad o no?</h3>
-  <p>Es verdad como media y es engañosa como expectativa. El índice ha dado en torno a un 10 % nominal
-    anual desde 1928 y un 7 % real desde 1871, pero eso solo describe a quien entró y salió en los
-    extremos exactos de ese periodo. Para plazos que se parezcan a una vida laboral, lo honesto es
-    mirar el reparto entero de las ventanas: ahí el 10 % es el centro de una nube muy ancha, y la
-    anchura de esa nube es justo lo que se está comprando.</p>`;
+  <h3>So, is it true or not?</h3>
+  <p>It is true as an average and misleading as an expectation. The index has returned around 10% nominal
+    a year since 1928 and 7% real since 1871, but that only describes someone who got in and out at the
+    exact ends of that period. For terms that resemble a working life, the honest thing is to
+    look at the whole distribution of windows: there, 10% is the centre of a very wide cloud, and the
+    width of that cloud is exactly what you are buying.</p>`;
 
 /* ===========================================================================
    Arranque y reacción a la barra global.
@@ -2243,10 +2243,10 @@ function sincroniza() {
 }
 
 $("#stamp").innerHTML =
-  `Series mensuales de <b>${M[0].slice(0, 4)}</b> a <b>${mesLargo(M[N - 1])}</b> · ` +
-  `${new Intl.NumberFormat("es-ES").format(N)} meses · datos generados el ${D.meta.generado}`;
+  `Monthly series from <b>${M[0].slice(0, 4)}</b> to <b>${mesLargo(M[N - 1])}</b> · ` +
+  `${new Intl.NumberFormat("en-GB").format(N)} months · data generated on ${D.meta.generado}`;
 $("#pie-fuentes").innerHTML =
-  "Fuentes: Shiller (Yale), S&P Dow Jones Indices, FRED, Eurostat, LBMA y Yahoo Finance.";
+  "Sources: Shiller (Yale), S&P Dow Jones Indices, FRED, Eurostat, LBMA and Yahoo Finance.";
 
 $("#cargando").hidden = true;
 $("#app").hidden = false;

@@ -256,11 +256,11 @@ def main():
     import base64
     doc = {
         "generat": time.strftime("%Y-%m-%d"),
-        "metode": ("MOTIS one-to-all sobre els GTFS oficials servits per Transitous: una "
-                   "consulta per origen que retorna el temps fins a totes les parades a "
-                   "l'abast. El temps fins a un punt qualsevol P es el minim, sobre les "
-                   "parades properes a P, de (temps fins a la parada + caminar fins a P). "
-                   "L'unic tram estimat es aquesta ultima caminada."),
+        "metode": ("MOTIS one-to-all over the official GTFS feeds served by Transitous: one "
+                   "query per origin, which returns the time to every stop within reach. "
+                   "The time to any point P is the minimum, over the stops near P, of "
+                   "(time to the stop + walk to P). The only estimated stretch is that "
+                   "final walk."),
         "font": "https://api.transitous.org/api/v1/one-to-all (MOTIS / Transitous)",
         "hora": (f"sortida a les 07:15 locals de dimarts {DIA} (CEST, UTC+2). A diferencia "
                  "de transit.json, que es 'arribar a les 09:00', aqui es una sortida fixa: "

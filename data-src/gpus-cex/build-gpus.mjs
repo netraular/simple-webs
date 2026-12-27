@@ -49,13 +49,13 @@ export function buildCatalogue(snapshot, benchmarks) {
     assert.ok(candidates.length <= 1, `Ambiguous benchmark: ${name}`);
     const match = candidates[0];
     const gpuKey = gpu && vram !== null ? `${gpu}|${vram}|${name.match(/\b(?:GDDR\dX?|HBM\d)\b/i)?.[0].toUpperCase() || ''}` : id;
-    const matchNote = !gpu && /\b(?:egpu|mobile|laptop)\b/i.test(name) ? 'GPU externa o móvil: sin referencia comparable de sobremesa.'
-      : !match ? 'Sin correspondencia verificada en la captura de PassMark.'
-      : match[1] === null ? `Referencia agrupada: ${match[2]}; no separa memorias o revisiones.`
-      : `Referencia: ${match[2]}; resultado de la GPU, no del ensamblador.`;
+    const matchNote = !gpu && /\b(?:egpu|mobile|laptop)\b/i.test(name) ? 'External or mobile GPU: no comparable desktop reference.'
+      : !match ? 'No verified match in the PassMark capture.'
+      : match[1] === null ? `Grouped reference: ${match[2]}; does not separate memory sizes or revisions.`
+      : `Reference: ${match[2]}; result for the GPU, not the card maker.`;
     return {id, name, price, vram, gpuKey, image:snapshot.images?.[id] || null, sourcePage:Math.floor(index / snapshot.pageSize) + 1, score:match?.[4] ?? null, benchmarkName:match?.[2] ?? null, benchmarkUrl:match ? `https://www.videocardbenchmark.net/gpu.php?gpu=${encodeURIComponent(match[2])}&id=${match[3]}` : null, matchNote};
   });
-  return {capturedAt:snapshot.capturedAt, benchmarkCheckedAt:benchmarks.checkedAt, generatedAt:new Date().toISOString(), currency:'EUR', metric:benchmarks.metric, totalResults:snapshot.totalResults, source:snapshot.source, catalogueNote:'Captura de las seis páginas del catálogo con productos agotados ocultos. No se verificó el envío ni el stock individual de todas las ofertas.', offers};
+  return {capturedAt:snapshot.capturedAt, benchmarkCheckedAt:benchmarks.checkedAt, generatedAt:new Date().toISOString(), currency:'EUR', metric:benchmarks.metric, totalResults:snapshot.totalResults, source:snapshot.source, catalogueNote:'Capture of the six catalogue pages with out-of-stock products hidden. Delivery and individual stock were not verified for every offer.', offers};
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === fileURLToPath(new URL(process.argv[1], `file://${process.cwd()}/`))) {

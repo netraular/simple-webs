@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Compara microondas en Espa&ntilde;a por precio, capacidad, potencia y medidas, con chollos y precios de Amazon y otras tiendas.">
-<title>Microondas · Comparador de compra</title>
+<meta name="description" content="Compare microwaves in Spain by price, capacity, power and dimensions, with deals and prices from Amazon and other shops.">
+<title>Microwaves · Buying Comparison</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
@@ -37,104 +37,104 @@ main{max-width:1230px;margin:auto;padding:25px 28px 42px}a{color:var(--green);te
 </head>
 <body>
 <main>
-<a class="back" href="../index.html">&larr; Todas las webs</a>
+<a class="back" href="../index.html">&larr; All pages</a>
 <header class="masthead">
-  <div><p class="eyebrow">Comparador de compra / Espa&ntilde;a</p><h1>Microondas</h1></div>
+  <div><p class="eyebrow">Buying comparison / Spain</p><h1>Microwaves</h1></div>
   <span class="stamp"><span class="icon microwave" aria-hidden="true"></span><small id="snapshot"></small></span>
 </header>
-<form id="filters" class="filters" aria-label="Filtros de microondas">
-  <label class="field search">Marca o modelo<input name="query" type="search" placeholder="Cecotec, LG&hellip;"></label>
-  <label class="field">Presupuesto m&aacute;ximo (&euro;)<input name="budget" type="number" min="0" step="0.01" placeholder="Sin l&iacute;mite"></label>
-  <label class="field">Potencia de microondas<select name="watts"><option value="">Cualquiera</option><option value="700">700 W</option><option value="800">800 W</option><option value="900">900 W</option><option value="1000">1.000 W</option><option value="1100">1.100 W</option></select></label>
-  <button class="button" type="button" id="more-filters" aria-expanded="false" aria-controls="extra-filters"><span>M&aacute;s filtros<span id="more-filters-count"></span></span><span class="icon chevron" aria-hidden="true"></span></button>
+<form id="filters" class="filters" aria-label="Microwave filters">
+  <label class="field search">Brand or model<input name="query" type="search" placeholder="Cecotec, LG&hellip;"></label>
+  <label class="field">Maximum budget (&euro;)<input name="budget" type="number" min="0" step="0.01" placeholder="No limit"></label>
+  <label class="field">Microwave power<select name="watts"><option value="">Any</option><option value="700">700 W</option><option value="800">800 W</option><option value="900">900 W</option><option value="1000">1,000 W</option><option value="1100">1,100 W</option></select></label>
+  <button class="button" type="button" id="more-filters" aria-expanded="false" aria-controls="extra-filters"><span>More filters<span id="more-filters-count"></span></span><span class="icon chevron" aria-hidden="true"></span></button>
   <div class="extra-filters" id="extra-filters">
-    <label class="field">Capacidad m&iacute;nima<select name="litres"><option value="0">Cualquiera</option><option value="20">20 l</option><option value="23">23 l</option><option value="25">25 l</option></select></label>
-    <label class="field">Tipo<select name="kind"><option value="">Todos</option><option value="solo">Sin grill</option><option value="grill">Con grill</option><option value="oven">Con horno</option></select></label>
-    <label class="field">Instalaci&oacute;n<select name="install"><option value="">Todas</option><option value="counter">Sobremesa</option><option value="built-in">Integrable</option></select></label>
-    <label class="field">Fondo m&aacute;ximo (cm)<input name="depth" type="number" min="0" step="0.1" placeholder="Sin l&iacute;mite"></label>
-    <label class="field">Origen del precio<select name="source"><option value="">Todos</option><option value="store">Precios de tienda</option><option value="weekly">Chollos semanales</option></select></label>
+    <label class="field">Minimum capacity<select name="litres"><option value="0">Any</option><option value="20">20 L</option><option value="23">23 L</option><option value="25">25 L</option></select></label>
+    <label class="field">Type<select name="kind"><option value="">All</option><option value="solo">No grill</option><option value="grill">With grill</option><option value="oven">With oven</option></select></label>
+    <label class="field">Installation<select name="install"><option value="">All</option><option value="counter">Countertop</option><option value="built-in">Built-in</option></select></label>
+    <label class="field">Maximum depth (cm)<input name="depth" type="number" min="0" step="0.1" placeholder="No limit"></label>
+    <label class="field">Price source<select name="source"><option value="">All</option><option value="store">Shop prices</option><option value="weekly">Weekly deals</option></select></label>
   </div>
-  <button class="icon-button" type="reset" title="Limpiar filtros" aria-label="Limpiar filtros"><span class="icon reset-icon" aria-hidden="true"></span><span class="reset-label">Limpiar</span></button>
+  <button class="icon-button" type="reset" title="Clear filters" aria-label="Clear filters"><span class="icon reset-icon" aria-hidden="true"></span><span class="reset-label">Clear</span></button>
 </form>
-<p class="note">Precios publicados, no en directo. El presupuesto suma el env&iacute;o cuando se indica. Las medidas no incluyen el espacio de ventilaci&oacute;n.</p>
+<p class="note">Published prices, not live ones. The budget includes delivery where it is stated. Dimensions do not include ventilation space.</p>
 <div class="comparebar" id="comparebar" hidden>
   <strong id="picked" aria-live="polite"></strong>
-  <div class="tools"><button type="button" class="button" id="compare-open" aria-haspopup="dialog">Ver comparaci&oacute;n</button><button type="button" id="clear">Quitar selecci&oacute;n</button></div>
+  <div class="tools"><button type="button" class="button" id="compare-open" aria-haspopup="dialog">View comparison</button><button type="button" id="clear">Clear selection</button></div>
 </div>
 <section aria-labelledby="results-title">
   <div class="heading">
-    <div><h2 id="results-title">Modelos</h2><p id="count" class="muted" aria-live="polite"></p></div>
+    <div><h2 id="results-title">Models</h2><p id="count" class="muted" aria-live="polite"></p></div>
     <div class="tools">
-      <label class="field">Orden<select id="sort"><option value="recommended">Recomendados</option><option value="price">Menor precio</option><option value="litres">M&aacute;s capacidad</option><option value="watts">M&aacute;s potencia</option><option value="depth">Menor fondo</option></select></label>
-      <div class="views" role="group" aria-label="Vista de resultados">
-        <button type="button" class="icon-button" id="grid-view" title="Tarjetas" aria-label="Tarjetas" aria-pressed="true" aria-controls="cards"><span class="icon grid-icon" aria-hidden="true"></span></button>
-        <button type="button" class="icon-button" id="table-view" title="Tabla" aria-label="Tabla" aria-pressed="false" aria-controls="catalog-table"><span class="icon table-icon" aria-hidden="true"></span></button>
+      <label class="field">Sort by<select id="sort"><option value="recommended">Recommended</option><option value="price">Lowest price</option><option value="litres">Largest capacity</option><option value="watts">Highest power</option><option value="depth">Smallest depth</option></select></label>
+      <div class="views" role="group" aria-label="Results view">
+        <button type="button" class="icon-button" id="grid-view" title="Cards" aria-label="Cards" aria-pressed="true" aria-controls="cards"><span class="icon grid-icon" aria-hidden="true"></span></button>
+        <button type="button" class="icon-button" id="table-view" title="Table" aria-label="Table" aria-pressed="false" aria-controls="catalog-table"><span class="icon table-icon" aria-hidden="true"></span></button>
       </div>
     </div>
   </div>
-  <p id="empty" class="msg" hidden>No hay modelos con esos filtros. <a id="empty-reset" href="#filters">Restablecer filtros</a></p>
+  <p id="empty" class="msg" hidden>No models match those filters. <a id="empty-reset" href="#filters">Reset filters</a></p>
   <div class="cards" id="cards"></div>
-  <div class="catalog-table scroller" id="catalog-table" role="region" tabindex="0" aria-label="Tabla del cat&aacute;logo" hidden>
-    <table><thead><tr><th scope="col">Comparar</th><th scope="col">Modelo</th><th scope="col">Tipo</th><th scope="col">Capacidad</th><th scope="col">Microondas</th><th scope="col">Fondo</th><th scope="col">Precios</th><th scope="col">Enlaces</th></tr></thead><tbody id="catalog-rows"></tbody></table>
+  <div class="catalog-table scroller" id="catalog-table" role="region" tabindex="0" aria-label="Catalogue table" hidden>
+    <table><thead><tr><th scope="col">Compare</th><th scope="col">Model</th><th scope="col">Type</th><th scope="col">Capacity</th><th scope="col">Microwave</th><th scope="col">Depth</th><th scope="col">Prices</th><th scope="col">Links</th></tr></thead><tbody id="catalog-rows"></tbody></table>
   </div>
 </section>
 <dialog class="comparison" aria-labelledby="cara-a-cara" id="comparison">
-  <div class="heading"><h2 id="cara-a-cara">Comparaci&oacute;n</h2><form method="dialog"><button class="button" autofocus>Cerrar</button></form></div>
-  <div class="scroller" role="region" tabindex="0" aria-label="Tabla de microondas seleccionados"><table id="compare-table" role="table"></table></div>
+  <div class="heading"><h2 id="cara-a-cara">Comparison</h2><form method="dialog"><button class="button" autofocus>Close</button></form></div>
+  <div class="scroller" role="region" tabindex="0" aria-label="Table of selected microwaves"><table id="compare-table" role="table"></table></div>
 </dialog>
 <details>
-  <summary>Fuentes y precios</summary>
-  <p class="note">El orden recomendado es editorial: prioriza el precio y las prestaciones para calentar y descongelar a diario. El grill, el horno y la instalaci&oacute;n integrable se valoran para sus usos espec&iacute;ficos. Las rese&ntilde;as orientan sobre detalles de uso, no se usan las estrellas para ordenar ni para inferir fiabilidad. No hay una prueba de rendimiento com&uacute;n a todos los modelos.</p>
-  <p class="note">La semana cubre las dos p&aacute;ginas de Microondas en Chollometro y se cotej&oacute; con la b&uacute;squeda general. Las publicaciones del mismo modelo se agrupan; no se incluyen accesorios. El precio y el stock se confirman en la tienda. Si no consta el env&iacute;o, el presupuesto no lo puede sumar.</p>
-  <p class="note">La revisi&oacute;n de 800 W del 20 de noviembre contrasta Chollometro, Amazon.es, MediaMarkt, Lidl, Carrefour, Cecotec, PcComponentes, Idealo y otras tiendas. No se incluyen como precios de tienda los importes de Amazon que no se pudieron confirmar para una direcci&oacute;n peninsular. El precio final puede variar por destino.</p>
-  <p class="note">El presupuesto y el orden por precio usan el menor importe del origen seleccionado. Los chollos son precios publicados, no necesariamente vigentes. Las referencias anteriores a la semana no cuentan. Sin precio elegible o sin fondo conocido, un modelo queda fuera del filtro correspondiente.</p>
-  <p class="note">La potencia indicada es la de salida en modo microondas, no el consumo el&eacute;ctrico ni la potencia del grill. Las fichas enlazadas recogen las medidas exteriores en orden ancho &times; alto &times; fondo.</p>
-  <div class="links source-links"><a href="https://www.chollometro.com/categorias/microondas" target="_blank" rel="noopener noreferrer">Microondas en Chollometro</a><a href="https://www.amazon.es/gp/bestsellers/kitchen/3578790031" target="_blank" rel="noopener noreferrer">Listado de Amazon.es</a></div>
+  <summary>Sources and prices</summary>
+  <p class="note">The recommended order is editorial: it prioritises price and features for everyday heating and defrosting. Grills, ovens and built-in installation are valued for their specific uses. Reviews offer guidance on details of use; star ratings are not used to rank models or to infer reliability. There is no performance test common to all models.</p>
+  <p class="note">The week covers both pages of the Microwaves category on Chollometro and was cross-checked against the general search. Posts for the same model are grouped; accessories are not included. Price and stock are confirmed at the shop. If delivery is not stated, the budget cannot include it.</p>
+  <p class="note">The 800 W review of 20 November compares Chollometro, Amazon.es, MediaMarkt, Lidl, Carrefour, Cecotec, PcComponentes, Idealo and other shops. Amazon amounts that could not be confirmed for an address in mainland Spain are not included as shop prices. The final price may vary by destination.</p>
+  <p class="note">The budget and price sorting use the lowest amount from the selected source. Deals are published prices, not necessarily still valid. References from before the week do not count. Without an eligible price or a known depth, a model is left out of the corresponding filter.</p>
+  <p class="note">The power shown is the output in microwave mode, not the electricity consumption or the grill power. The linked product pages give the external dimensions in the order width &times; height &times; depth.</p>
+  <div class="links source-links"><a href="https://www.chollometro.com/categorias/microondas" target="_blank" rel="noopener noreferrer">Microwaves on Chollometro</a><a href="https://www.amazon.es/gp/bestsellers/kitchen/3578790031" target="_blank" rel="noopener noreferrer">Amazon.es listing</a></div>
 </details>
-<noscript><p class="msg">Activa JavaScript para consultar el cat&aacute;logo.</p></noscript>
+<noscript><p class="msg">Enable JavaScript to view the catalogue.</p></noscript>
 </main>
 <script type="application/json" id="data">
 {
   "checked": "2026-11-20",
   "week": {"from": "2026-11-13", "to": "2026-11-19"},
   "recommendations": [
-    ["ok-omw-2026-1-w", "La opción más barata para calentar y descongelar: 20 l, 700 W y 34,5 cm de fondo. Sin grill."],
-    ["hisense-h20mobp1hi", "Inverter y plato de 25,5 cm en 32,9 cm de fondo. Una reseña señala que cuesta ajustar tiempos muy cortos con la rueda."],
-    ["koenic-kmwg-2322-db", "El grill más barato de la semana: 23 l y 900 W de microondas, pero ocupa 37,8 cm de fondo."],
-    ["cecotec-3160", "Por menos que el 3050 en esta captura, añade grill de 800 W sin ocupar más fondo (31,5 cm). Frontal espejo."],
-    ["cecotec-3050", "Básico compacto: 31,5 cm de fondo, mandos mecánicos y plato de 24,5 cm. Alternativa si prefieres evitar el espejo."],
-    ["candy-cmxg22ds", "Primera opción de 800 W si el chollo queda por debajo de 60 € con envío: digital, 22 l y grill de 1.000 W. OCU mide 38,3 cm de fondo con la puerta cerrada."],
-    ["silvercrest-smw-800-g1", "Alternativa económica con precio y stock visibles en Lidl: 20 l, grill de 1.000 W y mando giratorio con pantalla. Comprueba el envío."],
-    ["carrefour-hmo20ldm-25", "Opción sin grill de 20 l, con control digital y plato de 25,5 cm. Carrefour indica 20 cm libres por arriba."],
-    ["carrefour-hmo25dm", "Para raciones grandes sin grill: 25 l al precio publicado de algunos modelos de 20 l."],
-    ["cecotec-6010", "23 l sin grill y control digital. La ficha da dos fondos (34,65 y 36,9 cm); confirma las medidas si vas justo de espacio."],
-    ["candy-cmxg22ds-st", "Variante con accesorio para vapor y grill de 1.000 W. No pagaría más que por el CMXG22DS si no vas a usar la vaporera."],
-    ["hisense-h23mobsd1hg", "Con grill, 23 l y 33,7 cm de fondo declarado. Interesa si prefieres menos fondo y el Candy ya no baja de 60 €."],
-    ["carrefour-hmo23mm-26", "Alternativa de 23 l y 800 W. El HMO25DM da más capacidad si continúa en oferta."],
-    ["carrefour-hwod23lw25", "Opción de 23 l sin grill; compara su precio con el HMO23MM-26 y el HMO25DM."],
-    ["edesa-emf2010gmw", "Con grill de 1.000 W y acabado blanco mate. Alternativa si buscas 20 l y no encuentras el Candy o el Silvercrest."],
-    ["sharp-yc-ms01e-c", "20 l sin grill y mandos analógicos. Priorízalo solo si quieres controles mecánicos o baja de precio."],
-    ["hisense-h23mobsd1h", "23 l, plato de 28,5 cm y 10 niveles. Esta referencia sin G no tiene grill; no es el Hisense compacto de 700 W."],
-    ["panasonic-nn-st21qwepg", "Digital sin grill, 20 l y 32,4 cm de fondo declarado. Interesante para una encimera poco profunda, sin precio español comprobado."],
-    ["cecotec-6110", "23 l, plato de 27 cm y grill. Agotado en la tienda oficial durante la consulta."],
-    ["samsung-ms23k3513aw", "23 l sin grill y seis niveles de potencia. A su precio de tienda, hay alternativas de 800 W más económicas."],
-    ["candy-cmw323gds", "23 l con grill y Wi-Fi. Chollo anterior de 69,90 € sin precio actual de tienda comprobado."],
-    ["origial-infinityheat-essential", "Alternativa básica con mandos mecánicos. El envío publicado añade 3,95 € al chollo."],
-    ["comfee-cmo-mm20l2nfpe", "Básico de 700 W con cinco niveles y plato giratorio. Sin grill."],
-    ["cecotec-3010", "Para un hueco justo: 31,5 cm de fondo y mandos mecánicos. Sin grill."],
-    ["cecotec-3110", "Mejor si falta espacio: grill de 800 W y solo 31,5 cm de fondo. Los mandos son mecánicos."],
-    ["teka-mwe-fs25-g-wh", "Para platos grandes: 25 l, 900 W de salida y grill. El envío publicado suma 5,99 €."],
-    ["severin-mw-7886", "Mandos sencillos y plato de 24,5 cm, aunque la capacidad baja a 17 l."],
-    ["candy-wave-300", "Grill de 1.000 W y mandos sencillos. Hay alternativas con grill más económicas."],
-    ["samsung-mc28a5137ck", "Para cocinar también con aire caliente: convección y 28 l. No compensa si solo recalientas."],
-    ["lg-mg7z2593b", "Para encastrar y gratinar: 25 l. El precio publicado depende de la promoción Días sin IVA."],
-    ["nostalgia-retro", "Solo si buscas el acabado retro: confirma voltaje, enchufe y medidas de esta referencia."],
-    ["orbegozo-mig-2130", "Alternativa con grill de 900 W y mandos sencillos. Sin precio de tienda verificado."],
-    ["orbegozo-mi-2061-ce", "Para recipientes cuadrados: base plana sin plato giratorio. Necesita 36,5 cm de fondo."],
-    ["lg-mh6565cpw", "Para raciones grandes: 25 l, 1.000 W de microondas y grill. Requiere más fondo."],
-    ["lg-mj3965bps", "Para usar también como horno: convección y 39 l, a cambio de 54 cm de fondo."],
-    ["orbegozo-mig-2033", "Integrable de 20 l con grill. Comprueba el plano de encastre; no es una alternativa de encimera."],
-    ["bosch-bfl524mb0", "Para encastrar en el mueble: comprueba las medidas del hueco, no solo el fondo del aparato."]
+    ["ok-omw-2026-1-w", "The cheapest option for heating and defrosting: 20 L, 700 W and 34.5 cm deep. No grill."],
+    ["hisense-h20mobp1hi", "Inverter and a 25.5 cm plate in a depth of 32.9 cm. One review notes that very short times are hard to set with the dial."],
+    ["koenic-kmwg-2322-db", "The cheapest grill of the week: 23 L and 900 W of microwave power, but it is 37.8 cm deep."],
+    ["cecotec-3160", "For less than the 3050 in this snapshot, it adds an 800 W grill without taking up more depth (31.5 cm). Mirror front."],
+    ["cecotec-3050", "Compact and basic: 31.5 cm deep, mechanical controls and a 24.5 cm plate. An alternative if you would rather avoid the mirror."],
+    ["candy-cmxg22ds", "First choice at 800 W if the deal comes in under €60 with delivery: digital, 22 L and a 1,000 W grill. OCU measures a depth of 38.3 cm with the door closed."],
+    ["silvercrest-smw-800-g1", "Budget alternative with price and stock visible at Lidl: 20 L, 1,000 W grill and a rotary control with display. Check the delivery cost."],
+    ["carrefour-hmo20ldm-25", "A 20 L option without a grill, with digital controls and a 25.5 cm plate. Carrefour specifies 20 cm of clearance above."],
+    ["carrefour-hmo25dm", "For large portions without a grill: 25 L at the published price of some 20 L models."],
+    ["cecotec-6010", "23 L without a grill and with digital controls. The product page gives two depths (34.65 and 36.9 cm); confirm the dimensions if space is tight."],
+    ["candy-cmxg22ds-st", "Variant with a steaming accessory and a 1,000 W grill. I would not pay more than for the CMXG22DS if you are not going to use the steamer."],
+    ["hisense-h23mobsd1hg", "With grill, 23 L and a stated depth of 33.7 cm. Worth considering if you prefer less depth and the Candy no longer drops below €60."],
+    ["carrefour-hmo23mm-26", "A 23 L, 800 W alternative. The HMO25DM gives more capacity if it is still on offer."],
+    ["carrefour-hwod23lw25", "A 23 L option without a grill; compare its price with the HMO23MM-26 and the HMO25DM."],
+    ["edesa-emf2010gmw", "With a 1,000 W grill and a matt white finish. An alternative if you want 20 L and cannot find the Candy or the Silvercrest."],
+    ["sharp-yc-ms01e-c", "20 L without a grill and with analogue controls. Prioritise it only if you want mechanical controls or the price drops."],
+    ["hisense-h23mobsd1h", "23 L, 28.5 cm plate and 10 levels. This model number without the G has no grill; it is not the compact 700 W Hisense."],
+    ["panasonic-nn-st21qwepg", "Digital without a grill, 20 L and a stated depth of 32.4 cm. Of interest for a shallow worktop; no verified Spanish price."],
+    ["cecotec-6110", "23 L, 27 cm plate and grill. Out of stock in the official shop when checked."],
+    ["samsung-ms23k3513aw", "23 L without a grill and with six power levels. At its shop price, there are cheaper 800 W alternatives."],
+    ["candy-cmw323gds", "23 L with grill and Wi-Fi. Earlier deal at €69.90, with no verified current shop price."],
+    ["origial-infinityheat-essential", "Basic alternative with mechanical controls. The published delivery charge adds €3.95 to the deal."],
+    ["comfee-cmo-mm20l2nfpe", "Basic 700 W model with five levels and a turntable. No grill."],
+    ["cecotec-3010", "For a tight space: 31.5 cm deep with mechanical controls. No grill."],
+    ["cecotec-3110", "Better if space is short: 800 W grill and only 31.5 cm deep. The controls are mechanical."],
+    ["teka-mwe-fs25-g-wh", "For large plates: 25 L, 900 W output and grill. The published delivery charge adds €5.99."],
+    ["severin-mw-7886", "Simple controls and a 24.5 cm plate, although capacity drops to 17 L."],
+    ["candy-wave-300", "1,000 W grill and simple controls. There are cheaper alternatives with a grill."],
+    ["samsung-mc28a5137ck", "For cooking with hot air as well: convection and 28 L. Not worth it if you only reheat."],
+    ["lg-mg7z2593b", "For building in and browning: 25 L. The published price depends on the Días sin IVA (VAT-free days) promotion."],
+    ["nostalgia-retro", "Only if you want the retro finish: confirm the voltage, plug and dimensions of this model."],
+    ["orbegozo-mig-2130", "Alternative with a 900 W grill and simple controls. No verified shop price."],
+    ["orbegozo-mi-2061-ce", "For square containers: flat base with no turntable. Needs 36.5 cm of depth."],
+    ["lg-mh6565cpw", "For large portions: 25 L, 1,000 W of microwave power and grill. Requires more depth."],
+    ["lg-mj3965bps", "For use as an oven too: convection and 39 L, in exchange for a depth of 54 cm."],
+    ["orbegozo-mig-2033", "Built-in 20 L model with grill. Check the installation drawing; it is not a countertop alternative."],
+    ["bosch-bfl524mb0", "For building into a kitchen unit: check the dimensions of the opening, not just the depth of the appliance."]
   ],
   "models": [
     {
@@ -182,42 +182,42 @@ main{max-width:1230px;margin:auto;padding:25px 28px 42px}a{color:var(--green);te
         {"price": 89, "store": "Tiendas Electrón", "date": "2026-11-20", "url": "https://tiendaselectron.com/libre-instalacion/38288-microondas-candy-cookinapp-cmxg22ds.html"}
       ],
       "weekly": [
-        {"price": 56.94, "store": "Amazon.es", "date": "2026-11-19", "condition": "Total con IVA y envío pendiente de confirmar", "url": "https://www.chollometro.com/ofertas/microondas-con-grill-digital-candy-x-range-cmxg22ds-22-l-1250-w-40-programas-plato-255-cm-app-simply-fi-inox-2078588"},
-        {"price": 56.94, "store": "MediaMarkt", "date": "2026-11-19", "condition": "Precio del chollo; la ficha consultada marca otro importe", "url": "https://www.chollometro.com/ofertas/microondas-con-grill-candy-cookinapp-cmxg22ds-800w-5-niveles-descogelacion-inicio-diferido-22-l-inox-2077443"}
+        {"price": 56.94, "store": "Amazon.es", "date": "2026-11-19", "condition": "Total with VAT and delivery still to be confirmed", "url": "https://www.chollometro.com/ofertas/microondas-con-grill-digital-candy-x-range-cmxg22ds-22-l-1250-w-40-programas-plato-255-cm-app-simply-fi-inox-2078588"},
+        {"price": 56.94, "store": "MediaMarkt", "date": "2026-11-19", "condition": "Deal price; the product page checked shows a different amount", "url": "https://www.chollometro.com/ofertas/microondas-con-grill-candy-cookinapp-cmxg22ds-800w-5-niveles-descogelacion-inicio-diferido-22-l-inox-2077443"}
       ]
     },
     {
       "id": "silvercrest-smw-800-g1", "brand": "Silvercrest", "model": "SMW 800 G1", "kind": "grill", "litres": 20, "watts": 800, "grill": 1000, "size": [45.2, 26.2, 37.7],
       "spec": "https://www.lidl.es/p/silvercrest-microondas-con-funcion-grill-smw-800-g1-aprox-20-l/p100405346",
       "image": "https://www.lidl.es/assets/gcpae3ee2a86ae54fe4bf3e830d8372647c.jpg",
-      "offer": {"price": 64.99, "store": "Lidl", "date": "2026-11-20", "condition": "Envío no incluido; importe según pedido", "url": "https://www.lidl.es/p/silvercrest-microondas-con-funcion-grill-smw-800-g1-aprox-20-l/p100405346"}
+      "offer": {"price": 64.99, "store": "Lidl", "date": "2026-11-20", "condition": "Delivery not included; amount depends on the order", "url": "https://www.lidl.es/p/silvercrest-microondas-con-funcion-grill-smw-800-g1-aprox-20-l/p100405346"}
     },
     {
       "id": "carrefour-hmo20ldm-25", "brand": "Carrefour Home", "model": "HMO20LDM-25", "kind": "solo", "litres": 20, "watts": 800, "plate": 25.5,
       "spec": "https://www.carrefour.es/microondas-carrefour-home-hmo20ldm-25-800-w-20-l-5-niveles-de-potencia-negro/VC4A-30275463/p",
       "image": "https://static.carrefour.es/hd_510x_/crs/cdn_static/catalog/hd/573928_00_1.jpg",
-      "offer": {"price": 69, "shipping": 0, "store": "Carrefour", "date": "2026-11-20", "condition": "Exclusivo online hasta el 20 de noviembre", "url": "https://www.carrefour.es/microondas-carrefour-home-hmo20ldm-25-800-w-20-l-5-niveles-de-potencia-negro/VC4A-30275463/p"}
+      "offer": {"price": 69, "shipping": 0, "store": "Carrefour", "date": "2026-11-20", "condition": "Online only until 20 November", "url": "https://www.carrefour.es/microondas-carrefour-home-hmo20ldm-25-800-w-20-l-5-niveles-de-potencia-negro/VC4A-30275463/p"}
     },
     {
       "id": "carrefour-hmo25dm", "brand": "Carrefour Home", "model": "HMO25DM", "kind": "solo", "litres": 25, "watts": 800,
       "spec": "https://www.carrefour.es/microondas-carrefour-home-hmo25dm-25-l-800-w-5-niveles-de-potencia-negro/VC4A-34457909/p",
-      "offer": {"price": 69.90, "store": "Carrefour", "date": "2026-11-20", "condition": "Precio del catálogo; recogida gratis según tienda", "url": "https://www.carrefour.es/electrodomesticos/microondas-carrefour-home/F-15fgZ12ec/c"}
+      "offer": {"price": 69.90, "store": "Carrefour", "date": "2026-11-20", "condition": "Catalogue price; free collection depending on the shop", "url": "https://www.carrefour.es/electrodomesticos/microondas-carrefour-home/F-15fgZ12ec/c"}
     },
     {
       "id": "carrefour-hmo23mm-26", "brand": "Carrefour Home", "model": "HMO23MM-26", "kind": "solo", "litres": 23, "watts": 800,
       "spec": "https://www.carrefour.es/microondas-carrefour-home-hmo23mm-26-23-l-800-w-5-niveles-de-potencia-negro/VC4A-34457910/p",
-      "offer": {"price": 80, "store": "Carrefour", "date": "2026-11-20", "condition": "Precio del catálogo; recogida gratis según tienda", "url": "https://www.carrefour.es/electrodomesticos/microondas-carrefour-home/F-15fgZ12ec/c"}
+      "offer": {"price": 80, "store": "Carrefour", "date": "2026-11-20", "condition": "Catalogue price; free collection depending on the shop", "url": "https://www.carrefour.es/electrodomesticos/microondas-carrefour-home/F-15fgZ12ec/c"}
     },
     {
       "id": "carrefour-hwod23lw25", "brand": "Carrefour Home", "model": "HWOD23LW25", "kind": "solo", "litres": 23, "watts": 800,
       "spec": "https://www.carrefour.es/microondas-carrefour-home-hwod23lw25-800-w-23-l-5-niveles-de-potencia-negro/VC4A-30275459/p",
-      "offer": {"price": 80, "store": "Carrefour", "date": "2026-11-20", "condition": "Precio del catálogo; recogida gratis según tienda", "url": "https://www.carrefour.es/electrodomesticos/microondas-carrefour-home/F-15fgZ12ec/c"}
+      "offer": {"price": 80, "store": "Carrefour", "date": "2026-11-20", "condition": "Catalogue price; free collection depending on the shop", "url": "https://www.carrefour.es/electrodomesticos/microondas-carrefour-home/F-15fgZ12ec/c"}
     },
     {
       "id": "cecotec-6010", "brand": "Cecotec", "model": "ProClean 6010", "kind": "solo", "litres": 23, "watts": 800,
       "spec": "https://cecotec.es/es/microondas-de-sobremesa/proclean-6010-inox", "asin": "B07KJF1F3G",
       "image": "https://media.cecotec.cloud/01536/proclean-6010-inox_5a8qwu_1.png:md",
-      "offer": {"price": 69.90, "shipping": 0, "store": "Cecotec", "date": "2026-11-20", "condition": "Península y Canarias; promoción hasta el 30 de noviembre", "url": "https://cecotec.es/es/microondas-de-sobremesa/proclean-6010-inox"}
+      "offer": {"price": 69.90, "shipping": 0, "store": "Cecotec", "date": "2026-11-20", "condition": "Mainland Spain and the Canary Islands; promotion until 30 November", "url": "https://cecotec.es/es/microondas-de-sobremesa/proclean-6010-inox"}
     },
     {
       "id": "cecotec-6110", "brand": "Cecotec", "model": "ProClean 6110", "kind": "grill", "litres": 23, "watts": 800, "grill": 1000, "size": [48.2, 28.2, 34.65], "plate": 27,
@@ -226,12 +226,12 @@ main{max-width:1230px;margin:auto;padding:25px 28px 42px}a{color:var(--green);te
     {
       "id": "edesa-emf2010gmw", "brand": "Edesa", "model": "EMF 2010 G MW", "kind": "grill", "litres": 20, "watts": 800, "grill": 1000,
       "spec": "https://www.lacasadelelectrodomestico.com/Articulo~x~Microondas-edesa-emf2010gmw~IDArticulo~203275.html",
-      "offer": {"price": 80, "shipping": 0, "store": "La Casa del Electrodoméstico", "date": "2026-11-20", "condition": "Envío a Península", "url": "https://www.lacasadelelectrodomestico.com/Articulo~x~Microondas-edesa-emf2010gmw~IDArticulo~203275.html"}
+      "offer": {"price": 80, "shipping": 0, "store": "La Casa del Electrodoméstico", "date": "2026-11-20", "condition": "Delivery to mainland Spain", "url": "https://www.lacasadelelectrodomestico.com/Articulo~x~Microondas-edesa-emf2010gmw~IDArticulo~203275.html"}
     },
     {
       "id": "sharp-yc-ms01e-c", "brand": "Sharp", "model": "YC-MS01E-C", "kind": "solo", "litres": 20, "watts": 800,
       "spec": "https://www.sihogar.com/es/microondas-hasta-20-litros-gangas/92620-sharp-yc-ms01e-c-microondas-analogico-800w-20l-blanco-4974019151892.html",
-      "offer": {"price": 85.37, "store": "Sihogar", "date": "2026-11-20", "condition": "Envío no incluido", "url": "https://www.sihogar.com/es/microondas-hasta-20-litros-gangas/92620-sharp-yc-ms01e-c-microondas-analogico-800w-20l-blanco-4974019151892.html"}
+      "offer": {"price": 85.37, "store": "Sihogar", "date": "2026-11-20", "condition": "Delivery not included", "url": "https://www.sihogar.com/es/microondas-hasta-20-litros-gangas/92620-sharp-yc-ms01e-c-microondas-analogico-800w-20l-blanco-4974019151892.html"}
     },
     {
       "id": "hisense-h23mobsd1h", "brand": "Hisense", "model": "H23MOBSD1H", "kind": "solo", "litres": 23, "watts": 800, "size": [48, 29.5, 33.7], "plate": 28.5,
@@ -279,10 +279,10 @@ main{max-width:1230px;margin:auto;padding:25px 28px 42px}a{color:var(--green);te
       "id": "candy-cmxg22ds-st", "brand": "Candy", "model": "CMXG22DS/ST", "kind": "grill", "litres": 22, "watts": 800, "grill": 1000, "size": [46.1, 29, 36.5], "plate": 25.5,
       "spec": "https://www.elcorteingles.es/electrodomesticos/A38907964-8059019018713-pr-microondas-candy-22-litros-y-grill-cmxg22ds-st-silver", "asin": "B08HR24YV1",
       "image": "https://static.chollometro.com/threads/raw/khpWx/2075089_1/re/768x768/qt/60/2075089_1.jpg",
-      "weekly": [{"price": 66.99, "store": "Amazon.es", "date": "2026-11-18", "condition": "Total con IVA y envío pendiente de confirmar", "url": "https://www.chollometro.com/ofertas/candy-x-range-cmxg22dsst-microondas-con-grill-22l-1250w-5-niveles-digital-40-programas-bloqueo-plato-255cm-grill-rack-2075089"}]
+      "weekly": [{"price": 66.99, "store": "Amazon.es", "date": "2026-11-18", "condition": "Total with VAT and delivery still to be confirmed", "url": "https://www.chollometro.com/ofertas/candy-x-range-cmxg22dsst-microondas-con-grill-22l-1250w-5-niveles-digital-40-programas-bloqueo-plato-255cm-grill-rack-2075089"}]
     },
     {
-      "id": "candy-wave-300", "brand": "Candy", "model": "Wave 300 (blanco)", "kind": "grill", "litres": 20, "watts": 700, "grill": 1000,
+      "id": "candy-wave-300", "brand": "Candy", "model": "Wave 300 (white)", "kind": "grill", "litres": 20, "watts": 700, "grill": 1000,
       "spec": "https://www.amazon.es/dp/B0H39KWGCT", "asin": "B0H39KWGCT",
       "image": "https://static.chollometro.com/threads/raw/Quik5/2074402_1/re/768x768/qt/60/2074402_1.jpg",
       "weekly": [{"price": 69, "store": "Amazon.es", "date": "2026-11-17", "url": "https://www.chollometro.com/ofertas/candy-microondas-con-grill-20-l-blanco-wave-300-5-niveles-de-potencia-potencia-700wgrill-1000w-2074402"}]
@@ -297,10 +297,10 @@ main{max-width:1230px;margin:auto;padding:25px 28px 42px}a{color:var(--green);te
       "id": "lg-mg7z2593b", "brand": "LG", "model": "MG7Z2593B", "kind": "grill", "builtIn": true, "litres": 25, "watts": 900,
       "spec": "https://www.mediamarkt.es/es/product/_microondas-con-grill-integrable-lg-mg7z2593b-900-w-8-niveles-25-l-cristal-negro-1601362.html",
       "image": "https://static.chollometro.com/threads/raw/kUVbD/2078001_1/re/768x768/qt/60/2078001_1.jpg",
-      "weekly": [{"price": 189.26, "store": "MediaMarkt", "date": "2026-11-19", "condition": "Promoción Días sin IVA", "url": "https://www.chollometro.com/ofertas/microondas-con-grill-integrable-lg-mg7z2593b-900-w-8-niveles-25-l-cristal-negro-2078001"}]
+      "weekly": [{"price": 189.26, "store": "MediaMarkt", "date": "2026-11-19", "condition": "Días sin IVA (VAT-free days) promotion", "url": "https://www.chollometro.com/ofertas/microondas-con-grill-integrable-lg-mg7z2593b-900-w-8-niveles-25-l-cristal-negro-2078001"}]
     },
     {
-      "id": "nostalgia-retro", "brand": "Nostalgia", "model": "Retro 25 L (negro)", "kind": "solo", "litres": 25, "watts": 800,
+      "id": "nostalgia-retro", "brand": "Nostalgia", "model": "Retro 25 L (black)", "kind": "solo", "litres": 25, "watts": 800,
       "spec": "https://www.amazon.es/dp/B09TL4WPSL", "asin": "B09TL4WPSL",
       "image": "https://static.chollometro.com/threads/raw/QSzJj/2071796_1/re/768x768/qt/60/2071796_1.jpg",
       "weekly": [{"price": 57.87, "store": "Amazon.es", "date": "2026-11-16", "url": "https://www.chollometro.com/ofertas/nostalgia-microondas-retro-de-encimera-gran-potencia-de-800-vatios-25-litros-2071796"}]
@@ -375,49 +375,49 @@ const byModel = new Map(models.map(model => [model.id, model]));
 const recommendation = new Map(recommendations.map(([id, summary], index) => [id, {position:index + 1, summary}]));
 const selected = new Set();
 const filters = byId('filters');
-const kinds = {solo:'Sin grill', grill:'Con grill', oven:'Con horno'};
+const kinds = {solo:'No grill', grill:'With grill', oven:'With oven'};
 const collator = new Intl.Collator('es', {numeric:true});
-const number = new Intl.NumberFormat('es-ES');
-const euro = new Intl.NumberFormat('es-ES', {style:'currency', currency:'EUR'});
-const date = new Intl.DateTimeFormat('es-ES', {dateStyle:'medium', timeZone:'UTC'});
+const number = new Intl.NumberFormat('en-GB');
+const euro = new Intl.NumberFormat('en-GB', {style:'currency', currency:'EUR'});
+const date = new Intl.DateTimeFormat('en-GB', {dateStyle:'medium', timeZone:'UTC'});
 const formatDate = value => date.format(new Date(value));
 const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const normal = value => value.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
 const name = model => `${model.brand} ${model.model}`;
 const link = (url, label) => `<a href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(label)}</a>`;
 const amazon = model => model.asin ? `https://www.amazon.es/dp/${encodeURIComponent(model.asin)}` : `https://www.amazon.es/s?k=${encodeURIComponent(name(model))}`;
-const install = model => model.builtIn ? 'Integrable' : 'Sobremesa';
+const install = model => model.builtIn ? 'Built-in' : 'Countertop';
 const type = model => model.builtIn ? `${kinds[model.kind]} · ${install(model)}` : kinds[model.kind];
-const units = (value, unit) => value == null ? 'No consta' : `${number.format(value)} ${unit}`;
-const dims = model => model.size ? `${model.size.map(value => number.format(value)).join(' × ')} cm` : 'No consta';
-const deal = model => model.deal ? `<span class="historical">Chollo anterior: ${link(model.deal.url, euro.format(model.deal.price))} · ${escapeHTML(model.deal.store)} · ${formatDate(model.deal.date)}</span>` : '';
+const units = (value, unit) => value == null ? 'Not stated' : `${number.format(value)} ${unit}`;
+const dims = model => model.size ? `${model.size.map(value => number.format(value)).join(' × ')} cm` : 'Not stated';
+const deal = model => model.deal ? `<span class="historical">Earlier deal: ${link(model.deal.url, euro.format(model.deal.price))} · ${escapeHTML(model.deal.store)} · ${formatDate(model.deal.date)}</span>` : '';
 const costWithShipping = item => Math.round((item.price + (item.shipping ?? 0)) * 100) / 100;
 const storeOffers = model => model.offers ?? (model.offer ? [model.offer] : []);
 const priceLine = item => {
-  const shipping = item.shipping == null ? '' : item.shipping === 0 ? 'Envío gratis' : `+ ${euro.format(item.shipping)} envío`;
+  const shipping = item.shipping == null ? '' : item.shipping === 0 ? 'Free delivery' : `+ ${euro.format(item.shipping)} delivery`;
   const details = [item.date && formatDate(item.date), shipping, item.condition].filter(Boolean).join(' · ');
   return `<div class="price-line"><a class="offer-link" href="${escapeHTML(item.url)}" target="_blank" rel="noopener noreferrer"><strong class="price">${euro.format(item.price)}</strong> <span>${escapeHTML(item.store)}</span></a>${details ? `<small>${escapeHTML(details)}</small>` : ''}</div>`;
 };
 const priceList = (items, title) => items?.length ? `<div class="weekly-prices"><span class="weekly-title">${title}</span>${items.map(priceLine).join('')}</div>` : '';
-const offer = model => priceList(storeOffers(model), 'Precios de tienda') || '<span class="muted">Sin precio de tienda</span>';
-const weeklyPrices = model => priceList(model.weekly, 'Chollos de la semana');
+const offer = model => priceList(storeOffers(model), 'Shop prices') || '<span class="muted">No shop price</span>';
+const weeklyPrices = model => priceList(model.weekly, 'Deals of the week');
 const prices = model => `${storeOffers(model).length || !model.weekly?.length ? offer(model) : ''}${weeklyPrices(model)}${deal(model)}`;
-const links = model => `<div class="links">${model.spec === amazon(model) ? '' : link(model.spec, 'Ficha del producto')}${link(amazon(model), model.asin ? 'Amazon.es' : 'Buscar en Amazon')}</div>`;
-const pick = model => `<label class="pick"><input type="checkbox" data-model="${escapeHTML(model.id)}" aria-label="Comparar ${escapeHTML(name(model))}">Comparar</label>`;
+const links = model => `<div class="links">${model.spec === amazon(model) ? '' : link(model.spec, 'Product page')}${link(amazon(model), model.asin ? 'Amazon.es' : 'Search on Amazon')}</div>`;
+const pick = model => `<label class="pick"><input type="checkbox" data-model="${escapeHTML(model.id)}" aria-label="Compare ${escapeHTML(name(model))}">Compare</label>`;
 const image = model => `<div class="photo"><span class="icon microwave" aria-hidden="true"${model.image ? ' hidden' : ''}></span>${model.image ? `<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${escapeHTML(model.image)}" alt="${escapeHTML(name(model))}">` : ''}</div>`;
 const metric = (label, value) => `<div><dt>${label}</dt><dd>${value}</dd></div>`;
 const summary = model => escapeHTML(recommendation.get(model.id)?.summary ?? '');
 const label = (model, position) => `${position ? `${position}. ` : ''}${escapeHTML(name(model))}`;
-const card = (model, position) => `<article class="product"><div class="product-top"><span class="kind">${type(model)}</span>${pick(model)}</div>${image(model)}<div class="product-body"><h3>${label(model, position)}</h3><p class="note quick">${summary(model)}</p><dl class="facts">${metric('Capacidad', units(model.litres, 'l'))}${metric('Microondas', units(model.watts, 'W'))}${metric('Fondo', units(model.size?.[2], 'cm'))}</dl><div class="offers">${prices(model)}</div>${links(model)}</div></article>`;
-const row = (model, position) => `<tr><td>${pick(model)}</td><th scope="row">${label(model, position)}<p class="note quick">${summary(model)}</p></th><td>${type(model)}</td><td>${units(model.litres, 'l')}</td><td>${units(model.watts, 'W')}</td><td>${units(model.size?.[2], 'cm')}</td><td>${prices(model)}</td><td>${links(model)}</td></tr>`;
+const card = (model, position) => `<article class="product"><div class="product-top"><span class="kind">${type(model)}</span>${pick(model)}</div>${image(model)}<div class="product-body"><h3>${label(model, position)}</h3><p class="note quick">${summary(model)}</p><dl class="facts">${metric('Capacity', units(model.litres, 'L'))}${metric('Microwave', units(model.watts, 'W'))}${metric('Depth', units(model.size?.[2], 'cm'))}</dl><div class="offers">${prices(model)}</div>${links(model)}</div></article>`;
+const row = (model, position) => `<tr><td>${pick(model)}</td><th scope="row">${label(model, position)}<p class="note quick">${summary(model)}</p></th><td>${type(model)}</td><td>${units(model.litres, 'L')}</td><td>${units(model.watts, 'W')}</td><td>${units(model.size?.[2], 'cm')}</td><td>${prices(model)}</td><td>${links(model)}</td></tr>`;
 const compareRows = [
-  ['Precio de tienda', offer], ['Chollos de la semana', model => weeklyPrices(model) || 'No consta'],
-  ['Chollo anterior', model => deal(model) || 'No consta'],
-  ['Tipo', model => kinds[model.kind]], ['Instalación', install],
-  ['Capacidad', model => units(model.litres, 'l')], ['Potencia de microondas', model => units(model.watts, 'W')],
-  ['Potencia de grill', model => model.kind === 'solo' ? 'Sin grill' : units(model.grill, 'W')],
-  ['Ancho × alto × fondo', dims], ['Plato', model => model.flat ? 'Sin plato giratorio' : units(model.plate, 'cm')],
-  ['Uso recomendado', model => summary(model) || 'No consta'], ['Enlaces', links]
+  ['Shop price', offer], ['Deals of the week', model => weeklyPrices(model) || 'Not stated'],
+  ['Earlier deal', model => deal(model) || 'Not stated'],
+  ['Type', model => kinds[model.kind]], ['Installation', install],
+  ['Capacity', model => units(model.litres, 'L')], ['Microwave power', model => units(model.watts, 'W')],
+  ['Grill power', model => model.kind === 'solo' ? 'No grill' : units(model.grill, 'W')],
+  ['Width × height × depth', dims], ['Plate', model => model.flat ? 'No turntable' : units(model.plate, 'cm')],
+  ['Recommended use', model => summary(model) || 'Not stated'], ['Links', links]
 ];
 const compactView = matchMedia('(max-width:590px)');
 const moreFilters = byId('more-filters');
@@ -425,7 +425,7 @@ let tableView = false;
 
 function renderSelection() {
   const picked = [...selected].map(id => byModel.get(id));
-  byId('picked').textContent = `${picked.length} de 3 ${picked.length === 1 ? 'seleccionado' : 'seleccionados'}`;
+  byId('picked').textContent = `${picked.length} of 3 selected`;
   byId('comparebar').hidden = !picked.length;
   document.querySelectorAll('input[data-model]').forEach(input => {
     input.checked = selected.has(input.dataset.model);
@@ -437,7 +437,7 @@ function openComparison() {
   const picked = [...selected].map(id => byModel.get(id));
   const table = byId('compare-table');
   table.style.setProperty('--columns', picked.length);
-  table.innerHTML = `<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Característica</th>${picked.map(model => `<th scope="col" role="columnheader">${escapeHTML(name(model))}</th>`).join('')}</tr></thead><tbody role="rowgroup">${compareRows.map(([label, cell]) => `<tr role="row"><th scope="row" role="rowheader">${label}</th>${picked.map(model => `<td role="cell">${cell(model)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  table.innerHTML = `<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Feature</th>${picked.map(model => `<th scope="col" role="columnheader">${escapeHTML(name(model))}</th>`).join('')}</tr></thead><tbody role="rowgroup">${compareRows.map(([label, cell]) => `<tr role="row"><th scope="row" role="rowheader">${label}</th>${picked.map(model => `<td role="cell">${cell(model)}</td>`).join('')}</tr>`).join('')}</tbody>`;
   byId('comparison').showModal();
   table.parentElement.scrollTop = 0;
 }
@@ -463,7 +463,7 @@ function render() {
   const sorter = sorters[order];
   available.sort((left, right) => sorter(left, right) || price(left, right) || collator.compare(name(left), name(right)));
   const dealCount = available.reduce((total, model) => total + (model.weekly?.length ?? 0), 0);
-  byId('count').textContent = `${available.length} de ${catalog.length} modelos${form.source === 'weekly' ? ` · ${dealCount} ${dealCount === 1 ? 'chollo' : 'chollos'}` : ''}`;
+  byId('count').textContent = `${available.length} of ${catalog.length} models${form.source === 'weekly' ? ` · ${dealCount} ${dealCount === 1 ? 'deal' : 'deals'}` : ''}`;
   byId('empty').hidden = available.length !== 0;
   byId('cards').hidden = tableView || !available.length;
   byId('catalog-table').hidden = !tableView || !available.length;
@@ -503,8 +503,8 @@ byId('cards').addEventListener('error', event => {
   event.target.previousElementSibling.hidden = false;
   event.target.remove();
 }, true);
-byId('snapshot').textContent = `Chollos: ${date.formatRange(new Date(week.from), new Date(week.to))}`;
-byId('snapshot').title = `Consulta: ${formatDate(checked)}`;
+byId('snapshot').textContent = `Deals: ${date.formatRange(new Date(week.from), new Date(week.to))}`;
+byId('snapshot').title = `Checked: ${formatDate(checked)}`;
 render();
 </script>
 </body>

@@ -34,7 +34,7 @@ const STORE_NAMES = [
 ];
 function storeName(s, u) {
   let host = "";
-  try { host = new URL(u).hostname; } catch { return s || "Tienda"; }
+  try { host = new URL(u).hostname; } catch { return s || "Shop"; }
   for (const [re, name] of STORE_NAMES) { const m = host.match(re); if (m) return typeof name === "function" ? name(m) : name; }
   return s || host.replace(/^www\./, "");
 }

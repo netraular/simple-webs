@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Salario mínimo nacional y distribución del salario bruto anual en Europa, con datos de Eurostat y ONS.">
-  <title>Salarios en Europa</title>
+  <meta name="description" content="National minimum wage and distribution of gross annual salaries in Europe, with data from Eurostat and the ONS.">
+  <title>Salaries in Europe</title>
   <link rel="icon" href="../favicon.ico">
   <style>
     :root {
@@ -150,178 +150,178 @@
 <body>
   <header class="masthead">
     <div class="wrap">
-      <a class="back" href="../index.html">&larr; Todas las webs</a>
-      <h1>Salarios en Europa</h1>
-      <p class="subtitle">Mínimo nacional y distribución del salario bruto anual.</p>
+      <a class="back" href="../index.html">&larr; All sites</a>
+      <h1>Salaries in Europe</h1>
+      <p class="subtitle">National minimum and distribution of gross annual salaries.</p>
     </div>
   </header>
 
-  <noscript><p class="wrap">Activa JavaScript para consultar las tablas salariales.</p></noscript>
-  <p class="wrap" id="load-error" hidden>No se han podido cargar los datos salariales.</p>
+  <noscript><p class="wrap">Enable JavaScript to view the salary tables.</p></noscript>
+  <p class="wrap" id="load-error" hidden>The salary data could not be loaded.</p>
   <main class="wrap layout" id="dashboard" hidden>
     <section class="map-section" id="map-section" aria-labelledby="map-title" hidden>
       <div class="section-heading">
-        <h2 id="map-title">Mapa salarial de Europa</h2>
+        <h2 id="map-title">Salary map of Europe</h2>
         <span class="period" id="map-period"></span>
       </div>
       <div class="map-layout">
         <div class="map-pickers">
           <div class="control">
-            <label for="map-metric">Indicador</label>
+            <label for="map-metric">Indicator</label>
             <select id="map-metric">
-              <optgroup label="Salario bruto">
-                <option value="monthly">Mínimo mensual</option>
-                <option value="annual">Mínimo anual equivalente</option>
-                <option value="median">Mediana anual</option>
+              <optgroup label="Gross salary">
+                <option value="monthly">Monthly minimum</option>
+                <option value="annual">Annual equivalent minimum</option>
+                <option value="median">Annual median</option>
               </optgroup>
-              <optgroup label="Coste de vida">
-                <option value="priceIndex">Nivel de precios (UE = 100)</option>
-                <option value="adjustedMedian">Mediana ajustada por precios</option>
+              <optgroup label="Cost of living">
+                <option value="priceIndex">Price level (EU = 100)</option>
+                <option value="adjustedMedian">Price-adjusted median</option>
               </optgroup>
-              <optgroup id="map-brackets" label="Porcentaje por tramo anual"></optgroup>
+              <optgroup id="map-brackets" label="Percentage by annual band"></optgroup>
             </select>
           </div>
           <div class="control">
-            <label for="map-country">País</label>
+            <label for="map-country">Country</label>
             <select id="map-country"></select>
           </div>
         </div>
         <div class="map-art" id="map-art"></div>
         <div class="map-controls">
           <div class="map-reading" aria-live="polite"><span id="map-name"></span><strong id="map-value"></strong></div>
-          <a class="map-detail" href="#distribution">Ver distribución salarial</a>
+          <a class="map-detail" href="#distribution">View salary distribution</a>
           <div class="map-legend">
             <div class="map-scale" id="map-scale" aria-hidden="true"></div>
-            <div class="map-limits"><span id="map-min"></span><span id="map-benchmark" hidden>UE 100</span><span id="map-max"></span></div>
+            <div class="map-limits"><span id="map-min"></span><span id="map-benchmark" hidden>EU 100</span><span id="map-max"></span></div>
           </div>
           <div class="map-keys map-legend">
-            <span class="map-key"><i aria-hidden="true"></i>Sin dato</span>
-            <span class="map-key" id="map-no-minimum"><i aria-hidden="true"></i>Sin mínimo nacional</span>
+            <span class="map-key"><i aria-hidden="true"></i>No data</span>
+            <span class="map-key" id="map-no-minimum"><i aria-hidden="true"></i>No national minimum</span>
           </div>
         </div>
       </div>
     </section>
     <section aria-labelledby="minimum-title">
       <div class="section-heading">
-        <h2 id="minimum-title">Salario mínimo nacional</h2>
+        <h2 id="minimum-title">National minimum wage</h2>
         <time class="period" id="minimum-date"></time>
       </div>
       <div class="controls">
         <div class="control grow">
-          <label for="search">Buscar país</label>
-          <input id="search" type="search" placeholder="Ej. España" autocomplete="off">
+          <label for="search">Search for a country</label>
+          <input id="search" type="search" placeholder="e.g. Spain" autocomplete="off">
         </div>
         <div class="control">
-          <label for="order">Orden</label>
+          <label for="order">Sort by</label>
           <select id="order">
-            <option value="high">Mayor mínimo</option>
-            <option value="low">Menor mínimo</option>
-            <option value="name">Nombre A–Z</option>
+            <option value="high">Highest minimum</option>
+            <option value="low">Lowest minimum</option>
+            <option value="name">Name A–Z</option>
           </select>
         </div>
         <div class="control">
-          <span class="control-label" id="unit-label">Importe bruto</span>
+          <span class="control-label" id="unit-label">Gross amount</span>
           <div class="units" role="group" aria-labelledby="unit-label">
-            <button type="button" data-unit="month" aria-pressed="true">Mensual</button>
-            <button type="button" data-unit="year" aria-pressed="false">Anual</button>
+            <button type="button" data-unit="month" aria-pressed="true">Monthly</button>
+            <button type="button" data-unit="year" aria-pressed="false">Annual</button>
           </div>
         </div>
       </div>
       <p class="matches" id="matches" role="status"></p>
       <div class="table-scroll" role="region" aria-labelledby="minimum-title" tabindex="0">
         <table>
-          <thead><tr><th scope="col">País</th><th scope="col" id="minimum-column">Bruto al mes</th></tr></thead>
+          <thead><tr><th scope="col">Country</th><th scope="col" id="minimum-column">Gross per month</th></tr></thead>
           <tbody id="minimum-rows"></tbody>
         </table>
-        <p class="empty" id="no-matches" hidden>No hay países que coincidan.</p>
+        <p class="empty" id="no-matches" hidden>No matching countries.</p>
       </div>
     </section>
 
     <section class="distribution" id="distribution" aria-labelledby="distribution-title">
       <div class="section-heading">
-        <h2 id="distribution-title" tabindex="-1">Distribución salarial</h2>
-        <div class="distribution-links"><time class="period" id="distribution-year"></time><a href="#comparison">Comparar países</a></div>
+        <h2 id="distribution-title" tabindex="-1">Salary distribution</h2>
+        <div class="distribution-links"><time class="period" id="distribution-year"></time><a href="#comparison">Compare countries</a></div>
       </div>
       <div class="control country-control">
-        <label for="country">País</label>
+        <label for="country">Country</label>
         <select id="country"></select>
       </div>
       <div class="metrics">
-        <div class="metric"><span>Mínimo bruto al mes</span><strong id="country-minimum"></strong></div>
-        <div class="metric"><span>Mediana bruta al año</span><strong id="country-median"></strong></div>
+        <div class="metric"><span>Gross minimum per month</span><strong id="country-minimum"></strong></div>
+        <div class="metric"><span>Gross median per year</span><strong id="country-median"></strong></div>
         <div class="metric"><span id="country-price-label"></span><strong id="country-prices"></strong></div>
-        <div class="metric"><span>Mediana ajustada por precios</span><strong id="country-adjusted"></strong></div>
+        <div class="metric"><span>Price-adjusted median</span><strong id="country-adjusted"></strong></div>
       </div>
       <p class="distribution-note" id="distribution-note"></p>
       <div class="salary-lookup" id="salary-lookup" hidden>
         <div class="control">
-          <label for="salary-amount">Consultar salario bruto anual (€)</label>
+          <label for="salary-amount">Look up a gross annual salary (€)</label>
           <input id="salary-amount" type="number" min="0" step="any" inputmode="decimal" value="40000">
         </div>
         <div class="salary-result" role="status">
-          <p>Percentil estimado: <strong id="salary-percentile"></strong></p>
+          <p>Estimated percentile: <strong id="salary-percentile"></strong></p>
           <p id="salary-below"></p>
           <p id="salary-share"></p>
         </div>
       </div>
       <div class="chart" id="chart">
         <div class="chart-mode">
-          <div class="units" role="group" aria-label="Vista de la distribución">
-            <button type="button" data-chart-mode="bracket" aria-pressed="true">Por tramo</button>
-            <button type="button" data-chart-mode="cumulative" aria-pressed="false">Acumulado</button>
+          <div class="units" role="group" aria-label="Distribution view">
+            <button type="button" data-chart-mode="bracket" aria-pressed="true">By band</button>
+            <button type="button" data-chart-mode="cumulative" aria-pressed="false">Cumulative</button>
           </div>
         </div>
-        <div class="chart-axis" aria-hidden="true"><div class="ticks"><span>0 %</span><span>50 %</span><span>100 %</span></div></div>
-        <ol class="chart-rows" id="chart-rows" aria-label="Porcentaje por tramo de salario bruto anual en euros"></ol>
+        <div class="chart-axis" aria-hidden="true"><div class="ticks"><span>0%</span><span>50%</span><span>100%</span></div></div>
+        <ol class="chart-rows" id="chart-rows" aria-label="Percentage by gross annual salary band in euros"></ol>
       </div>
-      <p class="no-series" id="no-series" hidden>No hay una distribución comparable para este país en las fuentes utilizadas.</p>
+      <p class="no-series" id="no-series" hidden>No comparable distribution is available for this country in the sources used.</p>
     </section>
 
     <section class="comparison" id="comparison" aria-labelledby="comparison-title">
       <div class="section-heading">
-        <h2 id="comparison-title">Comparar países</h2>
+        <h2 id="comparison-title">Compare countries</h2>
         <span class="period" id="comparison-period"></span>
       </div>
       <div class="controls">
         <div class="control grow">
-          <label for="comparison-search">Buscar país</label>
-          <input id="comparison-search" type="search" placeholder="Ej. España" autocomplete="off">
+          <label for="comparison-search">Search for a country</label>
+          <input id="comparison-search" type="search" placeholder="e.g. Spain" autocomplete="off">
         </div>
         <div class="control">
-          <label for="comparison-mode">Vista</label>
+          <label for="comparison-mode">View</label>
           <select id="comparison-mode">
-            <option value="bracket">Por tramo</option>
-            <option value="cumulative">Acumulado</option>
+            <option value="bracket">By band</option>
+            <option value="cumulative">Cumulative</option>
           </select>
         </div>
         <div class="control">
-          <label for="comparison-salary">Sueldo de referencia (€)</label>
+          <label for="comparison-salary">Reference salary (€)</label>
           <input id="comparison-salary" type="number" min="0" step="any" inputmode="decimal">
         </div>
-        <label class="comparison-toggle"><input id="comparison-only" type="checkbox"> Solo marcados</label>
+        <label class="comparison-toggle"><input id="comparison-only" type="checkbox"> Selected only</label>
       </div>
       <p class="matches" id="comparison-count" role="status"></p>
       <div class="table-scroll comparison-scroll" role="region" aria-labelledby="comparison-title" tabindex="0">
-        <table class="comparison-table" aria-label="Salario bruto anual y nivel de precios por país">
+        <table class="comparison-table" aria-label="Gross annual salary and price level by country">
           <thead><tr id="comparison-head"></tr></thead>
           <tbody id="comparison-rows"></tbody>
         </table>
         <p class="empty" id="comparison-empty" hidden></p>
       </div>
-      <p class="comparison-key">≈ Estimación · — Sin dato</p>
+      <p class="comparison-key">≈ Estimate · — No data</p>
     </section>
   </main>
 
   <footer class="wrap">
     <details>
-      <summary>Fuentes y método</summary>
-      <p><strong>Mínimos:</strong> <a href="https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table">Eurostat</a> reparte las pagas extra en 12 meses. El equivalente anual multiplica por 12 el importe mensual de la fecha indicada. Para el <a href="https://www.gov.uk/government/publications/the-national-minimum-wage-in-2026/the-national-minimum-wage-in-2026">Reino Unido</a>, el equivalente parte de 12,71 GBP/h (a partir de 21 años) y 37,5 h semanales, con el <a href="https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.GBP.EUR.SP00.A">cambio del BCE</a>. Sin un mínimo nacional pueden existir mínimos sectoriales o territoriales.</p>
-      <p><strong>Tramos:</strong> se refieren a salarios brutos de jornada completa en 2022, no a toda la población. La <a href="https://ec.europa.eu/eurostat/databrowser/view/earn_ses22_adeci/default/table">encuesta de Eurostat</a> cubre en general empresas con al menos 10 empleados y excluye agricultura y administración pública. Para el Reino Unido se usa la <a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/allemployeesashetable1">ASHE de la ONS</a> y el <a href="https://data.ecb.europa.eu/data/datasets/EXR/EXR.A.GBP.EUR.SP00.A">cambio medio de 2022</a>.</p>
-      <p><strong>Coste de vida:</strong> el <a href="https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table">índice de precios de Eurostat</a> compara una cesta de consumo de los hogares en 2025. Un valor de 120 significa que cuesta un 20 % más que la referencia de la UE. No es un presupuesto personal ni mide el coste de una ciudad.</p>
-      <p><strong>Poder adquisitivo:</strong> la mediana bruta de 2022 se divide por el índice de precios de 2022 y se multiplica por 100. El resultado se expresa en estándares de poder adquisitivo (EPA), no en euros, y no descuenta impuestos.</p>
-      <p><strong>Estimación:</strong> el percentil de un sueldo estima la proporción que cobra menos. El porcentaje por tramo no indica cuántas personas cobran exactamente ese importe. Entre los percentiles publicados se interpola linealmente. Por debajo de P10 y por encima de P90 se extrapola desde los dos cortes más cercanos, con menor precisión. Los porcentajes por tramo pueden no sumar 100 % debido al redondeo.</p>
-      <p><strong>Comparación:</strong> la columna «Por debajo de la referencia» muestra el percentil estimado del sueldo introducido para cada país.</p>
-      <p><strong>Mapa:</strong> fronteras de <a href="https://www.naturalearthdata.com/">Natural Earth</a>.</p>
+      <summary>Sources and method</summary>
+      <p><strong>Minimum wages:</strong> <a href="https://ec.europa.eu/eurostat/databrowser/view/earn_mw_cur/default/table">Eurostat</a> spreads extra salary payments over 12 months. The annual equivalent multiplies the monthly amount on the date shown by 12. For the <a href="https://www.gov.uk/government/publications/the-national-minimum-wage-in-2026/the-national-minimum-wage-in-2026">United Kingdom</a>, the equivalent is based on GBP 12.71/h (from age 21) and 37.5 h per week, using the <a href="https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.GBP.EUR.SP00.A">ECB exchange rate</a>. Where there is no national minimum, sectoral or regional minimums may exist.</p>
+      <p><strong>Bands:</strong> these refer to gross full-time salaries in 2022, not to the whole population. The <a href="https://ec.europa.eu/eurostat/databrowser/view/earn_ses22_adeci/default/table">Eurostat survey</a> generally covers companies with at least 10 employees and excludes agriculture and public administration. For the United Kingdom, the sources are the <a href="https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/allemployeesashetable1">ONS ASHE</a> and the <a href="https://data.ecb.europa.eu/data/datasets/EXR/EXR.A.GBP.EUR.SP00.A">average exchange rate for 2022</a>.</p>
+      <p><strong>Cost of living:</strong> the <a href="https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table">Eurostat price index</a> compares a household consumption basket in 2025. A value of 120 means it costs 20% more than the EU reference. It is not a personal budget and does not measure the cost of a city.</p>
+      <p><strong>Purchasing power:</strong> the 2022 gross median is divided by the 2022 price index and multiplied by 100. The result is expressed in purchasing power standards (PPS), not in euros, and does not deduct taxes.</p>
+      <p><strong>Estimation:</strong> a salary's percentile estimates the proportion who earn less. The percentage by band does not show how many people earn exactly that amount. Values between published percentiles are interpolated linearly. Below P10 and above P90 they are extrapolated from the two nearest cut-off points, with less precision. Percentages by band may not add up to 100% due to rounding.</p>
+      <p><strong>Comparison:</strong> the “Below the reference” column shows the estimated percentile of the salary entered for each country.</p>
+      <p><strong>Map:</strong> borders from <a href="https://www.naturalearthdata.com/">Natural Earth</a>.</p>
     </details>
   </footer>
 
@@ -332,12 +332,12 @@
     const byId = id => document.getElementById(id);
 
     function setup({ minimumPeriod, earningsYear, priceYear = '—', countries }) {
-      const money = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0, useGrouping: 'always' });
-      const decimal = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 1 });
-      const shareNumber = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 2 });
-      const integer = new Intl.NumberFormat('es-ES', { useGrouping: 'always' });
-      const names = new Intl.DisplayNames('es', { type: 'region' });
-      const collator = new Intl.Collator('es');
+      const money = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0, useGrouping: 'always' });
+      const decimal = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 1 });
+      const shareNumber = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 2 });
+      const integer = new Intl.NumberFormat('en-GB', { useGrouping: 'always' });
+      const names = new Intl.DisplayNames('en-GB', { type: 'region' });
+      const collator = new Intl.Collator('en-GB');
       const sorted = countries.map(country => {
         const median = country.percentiles?.find(([rank]) => rank === 50)?.[1] ?? null;
         const adjustedMedian = median !== null && country.earningsPriceIndex > 0 ? median * 100 / country.earningsPriceIndex : null;
@@ -346,22 +346,22 @@
       const byCode = new Map(sorted.map(country => [country.code, country]));
       const highestMinimum = Math.max(...sorted.map(country => country.monthly ?? 0));
       const cutoffs = [-Infinity, 20000, 30000, 40000, 50000, 60000, 70000, 80000, 90000, 100000, Infinity];
-      const label = (lower, upper) => lower === -Infinity ? `Menos de ${money.format(upper)}` : upper === Infinity ? `Más de ${money.format(lower)}` : `${integer.format(lower)}–${money.format(upper)}`;
+      const label = (lower, upper) => lower === -Infinity ? `Under ${money.format(upper)}` : upper === Infinity ? `Over ${money.format(lower)}` : `${money.format(lower)}–${integer.format(upper)}`;
       const bands = {
         bracket: cutoffs.slice(1).map((upper, index) => ({ lower: cutoffs[index], upper, label: label(cutoffs[index], upper) })),
         cumulative: cutoffs.slice(1, -1).map(upper => ({ lower: -Infinity, upper, label: label(-Infinity, upper) }))
       };
-      const simplify = text => text.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase('es');
+      const simplify = text => text.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase('en-GB');
       const countryMatches = (country, query) => simplify(country.name).includes(query) || country.code.toLowerCase() === query;
-      const percent = value => `${shareNumber.format(value)} %`;
+      const percent = value => `${shareNumber.format(value)}%`;
       const shareLabel = value => `≈ ${percent(value)}`;
       const moneyLabel = value => money.format(value);
       const summaryMetrics = {
-        median: { title: 'Mediana anual', format: moneyLabel },
-        priceIndex: { title: `Precios ${priceYear} (UE = 100)`, format: value => decimal.format(value) },
-        adjustedMedian: { title: 'Mediana ajustada (EPA)', format: value => `${integer.format(Math.round(value))} EPA` }
+        median: { title: 'Annual median', format: moneyLabel },
+        priceIndex: { title: `Prices ${priceYear} (EU = 100)`, format: value => decimal.format(value) },
+        adjustedMedian: { title: 'Adjusted median (PPS)', format: value => `${integer.format(Math.round(value))} PPS` }
       };
-      const metricLabel = (country, key) => country[key] === null ? 'Sin dato' : summaryMetrics[key].format(country[key]);
+      const metricLabel = (country, key) => country[key] === null ? 'No data' : summaryMetrics[key].format(country[key]);
       const units = [...document.querySelectorAll('[data-unit]')];
       const chartModes = [...document.querySelectorAll('[data-chart-mode]')];
       const select = byId('country');
@@ -374,10 +374,10 @@
       const [minimumYear, semester] = minimumPeriod.split('-');
       const minimumDate = byId('minimum-date');
       minimumDate.dateTime = `${minimumYear}-${semester === 'S2' ? '07' : '01'}-01`;
-      minimumDate.textContent = `1 ${semester === 'S2' ? 'jul' : 'ene'} ${minimumYear}`;
+      minimumDate.textContent = `1 ${semester === 'S2' ? 'Jul' : 'Jan'} ${minimumYear}`;
       byId('distribution-year').dateTime = earningsYear;
       byId('distribution-year').textContent = earningsYear;
-      byId('country-price-label').textContent = `Nivel de precios ${priceYear} (UE = 100)`;
+      byId('country-price-label').textContent = `Price level ${priceYear} (EU = 100)`;
 
       function node(tag, text, className) {
         const element = document.createElement(tag);
@@ -387,7 +387,7 @@
       }
 
       function minimumLabel(country, multiplier = 1) {
-        if (country.monthly === null) return country.noNationalMinimum ? 'Sin mínimo nacional' : 'Sin dato';
+        if (country.monthly === null) return country.noNationalMinimum ? 'No national minimum' : 'No data';
         return `${country.code === 'GB' ? '≈ ' : ''}${money.format(country.monthly * multiplier)}`;
       }
 
@@ -403,8 +403,8 @@
         const results = sorted.filter(country => countryMatches(country, query));
         const group = country => country.monthly !== null ? 0 : country.noNationalMinimum ? 1 : 2;
         if (order !== 'name') results.sort((left, right) => group(left) - group(right) || (order === 'high' ? right.monthly - left.monthly : left.monthly - right.monthly));
-        byId('minimum-column').textContent = unit === 'month' ? 'Bruto al mes' : 'Equiv. anual bruto';
-        byId('matches').textContent = `${results.length} de ${sorted.length} países`;
+        byId('minimum-column').textContent = unit === 'month' ? 'Gross per month' : 'Gross annual equiv.';
+        byId('matches').textContent = `${results.length} of ${sorted.length} countries`;
         byId('no-matches').hidden = results.length !== 0;
         table.replaceChildren(...results.map(country => {
           const row = node('tr');
@@ -476,14 +476,14 @@
         }
         const rank = cumulative(points, salary);
         quote.textContent = `P${shareNumber.format(rank)}`;
-        below.textContent = `${shareLabel(rank)} cobra menos.`;
+        below.textContent = `${shareLabel(rank)} earn less.`;
         const band = bands.bracket.find(({ upper }) => salary < upper || (upper === 100000 && salary === upper));
-        share.textContent = `${shareLabel(distributionShare(points, band))} cobra en el tramo ${band.label.toLocaleLowerCase('es')}.`;
+        share.textContent = `${shareLabel(distributionShare(points, band))} earn in the ${band.label.toLocaleLowerCase('en-GB')} band.`;
       }
 
       function renderChart(points) {
         const chartRows = byId('chart-rows');
-        chartRows.setAttribute('aria-label', chartMode === 'cumulative' ? 'Porcentaje acumulado de salario bruto anual en euros' : 'Porcentaje por tramo de salario bruto anual en euros');
+        chartRows.setAttribute('aria-label', chartMode === 'cumulative' ? 'Cumulative percentage by gross annual salary in euros' : 'Percentage by gross annual salary band in euros');
         chartRows.replaceChildren(...(points ? bands[chartMode].map(band => chartRow(band, distributionShare(points, band))) : []));
       }
 
@@ -501,7 +501,7 @@
         byId('chart').hidden = !points;
         byId('salary-lookup').hidden = !points;
         byId('no-series').hidden = Boolean(points);
-        byId('distribution-note').textContent = points ? `Jornada completa · ${country.code === 'GB' ? 'ONS' : 'Eurostat'}` : '';
+        byId('distribution-note').textContent = points ? `Full-time · ${country.code === 'GB' ? 'ONS' : 'Eurostat'}` : '';
         renderChart(points);
         renderSalary();
       }
@@ -518,17 +518,17 @@
           title, format, read: country => country[key]
         }));
         summaryColumns.push({
-          title: 'Por debajo de la referencia', format: shareLabel,
+          title: 'Below the reference', format: shareLabel,
           read: (country, salary) => country.percentiles && Number.isFinite(salary) && salary >= 0 ? cumulative(country.percentiles, salary) : null
         });
         let sortColumn = 0;
         let sortDirection = 1;
 
-        byId('comparison-period').textContent = `${earningsYear} · Jornada completa`;
+        byId('comparison-period').textContent = `${earningsYear} · Full-time`;
         reference.value = salaryInput.value;
 
         function renderCount(visible) {
-          byId('comparison-count').textContent = `${visible.length} de ${sorted.length} países · ${visible.filter(country => country.percentiles).length} con distribución salarial · ${marked.size} marcados`;
+          byId('comparison-count').textContent = `${visible.length} of ${sorted.length} countries · ${visible.filter(country => country.percentiles).length} with salary distribution · ${marked.size} selected`;
         }
 
         function renderRows() {
@@ -567,7 +567,7 @@
             const check = node('input');
             check.type = 'checkbox';
             check.checked = marked.has(country.code);
-            check.setAttribute('aria-label', `Marcar ${country.name}`);
+            check.setAttribute('aria-label', `Select ${country.name}`);
             check.addEventListener('change', () => {
               if (check.checked) marked.add(country.code);
               else marked.delete(country.code);
@@ -584,7 +584,7 @@
             row.append(countryCell, ...values.map((value, index) => {
               if (value === null) {
                 const cell = node('td', '—', 'missing');
-                cell.setAttribute('aria-label', 'Sin dato');
+                cell.setAttribute('aria-label', 'No data');
                 return cell;
               }
               const format = summaryColumns[index]?.format ?? shareLabel;
@@ -594,12 +594,12 @@
           }));
           const empty = byId('comparison-empty');
           empty.hidden = visible.length !== 0;
-          empty.textContent = onlyMarked.checked && !marked.size ? 'No hay países marcados.' : 'No hay países que coincidan.';
+          empty.textContent = onlyMarked.checked && !marked.size ? 'No countries selected.' : 'No matching countries.';
           renderCount(visible);
         }
 
         function renderHead() {
-          const headings = ['País', ...summaryColumns.map(column => column.title), ...bands[mode.value].map(band => band.label)];
+          const headings = ['Country', ...summaryColumns.map(column => column.title), ...bands[mode.value].map(band => band.label)];
           head.replaceChildren(...headings.map((label, index) => {
             const cell = node('th');
             cell.scope = 'col';
@@ -646,7 +646,7 @@
         frame.innerHTML = markup;
         const svg = frame.querySelector('svg');
         svg.setAttribute('role', 'group');
-        svg.setAttribute('aria-label', 'Mapa interactivo de Europa');
+        svg.setAttribute('aria-label', 'Interactive map of Europe');
         const metric = byId('map-metric');
         const countrySelect = byId('map-country');
         const tones = ['#d4eee3', '#a8dcca', '#7ec7af', '#4ba98d', '#258069', '#0c5547'];
@@ -721,7 +721,7 @@
             const value = country[mode];
             return { value, text: metricLabel(country, mode) };
           }
-          if (!country.percentiles) return { value: null, text: 'Sin dato' };
+          if (!country.percentiles) return { value: null, text: 'No data' };
           const value = distributionShare(country.percentiles, bands.bracket[bracket]);
           return { value, text: shareLabel(value) };
         }

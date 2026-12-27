@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abisko · cuándo viajar para ver auroras</title>
-<meta name="description" content="Cuándo buscar auroras en Abisko durante el siguiente ciclo solar: meses y año orientativos dentro del horizonte aproximado de 2035–2036. Historia, oscuridad e incertidumbre, sin fechas confirmadas.">
+<title>Abisko · When to Travel to See the Northern Lights</title>
+<meta name="description" content="When to look for the northern lights in Abisko during the next solar cycle: indicative months and year within the approximate 2035–2036 horizon. History, darkness and uncertainty, with no confirmed dates.">
 <meta name="theme-color" content="#f5f7f6">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>🌌</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -144,113 +144,113 @@ footer p+p{margin-top:8px}
 </head>
 <body>
 <header class="cielo">
-  <img class="foto" src="data/abisko-aurora.jpg" width="1920" height="1116" alt="Cortinas de aurora verde sobre el lago y las montañas de Abisko" fetchpriority="high">
+  <img class="foto" src="data/abisko-aurora.jpg" width="1920" height="1116" alt="Curtains of green aurora over the lake and mountains of Abisko" fetchpriority="high">
   <div class="wrap">
     <div class="barra">
       <a class="marca" href="../index.html">AURORAS / ABISKO</a>
-      <span class="coordenadas">Laponia sueca<br>68,35° N · 18,83° E</span>
+      <span class="coordenadas">Swedish Lapland<br>68.35° N · 18.83° E</span>
     </div>
     <div class="hero">
-      <p class="cap">Bajo el óvalo auroral</p>
+      <p class="cap">Beneath the auroral oval</p>
       <h1>Abisko</h1>
-      <p class="intro">Cuándo viajar para buscar un cielo<br>con más actividad.</p>
+      <p class="intro">When to travel in search of a sky<br>with more activity.</p>
       <div class="recomendacion" aria-live="polite" aria-atomic="true">
-        <p class="cap" id="h-cap">El siguiente entorno de máximo solar</p>
-        <div class="big" id="h-big">Calculando el horizonte…</div>
-        <p class="sub" id="h-sub">El ciclo solar dura unos 11 años, pero no es un reloj. El siguiente máximo no equivale a una fecha garantizada de auroras intensas.</p>
+        <p class="cap" id="h-cap">The next period around solar maximum</p>
+        <div class="big" id="h-big">Calculating the horizon…</div>
+        <p class="sub" id="h-sub">The solar cycle lasts about 11 years, but it does not run like clockwork. The next maximum is not a guaranteed date for intense auroras.</p>
       </div>
       <span class="chip" id="h-chip"></span>
     </div>
-    <p class="credito">Foto: Lawrence Hislop / GRID-Arendal, vía US Embassy Sweden · <a href="https://commons.wikimedia.org/wiki/File:Northern_Lights_in_Abisko_(10739428626).jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · encuadre adaptado</p>
+    <p class="credito">Photo: Lawrence Hislop / GRID-Arendal, via US Embassy Sweden · <a href="https://commons.wikimedia.org/wiki/File:Northern_Lights_in_Abisko_(10739428626).jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · cropped to fit</p>
   </div>
 </header>
 
 <main class="wrap">
   <section class="bloque" aria-labelledby="t-viaje">
-    <div class="encabezado"><h2 id="t-viaje">Un ciclo, no una fecha exacta</h2><span class="cap">De un máximo al siguiente</span></div>
-    <div class="ventanas" id="horizonte"><p class="vacio">Comparando el máximo registrado con el próximo ciclo…</p></div>
-    <p class="nota">Los 11 años son una duración típica, no un plazo fijo desde la última gran aurora. Las tormentas fuertes pueden ocurrir alrededor del máximo y también en el descenso; el pico de auroras no tiene por qué coincidir con el de manchas solares.</p>
-    <p class="advertencia"><b>Una temporada favorable no garantiza una aurora intensa.</b> En Abisko puedes ver auroras con Kp bajo. Aquí buscamos señales de actividad elevada; las nubes, la oscuridad y la actividad local decidirán lo que veas.</p>
+    <div class="encabezado"><h2 id="t-viaje">A cycle, not an exact date</h2><span class="cap">From one maximum to the next</span></div>
+    <div class="ventanas" id="horizonte"><p class="vacio">Comparing the recorded maximum with the next cycle…</p></div>
+    <p class="nota">Eleven years is a typical length, not a fixed interval since the last great aurora. Strong storms can occur around the maximum and also in the declining phase; the aurora peak need not coincide with the sunspot peak.</p>
+    <p class="advertencia"><b>A favourable season does not guarantee an intense aurora.</b> In Abisko you can see auroras with a low Kp. Here we look for signs of elevated activity; cloud, darkness and local activity will decide what you see.</p>
     <div class="stats" id="stats"></div>
   </section>
 
   <section class="bloque" aria-labelledby="t-mapa">
-    <div class="encabezado"><h2 id="t-mapa">El horizonte de los próximos años</h2><span class="cap">Actividad + oscuridad</span></div>
+    <div class="encabezado"><h2 id="t-mapa">The horizon for the coming years</h2><span class="cap">Activity + darkness</span></div>
     <p class="nota" id="n-mapa"></p>
     <div class="chart" id="g-mapa"></div>
     <div class="ley" id="ley-mapa"></div>
-    <label class="check"><input type="checkbox" id="escenario" checked> Mostrar el escenario del siguiente ciclo solar</label>
-    <p class="advertencia" id="n-escenario">El ciclo 26 todavía no tiene una previsión oficial de NOAA. Sus fechas y fuerza son supuestos: las celdas de borde discontinuo son escenarios, no fechas para reservar un viaje.</p>
-    <details class="tabla"><summary>Estimaciones del modelo y muestra histórica</summary><p class="nota">Cada porcentaje se refiere a un mes completo con al menos una noche que combine Kp ≥ 7 y oscuridad. No es la probabilidad de ver una aurora durante un viaje, ni un intervalo de confianza.</p><div class="tw" id="tb-mapa"></div></details>
+    <label class="check"><input type="checkbox" id="escenario" checked> Show the scenario for the next solar cycle</label>
+    <p class="advertencia" id="n-escenario">Cycle 26 does not yet have an official NOAA forecast. Its dates and strength are assumptions: cells with a dashed border are scenarios, not dates for booking a trip.</p>
+    <details class="tabla"><summary>Model estimates and historical sample</summary><p class="nota">Each percentage refers to a whole month with at least one night combining Kp ≥ 7 and darkness. It is not the probability of seeing an aurora during a trip, nor a confidence interval.</p><div class="tw" id="tb-mapa"></div></details>
   </section>
 
   <section class="bloque" aria-labelledby="t-temporada">
-    <div class="encabezado"><h2 id="t-temporada">La estación también importa</h2><span class="cap">Patrón histórico</span></div>
+    <div class="encabezado"><h2 id="t-temporada">The season matters too</h2><span class="cap">Historical pattern</span></div>
     <div class="estacional">
-      <div><h3>Equinoccios con noches oscuras</h3><p>Marzo y septiembre, y los meses vecinos, suelen concentrar más actividad geomagnética. En Abisko hay que combinar esa señal con la oscuridad: el verano no es una buena apuesta.</p></div>
-      <div><ol class="meses" id="temporadas" aria-label="Media histórica de noches con Kp elevado y oscuridad, por mes"></ol><p class="nota">Noches con Kp ≥ 7 y oscuridad, de media por mes. Verde: meses cercanos a los equinoccios. No incluye nubosidad.</p></div>
+      <div><h3>Equinoxes with dark nights</h3><p>March and September, and the neighbouring months, tend to see more geomagnetic activity. In Abisko that signal has to be combined with darkness: summer is not a good bet.</p></div>
+      <div><ol class="meses" id="temporadas" aria-label="Historical average of nights with elevated Kp and darkness, by month"></ol><p class="nota">Nights with Kp ≥ 7 and darkness, monthly average. Green: months close to the equinoxes. Cloud cover is not included.</p></div>
     </div>
     <div class="consejos">
-      <div><h3>El ciclo solar</h3><p id="ciclo-resumen">La fase del ciclo ayuda a comparar temporadas, no a localizar tormentas concretas.</p></div>
-      <div><h3>Varias noches de margen</h3><p>Una estancia de varias noches permite esperar claros y actividad. Ningún porcentaje mensual sustituye la previsión de nubes.</p></div>
-      <div><h3>Cuando se acerque el viaje</h3><p>Consulta la <a href="https://www.spaceweather.gov/communities/aurora-dashboard-experimental">actividad de NOAA</a> y la <a href="https://www.smhi.se/en/weather">meteorología de SMHI</a>. Las tormentas concretas se anticipan a corto plazo.</p></div>
+      <div><h3>The solar cycle</h3><p id="ciclo-resumen">The phase of the cycle helps to compare seasons, not to pinpoint specific storms.</p></div>
+      <div><h3>Allow several nights</h3><p>A stay of several nights lets you wait for clear spells and activity. No monthly percentage replaces the cloud forecast.</p></div>
+      <div><h3>As the trip approaches</h3><p>Check <a href="https://www.spaceweather.gov/communities/aurora-dashboard-experimental">NOAA activity</a> and the <a href="https://www.smhi.se/en/weather">SMHI weather forecast</a>. Specific storms can only be anticipated at short range.</p></div>
     </div>
   </section>
 
   <details class="detalle" id="detalle">
-    <summary>La evidencia, el método y el corto plazo</summary>
-  <div class="tabs" role="tablist" aria-label="Detalle">
-    <button type="button" role="tab" id="tab-historia" aria-controls="p-historia" aria-selected="true">Historia</button>
-    <button type="button" role="tab" id="tab-porque" aria-controls="p-porque" aria-selected="false" tabindex="-1">Patrones</button>
-    <button type="button" role="tab" id="tab-pronto" aria-controls="p-pronto" aria-selected="false" tabindex="-1">27 días</button>
-    <button type="button" role="tab" id="tab-metodo" aria-controls="p-metodo" aria-selected="false" tabindex="-1">Método</button>
+    <summary>The evidence, the method and the short term</summary>
+  <div class="tabs" role="tablist" aria-label="Details">
+    <button type="button" role="tab" id="tab-historia" aria-controls="p-historia" aria-selected="true">History</button>
+    <button type="button" role="tab" id="tab-porque" aria-controls="p-porque" aria-selected="false" tabindex="-1">Patterns</button>
+    <button type="button" role="tab" id="tab-pronto" aria-controls="p-pronto" aria-selected="false" tabindex="-1">27 days</button>
+    <button type="button" role="tab" id="tab-metodo" aria-controls="p-metodo" aria-selected="false" tabindex="-1">Method</button>
   </div>
 
   <section role="tabpanel" id="p-historia" aria-labelledby="tab-historia">
     <div class="panel">
-      <h2 id="t-anos">Noches con aurora, cada año</h2>
-      <p class="nota">Arriba, manchas solares; abajo, noches con Kp ≥ 7 y oscuridad en Abisko. Son coincidencias calculadas, no avistamientos registrados.</p>
+      <h2 id="t-anos">Nights with aurora, year by year</h2>
+      <p class="nota">Top, sunspots; bottom, nights with Kp ≥ 7 and darkness in Abisko. These are calculated coincidences, not recorded sightings.</p>
       <div class="chart" id="g-sol"></div>
       <div class="chart" id="g-anos"></div>
       <div class="ley" id="ley-anos"></div>
-      <details class="tabla"><summary>Tabla</summary><div class="tw" id="tb-anos"></div></details>
+      <details class="tabla"><summary>Table</summary><div class="tw" id="tb-anos"></div></details>
     </div>
     <div class="panel">
-      <h2>Las mayores tormentas desde 1932</h2>
-      <p class="nota">Ordenadas por Ap diario. Dst añade información sobre la perturbación geomagnética, no sobre el brillo local de una aurora.</p>
+      <h2>The biggest storms since 1932</h2>
+      <p class="nota">Sorted by daily Ap. Dst adds information about the geomagnetic disturbance, not about the local brightness of an aurora.</p>
       <div class="tw" id="tb-tormentas"></div>
-      <button class="btn" id="mas" type="button">Ver más</button>
+      <button class="btn" id="mas" type="button">Show more</button>
     </div>
   </section>
 
   <section role="tabpanel" id="p-porque" aria-labelledby="tab-porque" hidden>
     <div class="factores">
       <div class="panel">
-        <div class="cap">1 · Fase del ciclo solar</div>
+        <div class="cap">1 · Phase of the solar cycle</div>
         <h2 id="t-fase"></h2>
         <div class="chart" id="g-fase"></div>
-        <details class="tabla"><summary>Tabla</summary><div class="tw" id="tb-fase"></div></details>
+        <details class="tabla"><summary>Table</summary><div class="tw" id="tb-fase"></div></details>
       </div>
       <div class="panel">
-        <div class="cap">2 · Época del año</div>
+        <div class="cap">2 · Time of year</div>
         <h2 id="t-mes"></h2>
         <div class="chart" id="g-mes"></div>
-        <details class="tabla"><summary>Tabla</summary><div class="tw" id="tb-mes"></div></details>
+        <details class="tabla"><summary>Table</summary><div class="tw" id="tb-mes"></div></details>
       </div>
       <div class="panel">
-        <div class="cap">3 · Fuerza del ciclo</div>
+        <div class="cap">3 · Strength of the cycle</div>
         <h2 id="t-ciclos"></h2>
         <div class="chart" id="g-ciclos"></div>
-        <details class="tabla"><summary>Tabla</summary><div class="tw" id="tb-ciclos"></div></details>
+        <details class="tabla"><summary>Table</summary><div class="tw" id="tb-ciclos"></div></details>
       </div>
       <div class="panel dos">
         <div>
-          <div class="cap">4 · La hora</div>
+          <div class="cap">4 · Time of night</div>
           <div class="num" id="v-hora"></div>
           <p class="nota" id="n-hora"></p>
         </div>
         <div>
-          <div class="cap">5 · Cada 27 días</div>
+          <div class="cap">5 · Every 27 days</div>
           <div class="num" id="v-rec"></div>
           <p class="nota" id="n-rec"></p>
         </div>
@@ -260,9 +260,9 @@ footer p+p{margin-top:8px}
 
   <section role="tabpanel" id="p-pronto" aria-labelledby="tab-pronto" hidden>
     <div class="panel">
-      <h2>Kp máximo previsto por NOAA</h2>
-      <p class="nota">Ve venir los agujeros coronales que vuelven cada 27 días, no las eyecciones de masa coronal: esas se avisan con 1–3 días.</p>
-      <div class="chart" id="g-pronto"><p class="vacio">Cargando previsión de NOAA…</p></div>
+      <h2>Maximum Kp forecast by NOAA</h2>
+      <p class="nota">It can anticipate the coronal holes that return every 27 days, but not coronal mass ejections: those come with 1–3 days' notice.</p>
+      <div class="chart" id="g-pronto"><p class="vacio">Loading NOAA forecast…</p></div>
       <div class="ley" id="ley-pronto"></div>
     </div>
   </section>
@@ -276,10 +276,10 @@ footer p+p{margin-top:8px}
 
   <footer>
     <p><a href="https://kp.gfz.de/">GFZ Potsdam</a> · <a href="https://wdc.kugi.kyoto-u.ac.jp/">WDC Kyoto</a> · <a href="https://www.sidc.be/SILSO/">SILSO</a> · <a href="https://www.spaceweather.gov/products/solar-cycle-progression">NOAA SWPC</a> · AACGM-v2. <span id="f-fechas"></span></p>
-    <p>Orientación histórica, no pronóstico de visibilidad. <a href="../data-src/auroras/auroras.SOURCES.md">Fuentes y supuestos</a>.</p>
+    <p>Historical guidance, not a visibility forecast. <a href="../data-src/auroras/auroras.SOURCES.md">Sources and assumptions</a>.</p>
   </footer>
 </main>
-<noscript><p class="wrap advertencia">Activa JavaScript para calcular las ventanas de viaje. Como orientación general, busca meses oscuros cerca de los equinoccios; las nubes y la actividad local no se pueden prever con años de antelación.</p></noscript>
+<noscript><p class="wrap advertencia">Enable JavaScript to calculate the travel windows. As general guidance, look for dark months close to the equinoxes; cloud and local activity cannot be forecast years in advance.</p></noscript>
 
 <script>
 "use strict";
@@ -294,10 +294,10 @@ const el = (tag, attrs = {}) => {
 };
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const $ = (id) => document.getElementById(id);
-const nf = new Intl.NumberFormat("es-ES");
-const pct = (p) => (p >= 0.995 ? "≈100 %" : p > 0 && p < 0.005 ? "<1 %" : `${Math.round(p * 100)} %`);
-const MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
-const MESES_L = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+const nf = new Intl.NumberFormat("en-GB");
+const pct = (p) => (p >= 0.995 ? "≈100%" : p > 0 && p < 0.005 ? "<1%" : `${Math.round(p * 100)}%`);
+const MESES = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const MESES_L = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const R = Math.PI / 180;
 const DIA = 86400e3;
 
@@ -338,7 +338,7 @@ const LUGARES = [
   ["Helsinki", 60.17, 24.94, "Europe/Helsinki"],
   ["Reikiavik", 64.15, -21.94, "Atlantic/Reykjavik"],
   ["Rovaniemi (Laponia)", 66.50, 25.73, "Europe/Helsinki"],
-  ["Abisko (Laponia sueca)", 68.35, 18.83, "Europe/Stockholm"],
+  ["Abisko (Swedish Lapland)", 68.35, 18.83, "Europe/Stockholm"],
   ["Tromsø", 69.65, 18.96, "Europe/Oslo"],
   ["Longyearbyen (Svalbard)", 78.22, 15.65, "Arctic/Longyearbyen"],
   ["Nueva York", 40.71, -74.01, "America/New_York"],
@@ -585,7 +585,7 @@ function umbralDe(mlat, modo) {
   return dst === null ? { t: null, dst: null } : { t: 26, dst };
 }
 const umbral = () => umbralDe(latAacgm(S.lugar.lat, S.lugar.lon), S.modo);
-const umbralTxt = (u) => (u.t === null ? "—" : u.dst !== null ? `Kp ≥ 9− y Dst ≤ ${nf.format(u.dst)} nT` : u.t === 0 ? "cualquier Kp" : `Kp ≥ ${kpTxt(u.t)}`);
+const umbralTxt = (u) => (u.t === null ? "—" : u.dst !== null ? `Kp ≥ 9− and Dst ≤ ${nf.format(u.dst)} nT` : u.t === 0 ? "any Kp" : `Kp ≥ ${kpTxt(u.t)}`);
 
 function calcula() {
   // "Alta en el cielo" imposible aquí (p. ej. tras cambiar de lugar): se vuelve al horizonte.
@@ -893,7 +893,7 @@ const css = (v) => getComputedStyle(document.documentElement).getPropertyValue(v
 
 /* ------------------------------------------- manchas solares (1932–2038) */
 const X_A = 1932, X_B = 2039;
-const coma = (v, d = 1) => v.toFixed(d).replace(".", ",");
+const coma = (v, d = 1) => v.toFixed(d);
 
 /* =========================================================================
    Vista general: cabecera, cifras y mapa del futuro
@@ -925,12 +925,12 @@ function horizonteSolar() {
 function pintaHorizonte(r) {
   const horizonte = horizonteSolar();
   const recomendada = ventanaSiguienteCiclo(r.futuro);
-  const fechaViaje = recomendada ? `${rangoViaje(recomendada)} (aprox.)` : `Hacia ${horizonte.rango}`;
+  const fechaViaje = recomendada ? `${rangoViaje(recomendada)} (approx.)` : `Around ${horizonte.rango}`;
   const añoAnterior = horizonte.ultimoMaximo.getUTCFullYear();
   $("horizonte").innerHTML =
-    `<article class="ventana"><div class="puesto"><span>Máximo reciente · ciclo 25</span><span>01</span></div><h3>${añoAnterior}–${añoAnterior + 1}</h3><p>El entorno activo del ciclo actual. SILSO sitúa su máximo de manchas solares en ${MESES_L[horizonte.ultimoMaximo.getUTCMonth()]} de ${añoAnterior}.</p><p class="base">Máximo registrado · no un pico único de auroras</p></article>` +
-    `<article class="ventana"><div class="puesto"><span>Transición al ciclo 26</span><span>02</span></div><h3>2029–2032</h3><p>NOAA sitúa aquí el posible inicio del siguiente ciclo. Cerca de un mínimo suelen ser menos frecuentes las tormentas fuertes, pero no desaparecen las auroras.</p><p class="base">Ventana de inicio indicada por NOAA</p></article>` +
-    `<article class="ventana principal"><div class="puesto"><span>Viaje orientativo · próximo ciclo</span><span>03</span></div><h3>${esc(fechaViaje)}</h3><p>Entorno de máximo solar: hacia ${horizonte.rango}. ${recomendada ? "Estos meses combinan la señal histórica del escenario con la oscuridad de Abisko." : "No hay muestra mensual suficiente para concretar una ventana."} Los años pueden desplazarse; no sabemos si el ciclo 26 será más fuerte que el 25.</p><p class="base">Escenario orientativo · no previsión oficial</p></article>`;
+    `<article class="ventana"><div class="puesto"><span>Recent maximum · cycle 25</span><span>01</span></div><h3>${añoAnterior}–${añoAnterior + 1}</h3><p>The active period of the current cycle. SILSO places its sunspot maximum in ${MESES_L[horizonte.ultimoMaximo.getUTCMonth()]} ${añoAnterior}.</p><p class="base">Recorded maximum · not a single aurora peak</p></article>` +
+    `<article class="ventana"><div class="puesto"><span>Transition to cycle 26</span><span>02</span></div><h3>2029–2032</h3><p>NOAA places the possible start of the next cycle here. Strong storms tend to be less frequent near a minimum, but auroras do not disappear.</p><p class="base">Start window given by NOAA</p></article>` +
+    `<article class="ventana principal"><div class="puesto"><span>Indicative trip · next cycle</span><span>03</span></div><h3>${esc(fechaViaje)}</h3><p>Period around solar maximum: around ${horizonte.rango}. ${recomendada ? "These months combine the scenario's historical signal with darkness in Abisko." : "The monthly sample is not large enough to narrow down a window."} The years may shift; we do not know whether cycle 26 will be stronger than 25.</p><p class="base">Indicative scenario · not an official forecast</p></article>`;
 }
 
 function ventanasComparables(meses) {
@@ -959,55 +959,55 @@ function rangoViaje(v) {
 function temporadas(r) {
   const maximo = Math.max(0.01, ...r.mes.map((mes) => mes.noches));
   $("temporadas").innerHTML = r.mes.map((mes, indice) =>
-    `<li class="${[2, 3, 8, 9].includes(indice) ? "equinoccio" : ""}" title="${MESES_L[indice]}: ${coma(mes.noches, 2)} noches al mes" aria-label="${MESES_L[indice]}: ${coma(mes.noches, 2)} noches con señal al mes">` +
+    `<li class="${[2, 3, 8, 9].includes(indice) ? "equinoccio" : ""}" title="${MESES_L[indice]}: ${coma(mes.noches, 2)} nights a month" aria-label="${MESES_L[indice]}: ${coma(mes.noches, 2)} nights with a signal a month">` +
     `<div class="pista" aria-hidden="true"><span class="nivel" style="height:${Math.round(mes.noches / maximo * 100)}%"></span></div>${MESES[indice]}</li>`
   ).join("");
   const maximoSolar = CICLOS.at(-1);
   const fechaMaximo = fechaDia(maximoSolar.max);
-  $("ciclo-resumen").textContent = `El máximo registrado del ciclo ${maximoSolar.n} fue en ${MESES_L[fechaMaximo.getUTCMonth()]} de ${fechaMaximo.getUTCFullYear()}. Un ciclo típico de unos 11 años orienta hacia ${horizonteSolar().rango} para el siguiente entorno de máximo. Dentro de ese horizonte se comparan meses con oscuridad suficiente.`;
+  $("ciclo-resumen").textContent = `The recorded maximum of cycle ${maximoSolar.n} was in ${MESES_L[fechaMaximo.getUTCMonth()]} ${fechaMaximo.getUTCFullYear()}. A typical cycle of about 11 years points to ${horizonteSolar().rango} for the next period around maximum. Within that horizon, months with enough darkness are compared.`;
 }
 
 function cabecera(r) {
-  const L = r.L, F = r.futuro, dir = L.lat >= 0 ? "norte" : "sur";
+  const L = r.L, F = r.futuro, dir = L.lat >= 0 ? "north" : "south";
   let cap, big, sub;
   if (L.nombre.startsWith("Abisko") && S.modo === "fuerte") {
     const horizonte = horizonteSolar();
     const recomendada = ventanaSiguienteCiclo(F);
-    cap = "Ventana aproximada de viaje · próximo ciclo";
-    big = recomendada ? `${rangoViaje(recomendada)} (aprox.)` : `Hacia ${horizonte.rango}`;
-    sub = `El siguiente entorno de máximo solar se orienta hacia <b>${horizonte.rango}</b>, unos 11 años después de ${horizonte.ultimoMaximo.getUTCFullYear()}. ${recomendada ? "Los meses recomendados combinan análogos históricos y oscuridad en Abisko." : "No hay muestra suficiente para recomendar meses concretos."} Los años pueden adelantarse o retrasarse. <b>No es una fecha confirmada ni un pico garantizado de auroras</b>.`;
+    cap = "Approximate travel window · next cycle";
+    big = recomendada ? `${rangoViaje(recomendada)} (approx.)` : `Around ${horizonte.rango}`;
+    sub = `The next period around solar maximum points to <b>${horizonte.rango}</b>, about 11 years after ${horizonte.ultimoMaximo.getUTCFullYear()}. ${recomendada ? "The recommended months combine historical analogues and darkness in Abisko." : "The sample is not large enough to recommend specific months."} The years may come earlier or later. <b>This is not a confirmed date or a guaranteed aurora peak</b>.`;
   } else if (r.T === null) {
-    cap = `Desde ${L.nombre}`;
-    big = "No llega";
-    sub = `Ni en las mayores tormentas medidas. Para verla hay que ir más al ${dir}.`;
+    cap = `From ${L.nombre}`;
+    big = "Out of reach";
+    sub = `Not even in the biggest storms measured. To see it you have to go further ${dir}.`;
   } else if (saturado(F)) {
     const meses = [...new Set(F.filter((o) => o.p > 0.95).map((o) => o.m))].sort((a, b) => a - b);
-    cap = `Desde ${L.nombre}`;
-    big = "Casi cada noche oscura";
+    cap = `From ${L.nombre}`;
+    big = "Almost every dark night";
     // La temporada es el arco de meses fuera del hueco sin noche (el verano); vale para los dos hemisferios.
     const hueco = [...Array(12).keys()].filter((m) => !meses.includes(m));
     const dentro = (m) => hueco.includes((m + 12) % 12);
     const ini = hueco.length ? (hueco.find((m) => !dentro(m + 1)) + 1) % 12 : 0;
     const fin = hueco.length ? (hueco.find((m) => !dentro(m - 1)) + 11) % 12 : 11;
-    sub = `De <b>${MESES_L[ini]}</b> a <b>${MESES_L[fin]}</b>, si está despejado. Para buscar las más potentes, elige <b>Tormenta fuerte</b>.`;
+    sub = `From <b>${MESES_L[ini]}</b> to <b>${MESES_L[fin]}</b>, if the sky is clear. To look for the most powerful ones, choose <b>Strong storm</b>.`;
   } else {
     const vs = ventanasDe(F);
     const mejor = vs.reduce((a, v) => (v.pico.p > a.pico.p ? v : a), vs[0]);
     const otras = vs.filter((v) => v !== mejor).sort((a, b) => b.media - a.media).slice(0, 2).sort((a, b) => a.meses[0].ini - b.meses[0].ini);
-    cap = `Mejor momento desde ${L.nombre}`;
+    cap = `Best time from ${L.nombre}`;
     big = mejor ? cuando(mejor) : "—";
     sub = mejor
-      ? `Hasta un <b>${pct(mejor.pico.p)}</b> de ver al menos una noche ese mes.` + (otras.length ? ` Después: <b>${otras.map(cuando).join("</b> y <b>")}</b>.` : "")
+      ? `Up to a <b>${pct(mejor.pico.p)}</b> chance of seeing at least one night that month.` + (otras.length ? ` Then: <b>${otras.map(cuando).join("</b> and <b>")}</b>.` : "")
       : "";
     const pobre = F.filter((o) => o.p <= 0.15 * (mejor ? mejor.pico.p : 0));
     const yMin = fechaDia(C26().min).getUTCFullYear();
-    if (pobre.some((o) => o.y === yMin)) sub += ` Alrededor de ${yMin}, casi nada.`;
+    if (pobre.some((o) => o.y === yMin)) sub += ` Around ${yMin}, almost nothing.`;
   }
   $("h-cap").textContent = cap;
   $("h-big").textContent = big;
   $("h-sub").innerHTML = sub;
-  $("h-chip").textContent = L.nombre.startsWith("Abisko") && S.modo === "fuerte" ? "Ciclo 26: todavía sin previsión oficial de NOAA" : r.T === null ? "Sin umbral alcanzable" : `Hace falta ${r.Ttxt}${r.Dn !== null ? " · datos desde 1957" : gTxt(r.T) ? ` (${gTxt(r.T)})` : ""}`;
-  document.title = L.nombre.startsWith("Abisko") ? "Abisko · cuándo viajar para ver auroras" : `Auroras desde ${L.nombre} · ${big}`;
+  $("h-chip").textContent = L.nombre.startsWith("Abisko") && S.modo === "fuerte" ? "Cycle 26: no official NOAA forecast yet" : r.T === null ? "No reachable threshold" : `Requires ${r.Ttxt}${r.Dn !== null ? " · data since 1957" : gTxt(r.T) ? ` (${gTxt(r.T)})` : ""}`;
+  document.title = L.nombre.startsWith("Abisko") ? "Abisko · When to Travel to See the Northern Lights" : `Auroras from ${L.nombre} · ${big}`;
 }
 
 function cifras(r) {
@@ -1015,12 +1015,12 @@ function cifras(r) {
   const hasta = fechaDia(DIA0 + N - 1).getUTCFullYear();
   const maximo = fechaDia(CICLOS.at(-1).max);
   $("stats").innerHTML =
-    `<div class="stat"><div class="cap">Historial analizado</div><div class="v">${a0}–${hasta}</div><div class="d">Actividad geomagnética de GFZ</div></div>` +
-    `<div class="stat"><div class="cap">Máximo del ciclo 25</div><div class="v">${MESES[maximo.getUTCMonth()]} ${maximo.getUTCFullYear()}</div><div class="d">Manchas solares de SILSO</div></div>` +
-    `<div class="stat"><div class="cap">Señal de referencia</div><div class="v">Kp ≥ 7</div><div class="d">Actividad alta, no brillo local</div></div>`;
+    `<div class="stat"><div class="cap">Record analysed</div><div class="v">${a0}–${hasta}</div><div class="d">Geomagnetic activity from GFZ</div></div>` +
+    `<div class="stat"><div class="cap">Cycle 25 maximum</div><div class="v">${MESES[maximo.getUTCMonth()]} ${maximo.getUTCFullYear()}</div><div class="d">Sunspots from SILSO</div></div>` +
+    `<div class="stat"><div class="cap">Reference signal</div><div class="v">Kp ≥ 7</div><div class="d">High activity, not local brightness</div></div>`;
 }
 
-const SENAL = ["Sin coincidencias", "Menor", "Intermedia", "Alta", "Más alta"];
+const SENAL = ["No coincidences", "Lower", "Intermediate", "High", "Highest"];
 const TONOS = [0, 1, 2, 4, 6];
 const clase = (p, maximo) => p <= 0 ? 0 : p < 0.3 * maximo ? 1 : p < 0.6 * maximo ? 2 : p < 0.8 * maximo ? 3 : 4;
 
@@ -1028,7 +1028,7 @@ function mapaFuturo(r) {
   const host = $("g-mapa"), F = r.futuro.filter((o) => o.ini >= HOY() && (S.escenario || !o.enC26));
   $("n-escenario").hidden = !S.escenario;
   if (!F.length) {
-    host.innerHTML = `<p class="vacio">No quedan meses completos comparables del ciclo actual. El escenario del ciclo 26 es opcional y no sustituye una previsión oficial.</p>`;
+    host.innerHTML = `<p class="vacio">There are no comparable whole months left in the current cycle. The cycle 26 scenario is optional and does not replace an official forecast.</p>`;
     $("ley-mapa").textContent = $("tb-mapa").textContent = $("n-mapa").textContent = "";
     return;
   }
@@ -1039,23 +1039,23 @@ function mapaFuturo(r) {
   const anotar = ancho >= 620;
   const ml = 42, mr = anotar ? 150 : 6, mt = 20;
   const cw = (ancho - ml - mr) / 12, ch = Math.max(20, Math.min(30, cw * 0.55));
-  const g = marco(host, { h: mt + años.length * ch + 4, ml, mr, mt, mb: 4, titulo: "Señal histórica relativa de Kp elevado coincidiendo con oscuridad" });
+  const g = marco(host, { h: mt + años.length * ch + 4, ml, mr, mt, mb: 4, titulo: "Relative historical signal of elevated Kp coinciding with darkness" });
   for (let m = 0; m < 12; m++) g.add(el("text", { x: ml + (m + 0.5) * cw, y: mt - 7, "text-anchor": "middle" })).textContent = MESES[m];
   años.forEach((y, k) => g.add(el("text", { x: ml - 8, y: mt + (k + 0.5) * ch + 4, "text-anchor": "end" })).textContent = String(y));
 
   for (const o of F) {
     const x = ml + o.m * cw, y = mt + (o.y - años[0]) * ch, q = clase(o.p, maximo);
     const c = g.add(el("rect", { x: x + 2, y: y + 2, width: cw - 4, height: ch - 4, rx: 2, style: `fill:var(--q${TONOS[q]})`, class: "celda", tabindex: "0", ...(o.enC26 ? { stroke: css("--ink-2"), "stroke-dasharray": "3 2" } : {}) }));
-    const filas = [[SENAL[q], "señal relativa"], [pct(o.p), "estimación para el mes completo"], [`${o.ok} de ${o.n}`, `meses análogos (${o.ciclos} ciclos)`]];
-    if (o.enC26) filas.push([`${pct(o.lo)}–${pct(o.hi)}`, "según cómo sea el ciclo 26"]);
-    const html = tipHtml(`${MESES_L[o.m]} ${o.y}`, filas, "Kp elevado + oscuridad. Sin nubes ni brillo local.");
+    const filas = [[SENAL[q], "relative signal"], [pct(o.p), "estimate for the whole month"], [`${o.ok} of ${o.n}`, `analogue months (${o.ciclos} cycles)`]];
+    if (o.enC26) filas.push([`${pct(o.lo)}–${pct(o.hi)}`, "depending on how cycle 26 turns out"]);
+    const html = tipHtml(`${MESES_L[o.m]} ${o.y}`, filas, "Elevated Kp + darkness. Excludes cloud and local brightness.");
     const show = () => ponTip(g, html, x + cw / 2, y + ch);
     c.addEventListener("pointerenter", show);
     c.addEventListener("pointerdown", show);
     c.addEventListener("focus", show);
     c.addEventListener("pointerleave", () => quitaTip(g));
     c.addEventListener("blur", () => quitaTip(g));
-    c.setAttribute("aria-label", `${MESES_L[o.m]} ${o.y}: señal ${SENAL[q].toLowerCase()}, estimación de mes completo ${pct(o.p)}${o.enC26 ? ", escenario supuesto" : ""}`);
+    c.setAttribute("aria-label", `${MESES_L[o.m]} ${o.y}: signal: ${SENAL[q].toLowerCase()}, whole-month estimate ${pct(o.p)}${o.enC26 ? ", assumed scenario" : ""}`);
   }
   // Contexto a la derecha: dónde estamos en el ciclo.
   if (anotar) {
@@ -1065,14 +1065,14 @@ function mapaFuturo(r) {
       g.add(el("text", { x: ancho - mr + 10, y: mt + (k + 0.5) * ch + 4, class: "lab" })).textContent = txt;
     };
     const c26 = D.ciclo26;
-    fila(años[0], F[0].enC26 ? "escenario del ciclo 26" : "ciclo 25, descenso");
-    fila(+c26.min.slice(0, 4), "mínimo (supuesto)");
-    fila(+c26.max.slice(0, 4), "máximo (supuesto)");
+    fila(años[0], F[0].enC26 ? "cycle 26 scenario" : "cycle 25, declining");
+    fila(+c26.min.slice(0, 4), "minimum (assumed)");
+    fila(+c26.max.slice(0, 4), "maximum (assumed)");
   }
   $("ley-mapa").innerHTML = SENAL.map((texto, indice) => `<span><i style="background:var(--q${TONOS[indice]})"></i>${texto}</span>`).join("");
-  $("n-mapa").textContent = "Señal relativa al mejor mes del horizonte completo, incluyendo los supuestos del ciclo 26. Compara el descenso actual, el mínimo y la siguiente fase activa; no predice visibilidad ni confirma cuándo llegará el próximo pico. Los meses pasados o empezados se omiten.";
-  tabla($("tb-mapa"), ["Mes", "Estimación mensual", "Meses con señal / análogos", "Ciclos", "Rango de escenarios (26)"],
-    F.map((o) => [`${MESES_L[o.m]} ${o.y}`, pct(o.p), `${o.ok}/${o.n}`, o.ciclos, o.enC26 ? `${pct(o.lo)}–${pct(o.hi)}` : "—"]), "Estimaciones mensuales del modelo histórico, no probabilidades de éxito del viaje");
+  $("n-mapa").textContent = "Signal relative to the best month of the full horizon, including the cycle 26 assumptions. It compares the current decline, the minimum and the next active phase; it does not predict visibility or confirm when the next peak will arrive. Months that have passed or already begun are omitted.";
+  tabla($("tb-mapa"), ["Month", "Monthly estimate", "Months with signal / analogues", "Cycles", "Scenario range (26)"],
+    F.map((o) => [`${MESES_L[o.m]} ${o.y}`, pct(o.p), `${o.ok}/${o.n}`, o.ciclos, o.enC26 ? `${pct(o.lo)}–${pct(o.hi)}` : "—"]), "Monthly estimates from the historical model, not probabilities of a successful trip");
 }
 
 /* =========================================================================
@@ -1080,7 +1080,7 @@ function mapaFuturo(r) {
    ========================================================================= */
 function graficoSol() {
   const host = $("g-sol");
-  const g = marco(host, { h: 120, mb: 6, titulo: "Número de manchas solares, 1932–2038" });
+  const g = marco(host, { h: 120, mb: 6, titulo: "Sunspot number, 1932–2038" });
   const x = (yr) => g.x0 + ((yr - X_A) / (X_B - X_A)) * (g.x1 - g.x0);
   const y = (v) => g.y1 - (v / 300) * (g.y1 - g.y0);
   ejeY(g, [0, 150, 300], y, (v) => v);
@@ -1100,13 +1100,13 @@ function graficoSol() {
   const todos = [...pts.map((p) => ({ t: p[0], v: p[1] })), ...pr.filter((p) => p[0] > pts.at(-1)[0]).map((p) => ({ t: p[0], v: p[1], pred: true }))];
   zonaDensa(g, todos.filter((_, k) => k % 3 === 0).map((p) => {
     const yy = Math.floor(p.t), mm = Math.min(11, Math.floor((p.t - yy) * 12));
-    return { cx: x(p.t), bar: { classList: { add() {}, remove() {} } }, html: tipHtml(mesTxt(yy, mm), [[p.v.toFixed(0), p.pred ? "previsión NOAA" : "manchas (media 13 meses)", css("--sol")]]) };
+    return { cx: x(p.t), bar: { classList: { add() {}, remove() {} } }, html: tipHtml(mesTxt(yy, mm), [[p.v.toFixed(0), p.pred ? "NOAA forecast" : "sunspots (13-month mean)", css("--sol")]]) };
   }));
 }
 
 function graficoAños(r) {
   const host = $("g-anos");
-  const g = marco(host, { h: 170, mt: 8, titulo: "Noches con señal geomagnética y oscuridad por año" });
+  const g = marco(host, { h: 170, mt: 8, titulo: "Nights with geomagnetic signal and darkness by year" });
   const x = (yr) => g.x0 + ((yr - X_A) / (X_B - X_A)) * (g.x1 - g.x0);
   const vmax = Math.max(1, ...r.años.map((a) => a.n));
   const y = (v) => g.y1 - (v / (vmax * 1.15)) * (g.y1 - g.y0);
@@ -1117,20 +1117,20 @@ function graficoAños(r) {
   const items = [];
   if (r.desde > 0) {
     const xs = x(fechaDia(DIA0 + r.desde).getUTCFullYear());
-    g.add(el("text", { x: (g.x0 + xs) / 2, y: g.y1 - 8, "text-anchor": "middle", class: "lab" })).textContent = "sin Dst antes de 1957";
+    g.add(el("text", { x: (g.x0 + xs) / 2, y: g.y1 - 8, "text-anchor": "middle", class: "lab" })).textContent = "no Dst before 1957";
   }
   for (const a of r.años) {
     if (a.sinDato) continue;
     const bx = x(a.y) + (x(a.y + 1) - x(a.y) - w) / 2;
     const b = barra(g, bx, w, y(a.n), g.y1, "", css("--aurora"));
-    const pie = a.mejor >= 0 ? `Mayor Ap diario: ${fmtDia(DIA0 + a.mejor)}, Kp nocturno ${kpTxt(r.maxOsc[a.mejor])}` : "";
-    items.push({ cx: bx + w / 2, bar: b, html: tipHtml(String(a.y), [[nf.format(a.n), "noches con señal y oscuridad", css("--aurora")]], pie) });
+    const pie = a.mejor >= 0 ? `Highest daily Ap: ${fmtDia(DIA0 + a.mejor)}, night-time Kp ${kpTxt(r.maxOsc[a.mejor])}` : "";
+    items.push({ cx: bx + w / 2, bar: b, html: tipHtml(String(a.y), [[nf.format(a.n), "nights with signal and darkness", css("--aurora")]], pie) });
     if (top.includes(a.y)) g.add(el("text", { x: bx + w / 2, y: y(a.n) - 5, "text-anchor": "middle", class: "lab" })).textContent = a.y;
   }
   zonaDensa(g, items);
-  $("t-anos").textContent = `Señal geomagnética y oscuridad en ${r.L.nombre}, por año`;
-  $("ley-anos").innerHTML = `<span><i class="lin" style="background:var(--sol)"></i>Manchas solares (número = ciclo; discontinuo: previsión NOAA)</span><span><i style="background:var(--aurora)"></i>Noches con señal y oscuridad</span>`;
-  tabla($("tb-anos"), ["Año", "Noches con señal", "Noche del mayor Ap diario"], r.años.filter((a) => !a.sinDato).reverse().map((a) => [a.y, nf.format(a.n), a.mejor >= 0 ? `${fmtDia(DIA0 + a.mejor)} · Kp nocturno ${kpTxt(r.maxOsc[a.mejor])}` : "—"]), "Coincidencias de actividad y oscuridad por año, no avistamientos");
+  $("t-anos").textContent = `Geomagnetic signal and darkness in ${r.L.nombre}, by year`;
+  $("ley-anos").innerHTML = `<span><i class="lin" style="background:var(--sol)"></i>Sunspots (number = cycle; dashed: NOAA forecast)</span><span><i style="background:var(--aurora)"></i>Nights with signal and darkness</span>`;
+  tabla($("tb-anos"), ["Year", "Nights with signal", "Night of highest daily Ap"], r.años.filter((a) => !a.sinDato).reverse().map((a) => [a.y, nf.format(a.n), a.mejor >= 0 ? `${fmtDia(DIA0 + a.mejor)} · night-time Kp ${kpTxt(r.maxOsc[a.mejor])}` : "—"]), "Coincidences of activity and darkness by year, not sightings");
 }
 
 function tablaTormentas(r) {
@@ -1140,14 +1140,14 @@ function tablaTormentas(r) {
     const a = fechaDia(DIA0 + e.i), b = fechaDia(DIA0 + e.j);
     return a.getUTCMonth() === b.getUTCMonth() ? `${a.getUTCDate()}–${b.getUTCDate()} ${MESES[b.getUTCMonth()]} ${b.getUTCFullYear()}` : `${fmtDia(DIA0 + e.i, false)} – ${fmtDia(DIA0 + e.j)}`;
   };
-  $("tb-tormentas").innerHTML = `<table><caption class="sr">Mayores tormentas geomagnéticas desde 1932</caption><thead><tr>` +
-    `<th scope="col">Fecha</th><th scope="col">Kp</th><th scope="col">Ap diario</th><th scope="col">Dst (nT)</th><th scope="col">Señal + oscuridad</th></tr></thead><tbody>` +
+  $("tb-tormentas").innerHTML = `<table><caption class="sr">Biggest geomagnetic storms since 1932</caption><thead><tr>` +
+    `<th scope="col">Date</th><th scope="col">Kp</th><th scope="col">Daily Ap</th><th scope="col">Dst (nT)</th><th scope="col">Signal + darkness</th></tr></thead><tbody>` +
     ev.map((e) => {
       const coincide = r.T !== null && e.vis;
       return `<tr><td>${esc(fecha(e))}</td><td>${kpTxt(e.kp)}</td><td>${coma(e.ap, 0)}</td><td>${e.dst !== null ? nf.format(e.dst) : e.conDst ? "> −100" : "—"}</td>` +
-        `<td class="${coincide ? "si" : "no"}">${coincide ? "Coincide" : "Sin coincidencia"}</td></tr>`;
+        `<td class="${coincide ? "si" : "no"}">${coincide ? "Coincides" : "No coincidence"}</td></tr>`;
     }).join("") + `</tbody></table>`;
-  $("mas").textContent = S.verTormentas === 10 ? "Ver 30" : "Ver 10";
+  $("mas").textContent = S.verTormentas === 10 ? "Show 30" : "Show 10";
 }
 
 /* =========================================================================
@@ -1155,46 +1155,46 @@ function tablaTormentas(r) {
    ========================================================================= */
 function graficoFase(r) {
   const host = $("g-fase"), bins = r.fase, b0 = bins[0].b, b1 = bins.at(-1).b + 1;
-  const g = marco(host, { h: 170, mb: 32, ml: 34, titulo: "Noches al año según los años desde el máximo solar" });
+  const g = marco(host, { h: 170, mb: 32, ml: 34, titulo: "Nights a year by years since solar maximum" });
   const x = (b) => g.x0 + ((b - b0) / (b1 - b0)) * (g.x1 - g.x0);
   const vmax = Math.max(0.1, ...bins.map((o) => o.porAño));
   const y = (v) => g.y1 - (v / (vmax * 1.15)) * (g.y1 - g.y0);
-  ejeY(g, ticks(0, vmax * 1.15, 3), y, (v) => String(v).replace(".", ","));
+  ejeY(g, ticks(0, vmax * 1.15, 3), y, (v) => String(v));
   g.add(el("line", { x1: g.x0, x2: g.x1, y1: g.y1, y2: g.y1, class: "ax" }));
   const ahora = faseFut(HOY()), w = Math.min(22, x(1) - x(0) - 4);
   for (const o of bins) {
     const bx = x(o.b) + (x(o.b + 1) - x(o.b) - w) / 2, esAhora = ahora >= o.b && ahora < o.b + 1;
     const b = barra(g, bx, w, y(o.porAño), g.y1, "", esAhora ? css("--aurora") : css("--ref"));
-    zona(g, bx, w, tipHtml(`${o.b >= 0 ? "+" : ""}${o.b} a ${o.b + 1 >= 0 ? "+" : ""}${o.b + 1} años`, [[coma(o.porAño), "noches al año"]], esAhora ? "Aquí estamos" : ""), (on) => b.classList.toggle("on", on));
-    if (esAhora) g.add(el("text", { x: bx + w / 2, y: y(o.porAño) - 6, "text-anchor": "middle", class: "fuerte" })).textContent = "ahora";
+    zona(g, bx, w, tipHtml(`${o.b >= 0 ? "+" : ""}${o.b} to ${o.b + 1 >= 0 ? "+" : ""}${o.b + 1} years`, [[coma(o.porAño), "nights a year"]], esAhora ? "We are here" : ""), (on) => b.classList.toggle("on", on));
+    if (esAhora) g.add(el("text", { x: bx + w / 2, y: y(o.porAño) - 6, "text-anchor": "middle", class: "fuerte" })).textContent = "now";
   }
-  for (let t = b0; t <= b1; t += 2) g.add(el("text", { x: x(t), y: g.y1 + 14, "text-anchor": "middle" })).textContent = t === 0 ? "máx." : `${t > 0 ? "+" : ""}${t}`;
-  g.add(el("text", { x: (g.x0 + g.x1) / 2, y: g.y1 + 28, "text-anchor": "middle" })).textContent = "años desde el máximo de manchas";
+  for (let t = b0; t <= b1; t += 2) g.add(el("text", { x: x(t), y: g.y1 + 14, "text-anchor": "middle" })).textContent = t === 0 ? "max." : `${t > 0 ? "+" : ""}${t}`;
+  g.add(el("text", { x: (g.x0 + g.x1) / 2, y: g.y1 + 28, "text-anchor": "middle" })).textContent = "years since sunspot maximum";
   const mejor = [...bins].sort((a, b) => b.porAño - a.porAño)[0];
-  $("t-fase").textContent = `Mayor media histórica: ${mejor.b >= 0 ? `${mejor.b}–${mejor.b + 1} años tras el máximo` : `${Math.abs(mejor.b + 1)}–${Math.abs(mejor.b)} años antes del máximo`}`;
-  tabla($("tb-fase"), ["Años desde el máximo", "Noches al año"], bins.map((o) => [`${o.b >= 0 ? "+" : ""}${o.b} a ${o.b + 1 >= 0 ? "+" : ""}${o.b + 1}`, coma(o.porAño, 2)]), "Noches por fase del ciclo");
+  $("t-fase").textContent = `Highest historical average: ${mejor.b >= 0 ? `${mejor.b}–${mejor.b + 1} years after maximum` : `${Math.abs(mejor.b + 1)}–${Math.abs(mejor.b)} years before maximum`}`;
+  tabla($("tb-fase"), ["Years since maximum", "Nights a year"], bins.map((o) => [`${o.b >= 0 ? "+" : ""}${o.b} to ${o.b + 1 >= 0 ? "+" : ""}${o.b + 1}`, coma(o.porAño, 2)]), "Nights by phase of the cycle");
 }
 
 function graficoMes(r) {
   const host = $("g-mes");
-  const g = marco(host, { h: 170, ml: 34, titulo: "Noches con señal geomagnética y oscuridad por mes del año" });
+  const g = marco(host, { h: 170, ml: 34, titulo: "Nights with geomagnetic signal and darkness by month of the year" });
   const vmax = Math.max(0.05, ...r.mes.map((o) => o.noches));
   const y = (v) => g.y1 - (v / (vmax * 1.15)) * (g.y1 - g.y0);
-  ejeY(g, ticks(0, vmax * 1.15, 3), y, (v) => String(v).replace(".", ","));
+  ejeY(g, ticks(0, vmax * 1.15, 3), y, (v) => String(v));
   g.add(el("line", { x1: g.x0, x2: g.x1, y1: g.y1, y2: g.y1, class: "ax" }));
   const slot = (g.x1 - g.x0) / 12, w = Math.min(20, slot - 6);
   const eqx = [2, 3, 8, 9];
   r.mes.forEach((o, m) => {
     const cx = g.x0 + slot * (m + 0.5);
     const b = barra(g, cx - w / 2, w, y(o.noches), g.y1, "", eqx.includes(m) ? css("--aurora") : css("--ref"));
-    zona(g, cx - w / 2, w, tipHtml(MESES_L[m], [[coma(o.noches, 2), "noches al mes, de media"]]), (on) => b.classList.toggle("on", on));
+    zona(g, cx - w / 2, w, tipHtml(MESES_L[m], [[coma(o.noches, 2), "nights a month, on average"]]), (on) => b.classList.toggle("on", on));
     g.add(el("text", { x: cx, y: g.y1 + 16, "text-anchor": "middle" })).textContent = MESES[m][0].toUpperCase();
   });
   // El efecto equinoccial se mide con días de tormenta, sin la oscuridad, que lo taparía.
   const k = (ms) => ms.reduce((s, m) => s + r.mes[m].kp, 0) / ms.length;
   const ratio = k([5, 6, 11, 0]) > 0 ? k(eqx) / k([5, 6, 11, 0]) : null;
-  $("t-mes").textContent = ratio && ratio > 1.15 ? `Los equinoccios traen ×${coma(ratio)} tormentas que los solsticios` : "Manda la oscuridad: hacen falta noches largas";
-  tabla($("tb-mes"), ["Mes", "Noches al mes"], r.mes.map((o) => [MESES_L[o.m], coma(o.noches, 2)]), "Noches por mes del año");
+  $("t-mes").textContent = ratio && ratio > 1.15 ? `The equinoxes bring ${coma(ratio)}× as many storms as the solstices` : "Darkness decides: long nights are needed";
+  tabla($("tb-mes"), ["Month", "Nights a month"], r.mes.map((o) => [MESES_L[o.m], coma(o.noches, 2)]), "Nights by month of the year");
 }
 
 function graficoCiclos(r) {
@@ -1207,7 +1207,7 @@ function graficoCiclos(r) {
   });
   const c26 = D.ciclo26.sn;
   filas.push({ n: 26, sn: c26.central, porAño: A.tasa(c26.central), lo: A.tasa(c26.bajo), hi: A.tasa(c26.alto), previsto: true });
-  const g = marco(host, { h: 170, ml: 34, mb: 30, titulo: "Días con Kp ≥ 7 al año en cada ciclo solar" });
+  const g = marco(host, { h: 170, ml: 34, mb: 30, titulo: "Days a year with Kp ≥ 7 in each solar cycle" });
   const vmax = Math.max(...filas.map((f) => f.hi ?? f.porAño));
   const y = (v) => g.y1 - (v / (vmax * 1.1)) * (g.y1 - g.y0);
   ejeY(g, ticks(0, vmax * 1.1, 3), y, (v) => v);
@@ -1220,12 +1220,12 @@ function graficoCiclos(r) {
       b.setAttribute("stroke", css("--sol")); b.setAttribute("stroke-dasharray", "3 3");
       g.add(el("line", { x1: cx, x2: cx, y1: y(f.hi), y2: y(f.lo), stroke: css("--ink-2"), "stroke-width": 1.5 }));
     }
-    zona(g, cx - w / 2, w, tipHtml(`Ciclo ${f.n}${f.previsto ? " (escenario)" : f.abierto ? " (en curso)" : ""}`, [[coma(f.porAño), "días con Kp ≥ 7 al año"], [nf.format(Math.round(f.sn)), "máximo de manchas"]], f.previsto ? `Rango de supuestos: ${coma(f.lo)}–${coma(f.hi)}` : ""), (on) => b.classList.toggle("on", on));
+    zona(g, cx - w / 2, w, tipHtml(`Cycle ${f.n}${f.previsto ? " (scenario)" : f.abierto ? " (in progress)" : ""}`, [[coma(f.porAño), "days a year with Kp ≥ 7"], [nf.format(Math.round(f.sn)), "sunspot maximum"]], f.previsto ? `Range of assumptions: ${coma(f.lo)}–${coma(f.hi)}` : ""), (on) => b.classList.toggle("on", on));
     g.add(el("text", { x: cx, y: g.y1 + 14, "text-anchor": "middle", class: f.abierto || f.previsto ? "fuerte" : "" })).textContent = f.n;
   });
-  g.add(el("text", { x: (g.x0 + g.x1) / 2, y: g.y1 + 28, "text-anchor": "middle" })).textContent = "ciclo solar";
-  $("t-ciclos").textContent = `Más manchas, más tormentas; el 26 se prevé flojo`;
-  tabla($("tb-ciclos"), ["Ciclo", "Máx. manchas", "Días Kp ≥ 7 / año"], filas.map((f) => [`${f.n}${f.previsto ? " (previsto)" : f.abierto ? " (en curso)" : ""}`, nf.format(Math.round(f.sn)), f.previsto ? `${coma(f.porAño)} (${coma(f.lo)}–${coma(f.hi)})` : coma(f.porAño)]), "Tormentas por ciclo solar");
+  g.add(el("text", { x: (g.x0 + g.x1) / 2, y: g.y1 + 28, "text-anchor": "middle" })).textContent = "solar cycle";
+  $("t-ciclos").textContent = `More sunspots, more storms; 26 is expected to be weak`;
+  tabla($("tb-ciclos"), ["Cycle", "Max. sunspots", "Days Kp ≥ 7 / year"], filas.map((f) => [`${f.n}${f.previsto ? " (expected)" : f.abierto ? " (in progress)" : ""}`, nf.format(Math.round(f.sn)), f.previsto ? `${coma(f.porAño)} (${coma(f.lo)}–${coma(f.hi)})` : coma(f.porAño)]), "Storms by solar cycle");
 }
 
 function horaYRecurrencia(r) {
@@ -1235,11 +1235,11 @@ function horaYRecurrencia(r) {
     const t = dia + k * 600e3, v = mlt(t, r.g.mlon), d = Math.min(v, 24 - v);
     if (!mejor || d < mejor.d) mejor = { d, t };
   }
-  const hora = new Intl.DateTimeFormat("es-ES", { hour: "2-digit", minute: "2-digit", timeZone: L.tz || undefined }).format(new Date(Math.round(mejor.t / 900e3) * 900e3));
+  const hora = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: L.tz || undefined }).format(new Date(Math.round(mejor.t / 900e3) * 900e3));
   $("v-hora").textContent = `≈ ${hora}`;
-  $("n-hora").textContent = `Medianoche magnética en ${L.nombre}. Lo más intenso suele caer 1–2 h a cada lado.`;
+  $("n-hora").textContent = `Magnetic midnight in ${L.nombre}. The most intense activity usually falls within 1–2 h either side.`;
   $("v-rec").textContent = `×${coma(r.rec.lift)}`;
-  $("n-rec").textContent = `Tras una noche ${r.rec.propio ? "buena" : "de tormenta"}, vuelve a mirar 26–28 días después: el mismo agujero del Sol vuelve a apuntarnos.`;
+  $("n-rec").textContent = `After a ${r.rec.propio ? "good" : "stormy"} night, look again 26–28 days later: the same hole in the Sun points at us again.`;
 }
 
 /* =========================================================================
@@ -1271,31 +1271,31 @@ function graficoPronto(r) {
   const host = $("g-pronto");
   if (!PRONTO) return;
   if (PRONTO.error) {
-    host.innerHTML = `<p class="vacio">No se ha podido cargar. Está en <a href="https://www.swpc.noaa.gov/products/27-day-outlook-107-cm-radio-flux-and-geomagnetic-indices">swpc.noaa.gov</a>.</p>`;
+    host.innerHTML = `<p class="vacio">Could not be loaded. It is available at <a href="https://www.swpc.noaa.gov/products/27-day-outlook-107-cm-radio-flux-and-geomagnetic-indices">swpc.noaa.gov</a>.</p>`;
     $("ley-pronto").textContent = "";
     return;
   }
   const F = PRONTO.filas;
-  const g = marco(host, { h: 190, mb: 40, titulo: "Kp máximo previsto por NOAA para los próximos 27 días" });
+  const g = marco(host, { h: 190, mb: 40, titulo: "Maximum Kp forecast by NOAA for the next 27 days" });
   const y = (v) => g.y1 - (v / 9) * (g.y1 - g.y0);
   ejeY(g, [0, 3, 6, 9], y, (v) => `Kp ${v}`);
   g.add(el("line", { x1: g.x0, x2: g.x1, y1: g.y1, y2: g.y1, class: "ax" }));
   const umbralVisible = r.T !== null && r.Dn === null;
   if (umbralVisible) {
     g.add(el("line", { x1: g.x0, x2: g.x1, y1: y(r.T / 3), y2: y(r.T / 3), stroke: css("--aurora"), "stroke-width": 1.5 }));
-    g.add(el("text", { x: g.x1, y: y(r.T / 3) - 5, "text-anchor": "end", class: "lab" })).textContent = "referencia de actividad alta";
+    g.add(el("text", { x: g.x1, y: y(r.T / 3) - 5, "text-anchor": "end", class: "lab" })).textContent = "high-activity reference";
   }
   const slot = (g.x1 - g.x0) / F.length, w = Math.min(18, slot - 3);
   F.forEach((f, k) => {
     const bx = g.x0 + slot * k + (slot - w) / 2, ok = umbralVisible && f.kp * 3 >= r.T;
     const b = barra(g, bx, w, y(f.kp), g.y1, "", ok ? css("--aurora") : css("--ref"));
     const luz = luzLuna(f.d * DIA + DIA), fd = fechaDia(f.d);
-    zona(g, bx, w, tipHtml(`${fd.getUTCDate()} ${MESES_L[fd.getUTCMonth()]}`, [[`Kp ${f.kp}`, "máximo previsto"], [pct(luz), "Luna iluminada"]], ok ? "Supera la referencia de actividad alta; no garantiza aurora local." : "Puede haber auroras en Abisko también con Kp bajo."), (on) => b.classList.toggle("on", on));
+    zona(g, bx, w, tipHtml(`${fd.getUTCDate()} ${MESES_L[fd.getUTCMonth()]}`, [[`Kp ${f.kp}`, "forecast maximum"], [pct(luz), "Moon illuminated"]], ok ? "Above the high-activity reference; does not guarantee a local aurora." : "Auroras are also possible in Abisko with a low Kp."), (on) => b.classList.toggle("on", on));
     if (fd.getUTCDay() === 1 || k === 0) g.add(el("text", { x: bx + w / 2, y: g.y1 + 15, "text-anchor": "middle" })).textContent = `${fd.getUTCDate()} ${MESES[fd.getUTCMonth()]}`;
     g.add(el("text", { x: bx + w / 2, y: g.y1 + 31, "text-anchor": "middle" })).textContent = luz < 0.1 ? "●" : luz > 0.9 ? "○" : "";
   });
-  $("ley-pronto").innerHTML = `<span><i style="background:var(--aurora)"></i>Supera la referencia de actividad alta</span><span><i style="background:var(--ref)"></i>Por debajo de la referencia, no ausencia de auroras</span><span>● luna nueva · ○ llena</span><span>Emitido: ${esc(PRONTO.emitido)}</span>` +
-    (r.Dn !== null ? `<span>Aquí hace falta una tormenta extrema; NOAA no prevé su fuerza con semanas.</span>` : "");
+  $("ley-pronto").innerHTML = `<span><i style="background:var(--aurora)"></i>Above the high-activity reference</span><span><i style="background:var(--ref)"></i>Below the reference, not an absence of auroras</span><span>● new moon · ○ full</span><span>Issued: ${esc(PRONTO.emitido)}</span>` +
+    (r.Dn !== null ? `<span>An extreme storm is needed here; NOAA does not forecast its strength weeks ahead.</span>` : "");
 }
 
 /* =========================================================================
@@ -1303,18 +1303,18 @@ function graficoPronto(r) {
    ========================================================================= */
 function metodo(r) {
   $("metodo").innerHTML = [
-    `<b>Señal de actividad:</b> algún tramo de 3 h con Kp ≥ 7 (G3 o superior) y el Sol a más de 12° bajo el horizonte en Abisko. Es una referencia conservadora para buscar actividad elevada, no el mínimo necesario para ver auroras ni una medida de brillo. No son avistamientos registrados.`,
-    `<b>Estimación mensual:</b> fracción de meses del pasado en la misma fase del ciclo (±1 año) y época (±1 mes) con al menos una noche así, corregida por la fuerza del ciclo mediante un ajuste empírico sobre ciclos completos. Se aplica la oscuridad de Abisko, pero no la nubosidad.`,
-    `<b>Horizonte del siguiente máximo:</b> el año del último máximo registrado más 11, mostrado junto al año siguiente como referencia amplia (${horizonteSolar().rango}). <a href="https://www.spaceweather.gov/phenomena/sunspotssolar-cycle">NOAA describe el ciclo como aproximadamente de 11 años</a>, no de duración fija. Esta referencia no es un intervalo de confianza ni una predicción del máximo de auroras.`,
-    `<b>Meses y año recomendados:</b> se comparan pares de meses completos consecutivos del escenario del ciclo 26 dentro de ${horizonteSolar().rango}, con al menos 10 análogos y 3 ciclos por mes. Se destaca el par con mayor media de sus estimaciones mensuales, que ya combinan actividad histórica y oscuridad en Abisko. Esa media sirve para comparar, no es la probabilidad de un viaje de dos meses; el año puede desplazarse si el ciclo se adelanta o retrasa.`,
-    `<b>Colores:</b> sin coincidencias, menos del 30 %, 30–60 %, 60–80 % y al menos el 80 % de la señal del mejor mes del horizonte completo, incluidos los supuestos del ciclo 26. La escala no cambia al ocultar ese escenario. Son niveles relativos, no probabilidades absolutas ni categorías oficiales de NOAA.`,
-    `<b>Supuestos lejanos:</b> <a href="https://www.spaceweather.gov/products/solar-cycle-progression">NOAA</a> sitúa el posible inicio del ciclo 26 entre 2029 y 2032 y todavía no lo pronostica. Este modelo fija un mínimo en ${D.ciclo26.min.slice(0, 4)} y un máximo en ${D.ciclo26.max.slice(0, 4)} ± ${coma(D.ciclo26.maxMargen)} años, con ${D.ciclo26.sn.bajo}–${D.ciclo26.sn.alto} manchas. No son fechas oficiales.`,
-    `<b>No se usa:</b> el Bz y el viento solar (solo se conocen con 30–60 min de aviso) ni qué equinoccio domina según la polaridad del Sol, que en estos datos no se repite con regularidad.`,
-    `<b>Límites:</b> el Kp es global y por tramos de 3 h. El modelo no está calibrado como pronóstico local; los meses de un mismo ciclo no son independientes. Los márgenes del ciclo 26 son escenarios, no intervalos de confianza. No se puede convertir una estimación mensual en éxito de una estancia corta.`,
-    `<b>Abisko:</b> <a href="https://www.spaceweather.gov/content/tips-viewing-aurora">NOAA recuerda</a> que bajo el óvalo pueden verse buenas auroras con actividad baja. Una fase solar menos favorable no significa que Abisko deje de ser un buen destino.`,
-    `Datos, cálculos y bibliografía: <a href="../data-src/auroras/auroras.SOURCES.md">fuentes y supuestos</a>.`,
+    `<b>Activity signal:</b> at least one 3 h interval with Kp ≥ 7 (G3 or above) and the Sun more than 12° below the horizon in Abisko. It is a conservative reference for finding elevated activity, not the minimum needed to see auroras or a measure of brightness. These are not recorded sightings.`,
+    `<b>Monthly estimate:</b> fraction of past months in the same phase of the cycle (±1 year) and time of year (±1 month) with at least one such night, corrected for the strength of the cycle using an empirical fit to complete cycles. Darkness in Abisko is applied, but cloud cover is not.`,
+    `<b>Horizon for the next maximum:</b> the year of the last recorded maximum plus 11, shown together with the following year as a broad reference (${horizonteSolar().rango}). <a href="https://www.spaceweather.gov/phenomena/sunspotssolar-cycle">NOAA describes the cycle as approximately 11 years</a>, not of fixed length. This reference is neither a confidence interval nor a prediction of the aurora maximum.`,
+    `<b>Recommended months and year:</b> pairs of consecutive whole months from the cycle 26 scenario are compared within ${horizonteSolar().rango}, with at least 10 analogues and 3 cycles per month. The pair highlighted is the one with the highest average of its monthly estimates, which already combine historical activity and darkness in Abisko. That average is for comparison; it is not the probability for a two-month trip. The year may shift if the cycle runs early or late.`,
+    `<b>Colours:</b> no coincidences, less than 30%, 30–60%, 60–80% and at least 80% of the signal of the best month of the full horizon, including the cycle 26 assumptions. The scale does not change when that scenario is hidden. These are relative levels, not absolute probabilities or official NOAA categories.`,
+    `<b>Long-range assumptions:</b> <a href="https://www.spaceweather.gov/products/solar-cycle-progression">NOAA</a> places the possible start of cycle 26 between 2029 and 2032 and does not yet forecast it. This model sets a minimum in ${D.ciclo26.min.slice(0, 4)} and a maximum in ${D.ciclo26.max.slice(0, 4)} ± ${coma(D.ciclo26.maxMargen)} years, with ${D.ciclo26.sn.bajo}–${D.ciclo26.sn.alto} sunspots. These are not official dates.`,
+    `<b>Not used:</b> Bz and the solar wind (known only 30–60 min ahead), or which equinox dominates according to the Sun's polarity, which does not repeat regularly in these data.`,
+    `<b>Limits:</b> Kp is global and covers 3 h intervals. The model is not calibrated as a local forecast; months within the same cycle are not independent. The cycle 26 margins are scenarios, not confidence intervals. A monthly estimate cannot be converted into the chance of success of a short stay.`,
+    `<b>Abisko:</b> <a href="https://www.spaceweather.gov/content/tips-viewing-aurora">NOAA points out</a> that good auroras can be seen beneath the oval with low activity. A less favourable solar phase does not mean that Abisko stops being a good destination.`,
+    `Data, calculations and bibliography: <a href="../data-src/auroras/auroras.SOURCES.md">sources and assumptions</a>.`,
   ].map((t) => `<li>${t}</li>`).join("");
-  $("f-fechas").textContent = `Kp hasta el ${fmtDia(diaDe(D.meta.kp.hasta))}.`;
+  $("f-fechas").textContent = `Kp up to ${fmtDia(diaDe(D.meta.kp.hasta))}.`;
 }
 
 function tabla(host, cab, filas, caption) {
@@ -1381,10 +1381,10 @@ function pinta() {
   try {
     await carga();
   } catch (e) {
-    $("h-cap").textContent = "No se han podido cargar los datos.";
-    $("h-big").textContent = "Orientación estacional";
-    $("h-sub").textContent = "Inténtalo de nuevo más tarde. Como orientación general, busca meses oscuros cerca de los equinoccios; no es un pronóstico de actividad.";
-    $("horizonte").innerHTML = `<p class="vacio">El horizonte del siguiente ciclo no está disponible sin los datos. Recarga la página para volver a intentarlo.</p>`;
+    $("h-cap").textContent = "The data could not be loaded.";
+    $("h-big").textContent = "Seasonal guidance";
+    $("h-sub").textContent = "Try again later. As general guidance, look for dark months close to the equinoxes; this is not an activity forecast.";
+    $("horizonte").innerHTML = `<p class="vacio">The horizon for the next cycle is not available without the data. Reload the page to try again.</p>`;
     console.error(e);
     return;
   }

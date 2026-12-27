@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>FIRE Calculator · Calcula tu fecha objetivo</title>
+<title>FIRE Calculator · Find Your Target Date</title>
 <!-- Favicon en línea, como en index.html. Sin declararlo, el navegador lanza igualmente
      su petición automática, y abriendo la página con file:// eso choca con el origen
      único de ese esquema y ensucia la consola con un aviso de carga insegura. -->
@@ -276,59 +276,59 @@
 <body>
 <div class="wrap">
   <header class="hero">
-    <span class="eyebrow">FIRE Calculator / Plan hasta tu fecha objetivo</span>
-    <h1>¿Cuándo puedes dejar de trabajar?</h1>
-    <p class="subtitle">Traza una ruta realista desde tu capital actual hasta la vida que quieres, siempre en euros de hoy. Fijas una <b>fecha objetivo</b> y lo que quieres tener en ella: la calculadora te dice qué ritmo hace falta para llegar.</p>
+    <span class="eyebrow">FIRE Calculator / Plan to your target date</span>
+    <h1>When can you stop working?</h1>
+    <p class="subtitle">Map a realistic route from your current capital to the life you want, always in today's euros. You set a <b>target date</b> and what you want to have by then: the calculator tells you the pace needed to get there.</p>
   </header>
 
-  <div class="tabs" role="tablist" aria-label="Secciones de la calculadora">
-    <button type="button" class="tab" id="tabPlan" role="tab" aria-controls="panelPlan" aria-selected="true">Tu plan</button>
-    <button type="button" class="tab" id="tabCi" role="tab" aria-controls="panelCi" aria-selected="false" tabindex="-1">Interés compuesto</button>
+  <div class="tabs" role="tablist" aria-label="Calculator sections">
+    <button type="button" class="tab" id="tabPlan" role="tab" aria-controls="panelPlan" aria-selected="true">Your plan</button>
+    <button type="button" class="tab" id="tabCi" role="tab" aria-controls="panelCi" aria-selected="false" tabindex="-1">Compound interest</button>
   </div>
 
   <section class="tabpanel" id="panelPlan" role="tabpanel" aria-labelledby="tabPlan">
   <div class="toolbar">
-    <label class="tool-label" for="scenarioSel">Escenario:</label>
+    <label class="tool-label" for="scenarioSel">Scenario:</label>
     <!-- Un único selector: arriba los ejemplos de sueldo predefinidos y debajo los
          conjuntos de datos que hayas guardado tú. Lo rellena refreshScenarioSel(). -->
-    <select id="scenarioSel" class="tool" data-nosave title="Cargar un ejemplo de sueldo o un conjunto de datos guardado">
-      <option value="">— Sin guardar —</option>
+    <select id="scenarioSel" class="tool" data-nosave title="Load a salary example or a saved data set">
+      <option value="">— Not saved —</option>
     </select>
-    <button type="button" class="tool" id="btnSave" title="Guardar datos actuales" aria-label="Guardar datos actuales">💾</button>
-    <button type="button" class="tool" id="btnDelete" title="Eliminar escenario guardado" aria-label="Eliminar escenario guardado">🗑️</button>
+    <button type="button" class="tool" id="btnSave" title="Save current data" aria-label="Save current data">💾</button>
+    <button type="button" class="tool" id="btnDelete" title="Delete saved scenario" aria-label="Delete saved scenario">🗑️</button>
     <!-- El enlace lleva el plan entero dentro (datos y tramos), no un identificador: no hay
          servidor donde guardarlo ni al que se envíe nada. Ver `enlaceCompartible()`. -->
-    <button type="button" class="tool" id="btnShare" title="Copiar un enlace con este plan dentro: datos y tramos. No se envía nada a ningún servidor.">🔗 Compartir</button>
-    <span class="save-state" id="saveState">✓ Guardado</span>
+    <button type="button" class="tool" id="btnShare" title="Copy a link with this plan inside it: data and stages. Nothing is sent to any server.">🔗 Share</button>
+    <span class="save-state" id="saveState">✓ Saved</span>
     <span class="tool-note" id="toolNote"></span>
   </div>
 
   <div class="planner-grid">
   <!-- ENTRADAS (ancho completo: se rellenan primero, antes de visualizar resultados) -->
   <div class="card" id="inputsCard">
-    <h2>Diseña tu ruta</h2>
+    <h2>Design your route</h2>
     <div class="inputs-body">
       <!-- Columna 1: Tú + Dinero -->
       <div class="inputs-col primary-inputs">
       <div class="group">
-        <div class="group-title">Tú</div>
+        <div class="group-title">You</div>
         <div class="two">
           <div>
-            <label for="edad">Edad actual</label>
+            <label for="edad">Current age</label>
             <input type="number" id="edad" value="30" min="18" max="70">
           </div>
           <div>
-            <label for="fire">Edad objetivo</label>
+            <label for="fire">Target age</label>
             <input type="range" id="fire" value="55" min="30" max="70">
-            <div class="range-value"><span>30</span><output id="fireValue">55 años</output><span>70</span></div>
-            <div class="hint">La edad a la que quieres tener el dinero listo: tu <b>fecha objetivo</b>. Hasta ahí acumulas; a partir de ahí el plan comprueba que lo acumulado aguanta el gasto que quieres.</div>
+            <div class="range-value"><span>30</span><output id="fireValue">Age 55</output><span>70</span></div>
+            <div class="hint">The age at which you want the money ready: your <b>target date</b>. Until then you accumulate; from then on the plan checks that what you have built up can sustain the spending you want.</div>
           </div>
         </div>
       </div>
 
       <div class="group">
-        <div class="group-title">Dinero</div>
-        <label for="capital">Capital ya invertido (€)</label>
+        <div class="group-title">Money</div>
+        <label for="capital">Capital already invested (€)</label>
         <input type="number" id="capital" value="200000" min="0" step="1000">
 
         <!-- El objetivo se puede escribir por cualquiera de sus dos caras: el gasto que
@@ -336,25 +336,25 @@
              manda y la otra se recalcula sola; `objetivo_modo` recuerda cuál manda para
              que al cambiar el resto del plan se rehaga la derivada y no la escrita. -->
         <input type="hidden" id="objetivo_modo" value="gasto">
-        <label for="gasto">Qué quieres tener en tu fecha objetivo</label>
+        <label for="gasto">What you want to have on your target date</label>
         <div class="two">
           <div>
-            <input type="number" id="gasto" value="3500" min="0" step="100" aria-label="Gasto mensual objetivo en euros de hoy">
-            <div class="sublabel">Gasto <b>€/mes</b></div>
+            <input type="number" id="gasto" value="3500" min="0" step="100" aria-label="Target monthly spending in today's euros">
+            <div class="sublabel">Spending <b>€/month</b></div>
           </div>
           <div>
-            <input type="number" id="capital_objetivo" value="0" min="0" step="10000" aria-label="Capital objetivo total en euros de hoy">
-            <div class="sublabel">Capital <b>total €</b></div>
+            <input type="number" id="capital_objetivo" value="0" min="0" step="10000" aria-label="Total target capital in today's euros">
+            <div class="sublabel">Total capital <b>€</b></div>
           </div>
         </div>
-        <div class="hint">Dos formas de decir lo mismo, siempre en <b>€ de hoy</b>: el <b>gasto mensual</b> que quieres poder permitirte a partir de esa fecha, o el <b>capital total</b> que quieres tener acumulado. Escribe en la que prefieras y la otra se recalcula sola con tu tasa de retirada, los impuestos y —si la cuentas— la pensión pública. Ninguna de las dos es lo que ingresas hoy: eso va en <b>Ajustes avanzados → Tu ingreso</b>. <span id="gasto-anual"></span></div>
+        <div class="hint">Two ways of saying the same thing, always in <b>today's €</b>: the <b>monthly spending</b> you want to be able to afford from that date, or the <b>total capital</b> you want to have built up. Type in whichever you prefer and the other is recalculated automatically using your withdrawal rate, taxes and, if you count on it, the state pension. Neither is what you earn today: that goes in <b>Advanced settings → Your income</b>. <span id="gasto-anual"></span></div>
       </div>
 
       <!-- Cómo repartir el ahorro: es una decisión de ruta, no un ajuste fino, así que
            va en la tarjeta principal y ocupa las dos columnas. -->
       <div class="group span-cols">
-        <div class="group-title">Perfil de aportación</div>
-        <label for="perfil_modo">Cómo repartir el ahorro (o el consumo) en el tiempo</label>
+        <div class="group-title">Contribution profile</div>
+        <label for="perfil_modo">How to spread saving (or spending) over time</label>
         <!-- Los cuatro perfiles son en realidad una matriz 2×2: la forma de la cuota
              (constante o decreciente) por quién pone el importe (la calculadora o tú). Los
              rótulos lo dicen en ese orden y se quedan en dos palabras: antes cada opción
@@ -362,63 +362,63 @@
              que hace cada uno se explica debajo, en la ayuda. El `value` no cambia: es lo
              que hay guardado en los escenarios y en los enlaces compartidos. -->
         <select id="perfil_modo">
-          <option value="constante">Constante · automática</option>
-          <option value="sprint">Constante · a elegir</option>
-          <option value="cero">Decreciente · automática</option>
-          <option value="tope" selected>Decreciente · con tope</option>
+          <option value="constante">Constant · automatic</option>
+          <option value="sprint">Constant · you choose</option>
+          <option value="cero">Decreasing · automatic</option>
+          <option value="tope" selected>Decreasing · with a cap</option>
         </select>
-        <div class="hint">Como el dinero aportado pronto crece más años, <b>front-cargar</b> el ahorro hace que el <b>total aportado sea menor</b> para el mismo objetivo, a cambio de más esfuerzo los primeros años.
+        <div class="hint">Because money contributed early grows for more years, <b>front-loading</b> your saving means the <b>total contributed is lower</b> for the same target, in exchange for more effort in the early years.
           <ul style="margin:6px 0 0; padding-left:18px">
-            <li><b>Constante · automática:</b> la misma cuota (en € de hoy) todos los años, hasta la fecha objetivo. La calculadora te dice cuánto es.</li>
-            <li><b>Constante · a elegir (<i>Coast FIRE</i>):</b> igual que la anterior, pero el importe lo eliges tú y la incógnita es la otra: la calculadora busca <b>en qué año puedes parar del todo</b>. A partir de ahí no aportas ni un euro más y el interés compuesto hace el resto: la cartera "rueda sola" hasta el objetivo justo en la fecha objetivo, y tú solo necesitas ganar para tus gastos del día a día. Cuanto más alta pongas la cuota, antes podrás soltarla. <b>En negativo</b> el modo se da la vuelta y describe un <b>tramo de consumo</b> (un sabático, una excedencia, unos años viviendo de la cartera): la pregunta pasa a ser <b>cuántos años puedes gastar ese importe</b>, sin bajarte del objetivo si aún está a tu alcance, o hasta vaciar la cartera si ya no lo está.</li>
-            <li><b>Decreciente · automática:</b> la cuota baja en línea recta desde el primer año y llega a <b>0 €</b> justo en la fecha objetivo, así que el último año aún aportas algo. Es el reparto más front-cargado con esfuerzo repartido.</li>
-            <li><b>Decreciente · con tope:</b> fijas cuánto es lo máximo que puedes aportar al mes y la calculadora busca <b>durante cuántos años</b> hay que pagar (bajando hasta 0 €) para llegar justo al objetivo. Si el tope no da para parar antes de la fecha objetivo, en vez de fallar <b>levanta el suelo</b>: la cuota baja del tope a la <b>mínima cuota</b> que aún llega, aportando todos los años. Y si ni pagando el tope entero todos los años se llega, te avisa y te dice cuánto faltaría.</li>
+            <li><b>Constant · automatic:</b> the same contribution (in today's €) every year until the target date. The calculator tells you how much it is.</li>
+            <li><b>Constant · you choose (<i>Coast FIRE</i>):</b> the same as above, but you choose the amount and the unknown is the other one: the calculator finds <b>the year in which you can stop altogether</b>. From then on you contribute not one euro more and compound interest does the rest: the portfolio "coasts" to the target exactly on the target date, and you only need to earn enough for your day-to-day expenses. The higher you set the contribution, the sooner you can drop it. <b>With a negative amount</b> the mode flips and describes a <b>spending stage</b> (a sabbatical, a leave of absence, a few years living off the portfolio): the question becomes <b>how many years you can spend that amount</b>, without falling short of the target if it is still within reach, or until the portfolio is empty if it no longer is.</li>
+            <li><b>Decreasing · automatic:</b> the contribution falls in a straight line from the first year and reaches <b>€0</b> exactly on the target date, so you still contribute something in the last year. It is the most front-loaded profile that still spreads the effort.</li>
+            <li><b>Decreasing · with a cap:</b> you set the most you can contribute per month and the calculator finds <b>for how many years</b> you need to pay (falling to €0) to land exactly on the target. If the cap is not enough to stop before the target date, instead of failing it <b>raises the floor</b>: the contribution falls from the cap to the <b>lowest contribution</b> that still gets there, contributing every year. And if even paying the full cap every year is not enough, it warns you and tells you how much would be missing.</li>
           </ul>
         </div>
         <div id="perfilTopeWrap">
-          <label for="tope_aporte">Aportación máxima (€/mes de hoy)</label>
+          <label for="tope_aporte">Maximum contribution (€/month, today's €)</label>
           <input type="number" id="tope_aporte" value="3000" min="0" step="50">
-          <div class="hint">Lo máximo que estás dispuesto a aportar al mes, que se pagará el <b>primer año</b>. A partir de ahí la cuota baja en línea recta y la calculadora ajusta el reparto para llegar <b>exactamente</b> al capital objetivo: primero intenta llegar a <b>0 €</b> antes de la fecha objetivo (los años restantes no aportas nada y la cartera solo compone) y, si el tope no da para tanto, baja solo hasta la <b>cuota mínima</b> que aún llega, aportando hasta el final. Nunca aportarás más que el tope; si ni así se llega, te lo dice.</div>
+          <div class="hint">The most you are willing to contribute per month, which is paid in the <b>first year</b>. From then on the contribution falls in a straight line and the calculator adjusts the profile to reach <b>exactly</b> the target capital: first it tries to reach <b>€0</b> before the target date (in the remaining years you contribute nothing and the portfolio just compounds) and, if the cap does not stretch that far, it only falls to the <b>minimum contribution</b> that still gets there, contributing to the end. You will never contribute more than the cap; if even that is not enough, it tells you.</div>
         </div>
         <div id="perfilSprintWrap" style="display:none">
-          <label for="sprint_ahorro">Importe constante mensual (€ de hoy) — en negativo, consumo</label>
+          <label for="sprint_ahorro">Constant monthly amount (today's €) — negative means spending</label>
           <input type="number" id="sprint_ahorro" value="2500" step="50">
-          <div class="hint">Cuánto mueves, <b>igual todos los meses</b>, hasta el año en que paras. <b>En positivo</b> es ahorro: súbelo para adelantar la fecha en que puedes soltar las aportaciones, bájalo para retrasarla. <b>En negativo</b> es consumo: pon <b>−2000</b> para vivir de la cartera con 2.000 €/mes y la calculadora te dirá <b>cuántos años puedes permitírtelo</b>. Si tu capital ya va sobrado, el límite es <b>seguir llegando al objetivo</b> en la fecha objetivo. Si no llegas al objetivo ni sin gastar, el límite pasa a ser <b>el dinero</b>: te dice cuántos años aguantas hasta vaciar la cartera y cuánto te alejas del objetivo por el camino. <b>Es en € de hoy:</b> el modelo asume que mantienes el importe en <b>términos reales</b>, es decir, <b>subiéndolo cada año con la inflación</b>. Si movieras siempre la misma cifra nominal, su valor real se erosionaría y los años que se muestran no cuadrarían.</div>
+          <div class="hint">How much you move, <b>the same every month</b>, until the year you stop. <b>A positive amount</b> is saving: raise it to bring forward the date when you can drop contributions, lower it to push it back. <b>A negative amount</b> is spending: enter <b>−2000</b> to live off the portfolio on €2,000/month and the calculator will tell you <b>how many years you can afford it</b>. If your capital is already more than enough, the limit is <b>still reaching the target</b> on the target date. If you do not reach the target even without spending, the limit becomes <b>the money</b>: it tells you how many years you last until the portfolio is empty and how far you drift from the target along the way. <b>It is in today's €:</b> the model assumes you keep the amount constant in <b>real terms</b>, that is, <b>raising it every year with inflation</b>. If you always moved the same nominal figure, its real value would erode and the years shown would not add up.</div>
         </div>
       </div>
       </div><!-- /col 1 -->
 
       <details class="expander">
-      <summary>Ajustes avanzados · ingreso, pensión, mercados y estrategia</summary>
+      <summary>Advanced settings · income, pension, markets and strategy</summary>
       <div class="advanced-grid">
       <!-- Columna 2 (centro): tu ingreso de hoy (solo sirve para la tasa de ahorro) y la
            pensión pública, aislada para no mover el resto al activarla/desactivarla -->
       <div class="inputs-col">
       <div class="group">
-        <div class="group-title">Tu ingreso</div>
-        <label for="neto">Lo que ingresas hoy, neto al mes (€)</label>
+        <div class="group-title">Your income</div>
+        <label for="neto">What you earn today, net per month (€)</label>
         <input type="number" id="neto" value="3500" min="0" step="100">
-        <div class="hint">Lo que te queda cada mes después de impuestos y cotizaciones, repartido en 12 pagas. <span id="neto-anual"></span> <b>No cambia el plan:</b> se usa solo para expresar la aportación como tasa de ahorro. <b>No lo confundas con el gasto objetivo</b>, que va en la tarjeta principal.</div>
+        <div class="hint">What you have left each month after taxes and social security contributions, spread over 12 payments. <span id="neto-anual"></span> <b>It does not change the plan:</b> it is only used to express the contribution as a savings rate. <b>Do not confuse it with target spending</b>, which goes in the main card.</div>
       </div>
 
       <div class="group">
-        <div class="group-title">Pensión pública</div>
-        <label class="check"><input type="checkbox" id="cobrare_pension"> Cuento con cobrar la pensión pública</label>
-        <div class="hint">Actívalo si crees que cobrarás pensión pública. <b>Activado:</b> la pensión (y el convenio especial) se tienen en cuenta y <b>reducen</b> lo que necesitas aportar. <b>Desactivado:</b> el plan la ignora por completo y dimensiona tu cartera para cubrir todo el gasto por sí sola (escenario prudente).</div>
+        <div class="group-title">State pension</div>
+        <label class="check"><input type="checkbox" id="cobrare_pension"> I expect to receive the state pension</label>
+        <div class="hint">Turn it on if you think you will receive a state pension. <b>On:</b> the pension (and the <i>convenio especial</i>, voluntary social security contributions) are taken into account and <b>reduce</b> what you need to contribute. <b>Off:</b> the plan ignores it completely and sizes your portfolio to cover all your spending on its own (prudent scenario).</div>
         <div id="pensionWrap">
-          <label for="pension">Pensión con carrera COMPLETA (€/año de hoy)</label>
+          <label for="pension">Pension with a FULL contribution record (€/year, today's €)</label>
           <input type="number" id="pension" value="30000" min="0" step="1000">
-          <div class="hint">La pensión al 100% (carrera completa). Con ~60k brutos y llegando a ~37 años cotizados rondas los <b>30.000 €/año</b> (en € de hoy). Se ajusta según los años que cotices.</div>
-          <label for="pension_edad">Edad a la que la cobrarías</label>
+          <div class="hint">The pension at 100% (full contribution record). With ~60k gross and reaching ~37 years of contributions you would get around <b>€30,000/year</b> (in today's €). It is adjusted according to the years you contribute.</div>
+          <label for="pension_edad">Age at which you would receive it</label>
           <input type="number" id="pension_edad" value="65" min="60" max="72">
-          <label for="trabajo">Edad en que empezaste a cotizar</label>
+          <label for="trabajo">Age at which you started contributing</label>
           <input type="number" id="trabajo" value="25" min="16" max="50">
-          <div class="hint">Sirve para estimar la pensión según los años cotizados hasta la fecha objetivo (o hasta la edad de pensión si pagas el convenio especial).</div>
+          <div class="hint">Used to estimate the pension from the years contributed up to the target date (or up to pension age if you pay the <i>convenio especial</i>).</div>
 
-          <div class="group-title" style="margin-top:16px">Convenio especial (cotizar tras dejar de trabajar)</div>
-          <label for="convenio_coste">Coste del convenio (€/mes de hoy) — pon 0 si no lo pagas</label>
+          <div class="group-title" style="margin-top:16px">Convenio especial (contributing after you stop working)</div>
+          <label for="convenio_coste">Cost of the convenio (€/month, today's €) — enter 0 if you do not pay it</label>
           <input type="number" id="convenio_coste" value="400" min="0" step="10">
-          <div class="hint">Si dejas de trabajar antes de la edad de pensión, puedes seguir cotizando por tu cuenta (<b>convenio especial</b>) para no perder la pensión y llegar al 100%. Esos años cuentan como cotizados, pero tienen un coste mensual que tu cartera debe cubrir durante el "puente". La cuota mínima ronda los <b>370 €/mes</b> (~28% de la base mínima). <b>Ponlo a 0</b> si no piensas pagarlo: entonces solo cuentan los años cotizados hasta la fecha objetivo.</div>
+          <div class="hint">If you stop working before pension age, you can keep contributing on your own account (<b>convenio especial</b>) so as not to lose the pension and to reach 100%. Those years count as contributed, but they have a monthly cost that your portfolio must cover during the "bridge". The minimum payment is around <b>€370/month</b> (~28% of the minimum contribution base). <b>Set it to 0</b> if you do not plan to pay it: then only the years contributed up to the target date count.</div>
         </div>
       </div>
       </div><!-- /col 2 -->
@@ -426,28 +426,28 @@
       <!-- Columna 3: Mercados + reglas de la fase de retirada (horizonte, tasa, fiscalidad) -->
       <div class="inputs-col">
       <div class="group">
-        <div class="group-title">Mercados (en términos reales, ya sin inflación)</div>
-        <label for="r_acum">Rentabilidad real (%)</label>
+        <div class="group-title">Markets (in real terms, net of inflation)</div>
+        <label for="r_acum">Real return (%)</label>
         <input type="number" id="r_acum" value="6.5" min="0" max="12" step="0.1">
         <div class="hint" id="r-acum-hint"></div>
-        <label for="inflacion">Inflación anual asumida (%)</label>
+        <label for="inflacion">Assumed annual inflation (%)</label>
         <input type="number" id="inflacion" value="3" min="0" max="8" step="0.1">
-        <div class="hint">Solo sirve para traducir los € de hoy a € del año que toque (la cuota nominal de la tabla año a año y el saldo en € de hoy de la calculadora de interés compuesto). Como todo el plan se lleva en <b>términos reales</b>, subirla o bajarla no cambia el esfuerzo que hace falta.</div>
+        <div class="hint">Only used to convert today's € into the € of a given year (the nominal contribution in the year-by-year table and the balance in today's € in the compound interest calculator). As the whole plan is run in <b>real terms</b>, raising or lowering it does not change the effort required.</div>
       </div>
 
       <div class="group">
-        <div class="group-title">Retirada y fiscalidad</div>
-        <label for="fin">Vives hasta (edad)</label>
+        <div class="group-title">Withdrawals and tax</div>
+        <label for="fin">You live to (age)</label>
         <input type="number" id="fin" value="105" min="70" max="105">
-        <div class="hint">Hasta qué edad tiene que aguantar el plan. Cuanto más largo, más colchón pide (y más peso tiene la pensión pública, que se cobra hasta esa edad).</div>
+        <div class="hint">The age the plan has to last to. The longer it is, the bigger the cushion it needs (and the more weight the state pension carries, as it is paid until that age).</div>
 
-        <label for="tasa_retiro">Tasa de retirada segura (%)</label>
+        <label for="tasa_retiro">Safe withdrawal rate (%)</label>
         <input type="number" id="tasa_retiro" value="3.5" min="1" max="10" step="0.1">
         <div class="hint" id="tasa-retiro-hint"></div>
 
-        <label for="impuestos">Impuesto efectivo sobre lo retirado (%)</label>
+        <label for="impuestos">Effective tax on withdrawals (%)</label>
         <input type="number" id="impuestos" value="15" min="0" max="45" step="1">
-        <div class="hint"><b>Fondo indexado:</b> solo tributa la <b>ganancia</b>, no el capital aportado. Pero tras muchos años el fondo es ~70–80% plusvalía y por FIFO vendes antes las participaciones más antiguas (las más revalorizadas), así que el efectivo sobre lo retirado ronda el <b>14–16%</b> (la ganancia tributa al 19–21%, y un ~25% que es devolución de capital no tributa). <b>Plan de pensiones:</b> tributa el <b>100%</b> de lo retirado como rendimiento del trabajo → sube esto a <b>~20–30%</b> si vives del plan. Ajústalo a tu mezcla fondo/plan. No se aplica a la pensión pública. Este mismo porcentaje se usa también para el <b>Nº Coast FIRE</b>.</div>
+        <div class="hint"><b>Index fund:</b> only the <b>gain</b> is taxed, not the capital contributed. But after many years the fund is ~70–80% capital gain and under FIFO you sell the oldest units first (those that have appreciated most), so the effective rate on withdrawals is around <b>14–16%</b> (the gain is taxed at 19–21%, and the ~25% that is a return of capital is not taxed). <b>Private pension plan:</b> <b>100%</b> of withdrawals is taxed as employment income → raise this to <b>~20–30%</b> if you live off the plan. Adjust it to your fund/plan mix. It is not applied to the state pension. This same percentage is also used for the <b>Coast FIRE number</b>.</div>
       </div>
 
       </div><!-- /col 3 -->
@@ -461,11 +461,11 @@
   <div class="card" id="aportarCard">
     <!-- El título cambia con el signo del plan: con un tramo de consumo (perfil "constante
          que fijas tú" en negativo) no hay ningún esfuerzo que describir. -->
-    <h2 class="with-aside"><span id="esfuerzoTitulo">Tu esfuerzo mensual</span>
+    <h2 class="with-aside"><span id="esfuerzoTitulo">Your monthly effort</span>
       <!-- Único sitio donde se dice qué edad estás mirando: todo lo de abajo describe
            ese año, así que ni el círculo ni las cifras lo repiten. -->
-      <span class="view-chip">a los <b id="viewChipAge">—</b>
-        <button type="button" id="btnViewReset" title="Volver a hoy" aria-label="Volver a hoy" hidden>↺</button>
+      <span class="view-chip">at age <b id="viewChipAge">—</b>
+        <button type="button" id="btnViewReset" title="Back to today" aria-label="Back to today" hidden>↺</button>
       </span>
     </h2>
 
@@ -473,13 +473,13 @@
          tarjeta pasa a describir ese año. El raíl del slider es la propia línea de
          fases: lleno mientras aportas, apagado cuando la cartera compone sola. -->
     <div class="timeline" id="timeline">
-      <input type="range" class="tl-range" id="viewAge" min="0" max="1" step="1" value="0" data-nosave aria-label="Edad que quieres ver">
+      <input type="range" class="tl-range" id="viewAge" min="0" max="1" step="1" value="0" data-nosave aria-label="Age you want to view">
       <div class="route-flags" id="lifeFlags"></div>
     </div>
 
     <div class="result-visual">
       <div class="result-ring" id="resultRing">
-        <span class="ring-label">Patrimonio · € de hoy</span>
+        <span class="ring-label">Net worth · today's €</span>
         <div class="result-total" id="ringTotal">—</div>
         <span class="ring-rate" id="ringGoal"></span>
       </div>
@@ -490,31 +490,31 @@
          en todos los años (no hay un caso especial para hoy ni para la fecha objetivo).
          Las dos primeras cambian de rótulo si el tramo es de consumo. -->
     <div class="cards-mini" style="margin-top:18px">
-      <div class="mini" id="kpiCuotaCard" title="La cuota mensual que toca pagar el año que empieza a esa edad">
-        <div class="k" id="kpiCuotaK">Aportación de ese año</div>
+      <div class="mini" id="kpiCuotaCard" title="The monthly contribution due in the year that starts at that age">
+        <div class="k" id="kpiCuotaK">That year's contribution</div>
         <div class="v" id="kpiCuota">—</div>
         <div class="s" id="kpiCuotaS"></div>
       </div>
-      <div class="mini" id="kpiRestanteCard" title="Dinero que aún tienes que poner de tu bolsillo, desde esa edad hasta que dejas de aportar. La barra es la parte del esfuerzo que ya llevas pagada.">
-        <div class="k" id="kpiRestanteK">Te queda por aportar</div>
+      <div class="mini" id="kpiRestanteCard" title="Money you still have to put in from your own pocket, from that age until you stop contributing. The bar is the part of the effort you have already paid.">
+        <div class="k" id="kpiRestanteK">Left to contribute</div>
         <div class="v" id="kpiRestante">—</div>
         <div class="mini-bar"><i id="kpiRestanteBar" style="width:0"></i></div>
         <div class="s" id="kpiRestanteS"></div>
       </div>
-      <div class="mini" title="Cuánto le falta a tu patrimonio para el capital objetivo. Ese capital es la retirada bruta anual dividida entre tu tasa de retirada segura, menos —si la cuentas— el valor actual de la pensión pública.">
-        <div class="k">Te falta para el objetivo</div>
+      <div class="mini" title="How far your net worth is from the target capital. That capital is the gross annual withdrawal divided by your safe withdrawal rate, minus, if you count on it, the present value of the state pension.">
+        <div class="k">Still to go to your target</div>
         <div class="v" id="kpiFalta">—</div>
         <div class="s" id="kpiFaltaS"></div>
       </div>
-      <div class="mini" title="Lo que tendrías que tener invertido a esa edad para no aportar nunca más y aun así llegar al objetivo">
-        <div class="k">Nº Coast FIRE</div>
+      <div class="mini" title="What you would need to have invested at that age to never contribute again and still reach the target">
+        <div class="k">Coast FIRE number</div>
         <div class="v" id="kpiCoast">—</div>
         <div class="s" id="kpiCoastS"></div>
       </div>
     </div>
 
     <details class="expander">
-    <summary>Detalle del cálculo · desglose y avisos</summary>
+    <summary>Calculation details · breakdown and alerts</summary>
     <div class="expander-body">
       <div class="breakdown" id="breakdown"></div>
       <div id="alerts"></div>
@@ -528,14 +528,14 @@
     <!-- Sin subtítulo con la rentabilidad: anunciaba una sola tasa para una curva que, con
          varios tramos, va a una distinta en cada uno. Ahora la dice el flotante del puntero,
          junto al tramo al que pertenece, y con ella la unidad (€ de hoy). -->
-    <h2>Evolución de tu ahorro</h2>
+    <h2>How your savings grow</h2>
 
     <!-- Rango visible + guardado. La edad final no tiene por qué ser la objetivo: sirve
          para mirar un trecho de la ruta y congelarlo. -->
     <div class="snap-bar">
-      <span class="snap-range">Ver de <b id="verDesde">—</b> a
-        <input type="number" id="verHasta" step="1" placeholder="—" aria-label="Edad hasta la que ver la evolución"> años</span>
-      <button type="button" class="tool" id="btnSnapSave" title="Congela el tramo que estás viendo para seguir componiendo la ruta desde ahí">📌 Guardar este tramo</button>
+      <span class="snap-range">View from age <b id="verDesde">—</b> to
+        <input type="number" id="verHasta" step="1" placeholder="—" aria-label="Age up to which to view the growth"></span>
+      <button type="button" class="tool" id="btnSnapSave" title="Freeze the stage you are viewing so you can keep building the route from there">📌 Save this stage</button>
       <span class="snap-count" id="snapCount"></span>
     </div>
 
@@ -549,9 +549,9 @@
          y dónde encontrar el desglose, que vive en el flotante del puntero y en la barra
          de reparto de debajo. -->
     <div class="legend">
-      <span><i class="dot" style="background:#1463ff"></i> Valor total de la cartera</span>
-      <span class="legend-nota">Pasa el ratón por la curva para ver cuánto has puesto tú, cuánto el interés y qué cifra sería esa en € nominales de ese año</span>
-      <span class="legend-nota" id="legendNota" hidden>El tramo activo va resaltado</span>
+      <span><i class="dot" style="background:#1463ff"></i> Total portfolio value</span>
+      <span class="legend-nota">Hover over the curve to see how much you put in, how much came from interest and what that figure would be in that year's nominal €</span>
+      <span class="legend-nota" id="legendNota" hidden>The active stage is highlighted</span>
     </div>
     <canvas id="chart"></canvas>
 
@@ -560,7 +560,7 @@
          compuesto. Los dos segmentos van rotulados, así que el reparto no depende de
          distinguir los colores. -->
     <div class="split-bar" id="projReparto">
-      <div class="split-bar-head"><span id="repartoCuando">—</span> tendrías <span class="big" id="repartoTotal">—</span></div>
+      <div class="split-bar-head"><span id="repartoCuando">—</span> you would have <span class="big" id="repartoTotal">—</span></div>
       <div class="split-bar-track">
         <i id="repartoSegTuyo" style="background:#0c9b76; width:0"></i>
         <i id="repartoSegInteres" style="background:#1463ff; width:0"></i>
@@ -570,7 +570,7 @@
 
     <!-- Plan año a año: subsección plegable, no una tarjeta al mismo nivel que el resto -->
     <details class="expander">
-    <summary>Plan año a año · la cuota mensual prevista</summary>
+    <summary>Year-by-year plan · the planned monthly contribution</summary>
     <div class="expander-body">
       <div id="tablaAporteWrap" style="margin-top:14px; overflow-x:auto"></div>
     </div>
@@ -581,74 +581,74 @@
   <!-- INTERÉS COMPUESTO: cálculo rápido e independiente del plan, en su propia pestaña -->
   <section class="tabpanel" id="panelCi" role="tabpanel" aria-labelledby="tabCi" hidden>
   <div class="card">
-    <h2>Calculadora de interés compuesto</h2>
-      <p class="subtitle" style="margin-bottom:20px">Prueba capital, aportación, plazo y rentabilidad sin alterar tu plan. Con una aportación <b>negativa</b> funciona al revés y te dice cuánto aguanta un capital del que vas sacando dinero cada mes. Usa la inflación de <b>Ajustes avanzados → Mercados</b> (pestaña «Tu plan») para pasar el saldo a € de hoy.</p>
+    <h2>Compound interest calculator</h2>
+      <p class="subtitle" style="margin-bottom:20px">Try out capital, contribution, term and return without altering your plan. With a <b>negative</b> contribution it works the other way round and tells you how long a sum lasts when you take money out every month. It uses the inflation from <b>Advanced settings → Markets</b> ("Your plan" tab) to convert the balance to today's €.</p>
 
       <div class="budget-grid">
         <div>
-          <label for="ci_inicial">Capital inicial (€)</label>
+          <label for="ci_inicial">Initial capital (€)</label>
           <input type="number" id="ci_inicial" value="0" min="0" step="1000">
-          <div class="hint">Lo que inviertes de una vez al empezar. Puede ser 0 si arrancas de cero.</div>
+          <div class="hint">What you invest in one go at the start. It can be 0 if you are starting from scratch.</div>
         </div>
         <div>
-          <label for="ci_aporte">Aportación mensual (€) — en negativo, retirada</label>
+          <label for="ci_aporte">Monthly contribution (€) — negative means withdrawal</label>
           <input type="number" id="ci_aporte" value="0" step="50">
-          <div class="hint">Lo que añades al final de cada mes, constante durante todo el plazo. <b>En negativo es una retirada:</b> pon <b>−1500</b> para ver cuánto aguanta un capital del que sacas 1.500 € al mes. Si la cartera se queda a cero, la retirada se corta ahí (no se sigue sacando en negativo).</div>
+          <div class="hint">What you add at the end of each month, constant throughout the term. <b>A negative amount is a withdrawal:</b> enter <b>−1500</b> to see how long a sum lasts if you take out €1,500 a month. If the portfolio reaches zero, withdrawals stop there (the balance does not go negative).</div>
         </div>
         <div>
-          <label for="ci_anios">Plazo (años)</label>
+          <label for="ci_anios">Term (years)</label>
           <input type="number" id="ci_anios" value="0" min="0" max="80" step="1">
-          <div class="hint">Cuánto tiempo dejas trabajar al dinero. Es la variable que más manda: el interés compuesto se nota sobre todo en los últimos años.</div>
+          <div class="hint">How long you leave the money to work. It is the variable that matters most: compound interest shows above all in the final years.</div>
         </div>
         <div>
-          <label for="ci_tasa">Tipo de interés anual (%)</label>
+          <label for="ci_tasa">Annual interest rate (%)</label>
           <input type="number" id="ci_tasa" value="7" min="0" max="30" step="0.1">
-          <div class="hint">Rentabilidad media anual que asumes. A largo plazo un indexado global ha rondado el <b>8–9% nominal</b> (≈ <b>5–6% real</b>, ya descontada la inflación) y el S&P 500 algo más. Si pones la <b>real</b>, el saldo ya está en € de hoy y puedes ignorar la casilla «Ese saldo, en € de hoy».</div>
+          <div class="hint">The average annual return you assume. Over the long term a global index fund has returned around <b>8–9% nominal</b> (≈ <b>5–6% real</b>, after inflation) and the S&P 500 somewhat more. If you enter the <b>real</b> return, the balance is already in today's € and you can ignore the "That balance, in today's €" box.</div>
         </div>
         <div>
-          <label for="ci_var">Variación del tipo (± %)</label>
+          <label for="ci_var">Rate variation (± %)</label>
           <input type="number" id="ci_var" value="0" min="0" max="10" step="0.5">
-          <div class="hint">Margen arriba y abajo del tipo. Con un valor mayor que <b>0</b>, la gráfica dibuja además la banda entre el escenario peor y el mejor.</div>
+          <div class="hint">Margin above and below the rate. With a value greater than <b>0</b>, the chart also draws the band between the worst and best scenarios.</div>
         </div>
         <div>
-          <label for="ci_freq">Frecuencia de capitalización</label>
+          <label for="ci_freq">Compounding frequency</label>
           <select id="ci_freq">
-            <option value="diaria">Diaria</option>
-            <option value="mensual" selected>Mensual</option>
-            <option value="trimestral">Trimestral</option>
-            <option value="anual">Anual</option>
+            <option value="diaria">Daily</option>
+            <option value="mensual" selected>Monthly</option>
+            <option value="trimestral">Quarterly</option>
+            <option value="anual">Annual</option>
           </select>
-          <div class="hint">Cada cuánto se suman los intereses al capital para que ellos mismos empiecen a generar intereses. Cuanto más a menudo, algo más de saldo final (la diferencia suele ser pequeña).</div>
+          <div class="hint">How often interest is added to the capital so that it starts earning interest itself. The more often, the slightly higher the final balance (the difference is usually small).</div>
         </div>
         <div>
           <label for="ci_parar" style="display:flex; align-items:center; gap:8px; cursor:pointer">
             <input type="checkbox" id="ci_parar" style="width:auto; margin:0">
-            Parar el movimiento antes de acabar
+            Stop contributions or withdrawals before the end
           </label>
           <div id="ciPararWrap" style="display:none; margin-top:10px">
-            <label for="ci_anios_aporte" id="ciPararLabel">Años aportando</label>
+            <label for="ci_anios_aporte" id="ciPararLabel">Years contributing</label>
             <input type="number" id="ci_anios_aporte" value="10" min="0" max="80" step="1">
           </div>
-          <div class="hint">La cuota mensual solo se mueve durante los primeros años; después el dinero se queda quieto componiendo hasta el final del plazo. Con aportaciones es la idea de la «bola de nieve» (el esfuerzo se concentra al principio); con retiradas, dejar de sacar dinero a partir de cierto año.</div>
+          <div class="hint">The monthly amount only moves during the first years; after that the money is left alone to compound until the end of the term. With contributions this is the "snowball" idea (the effort is concentrated at the start); with withdrawals, it means no longer taking money out from a certain year.</div>
         </div>
       </div>
 
-      <div class="muted" style="font-size:.82rem; margin-top:24px">Saldo final estimado</div>
+      <div class="muted" style="font-size:.82rem; margin-top:24px">Estimated final balance</div>
       <div class="result-total" id="ci-total">—</div>
       <div class="result-sub" id="ci-sub"></div>
 
       <div class="cards-mini" id="ciKpis">
-        <div class="mini"><div class="k" id="ci-aportado-k">Total aportado (inicial + cuotas)</div><div class="v" id="ci-aportado">—</div></div>
-        <div class="mini"><div class="k">Intereses generados</div><div class="v" id="ci-intereses" style="color:var(--blue)">—</div></div>
-        <div class="mini"><div class="k">Ese saldo, en € de hoy</div><div class="v" id="ci-real" style="color:var(--amber)">—</div></div>
+        <div class="mini"><div class="k" id="ci-aportado-k">Total contributed (initial + monthly)</div><div class="v" id="ci-aportado">—</div></div>
+        <div class="mini"><div class="k">Interest earned</div><div class="v" id="ci-intereses" style="color:var(--blue)">—</div></div>
+        <div class="mini"><div class="k">That balance, in today's €</div><div class="v" id="ci-real" style="color:var(--amber)">—</div></div>
       </div>
 
       <!-- Evolución año a año: sustituye a la tabla de escenarios y al detalle año a año.
            Pasa el ratón (o toca) por la gráfica para ver las cifras de cada año. -->
       <div class="legend" style="margin-top:24px">
-        <span><i class="dot" style="background:#0c9b76"></i> <span id="ciLegendAportado">Lo que has puesto tú</span></span>
-        <span><i class="dot" style="background:var(--accent)"></i> <span id="ciLegendSaldo">Lo que ha puesto el interés</span></span>
-        <span id="ciLegendBanda" style="display:none"><i class="dot" style="background:var(--accent);opacity:.25"></i> Rango peor–mejor</span>
+        <span><i class="dot" style="background:#0c9b76"></i> <span id="ciLegendAportado">What you put in</span></span>
+        <span><i class="dot" style="background:var(--accent)"></i> <span id="ciLegendSaldo">What interest added</span></span>
+        <span id="ciLegendBanda" style="display:none"><i class="dot" style="background:var(--accent);opacity:.25"></i> Worst–best range</span>
       </div>
       <canvas id="ciChart"></canvas>
       <!-- Cierre de la gráfica: es la conclusión, no una ayuda, así que va siempre visible
@@ -658,18 +658,19 @@
   </section>
 
   <p class="disclaimer">
-    Herramienta educativa, no asesoramiento financiero ni fiscal. Las rentabilidades son hipótesis y los mercados no son lineales; usa márgenes de seguridad.
+    Educational tool, not financial or tax advice. Returns are assumptions and markets are not linear; use safety margins.
   </p>
 </div>
 
 <div id="tooltip"></div>
 
 <script>
-const fmt = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+const fmt = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
 const fmtShort = v => {
-  if (Math.abs(v) >= 1e6) return (v/1e6).toLocaleString('es-ES',{maximumFractionDigits:2}) + 'M€';
-  if (Math.abs(v) >= 1000) return Math.round(v/1000) + 'k€';
-  return Math.round(v) + '€';
+  const signo = Math.round(v) < 0 ? '-€' : '€', a = Math.abs(v);
+  if (a >= 1e6) return signo + (a/1e6).toLocaleString('en-GB',{maximumFractionDigits:2}) + 'M';
+  if (a >= 1000) return signo + Math.round(a/1000) + 'k';
+  return signo + Math.round(a);
 };
 
 let chartData = null;      // curva determinista que dibuja la tarjeta de proyección
@@ -704,7 +705,7 @@ function tasaRetiro() {
   return Math.min(10, Math.max(1, isFinite(pct) && pct > 0 ? pct : TASA_RETIRO_DEF)) / 100;
 }
 // Texto de la tasa para la interfaz ("3,5%"), para no repetir el número a mano.
-const tasaTxt = r => (r * 100).toLocaleString('es-ES', { maximumFractionDigits: 1 }) + '%';
+const tasaTxt = r => (r * 100).toLocaleString('en-GB', { maximumFractionDigits: 1 }) + '%';
 
 // Rampa decreciente: 1 en el primer año (t=0) y 0 justo al CUMPLIRSE los T años, no un
 // año antes. Así los T años de la ventana aportan algo (el último, 1/T del importe) en
@@ -1025,7 +1026,7 @@ function compute() {
   // (ventana = todos los años) el último año también aporta algo y no es el mismo caso.
   const conSuelo = perfil.modo === 'tope' && !ventanaCorta && suelo > 0.001;
 
-  document.getElementById('fireValue').textContent = `${F} años`;
+  document.getElementById('fireValue').textContent = `Age ${F}`;
 
   // Solo se muestra el campo del perfil elegido (tope / sprint).
   const wraps = { tope: 'perfilTopeWrap', sprint: 'perfilSprintWrap' };
@@ -1037,21 +1038,21 @@ function compute() {
   // Ayuda de la tasa de retirada: el multiplicador del gasto sale de la propia tasa.
   const tr0 = sc.rate0;
   const th = document.getElementById('tasa-retiro-hint');
-  if (th) th.innerHTML = `Qué porcentaje de la cartera retiras cada año a partir de la fecha objetivo. Fija el capital objetivo: `
-    + `<b>capital = retirada bruta ÷ ${tasaTxt(tr0)}</b>, es decir <b>${(1/tr0).toLocaleString('es-ES',{maximumFractionDigits:1})}×</b> el gasto anual bruto. `
-    + `El <b>3,5%</b> es la versión prudente de la regla del 4%. Mientras la tasa se quede por debajo de tu rentabilidad real (ahora <b>${(rA * 100).toLocaleString('es-ES', { maximumFractionDigits: 1 })}%</b>) la cartera sigue creciendo aunque retires, y deja herencia; `
-    + `${tr0 >= rA ? 'con la tasa que tienes puesta ahora la estás consumiendo. ' : ''}`
-    + `<b>Súbela</b> y necesitarás menos capital, pero asumes más riesgo de agotarla; <b>bájala</b> y pasa lo contrario.`;
+  if (th) th.innerHTML = `What percentage of the portfolio you withdraw each year from the target date onwards. It sets the target capital: `
+    + `<b>capital = gross withdrawal ÷ ${tasaTxt(tr0)}</b>, that is, <b>${(1/tr0).toLocaleString('en-GB',{maximumFractionDigits:1})}×</b> gross annual spending. `
+    + `<b>3.5%</b> is the prudent version of the 4% rule. As long as the rate stays below your real return (currently <b>${(rA * 100).toLocaleString('en-GB', { maximumFractionDigits: 1 })}%</b>) the portfolio keeps growing even while you withdraw, and leaves an inheritance. `
+    + `${tr0 >= rA ? 'With the rate you have set now you are drawing it down. ' : ''}`
+    + `<b>Raise it</b> and you will need less capital, but you take on more risk of running out; <b>lower it</b> and the opposite happens.`;
 
   // Ayuda de la rentabilidad: su equivalente nominal con la inflación asumida, y en qué
   // rango histórico cae el número que has puesto.
   const nomA = ((1 + rA) * (1 + infl) - 1) * 100;
-  const rPct = (rA * 100).toLocaleString('es-ES', { maximumFractionDigits: 1 });
+  const rPct = (rA * 100).toLocaleString('en-GB', { maximumFractionDigits: 1 });
   const rh = document.getElementById('r-acum-hint');
-  if (rh) rh.innerHTML = `Rentabilidad anual <b>por encima de la inflación</b>, la misma antes y después de la fecha objetivo. `
-    + `Con un ${infl > 0 ? (infl * 100).toLocaleString('es-ES', { maximumFractionDigits: 1 }) + '%' : '0%'} de inflación, tu <b>${rPct}% real</b> equivale a ≈ <b>${nomA.toFixed(1)}% nominal</b>, que es lo que verías en el extracto del fondo. `
-    + `De referencia: a muy largo plazo el S&P 500 con dividendos reinvertidos ha dado en torno a un <b>6,5–7% real</b> y un indexado global algo menos, un <b>5–5,5%</b>. `
-    + `Son medias de periodos muy largos, no una garantía: si quieres un plan prudente, baja este número antes que subirlo.`;
+  if (rh) rh.innerHTML = `Annual return <b>above inflation</b>, the same before and after the target date. `
+    + `With ${infl > 0 ? (infl * 100).toLocaleString('en-GB', { maximumFractionDigits: 1 }) + '%' : '0%'} inflation, your <b>${rPct}% real</b> is equivalent to ≈ <b>${nomA.toFixed(1)}% nominal</b>, which is what you would see on the fund statement. `
+    + `For reference: over the very long term the S&P 500 with dividends reinvested has returned around <b>6.5–7% real</b> and a global index fund somewhat less, <b>5–5.5%</b>. `
+    + `These are averages over very long periods, not a guarantee: if you want a prudent plan, lower this number rather than raise it.`;
 
   // Las dos caras del objetivo: se reescribe la casilla DERIVADA (nunca la que manda, que
   // es la que el usuario está escribiendo) para que las dos digan siempre lo mismo.
@@ -1061,10 +1062,10 @@ function compute() {
 
   // Equivalente anual de los importes mensuales introducidos
   const ga = document.getElementById('gasto-anual');
-  if (ga) ga.textContent = `Ahora mismo: ${fmt.format(S)}/año de gasto ↔ ${fmt.format(capNeeded)} de capital.`;
+  if (ga) ga.textContent = `Right now: ${fmt.format(S)}/year of spending ↔ ${fmt.format(capNeeded)} of capital.`;
   const neto = val('neto') * 12;   // input mensual → neto anual
   const na = document.getElementById('neto-anual');
-  if (na) na.textContent = neto > 0 ? `Equivale a ≈ ${fmt.format(neto)}/año.` : '';
+  if (na) na.textContent = neto > 0 ? `Equivalent to ≈ ${fmt.format(neto)}/year.` : '';
 
   // El panel del esfuerzo (círculo, línea de tiempo y cifras clave) lo pinta entero
   // renderEsfuerzo(), porque todo él depende de la edad que marque el slider.
@@ -1076,9 +1077,9 @@ function compute() {
   const tPct = t => (Math.abs(t) * 100).toFixed(0) + '%';
   const tIni = neto > 0 ? mensualIni * 12 / neto : 0;
   const tFin = neto > 0 ? mensualFin * 12 / neto : 0;
-  const tasaRowLabel = consumo ? 'Lo que sacas cada mes, sobre tu neto de hoy'
-    : decreciente ? 'Tasa de ahorro sobre neto (primer→último año)'
-    : 'Tasa de ahorro (sobre neto)';
+  const tasaRowLabel = consumo ? 'What you take out each month, relative to your net income today'
+    : decreciente ? 'Savings rate on net income (first→last year)'
+    : 'Savings rate (on net income)';
   const tasaRowVal = (neto <= 0) ? '—'
     : consumo ? `<span style="color:var(--blue)">${tPct(tIni)}</span>`
     : decreciente
@@ -1086,49 +1087,49 @@ function compute() {
       : `<span style="color:${tCol(tIni)}">${tPct(tIni)}</span>`;
 
   document.getElementById('breakdown').innerHTML = `
-    <div class="row"><span class="muted">Gasto objetivo, a partir de los ${F}</span><span>${fmt.format(S/12)}/mes · ${fmt.format(S)}/año</span></div>
-    <div class="row"><span class="muted">Retirada bruta anual de la cartera (con ${(tr*100).toFixed(0)}% impuestos)</span><span>${fmt.format(S/(1-tr))}/año</span></div>
-    ${convenioActivo ? `<div class="row"><span class="muted">Coste convenio especial (solo hasta la edad de pensión)</span><span>${fmt.format(convenioMes)}/mes · ${fmt.format(convenioAnual)}/año</span></div>` : ''}
+    <div class="row"><span class="muted">Target spending, from age ${F}</span><span>${fmt.format(S/12)}/month · ${fmt.format(S)}/year</span></div>
+    <div class="row"><span class="muted">Gross annual withdrawal from the portfolio (with ${(tr*100).toFixed(0)}% tax)</span><span>${fmt.format(S/(1-tr))}/year</span></div>
+    ${convenioActivo ? `<div class="row"><span class="muted">Cost of the convenio especial (only until pension age)</span><span>${fmt.format(convenioMes)}/month · ${fmt.format(convenioAnual)}/year</span></div>` : ''}
     ${cobrarePension ? `
-    <div class="row"><span class="muted">Años hasta la edad de pensión</span><span>${Math.max(0,Math.min(PA,E)-F)} años (${F}→${Math.min(PA,E)})</span></div>
-    <div class="row"><span class="muted">Pensión estimada (desde ${PA})${convenioActivo?' · 100% vía convenio':''}</span><span>${fmt.format(P)}/año</span></div>` : ''}
+    <div class="row"><span class="muted">Years until pension age</span><span>${Math.max(0,Math.min(PA,E)-F)} years (${F}→${Math.min(PA,E)})</span></div>
+    <div class="row"><span class="muted">Estimated pension (from age ${PA})${convenioActivo?' · 100% via convenio':''}</span><span>${fmt.format(P)}/year</span></div>` : ''}
     ${cobrarePension && pensionPV > 0 ? `
-    <div class="row"><span class="muted">Capital que pide ese gasto, sin contar la pensión</span><span>${fmt.format(capBase)}</span></div>
-    <div class="row"><span class="muted">Valor actual de la pensión (te lo ahorras)</span><span>− ${fmt.format(pensionPV)}</span></div>` : ''}
-    <div class="row"><span class="muted">Capital objetivo a los ${F}</span><span>${fmt.format(capNeeded)}</span></div>
+    <div class="row"><span class="muted">Capital needed for that spending, excluding the pension</span><span>${fmt.format(capBase)}</span></div>
+    <div class="row"><span class="muted">Present value of the pension (you save this)</span><span>− ${fmt.format(pensionPV)}</span></div>` : ''}
+    <div class="row"><span class="muted">Target capital at age ${F}</span><span>${fmt.format(capNeeded)}</span></div>
     ${consumo
-      ? `<div class="row"><span class="muted">Retirada anual del tramo de consumo</span><span>${fmt.format(-anual)}</span></div>`
-      : `<div class="row"><span class="muted">Aportación anual necesaria${decreciente?' (primer→último año)':''}</span><span>${decreciente?`${fmt.format(anual)} → ${fmt.format(mensualFin*12)}`:fmt.format(anual)}</span></div>`}
-    ${conSuelo ? `<div class="row"><span class="muted">Con ese tope aportas los ${M} años (no da para parar antes)</span><span>${fmt.format(base)} → ${fmt.format(mensualFin)}/mes</span></div>`
-      : PERFIL_VENTANA[perfil.modo] && (!ventanaCorta || consumo) ? `<div class="row"><span class="muted">${perfil.modo === 'tope' ? 'Años pagando con ese tope (hasta llegar a 0 €)' : consumo ? (agotaCartera ? 'Años que puedes gastar ese importe (hasta vaciar la cartera)' : 'Años que puedes gastar ese importe') : 'Años pagando esa cuota (luego dejas de ahorrar)'}</span><span>${aniosAportando} de ${M} (${a0}→${stopAge})</span></div>` : ''}
+      ? `<div class="row"><span class="muted">Annual withdrawal in the spending stage</span><span>${fmt.format(-anual)}</span></div>`
+      : `<div class="row"><span class="muted">Annual contribution needed${decreciente?' (first→last year)':''}</span><span>${decreciente?`${fmt.format(anual)} → ${fmt.format(mensualFin*12)}`:fmt.format(anual)}</span></div>`}
+    ${conSuelo ? `<div class="row"><span class="muted">With that cap you contribute for all ${M} years (not enough to stop earlier)</span><span>${fmt.format(base)} → ${fmt.format(mensualFin)}/month</span></div>`
+      : PERFIL_VENTANA[perfil.modo] && (!ventanaCorta || consumo) ? `<div class="row"><span class="muted">${perfil.modo === 'tope' ? 'Years paying with that cap (until it reaches €0)' : consumo ? (agotaCartera ? 'Years you can spend that amount (until the portfolio is empty)' : 'Years you can spend that amount') : 'Years paying that contribution (then you stop saving)'}</span><span>${aniosAportando} of ${M} (${a0}→${stopAge})</span></div>` : ''}
     <div class="row"><span class="muted">${tasaRowLabel}</span><span>${tasaRowVal}</span></div>
   `;
 
   let alerts = '';
   if (ventanaCorta) alerts += perfil.modo === 'tope'
-    ? `<div class="alert bad">🚫 Con un tope de ${fmt.format(base)}/mes no llegas ni aportándolo <b>entero los ${M} años</b>: en la fecha objetivo te faltarían <b>${fmt.format(falta)}</b> de los ${fmt.format(capNeeded)}. Harían falta al menos <b>${fmt.format(importeMinimo)}/mes</b> (constantes, en € de hoy) — o retrasar la fecha objetivo o bajar el gasto.</div>`
+    ? `<div class="alert bad">🚫 With a cap of ${fmt.format(base)}/month you do not get there even contributing it <b>in full for all ${M} years</b>: on the target date you would be <b>${fmt.format(falta)}</b> short of the ${fmt.format(capNeeded)}. You would need at least <b>${fmt.format(importeMinimo)}/month</b> (constant, in today's €) — or push back the target date or lower your spending.</div>`
     : consumo
     ? (aniosAportando === 0
-      ? `<div class="alert bad">🚫 No hay de dónde sacar: con ${fmt.format(cap0)} invertidos, una retirada de <b>${fmt.format(-base)}/mes</b> vacía la cartera de inmediato. Sube el capital de partida o baja la retirada.</div>`
+      ? `<div class="alert bad">🚫 There is nothing to draw on: with ${fmt.format(cap0)} invested, a withdrawal of <b>${fmt.format(-base)}/month</b> empties the portfolio immediately. Raise the starting capital or lower the withdrawal.</div>`
       : agotaCartera
-      ? `<div class="alert bad">🏖️ Puedes sacar <b>${fmt.format(-base)}/mes</b> durante <b>${aniosAportando} ${aniosAportando === 1 ? 'año' : 'años'}</b> (de los ${a0} a los ${stopAge}), pero porque te la gastas entera: a los ${stopAge} la cartera se queda a cero. Y como ya no vuelves a aportar, a los ${F} te faltarían <b>${fmt.format(falta)}</b> de los ${fmt.format(capNeeded)} del objetivo. Baja la retirada, retrasa la fecha objetivo o baja el gasto.</div>`
-      : `<div class="alert bad">🏖️ Puedes sacar <b>${fmt.format(-base)}/mes</b> hasta los ${F} <b>sin vaciar la cartera</b>: la rentabilidad da para sostener esa retirada. Lo que no da es para el objetivo — a los ${F} te faltarían <b>${fmt.format(falta)}</b> de los ${fmt.format(capNeeded)}. Baja la retirada, retrasa la fecha objetivo o baja el gasto.</div>`)
-    : `<div class="alert bad">🚫 Con una cuota de ${fmt.format(base)}/mes nunca llegas a poder parar: aun aportándolo los ${M} años completos te faltarían <b>${fmt.format(falta)}</b> de los ${fmt.format(capNeeded)}. Harían falta al menos <b>${fmt.format(importeMinimo)}/mes</b> — o retrasar la fecha objetivo o bajar el gasto.</div>`;
-  else if (conSuelo) alerts += `<div class="alert warn">📉 Llegas al objetivo, pero aportando los ${M} años: de <b>${fmt.format(base)}</b> a <b>${fmt.format(mensualFin)}/mes</b>. Sube el tope para poder parar antes.</div>`;
+      ? `<div class="alert bad">🏖️ You can take out <b>${fmt.format(-base)}/month</b> for <b>${aniosAportando} ${aniosAportando === 1 ? 'year' : 'years'}</b> (from age ${a0} to ${stopAge}), but only because you spend it all: at age ${stopAge} the portfolio hits zero. And as you never contribute again, at age ${F} you would be <b>${fmt.format(falta)}</b> short of the ${fmt.format(capNeeded)} target. Lower the withdrawal, push back the target date or lower your spending.</div>`
+      : `<div class="alert bad">🏖️ You can take out <b>${fmt.format(-base)}/month</b> until age ${F} <b>without emptying the portfolio</b>: the return is enough to sustain that withdrawal. What it does not cover is the target — at age ${F} you would be <b>${fmt.format(falta)}</b> short of the ${fmt.format(capNeeded)}. Lower the withdrawal, push back the target date or lower your spending.</div>`)
+    : `<div class="alert bad">🚫 With a contribution of ${fmt.format(base)}/month you never reach the point where you can stop: even contributing it for the full ${M} years you would be <b>${fmt.format(falta)}</b> short of the ${fmt.format(capNeeded)}. You would need at least <b>${fmt.format(importeMinimo)}/month</b> — or push back the target date or lower your spending.</div>`;
+  else if (conSuelo) alerts += `<div class="alert warn">📉 You reach the target, but contributing for all ${M} years: from <b>${fmt.format(base)}</b> to <b>${fmt.format(mensualFin)}/month</b>. Raise the cap to be able to stop earlier.</div>`;
   else if (consumo) alerts += aniosAportando >= M
-    ? `<div class="alert ok">🏖️ Puedes sacar <b>${fmt.format(-base)}/mes</b> <b>todos los años</b> hasta los ${F} y aun así llegar al objetivo. Te sobra margen: prueba a subir la retirada o a adelantar la fecha objetivo.</div>`
-    : `<div class="alert ok">🏖️ Tramo de consumo: puedes sacar <b>${fmt.format(-base)}/mes</b> durante <b>${aniosAportando} ${aniosAportando === 1 ? 'año' : 'años'}</b> (de los ${a0} a los ${stopAge}) y, dejando después que la cartera componga sola, seguir llegando a los ${fmt.format(capNeeded)} a los ${F}.</div>`;
-  if (mensual === 0 && !consumo) alerts += `<div class="alert ok">✅ Ya llegas sin aportar más: podrías adelantar la fecha objetivo o gastar más.</div>`;
+    ? `<div class="alert ok">🏖️ You can take out <b>${fmt.format(-base)}/month</b> <b>every year</b> until age ${F} and still reach the target. You have room to spare: try raising the withdrawal or bringing the target date forward.</div>`
+    : `<div class="alert ok">🏖️ Spending stage: you can take out <b>${fmt.format(-base)}/month</b> for <b>${aniosAportando} ${aniosAportando === 1 ? 'year' : 'years'}</b> (from age ${a0} to ${stopAge}) and, if you then leave the portfolio to compound on its own, still reach ${fmt.format(capNeeded)} at age ${F}.</div>`;
+  if (mensual === 0 && !consumo) alerts += `<div class="alert ok">✅ You already get there without contributing more: you could bring the target date forward or spend more.</div>`;
   // Escribiendo el objetivo por el lado del capital hay un suelo: el convenio especial hay
   // que pagarlo aunque el gasto sea 0, así que por debajo de ese mínimo el capital que pides
   // no se puede traducir en ningún gasto y el plan usa el suelo. Se dice, en vez de callarlo.
   if (objetivoModo === 'capital' && Math.abs(capNeeded - val('capital_objetivo')) > 1) {
-    alerts += `<div class="alert warn">ℹ️ El plan necesita <b>${fmt.format(capNeeded)}</b> como mínimo, solo para pagar el convenio especial hasta los ${PA}, así que el objetivo que se usa es ese y no los ${fmt.format(val('capital_objetivo'))} que has puesto. Baja el coste del convenio o pide más capital.</div>`;
+    alerts += `<div class="alert warn">ℹ️ The plan needs at least <b>${fmt.format(capNeeded)}</b>, just to pay the convenio especial until age ${PA}, so that is the target used and not the ${fmt.format(val('capital_objetivo'))} you entered. Lower the cost of the convenio or ask for more capital.</div>`;
   }
-  if (tasa > 1) alerts += `<div class="alert bad">🚫 Necesitarías más del 100% de tu neto: inviable. Retrasa la fecha objetivo o baja el gasto.</div>`;
+  if (tasa > 1) alerts += `<div class="alert bad">🚫 You would need more than 100% of your net income: not viable. Push back the target date or lower your spending.</div>`;
   if (cobrarePension) {
-    if (F < PA && !convenioActivo) alerts += `<div class="alert warn">⚠️ Dejas de cotizar ${PA-F} años antes de la pensión sin convenio: podrías reducirla. Plantéate pagarlo.</div>`;
-    else if (convenioActivo) alerts += `<div class="alert warn">🌉 Pagas el convenio (${fmt.format(convenioMes)}/mes) hasta los ${PA} para conservar la pensión al 100%.</div>`;
+    if (F < PA && !convenioActivo) alerts += `<div class="alert warn">⚠️ You stop contributing to social security ${PA-F} years before the pension with no convenio: this could reduce it. Consider paying for one.</div>`;
+    else if (convenioActivo) alerts += `<div class="alert warn">🌉 You pay the convenio (${fmt.format(convenioMes)}/month) until age ${PA} to keep the pension at 100%.</div>`;
   }
   document.getElementById('alerts').innerHTML = alerts;
 
@@ -1179,10 +1180,10 @@ function renderPlanResumen() {
 
   const act = tramoActivo();
   set('repartoCuando', act && f.edad === act.hasta
-    ? `Al cerrar el tramo <b>${tramoTxt(act)}</b>`
+    ? `At the end of the <b>${tramoTxt(act)}</b> stage`
     : lastSc && f.edad === lastSc.F
-      ? `En tu <b>fecha objetivo</b> (${f.edad} años)`
-      : `A los <b>${f.edad} años</b>`);
+      ? `On your <b>target date</b> (age ${f.edad})`
+      : `At age <b>${f.edad}</b>`);
   set('repartoTotal', fmt.format(f.total));
   document.getElementById('repartoSegTuyo').style.width = pct(tuyo).toFixed(1) + '%';
   document.getElementById('repartoSegInteres').style.width = pct(interes).toFixed(1) + '%';
@@ -1192,9 +1193,9 @@ function renderPlanResumen() {
   const sacaste = f.aportado < 0;
   set('repartoKeys', [
     sacaste
-      ? { k: 'Has sacado, neto', v: -f.aportado, c: '#dce5ef' }
-      : { k: 'Lo pones tú', v: tuyo, c: '#0c9b76', p: pct(tuyo) },
-    { k: 'Lo pone el interés', v: interes, c: '#1463ff', p: sacaste ? null : pct(interes) },
+      ? { k: 'You have taken out, net', v: -f.aportado, c: '#dce5ef' }
+      : { k: 'From you', v: tuyo, c: '#0c9b76', p: pct(tuyo) },
+    { k: 'From interest', v: interes, c: '#1463ff', p: sacaste ? null : pct(interes) },
   ].map(o => `<span><i style="background:${o.c}"></i>${o.k} <b>${fmt.format(o.v)}</b>`
     + `${o.p == null ? '' : ` · ${o.p.toFixed(0)}%`}</span>`).join(''));
 }
@@ -1227,11 +1228,11 @@ function renderEsfuerzo() {
   const set = (id, txt) => { document.getElementById(id).innerHTML = txt; };
 
   // Chip del encabezado: la edad que estás mirando, el único sitio donde se dice.
-  document.getElementById('viewChipAge').textContent = `${X} años · ${anyo}`;
+  document.getElementById('viewChipAge').textContent = `${X} · ${anyo}`;
   document.getElementById('btnViewReset').hidden = X === a0;
   // Con un tramo de consumo no hay ningún esfuerzo que describir: la tarjeta cuenta
   // cuánto puedes sacar y durante cuánto tiempo, así que cambia de título y de rótulos.
-  set('esfuerzoTitulo', consumo ? 'Tu consumo mensual' : 'Tu esfuerzo mensual');
+  set('esfuerzoTitulo', consumo ? 'Your monthly spending' : 'Your monthly effort');
 
   /* --- Movimiento del plan (€ de hoy): lo hecho hasta X, lo que queda y el total.
      Con un tramo de consumo las tres cifras son negativas; el signo es uniforme (nunca
@@ -1258,8 +1259,8 @@ function renderEsfuerzo() {
     : 'var(--blue)');
   // Solo los extremos: el punto en que se para el movimiento ya se ve en el color del raíl.
   set('lifeFlags',
-      `<span${X === a0 ? ' class="on"' : ''} style="left:0">Hoy · <b>${a0}</b></span>`
-    + `<span${X === F ? ' class="on"' : ''} style="right:0">Objetivo · <b>${F}</b></span>`);
+      `<span${X === a0 ? ' class="on"' : ''} style="left:0">Today · <b>${a0}</b></span>`
+    + `<span${X === F ? ' class="on"' : ''} style="right:0">Target · <b>${F}</b></span>`);
 
   /* --- Círculo: de qué está hecho el patrimonio a los X y cuánto falta al objetivo --- */
   const patr = Math.max(0, curve.bal[t] ?? cap0);    // patrimonio a esa edad, € de hoy
@@ -1292,11 +1293,11 @@ function renderEsfuerzo() {
   segmentos.push(`#dce5ef ${tramo}% 100%`);
   document.getElementById('resultRing').style.setProperty('--capital-split', `conic-gradient(${segmentos.join(',')})`);
   set('ringTotal', fmtShort(patr));
-  set('ringGoal', `${pObj.toFixed(0)}% de tu objetivo`);
+  set('ringGoal', `${pObj.toFixed(0)}% of your target`);
   set('originLegend', [
-    { k: 'Tuyo',    v: yaTengo + aportado, c: 'linear-gradient(90deg,var(--blue) 0 50%,var(--accent) 50% 100%)' },
-    { k: 'Mercado', v: mercado,            c: 'var(--green)' },
-    { k: 'Falta',   v: falta,              c: '#dce5ef' },
+    { k: 'Yours',   v: yaTengo + aportado, c: 'linear-gradient(90deg,var(--blue) 0 50%,var(--accent) 50% 100%)' },
+    { k: 'Market',  v: mercado,            c: 'var(--green)' },
+    { k: 'To go',   v: falta,              c: '#dce5ef' },
   ].map(p => `<span><i style="background:${p.c}"></i>${p.k} <b>${fmtShort(p.v)}</b></span>`).join(''));
 
   /* --- Cifras clave: mismas casillas y mismas unidades para todos los años. Las dos
@@ -1304,11 +1305,11 @@ function renderEsfuerzo() {
   const tasa = neto > 0 ? Math.abs(cuota) * 12 / neto : 0;
   const cuotaCard = document.getElementById('kpiCuotaCard');
   cuotaCard.title = consumo
-    ? 'Lo que sacas de la cartera cada mes durante el año que empieza a esa edad'
-    : 'La cuota mensual que toca pagar el año que empieza a esa edad';
-  set('kpiCuotaK', consumo ? 'Retirada de ese año' : 'Aportación de ese año');
+    ? 'What you take out of the portfolio each month during the year that starts at that age'
+    : 'The monthly contribution due in the year that starts at that age';
+  set('kpiCuotaK', consumo ? 'That year\'s withdrawal' : 'That year\'s contribution');
   const cuotaEl = document.getElementById('kpiCuota');
-  cuotaEl.innerHTML = `${fmt.format(Math.abs(cuota))}<small> /mes</small>`;
+  cuotaEl.innerHTML = `${fmt.format(Math.abs(cuota))}<small> /month</small>`;
   cuotaEl.style.color = cuota === 0 ? 'var(--muted)'
     : cuota < 0 ? 'var(--blue)'
     : neto <= 0 ? 'var(--text)'
@@ -1318,29 +1319,29 @@ function renderEsfuerzo() {
   // El ✅ solo cuando no mover dinero es una buena noticia: en un tramo de consumo un 0
   // suele significar que ya se acabó el margen, que no es lo mismo.
   set('kpiCuotaS', cuota === 0
-    ? (consumo ? 'este año no sacas nada' : '✅ este año no aportas nada')
-    : (neto > 0 ? `<b>${(tasa * 100).toFixed(0)}%</b> de tu neto · ` : '')
-      + `${fmt.format(Math.abs(nominal(cuota)))}/mes en € de ${anyo}`);
+    ? (consumo ? 'you take nothing out this year' : '✅ you contribute nothing this year')
+    : (neto > 0 ? `<b>${(tasa * 100).toFixed(0)}%</b> of your net income · ` : '')
+      + `${fmt.format(Math.abs(nominal(cuota)))}/month in ${anyo} €`);
 
   // Lo que queda de esfuerzo (o de consumo): euros por mover, barra con la parte ya
   // hecha y, en la letra pequeña, cuánto llevas y cuántos años más.
   const restanteCard = document.getElementById('kpiRestanteCard');
   restanteCard.title = consumo
-    ? 'Dinero que aún vas a sacar de la cartera, desde esa edad hasta que dejas de gastar. La barra es la parte del tramo que ya llevas consumida.'
-    : 'Dinero que aún tienes que poner de tu bolsillo, desde esa edad hasta que dejas de aportar. La barra es la parte del esfuerzo que ya llevas pagada.';
-  set('kpiRestanteK', consumo ? 'Te queda por gastar' : 'Te queda por aportar');
+    ? 'Money you will still take out of the portfolio, from that age until you stop spending. The bar is the part of the stage you have already used up.'
+    : 'Money you still have to put in from your own pocket, from that age until you stop contributing. The bar is the part of the effort you have already paid.';
+  set('kpiRestanteK', consumo ? 'Left to spend' : 'Left to contribute');
   set('kpiRestante', fmtShort(restante));
   document.getElementById('kpiRestanteBar').style.width = pctPagado.toFixed(1) + '%';
   const totalAbs = Math.abs(totalAportar);
-  set('kpiRestanteS', totalAbs <= 1 ? (consumo ? 'el plan no da margen para gastar' : '✅ el plan no necesita aportaciones')
-    : restante <= 1 ? `✅ ${consumo ? 'ya has sacado' : 'ya has aportado'} los ${fmtShort(totalAbs)} del plan`
-    : `llevas ${fmtShort(Math.abs(pagado))} · ${aniosRestantes} ${aniosRestantes === 1 ? 'año' : 'años'} más`);
+  set('kpiRestanteS', totalAbs <= 1 ? (consumo ? 'the plan leaves no room to spend' : '✅ the plan needs no contributions')
+    : restante <= 1 ? `✅ ${consumo ? 'you have now taken out' : 'you have now contributed'} the plan's ${fmtShort(totalAbs)}`
+    : `${fmtShort(Math.abs(pagado))} so far · ${aniosRestantes} more ${aniosRestantes === 1 ? 'year' : 'years'}`);
 
   // Distancia al objetivo: manda lo que falta, no la cifra fija del objetivo.
   set('kpiFalta', fmtShort(falta));
   set('kpiFaltaS', falta > 1
-    ? `de ${fmtShort(capNeeded)} en tu fecha objetivo (${F})`
-    : `✅ objetivo de ${fmtShort(capNeeded)} cubierto`);
+    ? `of ${fmtShort(capNeeded)} on your target date (${F})`
+    : `✅ ${fmtShort(capNeeded)} target covered`);
 
   // El Nº Coast FIRE no repite ese hueco: lo que aporta es cuánto de ese número ya
   // tienes, es decir, lo cerca que estás de poder soltar las aportaciones. En un tramo
@@ -1350,8 +1351,8 @@ function renderEsfuerzo() {
   // El patrimonio clava el objetivo justo en la fecha objetivo, así que al final la
   // comparación se decide por decimales: un euro de margen evita el "llevas el 99%".
   set('kpiCoastS', patr >= coastX - 1
-    ? (consumo ? `✅ te sobran ${fmtShort(patr - coastX)} sobre ese número` : '✅ ya puedes dejar de aportar')
-    : `llevas el <b>${coastX > 0 ? Math.min(100, (patr / coastX) * 100).toFixed(0) : 100}%</b> de ese número`);
+    ? (consumo ? `✅ you have ${fmtShort(patr - coastX)} more than that number` : '✅ you can stop contributing now')
+    : `you have <b>${coastX > 0 ? Math.min(100, (patr / coastX) * 100).toFixed(0) : 100}%</b> of that number`);
 }
 
 /* Tabla de movimientos año a año (€ de hoy y € nominales corregidos por inflación).
@@ -1386,15 +1387,15 @@ function renderTablaAporte(sc) {
 
   if (!bloques.length) {
     wrap.innerHTML = F <= a0 || base === 0
-      ? '<p class="hint">Con tu capital actual ya llegas sin aportar nada más: no hay cuotas que mostrar.</p>'
-      : '<p class="hint">No hay ninguna cuota que mostrar en el rango dibujado.</p>';
+      ? '<p class="hint">With your current capital you already get there without contributing anything more: there are no contributions to show.</p>'
+      : '<p class="hint">There are no contributions to show in the range drawn.</p>';
     return;
   }
 
   const baseYear = new Date().getFullYear();
   const nombreDe = o => {
     const r = tasaPct(tasaDeOrigen(o));
-    return (o ? `Tramo ${tramoTxt(o)}` : 'Plan de ahora') + (r ? ` · ${r} real` : '');
+    return (o ? `Stage ${tramoTxt(o)}` : 'Current plan') + (r ? ` · ${r} real` : '');
   };
   let rows = '', totHoy = 0, totNom = 0, totN = 0, hayRetiradas = false;
 
@@ -1416,8 +1417,8 @@ function renderTablaAporte(sc) {
     const fin = b.puntos[b.puntos.length - 1];
     const n = b.anios.length;
     totHoy += subHoy; totNom += subNom; totN += n;
-    rows += `<tr class="sub"><td colspan="2"><b>Subtotal ${nombreDe(b.origen)}</b> · ${n} ${n === 1 ? 'año' : 'años'}`
-      + `<br><span class="muted">Cartera a los ${fin.edad}: <b>${fmt.format(fin.total)}</b></span>`
+    rows += `<tr class="sub"><td colspan="2"><b>Subtotal ${nombreDe(b.origen)}</b> · ${n} ${n === 1 ? 'year' : 'years'}`
+      + `<br><span class="muted">Portfolio at age ${fin.edad}: <b>${fmt.format(fin.total)}</b></span>`
       + `</td><td><b>${fmt.format(subHoy)}</b></td><td class="muted">${fmt.format(subNom)}</td></tr>`;
   }
 
@@ -1427,9 +1428,9 @@ function renderTablaAporte(sc) {
     b.puntos[b.puntos.length - 1].edad > a.puntos[a.puntos.length - 1].edad ? b : a);
   const fin = masLejos.puntos[masLejos.puntos.length - 1];
   wrap.innerHTML = `<table class="comp">
-    <thead><tr><th>Año</th><th>Edad</th><th>Cuota €/mes (€ de hoy)</th><th>Cuota €/mes (€ nominales)</th></tr></thead>
+    <thead><tr><th>Year</th><th>Age</th><th>Amount €/month (today's €)</th><th>Amount €/month (nominal €)</th></tr></thead>
     <tbody>${rows}</tbody>
-    <tfoot><tr><td colspan="2"><b>Total ${hayRetiradas ? 'neto' : 'aportado'}</b> · ${totN} años<br><span class="muted">Cartera a los ${fin.edad}: <b>${fmt.format(fin.total)}</b></span></td><td><b>${fmt.format(totHoy)}</b></td><td class="muted">${fmt.format(totNom)}</td></tr></tfoot>
+    <tfoot><tr><td colspan="2"><b>${hayRetiradas ? 'Net total' : 'Total contributed'}</b> · ${totN} years<br><span class="muted">Portfolio at age ${fin.edad}: <b>${fmt.format(fin.total)}</b></span></td><td><b>${fmt.format(totHoy)}</b></td><td class="muted">${fmt.format(totNom)}</td></tr></tfoot>
   </table>`;
 }
 
@@ -1537,7 +1538,7 @@ function tasaDeDatos(datos) {
 }
 // "6,5%" a partir de un porcentaje, o '' si no se sabe. El plan de ahora la tiene en `lastSc`
 // como fracción; un tramo, en su configuración como porcentaje.
-const tasaPct = r => r == null ? '' : r.toLocaleString('es-ES', { maximumFractionDigits: 1 }) + '%';
+const tasaPct = r => r == null ? '' : r.toLocaleString('en-GB', { maximumFractionDigits: 1 }) + '%';
 const tasaDeOrigen = o => o ? o.r : (lastSc ? lastSc.rA * 100 : null);
 function rutaCompuesta() {
   const porEdad = new Map();
@@ -1636,7 +1637,7 @@ function renderSnaps() {
   const cont = document.getElementById('snapsList');
   const cuenta = document.getElementById('snapCount');
   if (!cont) return;
-  cuenta.textContent = snaps.length ? `${snaps.length} de ${SNAP_MAX} guardados` : '';
+  cuenta.textContent = snaps.length ? `${snaps.length} of ${SNAP_MAX} saved` : '';
   document.getElementById('btnSnapSave').disabled = snaps.length >= SNAP_MAX;
   // La nota de la leyenda solo dice algo cuando hay un tramo acotando la vista, y lo que
   // dice es cómo salir de ahí: el botón que acota es el mismo que devuelve la ruta entera,
@@ -1644,7 +1645,7 @@ function renderSnaps() {
   const nota = document.getElementById('legendNota');
   const act = tramoActivo();
   nota.hidden = !act;
-  if (act) nota.innerHTML = `Viendo solo el tramo <b>${tramoTxt(act)}</b> · púlsalo otra vez para la ruta entera`;
+  if (act) nota.innerHTML = `Viewing only the <b>${tramoTxt(act)}</b> stage · press it again for the full route`;
   if (!snaps.length) {
     cont.innerHTML = '';
     return;
@@ -1655,17 +1656,17 @@ function renderSnaps() {
     // es HTML inválido y deja el borrado fuera del alcance del teclado.
     return `<span class="snap-btn${on ? ' on' : ''}">
       <button type="button" class="snap-apply" data-id="${s.id}" aria-pressed="${on}"
-        title="${on ? 'Volver a ver la ruta entera' : 'Ver solo este tramo en la gráfica y aplicar su configuración a «Diseña tu ruta» y «Tu esfuerzo mensual»'}">${tramoTxt(s)}</button>
-      <button type="button" class="snap-del" data-id="${s.id}" title="Eliminar este tramo" aria-label="Eliminar el tramo ${tramoTxt(s)}">✕</button>
+        title="${on ? 'Go back to viewing the full route' : 'View only this stage on the chart and apply its settings to “Design your route” and “Your monthly effort”'}">${tramoTxt(s)}</button>
+      <button type="button" class="snap-del" data-id="${s.id}" title="Delete this stage" aria-label="Delete the ${tramoTxt(s)} stage">✕</button>
     </span>`;
   }).join('');
 }
 
 // Guardar congela los puntos que se están viendo ahora mismo.
 document.getElementById('btnSnapSave').addEventListener('click', () => {
-  if (!chartData || chartData.length < 2) { alert('Todavía no hay una evolución que guardar: revisa las edades del plan.'); return; }
+  if (!chartData || chartData.length < 2) { alert('There is nothing to save yet: check the ages in the plan.'); return; }
   if (snaps.length >= SNAP_MAX) {
-    alert(`Puedes tener ${SNAP_MAX} tramos guardados a la vez. Elimina uno para guardar otro.`);
+    alert(`You can have ${SNAP_MAX} stages saved at once. Delete one to save another.`);
     return;
   }
   const desde = chartData[0].edad, hasta = chartData[chartData.length - 1].edad;
@@ -1699,7 +1700,7 @@ document.getElementById('snapsList').addEventListener('click', e => {
   const s = snaps.find(x => x.id === btn.dataset.id);
   if (!s) return;
   if (btn.classList.contains('snap-del')) {
-    if (!confirm(`¿Eliminar el tramo ${tramoTxt(s)}?\nEsto no cambia los datos que tienes ahora en pantalla.`)) return;
+    if (!confirm(`Delete the ${tramoTxt(s)} stage?\nThis does not change the data you have on screen now.`)) return;
     if (snapActivo === s.id) snapActivo = null;
     writeSnaps(snaps.filter(x => x.id !== s.id));
     renderSnaps();
@@ -1942,9 +1943,9 @@ function drawChart(hoverIdx = null) {
 // solo en el trecho que cubre el plan de ahora.
 bindTooltip(canvas, () => plot && plot.ruta, f => plot.X(f.edad), f => {
   const interes = f.total - f.aportado;
-  const cual = f.origen ? tramoTxt(f.origen) : 'plan de ahora';
+  const cual = f.origen ? tramoTxt(f.origen) : 'current plan';
   const cuota = f.cuota
-    ? `<div class="t-row"><span class="muted">${f.cuota < 0 ? 'Sacas ese año' : 'Aportas ese año'}</span><span>${fmt.format(Math.abs(f.cuota))}/mes</span></div>`
+    ? `<div class="t-row"><span class="muted">${f.cuota < 0 ? 'You take out that year' : 'You contribute that year'}</span><span>${fmt.format(Math.abs(f.cuota))}/month</span></div>`
     : '';
   // La rentabilidad va aquí, junto al tramo al que pertenece, y no en un encabezado de la
   // tarjeta: una ruta a trozos puede llevar una distinta en cada tramo, y un único número
@@ -1958,13 +1959,13 @@ bindTooltip(canvas, () => plot && plot.ruta, f => plot.X(f.edad), f => {
   const infl = val('inflacion') / 100;
   const t = f.edad - plot.edad0;      // hay `plot`: el flotante solo se abre sobre su ruta
   const nominal = infl > 0
-    ? `<div class="t-row"><span class="muted">En € de ese año · ${tasaPct(infl * 100)} infl.</span><span>${fmt.format(f.total * Math.pow(1 + infl, t))}</span></div>`
+    ? `<div class="t-row"><span class="muted">In that year's € · ${tasaPct(infl * 100)} infl.</span><span>${fmt.format(f.total * Math.pow(1 + infl, t))}</span></div>`
     : '';
-  return `<div class="t-year">${f.edad} años · año ${f.anio} · € de hoy</div>
-    <div class="t-row"><span style="color:${CI_COL.interes}">Valor total</span><span>${fmt.format(f.total)}</span></div>${nominal}
-    <div class="t-row"><span style="color:${CI_COL.aportado}">Lo que has puesto</span><span>${fmt.format(f.aportado)}</span></div>
-    <div class="t-row"><span class="muted">Interés generado</span><span>${fmt.format(interes)}</span></div>${cuota}
-    <div class="t-row"><span class="muted">Tramo</span><span>${cual}${r ? ` · ${r} real` : ''}</span></div>`;
+  return `<div class="t-year">Age ${f.edad} · year ${f.anio} · today's €</div>
+    <div class="t-row"><span style="color:${CI_COL.interes}">Total value</span><span>${fmt.format(f.total)}</span></div>${nominal}
+    <div class="t-row"><span style="color:${CI_COL.aportado}">What you put in</span><span>${fmt.format(f.aportado)}</span></div>
+    <div class="t-row"><span class="muted">Interest earned</span><span>${fmt.format(interes)}</span></div>${cuota}
+    <div class="t-row"><span class="muted">Stage</span><span>${cual}${r ? ` · ${r} real` : ''}</span></div>`;
 }, drawChart);
 
 window.addEventListener('resize', () => {
@@ -1981,8 +1982,8 @@ window.addEventListener('resize', () => {
    capitalización. Como aquí el tipo suele ser NOMINAL, se muestra también el saldo
    equivalente en € de hoy usando la inflación de la sección "Mercados". */
 const CI_FREQ = { diaria: 365, mensual: 12, trimestral: 4, anual: 1 };
-const CI_FREQ_TXT = { diaria: 'diaria', mensual: 'mensual', trimestral: 'trimestral', anual: 'anual' };
-const ciPct = t => (t * 100).toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const CI_FREQ_TXT = { diaria: 'daily', mensual: 'monthly', trimestral: 'quarterly', anual: 'annual' };
+const ciPct = t => (t * 100).toLocaleString('en-GB', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
 // Serie año a año con el movimiento mensual al final de cada mes. La frecuencia de
 // capitalización se respeta usando su tipo efectivo mensual equivalente:
@@ -2036,7 +2037,7 @@ function computeCompound() {
   const pw = document.getElementById('ciPararWrap');
   if (pw) pw.style.display = parar ? '' : 'none';
   const pl = document.getElementById('ciPararLabel');
-  if (pl) pl.textContent = retira ? 'Años retirando' : 'Años aportando';
+  if (pl) pl.textContent = retira ? 'Years withdrawing' : 'Years contributing';
   const aporteAnios = parar ? Math.max(0, Math.min(Y, Math.round(val('ci_anios_aporte')) || 0)) : Y;
 
   const filas = ciSerie(P, C, Y, tasa, n, aporteAnios);
@@ -2047,19 +2048,19 @@ function computeCompound() {
   // Los rótulos cambian de sentido al retirar: lo que en acumulación es "lo que pones tú"
   // aquí es el capital neto que queda de tu bolsillo una vez descontado lo que has sacado.
   document.getElementById('ci-aportado-k').textContent = retira
-    ? 'Capital neto tuyo (inicial − retirado)' : 'Total aportado (inicial + cuotas)';
+    ? 'Your net capital (initial − withdrawn)' : 'Total contributed (initial + monthly)';
   document.getElementById('ciLegendAportado').textContent = retira
-    ? 'Lo que queda de tu bolsillo' : 'Lo que has puesto tú';
+    ? 'What is left of your own money' : 'What you put in';
   document.getElementById('ciLegendSaldo').textContent = retira
-    ? 'Saldo de la cartera' : 'Lo que ha puesto el interés';
+    ? 'Portfolio balance' : 'What interest added';
 
   document.getElementById('ci-total').textContent = fmt.format(fin.saldo);
-  const verbo = retira ? 'retirando' : 'aportando';
+  const verbo = retira ? 'withdrawing' : 'contributing';
   const txtAporte = aporteAnios >= Y
-    ? `${verbo} <b>${cuota}/mes</b>`
-    : `${verbo} <b>${cuota}/mes</b> solo los <b>${aporteAnios} primeros años</b> (y dejándolo componer los ${Y - aporteAnios} restantes)`;
+    ? `${verbo} <b>${cuota}/month</b>`
+    : `${verbo} <b>${cuota}/month</b> only for the <b>first ${aporteAnios} years</b> (and leaving it to compound for the remaining ${Y - aporteAnios})`;
   document.getElementById('ci-sub').innerHTML =
-    `Dentro de <b>${Y} años</b>, partiendo de <b>${fmt.format(P)}</b> y ${txtAporte} al <b>${ciPct(tasa)}%</b> anual (capitalización ${CI_FREQ_TXT[freqKey] || 'mensual'}).`;
+    `In <b>${Y} years</b>, starting from <b>${fmt.format(P)}</b> and ${txtAporte} at <b>${ciPct(tasa)}%</b> a year (${CI_FREQ_TXT[freqKey] || 'monthly'} compounding).`;
   document.getElementById('ci-aportado').textContent = fmtShort(fin.aportado);
   document.getElementById('ci-intereses').textContent = fmtShort(fin.interes);
   document.getElementById('ci-real').textContent = fmtShort(fin.saldo / Math.pow(1 + infl, Y));
@@ -2079,18 +2080,18 @@ function computeCompound() {
       // Fase de consumo: lo que interesa es cuánto has sacado y si el capital aguanta.
       const sacado = Math.max(0, P - fin.aportado);
       base = agotado !== null
-        ? `La cartera <b>se queda a cero en el año ${agotado}</b>: para entonces habrás sacado <b>${fmt.format(sacado)}</b>, de los que <b>${fmt.format(fin.interes)}</b> los ha puesto el interés. Baja la retirada o sube el capital inicial para que dure los ${Y} años.`
-        : `Aguanta los <b>${Y} años</b> y todavía quedan <b>${fmt.format(fin.saldo)}</b>: habrás sacado <b>${fmt.format(sacado)}</b> y el interés ha puesto <b>${fmt.format(fin.interes)}</b> por el camino.`;
-      if (aporteAnios < Y) base += ` Dejas de retirar en el año <b>${aporteAnios}</b>; a partir de ahí la cartera solo compone.`;
+        ? `The portfolio <b>hits zero in year ${agotado}</b>: by then you will have taken out <b>${fmt.format(sacado)}</b>, of which <b>${fmt.format(fin.interes)}</b> came from interest. Lower the withdrawal or raise the initial capital to make it last the ${Y} years.`
+        : `It lasts the <b>${Y} years</b> and there is still <b>${fmt.format(fin.saldo)}</b> left: you will have taken out <b>${fmt.format(sacado)}</b> and interest will have added <b>${fmt.format(fin.interes)}</b> along the way.`;
+      if (aporteAnios < Y) base += ` You stop withdrawing in year <b>${aporteAnios}</b>; from then on the portfolio only compounds.`;
     } else {
       base = aporteAnios >= Y
-        ? `De los <b>${fmt.format(fin.saldo)}</b> finales, <b>${fmt.format(fin.aportado)}</b> los pones tú y <b>${fmt.format(fin.interes)}</b> los pone el interés compuesto.`
-        : `Dejas de aportar en el año <b>${aporteAnios}</b>: a partir de ahí lo que has puesto tú deja de crecer y todo lo que sube es interés. De los <b>${fmt.format(fin.saldo)}</b> finales, <b>${fmt.format(fin.aportado)}</b> los pones tú.`;
+        ? `Of the final <b>${fmt.format(fin.saldo)}</b>, <b>${fmt.format(fin.aportado)}</b> comes from you and <b>${fmt.format(fin.interes)}</b> from compound interest.`
+        : `You stop contributing in year <b>${aporteAnios}</b>: from then on what you put in stops growing and all the increase is interest. Of the final <b>${fmt.format(fin.saldo)}</b>, <b>${fmt.format(fin.aportado)}</b> comes from you.`;
     }
     const extra = banda
-      ? ` Con un tipo ± ${ciPct(varia)} puntos, el saldo final iría de <b>${fmt.format(banda.peor.slice(-1)[0].saldo)}</b> a <b>${fmt.format(banda.mejor.slice(-1)[0].saldo)}</b>.`
+      ? ` With a rate ± ${ciPct(varia)} points, the final balance would range from <b>${fmt.format(banda.peor.slice(-1)[0].saldo)}</b> to <b>${fmt.format(banda.mejor.slice(-1)[0].saldo)}</b>.`
       : '';
-    hint.innerHTML = base + extra + ' Pasa el ratón o toca la gráfica para ver el detalle de cada año.';
+    hint.innerHTML = base + extra + ' Hover over or tap the chart to see the details for each year.';
   }
 
   ciChartData = { filas, banda, aporteAnios, Y, retira, agotado };
@@ -2146,7 +2147,7 @@ function drawCiChart(hoverIdx = null) {
   c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y0); c.stroke();
   const stepX = maxAnio > 40 ? 10 : maxAnio > 15 ? 5 : maxAnio > 8 ? 2 : 1;
   c.textAlign = 'center'; c.textBaseline = 'top'; c.fillStyle = CHART.label;
-  for (let a = 0; a <= maxAnio; a += stepX) c.fillText(a + 'a', X(a), yb + 8);
+  for (let a = 0; a <= maxAnio; a += stepX) c.fillText(a + 'y', X(a), yb + 8);
 
   // Banda peor–mejor: dos líneas finas discontinuas en vez de una mancha rellena, que
   // tapaba la curva principal. Sigue viéndose el rango sin ensuciar la gráfica.
@@ -2182,8 +2183,8 @@ function drawCiChart(hoverIdx = null) {
     c.textAlign = xm > x1 - 60 ? 'right' : 'center';
     c.fillText(txt, Math.min(xm, x1), yt + 10);
   };
-  if (aporteAnios < plazo) marca(aporteAnios, retira ? 'dejas de retirar' : 'dejas de aportar');
-  if (agotado != null) marca(agotado, 'se queda a cero');
+  if (aporteAnios < plazo) marca(aporteAnios, retira ? 'you stop withdrawing' : 'you stop contributing');
+  if (agotado != null) marca(agotado, 'hits zero');
 
   if (hoverIdx != null && filas[hoverIdx]) {
     const f = filas[hoverIdx], xh = X(f.anio);
@@ -2198,11 +2199,11 @@ bindTooltip(document.getElementById('ciChart'),
   () => ciPlot && ciChartData && ciChartData.filas,
   f => ciPlot.X(f.anio),
   f => {
-    const etqNeto = ciChartData.retira ? 'Te queda de tu bolsillo' : 'Has puesto tú';
-    return `<div class="t-year">Año ${f.anio} · ${new Date().getFullYear() + f.anio}</div>
-      <div class="t-row"><span style="color:#cbd5e1">Saldo</span><span>${fmt.format(f.saldo)}</span></div>
+    const etqNeto = ciChartData.retira ? 'Left of your own money' : 'You put in';
+    return `<div class="t-year">Year ${f.anio} · ${new Date().getFullYear() + f.anio}</div>
+      <div class="t-row"><span style="color:#cbd5e1">Balance</span><span>${fmt.format(f.saldo)}</span></div>
       <div class="t-row"><span style="color:${CI_COL.aportado}">${etqNeto}</span><span>${fmt.format(f.aportado)}</span></div>
-      <div class="t-row"><span style="color:#60a5fa">Lo ha puesto el interés</span><span>${fmt.format(f.interes)}</span></div>`;
+      <div class="t-row"><span style="color:#60a5fa">Added by interest</span><span>${fmt.format(f.interes)}</span></div>`;
   }, drawCiChart);
 
 /* ---------- Pestañas ----------
@@ -2287,13 +2288,13 @@ const PRESET_BASE = {
   perfil_modo: 'tope', convenio_coste: '400', cobrare_pension: false, objetivo_modo: 'gasto',
 };
 const PRESETS_SUELDO = {
-  s30: { label: 'Sueldo de 30.000 €', desc: 'Adulto de 30 años: 30.000 € brutos, 2.000 € netos al mes (12 pagas) y 100.000 € ya invertidos',
+  s30: { label: '€30,000 salary', desc: '30-year-old adult: €30,000 gross, €2,000 net per month (12 payments) and €100,000 already invested',
     datos: { ...PRESET_BASE, capital: '100000', neto: '2000', gasto: '2000', pension: '19000', sprint_ahorro: '500',  tope_aporte: '1700' } },
-  s40: { label: 'Sueldo de 40.000 €', desc: 'Adulto de 30 años: 40.000 € brutos, 2.500 € netos al mes (12 pagas) y 125.000 € ya invertidos',
+  s40: { label: '€40,000 salary', desc: '30-year-old adult: €40,000 gross, €2,500 net per month (12 payments) and €125,000 already invested',
     datos: { ...PRESET_BASE, capital: '125000', neto: '2500', gasto: '2500', pension: '23000', sprint_ahorro: '700',  tope_aporte: '2150' } },
-  s50: { label: 'Sueldo de 50.000 €', desc: 'Adulto de 30 años: 50.000 € brutos, 3.000 € netos al mes (12 pagas) y 160.000 € ya invertidos',
+  s50: { label: '€50,000 salary', desc: '30-year-old adult: €50,000 gross, €3,000 net per month (12 payments) and €160,000 already invested',
     datos: { ...PRESET_BASE, capital: '160000', neto: '3000', gasto: '3000', pension: '26500', sprint_ahorro: '850',  tope_aporte: '2550' } },
-  s60: { label: 'Sueldo de 60.000 €', desc: 'Adulto de 30 años: 60.000 € brutos, 3.500 € netos al mes (12 pagas) y 200.000 € ya invertidos',
+  s60: { label: '€60,000 salary', desc: '30-year-old adult: €60,000 gross, €3,500 net per month (12 payments) and €200,000 already invested',
     datos: { ...PRESET_BASE, capital: '200000', neto: '3500', gasto: '3500', pension: '30000', sprint_ahorro: '1000', tope_aporte: '3000' } },
 };
 // Los ejemplos comparten el desplegable con los escenarios guardados; este prefijo
@@ -2394,8 +2395,8 @@ function applyState(est) {
 function confirmaPisarTramos(est, queEs) {
   if (!snaps.length) return true;
   const entran = sanearTramos(est && est.tramos).length;
-  return confirm(`Ahora tienes ${snaps.length} ${snaps.length === 1 ? 'tramo guardado' : 'tramos guardados'} en la gráfica.\n`
-    + `${queEs} ${entran ? `los sustituirá por sus ${entran}` : 'los quitará: no lleva tramos'}.\n\n¿Continuar?`);
+  return confirm(`You currently have ${snaps.length} ${snaps.length === 1 ? 'saved stage' : 'saved stages'} on the chart.\n`
+    + `${queEs} ${entran ? `will replace them with its own ${entran}` : 'will remove them: it has no stages'}.\n\nContinue?`);
 }
 function setCurrentName(name) {
   try { name ? localStorage.setItem(LS_CURRENT, name) : localStorage.removeItem(LS_CURRENT); } catch (e) {}
@@ -2410,9 +2411,9 @@ function refreshScenarioSel(selected) {
   const names = Object.keys(store).sort((a, b) => a.localeCompare(b, 'es'));
   const ejemplos = Object.entries(PRESETS_SUELDO)
     .map(([k, p]) => `<option value="${PRESET_PREFIX}${k}" title="${escHtml(p.desc)}">${escHtml(p.label)}</option>`).join('');
-  scenarioSel.innerHTML = '<option value="">— Sin guardar —</option>'
-    + `<optgroup label="Ejemplos de sueldo">${ejemplos}</optgroup>`
-    + (names.length ? `<optgroup label="Tus escenarios">${names.map(n => `<option value="${escHtml(n)}">${escHtml(n)}</option>`).join('')}</optgroup>` : '');
+  scenarioSel.innerHTML = '<option value="">— Not saved —</option>'
+    + `<optgroup label="Salary examples">${ejemplos}</optgroup>`
+    + (names.length ? `<optgroup label="Your scenarios">${names.map(n => `<option value="${escHtml(n)}">${escHtml(n)}</option>`).join('')}</optgroup>` : '');
   const esPreset = selected && selected.startsWith(PRESET_PREFIX) && PRESETS_SUELDO[selected.slice(PRESET_PREFIX.length)];
   scenarioSel.value = (selected && (esPreset || store[selected])) ? selected : '';
 }
@@ -2424,10 +2425,10 @@ document.getElementById('btnSave').addEventListener('click', () => {
   // Un ejemplo de sueldo no es un nombre válido que proponer: se parte del ejemplo pero
   // se guarda con nombre propio.
   const actual = scenarioSel.value.startsWith(PRESET_PREFIX) ? '' : scenarioSel.value;
-  const conTramos = snaps.length ? ` (con ${snaps.length} ${snaps.length === 1 ? 'tramo' : 'tramos'})` : '';
-  const name = (prompt(`Nombre para este escenario${conTramos}:`, actual) || '').trim();
+  const conTramos = snaps.length ? ` (with ${snaps.length} ${snaps.length === 1 ? 'stage' : 'stages'})` : '';
+  const name = (prompt(`Name for this scenario${conTramos}:`, actual) || '').trim();
   if (!name) return;
-  if (store[name] && !confirm(`Ya existe un escenario llamado "${name}". ¿Sobrescribirlo con el plan actual?`)) return;
+  if (store[name] && !confirm(`A scenario called "${name}" already exists. Overwrite it with the current plan?`)) return;
   store[name] = currentState();
   writeScenarios(store);
   setCurrentName(name);
@@ -2438,9 +2439,9 @@ document.getElementById('btnSave').addEventListener('click', () => {
 // Eliminar el escenario seleccionado (no cambia los datos que hay ahora en pantalla).
 document.getElementById('btnDelete').addEventListener('click', () => {
   const name = scenarioSel.value;
-  if (!name) { alert('Elige primero un escenario guardado en la lista.'); return; }
-  if (name.startsWith(PRESET_PREFIX)) { alert('Los ejemplos de sueldo vienen con la calculadora y no se pueden eliminar.'); return; }
-  if (!confirm(`¿Eliminar el escenario guardado "${name}"?\nEsto no modifica los datos que tienes ahora en pantalla.`)) return;
+  if (!name) { alert('First choose a saved scenario from the list.'); return; }
+  if (name.startsWith(PRESET_PREFIX)) { alert('The salary examples come with the calculator and cannot be deleted.'); return; }
+  if (!confirm(`Delete the saved scenario "${name}"?\nThis does not change the data you have on screen now.`)) return;
   const store = readScenarios();
   delete store[name];
   writeScenarios(store);
@@ -2463,7 +2464,7 @@ scenarioSel.addEventListener('change', () => {
   if (!store[name]) return;
   // Un escenario trae sus propios tramos, así que cargarlo se lleva por delante los que
   // hubiera en pantalla. Si los hay, se avisa; al cancelar, el desplegable vuelve atrás.
-  if (!confirmaPisarTramos(store[name], `Cargar "${name}"`)) { scenarioSel.value = getCurrentName(); return; }
+  if (!confirmaPisarTramos(store[name], `Loading "${name}"`)) { scenarioSel.value = getCurrentName(); return; }
   applyState(store[name]);
   setCurrentName(name);
 });
@@ -2474,8 +2475,8 @@ scenarioSel.addEventListener('change', () => {
 function loadPresetSueldo(key) {
   const p = PRESETS_SUELDO[key];
   if (!p) return false;
-  if (!confirm(`¿Cargar el ejemplo "${p.label}"? Sustituirá los valores actuales.`)) return false;
-  if (!confirmaPisarTramos(null, 'El ejemplo')) return false;
+  if (!confirm(`Load the "${p.label}" example? It will replace the current values.`)) return false;
+  if (!confirmaPisarTramos(null, 'The example')) return false;
   for (const id in p.datos) {
     const el = document.getElementById(id);
     if (!el) continue;
@@ -2581,13 +2582,13 @@ document.getElementById('btnShare').addEventListener('click', async () => {
     } catch (e) {
       // Sin permiso de portapapeles (o sin https): se enseña el enlace para copiarlo a mano.
       // El prompt sale con el texto ya seleccionado, así que sigue siendo un Ctrl+C.
-      copiado = prompt('Copia este enlace (Ctrl+C):', url) !== null;
+      copiado = prompt('Copy this link (Ctrl+C):', url) !== null;
     }
-    const tramos = snaps.length ? ` con ${snaps.length} ${snaps.length === 1 ? 'tramo' : 'tramos'}` : '';
-    if (url.length > URL_AVISO) aviso(`Enlace copiado${tramos}, pero es muy largo (${url.length} caracteres): puede que algún chat lo corte.`, true);
-    else if (copiado) aviso(`🔗 Enlace copiado${tramos}`);
+    const tramos = snaps.length ? ` with ${snaps.length} ${snaps.length === 1 ? 'stage' : 'stages'}` : '';
+    if (url.length > URL_AVISO) aviso(`Link copied${tramos}, but it is very long (${url.length} characters): some chat apps may cut it off.`, true);
+    else if (copiado) aviso(`🔗 Link copied${tramos}`);
   } catch (e) {
-    aviso('No se ha podido crear el enlace.', true);
+    aviso('The link could not be created.', true);
   } finally {
     btn.disabled = false;
   }
@@ -2605,21 +2606,21 @@ refreshScenarioSel(getCurrentName());
   const m = new RegExp('[#&]' + HASH_KEY + '=([A-Za-z0-9_-]+)').exec(location.hash);
   if (!m) return;
   const est = await desempaqueta(m[1]);
-  if (!est) { aviso('Este enlace no se ha podido leer: puede estar cortado.', true); return; }
+  if (!est) { aviso('This link could not be read: it may have been cut off.', true); return; }
 
   // Solo se pregunta si hay algo que perder: en un navegador que abre esta página por
   // primera vez, el enlace se carga sin más.
   const hayAlgo = lsRead(LS_FORM, null) || snaps.length;
-  const quien = est.nombre ? `un plan compartido («${est.nombre}»)` : 'un plan compartido';
-  const pierde = snaps.length ? ` y sus ${snaps.length} ${snaps.length === 1 ? 'tramo' : 'tramos'}` : '';
-  if (hayAlgo && !confirm(`Este enlace trae ${quien}.\n\n¿Cargarlo? Sustituirá el plan que tienes ahora en pantalla${pierde}.\nTus escenarios guardados no se tocan.`)) return;
+  const quien = est.nombre ? `a shared plan (“${est.nombre}”)` : 'a shared plan';
+  const pierde = snaps.length ? ` and its ${snaps.length} ${snaps.length === 1 ? 'stage' : 'stages'}` : '';
+  if (hayAlgo && !confirm(`This link contains ${quien}.\n\nLoad it? It will replace the plan you have on screen now${pierde}.\nYour saved scenarios are not affected.`)) return;
 
   applyState(est);
   setCurrentName('');
   refreshScenarioSel('');
   history.replaceState(null, '', location.pathname + location.search);
-  aviso(est.nombre ? `Plan compartido «${est.nombre}» cargado · guárdalo con 💾 para conservarlo`
-                  : 'Plan compartido cargado · guárdalo con 💾 para conservarlo');
+  aviso(est.nombre ? `Shared plan “${est.nombre}” loaded · save it with 💾 to keep it`
+                  : 'Shared plan loaded · save it with 💾 to keep it');
 })();
 
 // Recibir el gasto anual desde la calculadora de estilo de vida (por URL). Sobrescribe lo guardado.
@@ -2687,8 +2688,8 @@ document.querySelectorAll('.hint').forEach(h => {
   btn.type = 'button';
   btn.className = 'hint-toggle';
   btn.textContent = 'ⓘ';
-  btn.title = 'Mostrar / ocultar ayuda';
-  btn.setAttribute('aria-label', 'Mostrar u ocultar ayuda');
+  btn.title = 'Show / hide help';
+  btn.setAttribute('aria-label', 'Show or hide help');
   btn.setAttribute('aria-expanded', 'false');
   const anchor = findHintAnchor(h);
   if (anchor) anchor.appendChild(btn);          // en línea, al final del texto

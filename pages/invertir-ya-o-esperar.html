@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>¿Invierto ya o espero? · 90 años de bolsa, mes a mes</title>
-<meta name="description" content="Invertir todo de golpe, repartirlo, esperar a una caída o acertar cada año el mes más barato: las estrategias contrastadas con cada mes del S&P 500 desde 1934 y la bolsa mundial desarrollada.">
+<title>Invest Now or Wait? · 90 Years of the Stock Market, Month by Month</title>
+<meta name="description" content="Investing a lump sum, spreading it out, waiting for a fall or picking the cheapest month every year: the strategies tested against every month of the S&P 500 since 1934 and developed world stock markets.">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4efe6">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#12141a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>⏱️</text></svg>">
@@ -187,14 +187,14 @@ footer a{color:var(--muted-txt)}
 
 <div class="wrap">
   <header>
-    <div class="eyebrow">Bolsa · cada mes desde 1934</div>
-    <h1>¿Invierto ya<br>o <em>espero</em>?</h1>
-    <p class="answer"><b>Casi siempre, ya.</b> Pero no siempre.</p>
+    <div class="eyebrow">Stock market · every month since 1934</div>
+    <h1>Invest now<br>or <em>wait</em>?</h1>
+    <p class="answer"><b>Almost always, now.</b> But not always.</p>
     <div class="controls">
-      <div class="ctl"><span id="lbl-ind">Índice</span><div class="seg" role="group" aria-labelledby="lbl-ind" id="op-ind"></div></div>
-      <div class="ctl"><span id="lbl-h">Plazo</span><div class="seg" role="group" aria-labelledby="lbl-h" id="op-h"></div></div>
+      <div class="ctl"><span id="lbl-ind">Index</span><div class="seg" role="group" aria-labelledby="lbl-ind" id="op-ind"></div></div>
+      <div class="ctl"><span id="lbl-h">Horizon</span><div class="seg" role="group" aria-labelledby="lbl-h" id="op-h"></div></div>
     </div>
-    <p class="stamp" id="stamp">Cargando datos…</p>
+    <p class="stamp" id="stamp">Loading data…</p>
   </header>
 
 <main id="app" hidden>
@@ -203,69 +203,69 @@ footer a{color:var(--muted-txt)}
   <div class="flag" id="aviso" hidden></div>
   <div class="board">
     <article class="score">
-      <h2>Todo de golpe o repartir en 12 meses</h2>
+      <h2>Lump sum or spread over 12 months</h2>
       <div class="big" id="b-golpe"></div>
       <div class="waffle" id="w-golpe" role="img"></div>
       <p id="p-golpe"></p>
-      <button class="go" data-tab="golpe">Ver cada mes →</button>
+      <button class="go" data-tab="golpe">See every month →</button>
     </article>
     <article class="score">
-      <h2>Invertir ya o esperar una caída del 10&nbsp;%</h2>
+      <h2>Invest now or wait for a 10% fall</h2>
       <div class="big" id="b-caida"></div>
       <div class="waffle" id="w-caida" role="img"></div>
       <p id="p-caida"></p>
-      <button class="go" data-tab="caida">Ver cada mes →</button>
+      <button class="go" data-tab="caida">See every month →</button>
     </article>
     <article class="score">
-      <h2>El adivino perfecto apenas gana</h2>
+      <h2>The perfect psychic barely wins</h2>
       <div class="big" id="b-cinco"></div>
       <div class="mini" id="m-cinco" role="img"></div>
       <p id="p-cinco"></p>
-      <button class="go" data-tab="cinco">Ver los cinco →</button>
+      <button class="go" data-tab="cinco">See all five →</button>
     </article>
   </div>
   <div class="key">
-    <span><i style="background:var(--pos)"></i>invertir ya ganó</span>
-    <span><i style="background:var(--neg)"></i>esperar o repartir ganó</span>
-    <span>cada casilla = 5&nbsp;% de los meses de inicio</span>
+    <span><i style="background:var(--pos)"></i>investing now won</span>
+    <span><i style="background:var(--neg)"></i>waiting or spreading won</span>
+    <span>each square = 5% of starting months</span>
   </div>
 
   <!-- ====================== detalle en pestañas ====================== -->
-  <div class="tabs" role="tablist" aria-label="Detalle">
-    <button role="tab" id="tab-golpe" aria-controls="pn-golpe" data-tab="golpe">Golpe o repartir</button>
-    <button role="tab" id="tab-caida" aria-controls="pn-caida" data-tab="caida">Esperar la caída</button>
-    <button role="tab" id="tab-cinco" aria-controls="pn-cinco" data-tab="cinco">Cinco inversores</button>
-    <button role="tab" id="tab-notas" aria-controls="pn-notas" data-tab="notas">Notas</button>
+  <div class="tabs" role="tablist" aria-label="Details">
+    <button role="tab" id="tab-golpe" aria-controls="pn-golpe" data-tab="golpe">Lump sum or spread</button>
+    <button role="tab" id="tab-caida" aria-controls="pn-caida" data-tab="caida">Wait for the fall</button>
+    <button role="tab" id="tab-cinco" aria-controls="pn-cinco" data-tab="cinco">Five investors</button>
+    <button role="tab" id="tab-notas" aria-controls="pn-notas" data-tab="notas">Notes</button>
   </div>
 
   <section class="panel" role="tabpanel" id="pn-golpe" aria-labelledby="tab-golpe" tabindex="0">
-    <p class="lead">Tienes una cantidad. ¿La metes entera hoy o en partes iguales durante unos meses?</p>
-    <div class="controls"><div class="ctl"><span id="lbl-rep">Repartir en</span><div class="seg" role="group" aria-labelledby="lbl-rep" id="op-rep"></div></div></div>
+    <p class="lead">You have a sum of money. Do you put it all in today, or in equal parts over a few months?</p>
+    <div class="controls"><div class="ctl"><span id="lbl-rep">Spread over</span><div class="seg" role="group" aria-labelledby="lbl-rep" id="op-rep"></div></div></div>
     <div class="stats" id="st-golpe"></div>
     <div class="chart" id="g-golpe"></div>
-    <details><summary>Tabla por década</summary><div class="table-scroll" id="tb-golpe"></div></details>
+    <details><summary>Table by decade</summary><div class="table-scroll" id="tb-golpe"></div></details>
   </section>
 
   <section class="panel" role="tabpanel" id="pn-caida" aria-labelledby="tab-caida" tabindex="0" hidden>
-    <p class="lead">Esperas en efectivo hasta que el índice baje un tanto por ciento. Si la caída llega, ganas
-      siempre. El problema es que a menudo no llega.</p>
-    <div class="controls"><div class="ctl"><span id="lbl-caida">Esperar una caída de</span><div class="seg" role="group" aria-labelledby="lbl-caida" id="op-caida"></div></div></div>
+    <p class="lead">You wait in cash until the index drops by a certain percentage. If the fall comes, you always
+      win. The problem is that it often doesn't come.</p>
+    <div class="controls"><div class="ctl"><span id="lbl-caida">Wait for a fall of</span><div class="seg" role="group" aria-labelledby="lbl-caida" id="op-caida"></div></div></div>
     <div class="stats" id="st-caida"></div>
     <div class="chart" id="g-caida"></div>
-    <details><summary>Tabla con todas las caídas</summary><div class="table-scroll" id="tb-caida"></div></details>
+    <details><summary>Table of all falls</summary><div class="table-scroll" id="tb-caida"></div></details>
   </section>
 
   <section class="panel" role="tabpanel" id="pn-cinco" aria-labelledby="tab-cinco" tabindex="0" hidden>
-    <p class="lead">1.000&nbsp;$ cada enero. Cinco personas, la misma cantidad; solo cambia <i>cuándo</i> la invierten dentro del año.</p>
+    <p class="lead">$1,000 every January. Five people, the same amount; the only difference is <i>when</i> they invest it during the year.</p>
     <div class="chart" id="g-cinco"></div>
     <div class="chart" id="g-cinco-t"></div>
     <div class="key" style="margin-top:10px">
-      <span><i class="line" style="background:var(--est-perfecto)"></i>Adivino perfecto</span>
-      <span><i class="line" style="background:var(--est-ya)"></i>En cuanto cobra</span>
-      <span><i class="line" style="background:var(--est-peor)"></i>El gafe</span>
-      <span><i class="dash"></i>No se decide (efectivo)</span>
+      <span><i class="line" style="background:var(--est-perfecto)"></i>Perfect psychic</span>
+      <span><i class="line" style="background:var(--est-ya)"></i>As soon as paid</span>
+      <span><i class="line" style="background:var(--est-peor)"></i>The jinx</span>
+      <span><i class="dash"></i>The ditherer (cash)</span>
     </div>
-    <details><summary>Tabla por año de inicio</summary><div class="table-scroll" id="tb-cinco"></div></details>
+    <details><summary>Table by starting year</summary><div class="table-scroll" id="tb-cinco"></div></details>
   </section>
 
   <section class="panel" role="tabpanel" id="pn-notas" aria-labelledby="tab-notas" tabindex="0" hidden>
@@ -274,13 +274,13 @@ footer a{color:var(--muted-txt)}
 
 </main>
 
-<div class="state" id="cargando">Cargando datos…</div>
+<div class="state" id="cargando">Loading data…</div>
 <div class="state" id="error" hidden></div>
 
 <footer>
   Shiller (Yale) · S&amp;P Dow Jones · FRED <code>TB3MS</code> · Yahoo <code>URTH</code> <code>EFA</code> ·
-  mismos datos que <a href="sp500-rendimientos.html">¿El S&amp;P 500 renta un 10&nbsp;%?</a> ·
-  no es asesoramiento financiero · <a href="/">webs.raular.com</a>
+  same data as <a href="sp500-rendimientos.html">Does the S&amp;P 500 Return 10%?</a> ·
+  not financial advice · <a href="/">webs.raular.com</a>
 </footer>
 </div>
 
@@ -292,13 +292,13 @@ footer a{color:var(--muted-txt)}
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-const nf = (d = 1) => new Intl.NumberFormat("es-ES", { minimumFractionDigits: d, maximumFractionDigits: d });
-const pct  = (x, d = 0) => (x == null || !isFinite(x) ? "—" : `${x < 0 ? "−" : ""}${nf(d).format(Math.abs(x * 100))} %`);
-const pctS = (x, d = 1) => (x == null || !isFinite(x) ? "—" : `${x >= 0 ? "+" : "−"}${nf(d).format(Math.abs(x * 100))} %`);
+const nf = (d = 1) => new Intl.NumberFormat("en-GB", { minimumFractionDigits: d, maximumFractionDigits: d });
+const pct  = (x, d = 0) => (x == null || !isFinite(x) ? "—" : `${x < 0 ? "−" : ""}${nf(d).format(Math.abs(x * 100))}%`);
+const pctS = (x, d = 1) => (x == null || !isFinite(x) ? "—" : `${x >= 0 ? "+" : "−"}${nf(d).format(Math.abs(x * 100))}%`);
 const dinero = (x) => (x == null || !isFinite(x) ? "—" :
-  `${new Intl.NumberFormat("es-ES", { maximumFractionDigits: 0 }).format(Math.round(x))} $`);
-const MESES = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
-const mesLargo = (k) => `${MESES[+k.slice(5, 7) - 1]} de ${k.slice(0, 4)}`;
+  `$${new Intl.NumberFormat("en-GB", { maximumFractionDigits: 0 }).format(Math.round(x))}`);
+const MESES = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const mesLargo = (k) => `${MESES[+k.slice(5, 7) - 1]} ${k.slice(0, 4)}`;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
 let D;
@@ -308,9 +308,9 @@ try {
   $("#cargando").hidden = true;
   const err = $("#error");
   err.hidden = false;
-  err.innerHTML = `No se han podido cargar los datos (<code>data/mercados.json</code>).<br>
-    Si has abierto el archivo con doble clic, el navegador bloquea la lectura por CORS:
-    sírvelo por HTTP o ábrelo en <a href="https://webs.raular.com/pages/invertir-ya-o-esperar.html">webs.raular.com</a>.`;
+  err.innerHTML = `The data could not be loaded (<code>data/mercados.json</code>).<br>
+    If you opened the file by double-clicking it, the browser blocks the read because of CORS:
+    serve it over HTTP or open it at <a href="https://webs.raular.com/pages/invertir-ya-o-esperar.html">webs.raular.com</a>.`;
   throw e;
 }
 const M = D.meses;
@@ -325,7 +325,7 @@ const CASH = D.series.letras3m.v;
  */
 const INDICES = [
   { id: "sp500_tr",   nombre: "S&P 500",    largo: "S&P 500" },
-  { id: "mundo_exus", nombre: "MSCI EAFE",  largo: "MSCI EAFE (desarrollados sin EE. UU.)" },
+  { id: "mundo_exus", nombre: "MSCI EAFE",  largo: "MSCI EAFE (developed markets excluding the US)" },
   { id: "mundo",      nombre: "MSCI World", largo: "MSCI World" },
 ];
 const PLAZOS = [5, 10, 20];
@@ -385,11 +385,11 @@ function golpeVsReparto(id, n, H) {
  * que el "perfecto" acierta el mes más barato, no el día más barato.
  */
 const ESTRATEGIAS = [
-  { id: "perfecto", nombre: "El adivino perfecto", corto: "Adivino",   sub: "compra cada año en el mes más barato", color: "var(--est-perfecto)" },
-  { id: "ya",       nombre: "En cuanto cobra",     corto: "Al cobrar", sub: "invierte el mismo mes que recibe el dinero", color: "var(--est-ya)" },
-  { id: "mensual",  nombre: "Mes a mes",           corto: "Mes a mes", sub: "lo reparte en 12 partes, una al mes", color: null },
-  { id: "peor",     nombre: "El gafe",             corto: "El gafe",   sub: "compra cada año en el mes más caro", color: "var(--est-peor)" },
-  { id: "efectivo", nombre: "El que no se decide", corto: "Efectivo",  sub: "lo deja todo en letras del Tesoro", color: "var(--ref)" },
+  { id: "perfecto", nombre: "The perfect psychic", corto: "Psychic",   sub: "buys in the cheapest month every year", color: "var(--est-perfecto)" },
+  { id: "ya",       nombre: "As soon as paid",     corto: "On payday", sub: "invests in the same month the money arrives", color: "var(--est-ya)" },
+  { id: "mensual",  nombre: "Month by month",      corto: "Monthly",   sub: "spreads it over 12 parts, one a month", color: null },
+  { id: "peor",     nombre: "The jinx",            corto: "The jinx",  sub: "buys in the most expensive month every year", color: "var(--est-peor)" },
+  { id: "efectivo", nombre: "The ditherer",        corto: "Cash",      sub: "leaves it all in Treasury bills", color: "var(--ref)" },
 ];
 function cincoInversores(id, Y) {
   const P = D.series[id].v, [a, b] = rango(id);
@@ -506,7 +506,7 @@ function cruceta(g, pts, titulo, saltoMayus = 12) {
   const dots = Array.from({ length: nd }, () => g.add(el("circle", { r: 4.5, class: "dot", opacity: 0 })));
   const hit = g.add(el("rect", {
     x: g.x0, y: g.y0, width: g.x1 - g.x0, height: g.y1 - g.y0, class: "hit",
-    tabindex: "0", role: "application", "aria-label": `${titulo}. Usa las flechas para recorrerlo.`,
+    tabindex: "0", role: "application", "aria-label": `${titulo}. Use the arrow keys to move through it.`,
   }));
   let cur = null;
   const pinta = (k) => {
@@ -596,7 +596,7 @@ function barrasH(host, items, { titulo, ref }) {
   for (const v of ticksLineal(0, max, 4)) {
     g.add(el("line", { x1: x(v), x2: x(v), y1: g.y0, y2: g.y1, class: v === 0 ? "ax" : "gl" }));
     g.add(el("text", { x: x(v), y: g.y1 + 16, "text-anchor": "middle" })).textContent =
-      new Intl.NumberFormat("es-ES", { notation: "compact", maximumFractionDigits: 1 }).format(v);
+      new Intl.NumberFormat("en-GB", { notation: "compact", maximumFractionDigits: 1 }).format(v);
   }
   if (ref) g.add(el("line", { x1: x(ref), x2: x(ref), y1: g.y0, y2: g.y1, class: "ln-ref" }));
   items.forEach((it, k) => {
@@ -641,8 +641,8 @@ function lineasAño(host, filas, series, { titulo }) {
   for (const e of et) g.add(el("text", { x: g.x1 + 8, y: e.y + 4, class: "lbl-out" })).textContent = e.s.nombre;
   cruceta(g, filas.map((f) => ({
     x: x(f.i),
-    html: `<b>Empezando en ${M[f.i].slice(0, 4)}</b>` +
-      `<div class="foot">Aportado: ${dinero(f.aportado)} · resultado en enero de ${M[f.fin].slice(0, 4)}</div>` +
+    html: `<b>Starting in ${M[f.i].slice(0, 4)}</b>` +
+      `<div class="foot">Paid in: ${dinero(f.aportado)} · result in January ${M[f.fin].slice(0, 4)}</div>` +
       ESTRATEGIAS.map((e) => `<div class="row"><span>${e.color ? `<i class="dot-inline" style="background:${e.color}"></i>` : ""}${esc(e.nombre)}</span><b>${dinero(f[e.id])}</b></div>`).join(""),
     dots: series.map((s) => ({ y: y(s.f(f)), color: s.color })),
   })), titulo, 5);
@@ -688,50 +688,50 @@ function calcula() {
 function pintaGeneral() {
   const ind = IND(), [a, b] = rango(S.ind);
   const gana = cuota(R.g12, (p) => p.v > 0);
-  $("#b-golpe").innerHTML = `${pct(gana)}<small>de golpe gana</small>`;
-  waffle($("#w-golpe"), gana, `De golpe ganó en el ${pct(gana)} de los meses de inicio`);
-  $("#p-golpe").textContent = `Ventaja típica: ${pctS(mediana(R.g12.map((p) => p.v)))} a ${S.h} años.`;
+  $("#b-golpe").innerHTML = `${pct(gana)}<small>lump sum wins</small>`;
+  waffle($("#w-golpe"), gana, `Lump sum won in ${pct(gana)} of starting months`);
+  $("#p-golpe").textContent = `Typical advantage: ${pctS(mediana(R.g12.map((p) => p.v)))} over ${S.h} years.`;
 
   const ya = cuota(R.c10, (p) => p.v > 0), nunca = cuota(R.c10, (p) => p.entra == null);
-  $("#b-caida").innerHTML = `${pct(ya)}<small>invertir ya gana</small>`;
-  waffle($("#w-caida"), ya, `Invertir ya ganó en el ${pct(ya)} de los meses de inicio`);
-  $("#p-caida").textContent = `En el ${pct(nunca)} de los casos la caída no llegó en ${S.h} años.`;
+  $("#b-caida").innerHTML = `${pct(ya)}<small>investing now wins</small>`;
+  waffle($("#w-caida"), ya, `Investing now won in ${pct(ya)} of starting months`);
+  $("#p-caida").textContent = `In ${pct(nunca)} of cases the fall did not come within ${S.h} years.`;
 
   const med = Object.fromEntries(ESTRATEGIAS.map((e) => [e.id, mediana(R.cinco.map((f) => f[e.id]))]));
   const ventaja = mediana(R.cinco.map((f) => f.perfecto / f.ya - 1));
-  $("#b-cinco").innerHTML = `${pctS(ventaja, 0)}<small>sobre invertir al cobrar</small>`;
+  $("#b-cinco").innerHTML = `${pctS(ventaja, 0)}<small>over investing on payday</small>`;
   const max = Math.max(...Object.values(med));
   $("#m-cinco").innerHTML = ESTRATEGIAS.map((e) =>
     `<div class="r"><span>${esc(e.corto)}</span><span class="track"><span class="bar" style="--c:${e.id === "efectivo" ? "var(--ref)" : "var(--pos)"};width:${(med[e.id] / max * 100).toFixed(1)}%"></span></span><b>${dinero(med[e.id])}</b></div>`).join("");
   $("#m-cinco").setAttribute("aria-label", ESTRATEGIAS.map((e) => `${e.nombre}: ${dinero(med[e.id])}`).join(", "));
-  $("#p-cinco").textContent = `Mediana tras ${S.h} años aportando 1.000 $ cada enero. El gafe gana al efectivo en el ${pct(cuota(R.cinco, (f) => f.peor > f.efectivo))} de los casos.`;
+  $("#p-cinco").textContent = `Median after ${S.h} years of paying in $1,000 every January. The jinx beats cash in ${pct(cuota(R.cinco, (f) => f.peor > f.efectivo))} of cases.`;
 
   const aviso = $("#aviso");
   aviso.hidden = ya >= 0.5;
   if (!aviso.hidden) aviso.innerHTML =
-    `<b>Con este índice, esperar la caída salió mejor.</b> ${Math.round((b - a) / 12)} años con mucho tiempo
-    sin subir: si el mercado no sube, esperar no cuesta. La regla es una media, no una garantía.`;
+    `<b>With this index, waiting for the fall worked out better.</b> ${Math.round((b - a) / 12)} years with long periods
+    of no growth: if the market doesn't rise, waiting costs nothing. The rule is an average, not a guarantee.`;
 
   $("#stamp").textContent =
-    `${ind.largo} con dividendos · ${mesLargo(M[a])} – ${mesLargo(M[b])} · el efectivo cobra letras del Tesoro`;
+    `${ind.largo} with dividends · ${mesLargo(M[a])} – ${mesLargo(M[b])} · cash earns the Treasury bill rate`;
 }
 
 const PANELES = {
   golpe() {
     const gv = R.gv, orden = [...gv].sort((p, q) => p.v - q.v);
     $("#st-golpe").innerHTML =
-      stat(pct(cuota(gv, (p) => p.v > 0)), "de golpe gana") +
-      stat(pctS(mediana(gv.map((p) => p.v))), "ventaja típica") +
-      stat(pctS(orden[0].v), `peor caso · ${M[orden[0].i].slice(0, 4)}`) +
-      stat(pctS(orden[orden.length - 1].v), `mejor caso · ${M[orden[orden.length - 1].i].slice(0, 4)}`);
+      stat(pct(cuota(gv, (p) => p.v > 0)), "lump sum wins") +
+      stat(pctS(mediana(gv.map((p) => p.v))), "typical advantage") +
+      stat(pctS(orden[0].v), `worst case · ${M[orden[0].i].slice(0, 4)}`) +
+      stat(pctS(orden[orden.length - 1].v), `best case · ${M[orden[orden.length - 1].i].slice(0, 4)}`);
     divergente($("#g-golpe"), gv, {
-      titulo: `Ventaja de invertir de golpe frente a repartir en ${S.rep} meses, a ${S.h} años, por mes de inicio`,
-      arriba: "gana de golpe", abajo: `gana repartir en ${S.rep} meses`,
-      tip: (p) => `<b>Empiezas en ${mesLargo(M[p.i])}</b>` +
-        `<div class="row"><span>De golpe</span><b>${dinero(10000 * p.golpe)}</b></div>` +
-        `<div class="row"><span>En ${S.rep} meses</span><b>${dinero(10000 * p.rep)}</b></div>` +
-        `<div class="row"><span>Diferencia</span><b>${pctS(p.v)}</b></div>` +
-        `<div class="foot">10.000 $ al principio, ${S.h} años después.</div>`,
+      titulo: `Advantage of investing a lump sum over spreading it across ${S.rep} months, after ${S.h} years, by starting month`,
+      arriba: "lump sum wins", abajo: `spreading over ${S.rep} months wins`,
+      tip: (p) => `<b>You start in ${mesLargo(M[p.i])}</b>` +
+        `<div class="row"><span>Lump sum</span><b>${dinero(10000 * p.golpe)}</b></div>` +
+        `<div class="row"><span>Over ${S.rep} months</span><b>${dinero(10000 * p.rep)}</b></div>` +
+        `<div class="row"><span>Difference</span><b>${pctS(p.v)}</b></div>` +
+        `<div class="foot">$10,000 at the start, ${S.h} years later.</div>`,
     });
     const décadas = new Map();
     for (const p of gv) {
@@ -739,35 +739,35 @@ const PANELES = {
       if (!décadas.has(d)) décadas.set(d, []);
       décadas.get(d).push(p.v);
     }
-    tabla($("#tb-golpe"), ["Década", "Meses", "Gana de golpe", "Mediana", "Peor", "Mejor"],
+    tabla($("#tb-golpe"), ["Decade", "Months", "Lump sum wins", "Median", "Worst", "Best"],
       [...décadas].map(([d, vs]) => [`${d}s`, vs.length, pct(cuota(vs, (v) => v > 0)), pctS(mediana(vs)),
         pctS(Math.min(...vs)), pctS(Math.max(...vs))]),
-      "Todo de golpe frente a repartir, por década de inicio");
+      "Lump sum versus spreading, by starting decade");
   },
 
   caida() {
     const cv = R.cv, llega = cv.filter((p) => p.entra != null), no = cv.filter((p) => p.entra == null);
     $("#st-caida").innerHTML =
-      stat(pct(cuota(cv, (p) => p.v > 0)), "invertir ya gana") +
-      stat(pct(no.length / cv.length), "la caída no llegó") +
-      stat(llega.length ? pctS(-mediana(llega.map((p) => p.v))) : "—", "si llegó, esperar ganó") +
-      stat(no.length ? pctS(-mediana(no.map((p) => p.v))) : "—", "si no llegó, esperar perdió");
+      stat(pct(cuota(cv, (p) => p.v > 0)), "investing now wins") +
+      stat(pct(no.length / cv.length), "the fall did not come") +
+      stat(llega.length ? pctS(-mediana(llega.map((p) => p.v))) : "—", "if it came, waiting gained") +
+      stat(no.length ? pctS(-mediana(no.map((p) => p.v))) : "—", "if it did not come, waiting lost");
     divergente($("#g-caida"), cv, {
-      titulo: `Ventaja de invertir ya frente a esperar una caída del ${pct(S.caida)}, a ${S.h} años`,
-      arriba: "gana invertir ya", abajo: "gana esperar la caída",
-      tip: (p) => `<b>Tienes el dinero en ${mesLargo(M[p.i])}</b>` +
-        `<div class="row"><span>Invertir ya</span><b>${dinero(10000 * p.ya)}</b></div>` +
-        `<div class="row"><span>Esperar la caída</span><b>${dinero(10000 * p.espera)}</b></div>` +
-        `<div class="row"><span>Diferencia</span><b>${pctS(p.v)}</b></div>` +
-        `<div class="foot">${p.entra == null ? `La caída no llegó: ${S.h} años en efectivo.`
-          : `Entró en ${mesLargo(M[p.entra])}, tras ${plural(p.entra - p.i, "mes", "meses")}.`}</div>`,
+      titulo: `Advantage of investing now over waiting for a ${pct(S.caida)} fall, after ${S.h} years`,
+      arriba: "investing now wins", abajo: "waiting for the fall wins",
+      tip: (p) => `<b>You have the money in ${mesLargo(M[p.i])}</b>` +
+        `<div class="row"><span>Invest now</span><b>${dinero(10000 * p.ya)}</b></div>` +
+        `<div class="row"><span>Wait for the fall</span><b>${dinero(10000 * p.espera)}</b></div>` +
+        `<div class="row"><span>Difference</span><b>${pctS(p.v)}</b></div>` +
+        `<div class="foot">${p.entra == null ? `The fall did not come: ${S.h} years in cash.`
+          : `Bought in ${mesLargo(M[p.entra])}, after ${plural(p.entra - p.i, "month", "months")}.`}</div>`,
     });
-    tabla($("#tb-caida"), ["Caída", "Invertir ya gana", "No llegó", "Ventaja mediana de no esperar", "Espera mediana"],
+    tabla($("#tb-caida"), ["Fall", "Investing now wins", "Did not come", "Median advantage of not waiting", "Median wait"],
       R.caidas.map(({ x, pts }) => {
         const e = pts.filter((p) => p.entra != null);
         return [pct(x), pct(cuota(pts, (p) => p.v > 0)), pct(cuota(pts, (p) => p.entra == null)),
-          pctS(mediana(pts.map((p) => p.v))), e.length ? `${nf(0).format(mediana(e.map((p) => p.entra - p.i)))} meses` : "—"];
-      }), `Esperar una caída frente a invertir ya, a ${S.h} años`);
+          pctS(mediana(pts.map((p) => p.v))), e.length ? `${nf(0).format(mediana(e.map((p) => p.entra - p.i)))} months` : "—"];
+      }), `Waiting for a fall versus investing now, after ${S.h} years`);
   },
 
   cinco() {
@@ -777,18 +777,18 @@ const PANELES = {
       nombre: e.nombre, v: med[e.id],
       color: e.id === "efectivo" ? "var(--ref)" : "var(--pos)",
       html: `<b>${esc(e.nombre)}</b><div class="foot">${esc(e.sub)}</div>` +
-        `<div class="row"><span>Mediana</span><b>${dinero(med[e.id])}</b></div>` +
-        `<div class="row"><span>Frente a «en cuanto cobra»</span><b>${pctS(med[e.id] / med.ya - 1)}</b></div>`,
-    })), { titulo: `Valor final mediano de los cinco inversores a ${S.h} años; la línea discontinua es lo aportado`, ref: aportado });
+        `<div class="row"><span>Median</span><b>${dinero(med[e.id])}</b></div>` +
+        `<div class="row"><span>Versus “as soon as paid”</span><b>${pctS(med[e.id] / med.ya - 1)}</b></div>`,
+    })), { titulo: `Median final value for the five investors after ${S.h} years; the dashed line is the amount paid in`, ref: aportado });
     lineasAño($("#g-cinco-t"), cinco, [
-      { nombre: "Adivino", color: "var(--est-perfecto)", f: (f) => f.perfecto / f.aportado },
-      { nombre: "Al cobrar", color: "var(--est-ya)", f: (f) => f.ya / f.aportado },
-      { nombre: "El gafe", color: "var(--est-peor)", f: (f) => f.peor / f.aportado },
-      { nombre: "Efectivo", color: "var(--ref)", ref: true, f: (f) => f.efectivo / f.aportado },
-    ], { titulo: `Múltiplo final de lo aportado por año de inicio, a ${S.h} años` });
-    tabla($("#tb-cinco"), ["Inicio", "Aportado", ...ESTRATEGIAS.map((e) => e.nombre)],
+      { nombre: "Psychic", color: "var(--est-perfecto)", f: (f) => f.perfecto / f.aportado },
+      { nombre: "On payday", color: "var(--est-ya)", f: (f) => f.ya / f.aportado },
+      { nombre: "The jinx", color: "var(--est-peor)", f: (f) => f.peor / f.aportado },
+      { nombre: "Cash", color: "var(--ref)", ref: true, f: (f) => f.efectivo / f.aportado },
+    ], { titulo: `Final multiple of the amount paid in, by starting year, after ${S.h} years` });
+    tabla($("#tb-cinco"), ["Start", "Paid in", ...ESTRATEGIAS.map((e) => e.nombre)],
       cinco.map((f) => [M[f.i].slice(0, 4), dinero(f.aportado), ...ESTRATEGIAS.map((e) => dinero(f[e.id]))]),
-      "Valor final de los cinco inversores por año de inicio");
+      "Final value for the five investors by starting year");
   },
 
   notas() {},
@@ -796,25 +796,25 @@ const PANELES = {
 
 /* ---------- notas: fijas, cortas ---------- */
 $("#notas").innerHTML = `
-  <div class="note"><h3>Por qué pasa</h3><ul>
-    <li>La bolsa suele rentar más que el efectivo. Cada mes esperando se pierde esa diferencia.</li>
-    <li>Repartir o esperar solo gana si justo después llega una caída fuerte, y eso no se sabe antes.</li>
+  <div class="note"><h3>Why it happens</h3><ul>
+    <li>Shares usually return more than cash. Every month spent waiting loses that difference.</li>
+    <li>Spreading or waiting only wins if a sharp fall comes right afterwards, and you can't know that in advance.</li>
   </ul></div>
-  <div class="note"><h3>Cuándo sí repartir</h3><ul>
-    <li><b>Si una caída fuerte te haría vender.</b> Repartir cuesta poco y evita el peor arrepentimiento.</li>
-    <li><b>Si la cantidad es grande para ti.</b> En 3–6 meses el coste es pequeño.</li>
-    <li><b>Aportar del sueldo no es repartir:</b> es invertir cada euro en cuanto lo tienes.</li>
+  <div class="note"><h3>When spreading does make sense</h3><ul>
+    <li><b>If a sharp fall would make you sell.</b> Spreading costs little and avoids the worst regret.</li>
+    <li><b>If the amount is large for you.</b> Over 3–6 months the cost is small.</li>
+    <li><b>Investing from your salary is not spreading:</b> it is investing every euro as soon as you have it.</li>
   </ul></div>
-  <div class="note"><h3>¿MSCI World o ACWI?</h3><ul>
-    <li>El principio vale para cualquier índice que rente más que el efectivo.</li>
-    <li>Aquí el MSCI World solo existe desde 2012 (ETF <code>URTH</code>) y el ACWI no está en los datos.</li>
-    <li>El EAFE (desarrollados sin EE.&nbsp;UU.) llega a 2001: elígelo arriba para ver un mercado plano.</li>
+  <div class="note"><h3>MSCI World or ACWI?</h3><ul>
+    <li>The principle holds for any index that returns more than cash.</li>
+    <li>Here the MSCI World only exists from 2012 (ETF <code>URTH</code>) and the ACWI is not in the data.</li>
+    <li>The EAFE (developed markets excluding the US) goes back to 2001: choose it above to see a flat market.</li>
   </ul></div>
-  <div class="note"><h3>Cómo está hecho</h3><ul>
-    <li>Precios mensuales con dividendos (Shiller y el índice oficial; ETF para World y EAFE).</li>
-    <li>El efectivo cobra letras del Tesoro a 3 meses (FRED <code>TB3MS</code>, desde 1934).</li>
-    <li>El adivino acierta el mes más barato, no el día. Nominal, en dólares, sin costes ni impuestos.</li>
-    <li>Cada mes de inicio es un caso; los meses seguidos se solapan. Es el pasado, no una probabilidad.</li>
+  <div class="note"><h3>How it is done</h3><ul>
+    <li>Monthly prices with dividends (Shiller and the official index; ETFs for World and EAFE).</li>
+    <li>Cash earns the 3-month Treasury bill rate (FRED <code>TB3MS</code>, since 1934).</li>
+    <li>The psychic picks the cheapest month, not the day. Nominal, in dollars, before costs and taxes.</li>
+    <li>Each starting month is one case; consecutive months overlap. This is the past, not a probability.</li>
   </ul></div>`;
 
 /* ===========================================================================
@@ -828,7 +828,7 @@ function botones(host, opciones, actual, etiqueta, onPick, desactivado = () => f
     btn.textContent = etiqueta(o);
     btn.setAttribute("aria-pressed", String(o === actual));
     btn.disabled = desactivado(o);
-    if (btn.disabled) btn.title = "No hay historia suficiente en este índice para ese plazo";
+    if (btn.disabled) btn.title = "Not enough history in this index for that horizon";
     btn.addEventListener("click", () => onPick(o));
     host.appendChild(btn);
   }
@@ -851,8 +851,8 @@ function sincroniza() {
   if (!cabe(S.ind, S.h)) S.h = [...PLAZOS].reverse().find((h) => cabe(S.ind, h)) || PLAZOS[0];
   botones($("#op-ind"), INDICES.map((i) => i.id), S.ind, (id) => INDICES.find((i) => i.id === id).nombre,
     (id) => { S.ind = id; sincroniza(); });
-  botones($("#op-h"), PLAZOS, S.h, (h) => `${h} años`, (h) => { S.h = h; sincroniza(); }, (h) => !cabe(S.ind, h));
-  botones($("#op-rep"), REPARTOS, S.rep, (n) => `${n} meses`, (n) => { S.rep = n; sincroniza(); });
+  botones($("#op-h"), PLAZOS, S.h, (h) => `${h} years`, (h) => { S.h = h; sincroniza(); }, (h) => !cabe(S.ind, h));
+  botones($("#op-rep"), REPARTOS, S.rep, (n) => `${n} months`, (n) => { S.rep = n; sincroniza(); });
   botones($("#op-caida"), CAIDAS, S.caida, (x) => pct(x), (x) => { S.caida = x; sincroniza(); });
   calcula();
   pintaGeneral();

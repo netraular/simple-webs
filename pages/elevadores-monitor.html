@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Elevadores de monitor para lámparas con mordaza</title>
+<title>Monitor Risers for Clamp-on Lamps</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#192d29;--green:#006653;--line:#d4dcd7;--muted:#52635d;--paper:#f6f8f5;--rust:#953e19}
@@ -54,32 +54,32 @@ td img{height:105px;margin-bottom:8px}
 </head>
 <body>
 <main>
-  <nav><a href="../">← Todas las webs</a><span>Escritorio · 16 dic 2026</span></nav>
+  <nav><a href="../">← All pages</a><span>Desk · 16 Dec 2026</span></nav>
   <header>
-    <h1>Elevadores de monitor</h1>
-    <p>Para una lámpara con mordaza importan el grosor del canto y el espacio bajo el tablero. La altura total del elevador no indica cuánto sitio queda para girar el tornillo.</p>
+    <h1>Monitor risers</h1>
+    <p>For a clamp-on lamp, what matters is the thickness of the edge and the space under the shelf. The riser's overall height does not tell you how much room is left to turn the screw.</p>
   </header>
-  <div class="bar" role="group" aria-label="Colección">
-    <div><button id="favorites" aria-pressed="true">Mis favoritos</button> <button id="catalog" aria-pressed="false">Catálogo</button></div>
+  <div class="bar" role="group" aria-label="Collection">
+    <div><button id="favorites" aria-pressed="true">My favourites</button> <button id="catalog" aria-pressed="false">Catalogue</button></div>
   </div>
   <form id="filters">
-    <label>Tienda<select id="store"><option value="">Todas</option></select></label>
-    <label>Apertura máx. (mm)<input id="opening" type="number" min="0" step="any" placeholder="Mordaza"></label>
-    <label>Espacio inferior necesario (mm)<input id="clearance" type="number" min="0" step="any" placeholder="Tornillo y pomo"></label>
-    <label>Precio máx. (€)<input id="budget" type="number" min="0" step="any" placeholder="Sin límite"></label>
-    <label>Ordenar por<select id="order"><option value="default">Recomendación</option><option value="price">Menor precio</option><option value="width">Menor ancho</option></select></label>
-    <button type="reset">Restablecer</button>
-    <label style="grid-column:1/-1"><input type="checkbox" id="noDrawers">Ocultar modelos con cajones identificados</label>
+    <label>Shop<select id="store"><option value="">All</option></select></label>
+    <label>Max. opening (mm)<input id="opening" type="number" min="0" step="any" placeholder="Clamp"></label>
+    <label>Space needed underneath (mm)<input id="clearance" type="number" min="0" step="any" placeholder="Screw and knob"></label>
+    <label>Max. price (€)<input id="budget" type="number" min="0" step="any" placeholder="No limit"></label>
+    <label>Sort by<select id="order"><option value="default">Recommendation</option><option value="price">Lowest price</option><option value="width">Narrowest</option></select></label>
+    <button type="reset">Reset</button>
+    <label style="grid-column:1/-1"><input type="checkbox" id="noDrawers">Hide models with identified drawers</label>
   </form>
-  <p>Prioridad: canto accesible, medidas documentadas y tablero fijo. Después, precio y espacio para la peana. Los modelos sin margen según tus medidas quedan al final.</p>
-  <aside><strong>Antes de apretar:</strong> ningún fabricante consultado confirma este montaje. Una lámpara extendida puede volcar el conjunto aunque no exceda la carga vertical. Confirma la estabilidad, la profundidad de agarre y el apoyo plano de ambas zapatas. Si hay dudas, usa una base de sobremesa compatible con la lámpara.</aside>
+  <p>Priority: an accessible edge, documented measurements and a fixed shelf. Then price and space for the monitor stand. Models with no margin for your measurements go last.</p>
+  <aside><strong>Before tightening:</strong> none of the manufacturers consulted confirms this setup. An extended lamp can tip the whole assembly over even if it does not exceed the vertical load. Confirm the stability, the grip depth and that both clamp pads sit flat. If in doubt, use a desktop base compatible with the lamp.</aside>
   <div class="bar">
     <strong id="count" aria-live="polite"></strong>
-    <div><button id="clear" hidden>Quitar selección</button> <button id="gallery" aria-pressed="true">Galería</button> <button id="compare" aria-pressed="false">Comparar</button></div>
+    <div><button id="clear" hidden>Clear selection</button> <button id="gallery" aria-pressed="true">Gallery</button> <button id="compare" aria-pressed="false">Compare</button></div>
   </div>
   <div id="cards"></div>
-  <div id="sheet" tabindex="0" role="region" aria-label="Comparativa de elevadores" hidden></div>
-  <footer>Precios orientativos sin envío. El límite de precio excluye modelos sin precio confirmado. Las medidas desconocidas se mantienen para revisión.</footer>
+  <div id="sheet" tabindex="0" role="region" aria-label="Riser comparison" hidden></div>
+  <footer>Indicative prices, excluding delivery. The price limit excludes models without a confirmed price. Unknown measurements are kept for review.</footer>
 </main>
 <script>
 const ikea = 'https://www.ikea.com/es/es/';
@@ -87,8 +87,8 @@ const balolo = 'https://www.balolo.de/';
 function cockpit(size, width, price, slug, photo) {
   return {
     brand:'BALOLO', name:`Cockpit ${size}`, width, depth:23, height:12, price,
-    thickness:20, estimated:true, gap:100, load:'25 kg repartidos', material:'Nogal y abedul',
-    note:'Canto estimado: 120 mm de altura menos 100 mm libres. Confirma el grosor real y evita los herrajes inferiores y las patas.',
+    thickness:20, estimated:true, gap:100, load:'25 kg distributed', material:'Walnut and birch',
+    note:'Estimated edge: 120 mm height minus 100 mm of clear space. Confirm the actual thickness and avoid the fittings underneath and the legs.',
     url:balolo+'products/'+slug, image:balolo+'cdn/shop/files/'+photo+'&width=800'
   };
 }
@@ -109,10 +109,10 @@ function leroy(slug) {
 }
 function woodStand(name,width,slug,ean,price) {
   const item = leroy(slug);
-  const note = width === 105 ? 'El apoyo central divide el hueco en dos. Comprueba el perfil negro bajo el tablero antes de apretar.' :
-    'El centro queda libre entre las patas, pero el perfil negro bajo el canto puede estorbar a la zapata. Confirma la distancia al borde.';
-  const stand = {...item,name,width,depth:23,height:width === 55 ? 14 : 15.5,material:'Madera de ingeniería',note};
-  if (!ean) return {...stand,brand:'CFW310778',note:`Foto orientativa de vidaXL del mismo tamaño y acabado. ${note}`};
+  const note = width === 105 ? 'The central support splits the opening in two. Check the black profile under the shelf before tightening.' :
+    'The centre is clear between the legs, but the black profile under the edge may get in the way of the clamp pad. Confirm the distance to the edge.';
+  const stand = {...item,name,width,depth:23,height:width === 55 ? 14 : 15.5,material:'Engineered wood',note};
+  if (!ean) return {...stand,brand:'CFW310778',note:`Indicative vidaXL photo of the same size and finish. ${note}`};
   return {...stand,brand:'vidaXL',alternative:{store:'vidaXL',url:`https://www.vidaxl.es/e/${ean}.html`,price}};
 }
 const products = [
@@ -120,216 +120,231 @@ const products = [
   woodStand('Madera envejecida 55',55,'soporte-para-monitor-madera-envejecida-55-x-23-x-14-cm-vidaxl-98376579','8721288917485',18.99),
   woodStand('Gris Sonoma 55',55,'soporte-de-monitor-soporte-de-pantalla-madera-ingenieria-gris-sonoma-55x23x14-cm-cfw310778-93855521'),
   {...leroy('soporte-elevador-para-monitor-de-acero-y-mdf-para-escritorio-tamano-xl-15-x-55-x-23-cm-diseno-industrial-marron-y-negro-relaxdays-90743415'),
-   brand:'Relaxdays',name:'XL marrón y negro',width:55,depth:23,height:15,gap:130,load:'20 kg',material:'Acero y MDF',
-   note:'Relaxdays indica un hueco de 49,5 × 22 × 13 cm entre los marcos laterales. Confirma el grosor y el apoyo de la mordaza en el centro.'},
+   brand:'Relaxdays',name:'XL marrón y negro',width:55,depth:23,height:15,gap:130,load:'20 kg',material:'Steel and MDF',
+   note:'Relaxdays states an opening of 49.5 × 22 × 13 cm between the side frames. Confirm the thickness and how the clamp sits in the centre.'},
   {...leroy('soporte-para-monitor-tamano-xl-elevador-de-pantalla-para-escritorio-en-mdf-y-hierro-15-x-55-x-23-cm-estilo-industrial-natural-y-negro-relaxdays-93228928'),
-   brand:'Relaxdays',name:'XL natural y negro',width:55,depth:23,height:15,material:'Hierro y MDF',
-   note:'La foto muestra dos marcos laterales y el centro abierto. Confirma el hueco de esta versión natural y el grosor del tablero.'},
+   brand:'Relaxdays',name:'XL natural y negro',width:55,depth:23,height:15,material:'Iron and MDF',
+   note:'The photo shows two side frames and an open centre. Confirm the opening on this natural version and the thickness of the shelf.'},
   woodStand('Gris Sonoma 85',85,'soporte-de-monitor-soporte-de-pantalla-madera-ingenieria-gris-sonoma-85x23x15-5-cm-cfw310778-93855443'),
   woodStand('Roble Artisan 85',85,'soporte-para-monitor-roble-artisan-85-x-23-x-15-5-cm-vidaxl-98376758','8721288917522',26.99),
   woodStand('Madera envejecida 105',105,'soporte-para-monitor-madera-envejecida-105-x-23-x-15-5-cm-vidaxl-98386128','8721288917546',31.99),
   woodStand('Roble negro 105',105,'soporte-para-monitor-roble-negro-105-x-23-x-15-5-cm-vidaxl-98376574','8721288917560',27.99),
   woodStand('Roble Artisan 105',105,'soporte-para-monitor-roble-artisan-105-x-23-x-15-5-cm-vidaxl-98386107','8721288917553',29.99),
   {store:'Amazon',brand:'GRIFEMA',name:'GB1051',width:37,depth:23.5,price:8.83,load:'20 kg',material:'Metal',listing:true,
-   note:'Altura ajustable. Confirma la forma de la chapa por debajo y comprueba los gastos de envío.',url:'https://www.amazon.es/s?k=GRIFEMA+GB1051'},
-  {brand:'Oakywood',name:'Desk Shelf',width:105,depth:23,height:11,thickness:18,gap:90,load:'100 kg',material:'Madera',price:139.30,
-  note:'Sin accesorios se ve el centro despejado y la ficha confirma 18 mm de tablero, 90 mm libres y 72 cm entre patas. Falta confirmar el fondo de agarre.',
+   note:'Adjustable height. Confirm the shape of the metal sheet underneath and check the delivery costs.',url:'https://www.amazon.es/s?k=GRIFEMA+GB1051'},
+  {brand:'Oakywood',name:'Desk Shelf',width:105,depth:23,height:11,thickness:18,gap:90,load:'100 kg',material:'Wood',price:139.30,
+  note:'Without accessories the centre looks clear, and the product page confirms an 18 mm shelf, 90 mm of clear space and 72 cm between the legs. The grip depth is still to be confirmed.',
    url:oak+'desk-shelf-dual-monitor-stand',image:oakImages+'9_1800px_e99b1b77-dabb-4f23-b91a-44ce6d22432a.webp?v=1777897636'},
   {store:'PcComponentes',brand:'Vinsetto',name:'923-044',width:80,maxWidth:117,depth:23.5,height:10,gap:88,load:'15 kg',material:'MDF',price:30.99,
-   note:'Vendido por Aosom. Los 88 mm corresponden al compartimento central. Los laterales se desplazan y giran: evita usarlos como anclaje.',
+   note:'Sold by Aosom. The 88 mm refers to the central compartment. The side sections slide and swivel: avoid using them as an anchor point.',
    url:'https://www.pccomponentes.com/vinsetto-soporte-elevador-ajustable-para-2-monitores-80-117-x-235-x-10-cm-madera-negro',image:'https://thumb.pccomponentes.com/w-530-530/articles/1002/10025808/1913-vinsetto-soporte-elevador-ajustable-para-2-monitores-80-117-x-235-x-10-cm-madera-negro.jpg'},
-  {favorite:true,brand:'vidaXL', name:'Pino natural 100', width:100, depth:27, height:10, material:'Pino macizo sin tratar',
-  note:'Las fotos muestran dos huecos abiertos y una pata justo en el centro. Valora uno de los huecos y confirma el grosor: los 10 cm del plano incluyen el tablero.',
+  {favorite:true,brand:'vidaXL', name:'Pino natural 100', width:100, depth:27, height:10, material:'Untreated solid pine',
+  note:'The photos show two open gaps and a leg right in the centre. Consider one of the gaps and confirm the thickness: the 10 cm on the drawing includes the shelf.',
   image:'data/elevadores-monitor/8720845579326.webp',
    offers:[
      {store:'Carrefour',price:30.96,url:'https://www.carrefour.es/soporte-para-monitor-madera-maciza-de-pino-100x27x10-cm-vidaxl/8720845579326/p'},
      {store:'vidaXL',price:30.99,url:vida+'para-monitor-madera-maciza-de-pino-100x27x10-cm/8720845579326.html'}
    ]},
   {store:'MediaMarkt',brand:'Holmios',name:'H80001',width:56,depth:21,height:8,price:22.35,
-   note:'Solo 21 cm de fondo. Comprueba que la peana del monitor deje sitio para la zapata superior.',
+   note:'Only 21 cm deep. Check that the monitor stand leaves room for the upper clamp pad.',
    url:media+'soporte-monitor-sobremesa-elevador-negro-holmi-88357212.html',image:assets+'ASSET_MP_88357213/fee_786_587_png'},
-  {brand:'vidaXL',name:'Pino blanco 50',width:50,depth:27,height:15,price:26.99,material:'Pino macizo',
-   note:'Más alto que el de 100 cm. Confirma si hay un estante intermedio en la zona donde quieres apretar.',
+  {brand:'vidaXL',name:'Pino blanco 50',width:50,depth:27,height:15,price:26.99,material:'Solid pine',
+   note:'Taller than the 100 cm one. Confirm whether there is an intermediate shelf in the area where you want to tighten.',
    url:vida+'de-monitor-madera-maciza-de-pino-blanco-50x27x15-cm/8720286905630.html',image:photos+'dwabe525b5/hi-res/436/457/813925/image_2_813925.jpg'},
-  {brand:'IKEA', name:'VATTENKAR', width:52, depth:26, height:14, price:19.99, material:'Chapa de abedul y fibras',
-   note:'Las dos piezas se pueden separar. Comprueba en tienda el canto recto y el hueco de una sola pieza; los 14 cm corresponden al conjunto.',
+  {brand:'IKEA', name:'VATTENKAR', width:52, depth:26, height:14, price:19.99, material:'Birch veneer and fibreboard',
+   note:'The two pieces can be separated. In the shop, check the straight edge and the opening of a single piece; the 14 cm refers to the whole set.',
    url:ikea+'p/vattenkar-soporte-monitor-abedul-80541565/', image:ikea+'images/products/vattenkar-soporte-monitor-abedul__1149392_pe884019_s5.jpg'},
-  {brand:'Phoenix', name:'Harmony blanco', thickness:18, material:'Madera laminada',
-  note:'La foto muestra una bandeja a la derecha y un tramo abierto a la izquierda. El tablero mide 18 mm. Confirma cuánto espacio queda para girar el pomo en el lado abierto.',
+  {brand:'Phoenix', name:'Harmony blanco', thickness:18, material:'Laminated wood',
+  note:'The photo shows a tray on the right and an open section on the left. The shelf is 18 mm thick. Confirm how much space is left to turn the knob on the open side.',
    url:'https://phoenixtechnologies.es/producto/harmony-blanco-harmony-w', image:'https://phoenixtechnologies.es/uploads/products/HARMONY-W_1.jpg'},
-  {store:'MediaMarkt',brand:'Kensington',name:'SmartFit Extra Wide',width:60,depth:26,height:10.9,price:36.37,load:'20 kg',material:'MDF, acero y goma',
-   note:'Medidas de la plataforma según la ficha. Confirma que la base de acero no interfiera con el apoyo inferior.',
+  {store:'MediaMarkt',brand:'Kensington',name:'SmartFit Extra Wide',width:60,depth:26,height:10.9,price:36.37,load:'20 kg',material:'MDF, steel and rubber',
+   note:'Platform measurements according to the product page. Confirm that the steel base does not interfere with the lower contact point.',
    url:media+'soporte-para-monitor-kensington-smartfit-extra-wide-106517446.html',image:assets+'ASSET_MP_144473771/fee_786_587_png'},
-  {store:'MediaMarkt',brand:'Fellowes',name:'9169301',width:36,depth:35,height:8,price:25.99,load:'27 kg',material:'Plástico',
-   note:'Superficie casi cuadrada. Verifica si la cara inferior es plana o tiene nervios de refuerzo.',
+  {store:'MediaMarkt',brand:'Fellowes',name:'9169301',width:36,depth:35,height:8,price:25.99,load:'27 kg',material:'Plastic',
+   note:'Almost square surface. Check whether the underside is flat or has reinforcing ribs.',
    url:media+'soporte-para-monitor-fellowes-9169301-hasta-27-kilos-o-17-pulgadas-pl%C3%A1stico-1228702.html',image:assets+'pixelboxx-mss-79421891/fee_786_587_png'},
-  {brand:'vidaXL',name:'Roble negro ajustable',width:60,depth:24,height:10.5,price:13.99,load:'40 kg',material:'Madera de ingeniería',
-   note:'Ángulo y longitud variables. El módulo pequeño mide 30 × 24 × 9 cm. Evita apretar sobre la unión móvil.',
+  {brand:'vidaXL',name:'Roble negro ajustable',width:60,depth:24,height:10.5,price:13.99,load:'40 kg',material:'Engineered wood',
+   note:'Variable angle and length. The small module measures 30 × 24 × 9 cm. Avoid tightening over the moving joint.',
    url:vida+'para-monitor-ajustable-roble-negro-60x24x105-cm/8721158890252.html',image:photos+'dw809d82bb/hi-res/222/2082/279/5489/868082/image_2_868082.jpg'},
-  {store:'MediaMarkt',brand:'Digitus',name:'DA-90369',width:40,depth:21,height:6.3,price:48.64,load:'10 kg',material:'Aluminio',
-   note:'Con menos de 63 mm útiles bajo la plataforma, el tornillo largo de una mordaza puede tocar el escritorio.',
+  {store:'MediaMarkt',brand:'Digitus',name:'DA-90369',width:40,depth:21,height:6.3,price:48.64,load:'10 kg',material:'Aluminium',
+   note:'With less than 63 mm of usable space under the platform, the long screw of a clamp may touch the desk.',
    url:media+'soporte-para-monitor-digitus-da-90369-130262423.html',image:assets+'ASSET_MP_155138298/fee_786_587_png'},
-  {...leroy('soporte-de-monitor-madera-maciza-pino-blanco-52-101-x22x14-cm-vidaxl-89330016'),brand:'vidaXL',name:'Pino extensible',width:52,maxWidth:101,depth:22,height:14,material:'Pino macizo blanco',
-   note:'Ancho ajustable entre 52 y 101 cm. Comprueba el solape de las piezas y si pueden desplazarse al mover la lámpara.',
+  {...leroy('soporte-de-monitor-madera-maciza-pino-blanco-52-101-x22x14-cm-vidaxl-89330016'),brand:'vidaXL',name:'Pino extensible',width:52,maxWidth:101,depth:22,height:14,material:'White solid pine',
+   note:'Width adjustable between 52 and 101 cm. Check how the pieces overlap and whether they can shift when the lamp is moved.',
   alternative:{store:'vidaXL',price:26.99,url:vida+'de-monitor-madera-maciza-pino-blanco-52-101x22x14-cm/8720845579982.html'}},
-  {brand:'vidaXL',name:'Regulable 38',width:38,depth:24,height:'5,5 / 7,5 / 10,5',price:18.99,material:'Poliestireno HIPS',
-   note:'Tres posiciones de altura. La resistencia a impactos del plástico no garantiza que soporte la presión de una mordaza.',
+  {brand:'vidaXL',name:'Regulable 38',width:38,depth:24,height:'5.5 / 7.5 / 10.5',price:18.99,material:'HIPS polystyrene',
+   note:'Three height positions. The impact resistance of the plastic does not guarantee that it will withstand the pressure of a clamp.',
    url:vida+'para-monitor-negro-38x24x105-cm/8720287167112.html',image:photos+'dwbbfb3e67/hi-res/436/457/51724/image_2_51724.jpg'},
-  {...leroy('soporte-para-monitor-de-roble-artesanal-100-x-24-x-13-cm-madera-de-ingenieria-vidaxl-93646397'),brand:'vidaXL',name:'Roble con estante',width:100,depth:24,height:13,material:'Madera de ingeniería',
-   note:'El estante de almacenamiento reduce la altura útil. Pide la distancia entre la tapa y el estante.',
+  {...leroy('soporte-para-monitor-de-roble-artesanal-100-x-24-x-13-cm-madera-de-ingenieria-vidaxl-93646397'),brand:'vidaXL',name:'Roble con estante',width:100,depth:24,height:13,material:'Engineered wood',
+   note:'The storage shelf reduces the usable height. Ask for the distance between the top and the shelf.',
   alternative:{store:'vidaXL',price:35.99,url:vida+'para-monitor-de-roble-artesanal-100x24x13-cm/8721158434203.html'}},
-  {store:'ManoMano',brand:'Relaxdays',name:'Bambú 41',width:41,depth:28,height:10.5,material:'Bambú',load:'10 kg',
-  note:'Se ve un hueco abierto entre los laterales, pero las ranuras de la cara superior pueden impedir que la zapata asiente plana.',
+  {store:'ManoMano',brand:'Relaxdays',name:'Bambú 41',width:41,depth:28,height:10.5,material:'Bamboo',load:'10 kg',
+  note:'There is a visible open gap between the sides, but the grooves on the upper surface may stop the clamp pad sitting flat.',
    url:'https://www.manomano.es/p/relaxdays-soporte-monitor-bamb-3-compartimentos-elevador-pantalla-ordenador-base-monitor-105x41x28cm-madera-natural-50241834',image:'https://cdn.manomano.com/pim-media/images/medium/d835fad5d977d193959afbeabbe817813bb5b9c0.jpg'},
-  {store:'Leroy Merlin',brand:'Cosy Homes',name:'CFW310778',width:60,depth:24,height:10.5,price:19.99,material:'Madera',listing:true,
-   note:'Soporte ajustable blanco. Confirma qué tramos son fijos y cuál es el grosor efectivo en la unión.',
+  {store:'Leroy Merlin',brand:'Cosy Homes',name:'CFW310778',width:60,depth:24,height:10.5,price:19.99,material:'Wood',listing:true,
+   note:'White adjustable riser. Confirm which sections are fixed and the effective thickness at the joint.',
    url:'https://www.leroymerlin.es/productos/muebles-armarios-y-ordenacion/muebles-de-estudio-y-oficina/organizadores-y-accesorios-de-escritorio'},
   {store:'Amazon',brand:'Amazon Basics',name:'B00X4SCCFG',width:40.9,depth:27.9,height:12.4,load:'10 kg',material:'ABS',
-   note:'Patas apilables. Los 27,94 cm de espacio inferior publicados son el ancho, no la altura libre.',url:'https://www.amazon.es/dp/B00X4SCCFG'},
-  {store:'Amazon',brand:'BONTEC',name:'B09LTQJQ2N',width:36.8,depth:23.1,height:14,load:'20 kg',material:'Acero aleado',
-   note:'Tres alturas. Confirma que el borde no tenga un pliegue que impida el contacto plano.',url:'https://www.amazon.es/dp/B09LTQJQ2N'},
-  {store:'Amazon',brand:'BONTEC',name:'Dos niveles 42',width:42,depth:23.5,height:14.2,load:'30 kg',material:'Madera',listing:true,
-   note:'El segundo nivel reduce el hueco y la ranura para el móvil limita el apoyo superior.',url:'https://www.amazon.es/s?k=BONTEC+W420+D235+H142'},
-  {store:'Amazon',brand:'Sin marca indicada',name:'Blanco 50 × 20',width:50,depth:20,height:8,price:40.59,material:'Madera',listing:true,
-   note:'La peana y la zapata deben compartir solo 20 cm de fondo. Confirma el modelo por sus medidas.',url:'https://www.amazon.es/s?k=soporte+elevador+monitor+50x20x8cm+madera+blanco'},
-  {store:'Amazon',brand:'Sin marca indicada',name:'PVC blanco 50',width:50,depth:18.5,height:8.5,price:37.39,material:'PVC',listing:true,
-   note:'El PVC puede deformarse con la presión. No aprietes una mordaza sin confirmación del fabricante.',url:'https://www.amazon.es/s?k=soporte+monitor+50x18%2C5x8%2C5cm+PVC'},
-  {store:'ManoMano',brand:'Relaxdays',name:'Bambú doble 107',width:107,depth:22,height:11,material:'Bambú',drawer:true,
-   note:'Modelo para dos monitores con cajón. Confirma el hueco disponible a ambos lados.',url:'https://www.manomano.es/p/relaxdays-soporte-2-monitores-elevador-pantalla-ordenador-con-cajn-bamb-base-laptop-11x107x22-cm-madera-natural-55374103'},
-  {store:'ManoMano',brand:'Relaxdays',name:'Bambú 54',width:54,depth:23,height:14,material:'Bambú',drawer:true,
-   note:'Dos cajones y soporte para móvil. Comprueba que el borde trasero sobresalga lo suficiente.',url:'https://www.manomano.es/p/soporte-para-monitor-de-bambu-2-cajones-soporte-movil-elevador-de-pantalla-escritorio-14x54x23-cm-natural-55423672'},
-  {brand:'SoBuy',name:'BBF04-N',width:60,maxWidth:108,depth:22,height:11,price:56.95,load:'25 kg',material:'Madera',
-   note:'El tablero se extiende y gira. Comprueba que las piezas no se deslicen y evita la zona solapada.',
+   note:'Stackable legs. The published 27.94 cm of space underneath is the width, not the clear height.',url:'https://www.amazon.es/dp/B00X4SCCFG'},
+  {store:'Amazon',brand:'BONTEC',name:'B09LTQJQ2N',width:36.8,depth:23.1,height:14,load:'20 kg',material:'Alloy steel',
+   note:'Three heights. Confirm that the edge has no fold that prevents flat contact.',url:'https://www.amazon.es/dp/B09LTQJQ2N'},
+  {store:'Amazon',brand:'BONTEC',name:'Dos niveles 42',width:42,depth:23.5,height:14.2,load:'30 kg',material:'Wood',listing:true,
+   note:'The second tier reduces the opening, and the phone slot limits the upper contact area.',url:'https://www.amazon.es/s?k=BONTEC+W420+D235+H142'},
+  {store:'Amazon',brand:'Brand not stated',name:'Blanco 50 × 20',width:50,depth:20,height:8,price:40.59,material:'Wood',listing:true,
+   note:'The monitor stand and the clamp pad have to share a depth of only 20 cm. Confirm the model by its measurements.',url:'https://www.amazon.es/s?k=soporte+elevador+monitor+50x20x8cm+madera+blanco'},
+  {store:'Amazon',brand:'Brand not stated',name:'PVC blanco 50',width:50,depth:18.5,height:8.5,price:37.39,material:'PVC',listing:true,
+   note:'PVC can deform under pressure. Do not tighten a clamp without confirmation from the manufacturer.',url:'https://www.amazon.es/s?k=soporte+monitor+50x18%2C5x8%2C5cm+PVC'},
+  {store:'ManoMano',brand:'Relaxdays',name:'Bambú doble 107',width:107,depth:22,height:11,material:'Bamboo',drawer:true,
+   note:'Model for two monitors with a drawer. Confirm the space available on both sides.',url:'https://www.manomano.es/p/relaxdays-soporte-2-monitores-elevador-pantalla-ordenador-con-cajn-bamb-base-laptop-11x107x22-cm-madera-natural-55374103'},
+  {store:'ManoMano',brand:'Relaxdays',name:'Bambú 54',width:54,depth:23,height:14,material:'Bamboo',drawer:true,
+   note:'Two drawers and a phone holder. Check that the rear edge overhangs far enough.',url:'https://www.manomano.es/p/soporte-para-monitor-de-bambu-2-cajones-soporte-movil-elevador-de-pantalla-escritorio-14x54x23-cm-natural-55423672'},
+  {brand:'SoBuy',name:'BBF04-N',width:60,maxWidth:108,depth:22,height:11,price:56.95,load:'25 kg',material:'Wood',
+   note:'The shelf extends and swivels. Check that the pieces do not slide and avoid the overlapping area.',
    url:sobuy+'sobuy-bbf04-n-elevador-del-monitor-giratorio-ajuste-de-ancho-soporte-del-ordenador-portatil-60-108-x-22-x-11-cm-es',image:sobuyImages+'products/BBF04-N-Y005_1200x1200.jpg?v=1645761133'},
-  {brand:'Duronic',name:'DM06-1',width:63,depth:30,height:'Por confirmar',load:'10 kg',material:'Metacrilato',
-   note:'Las alturas publicadas no coinciden. Hay 57 cm entre patas. No aprietes sobre metacrilato sin autorización del fabricante.',
+  {brand:'Duronic',name:'DM06-1',width:63,depth:30,height:'To be confirmed',load:'10 kg',material:'Acrylic',
+   note:'The published heights do not match. There are 57 cm between the legs. Do not tighten onto acrylic without the manufacturer\'s authorisation.',
    image:'https://duronic.es/cdn/shop/files/812sAQPJTzL._AC_SL1500_1200x1158.jpg?v=1722943642',offers:[
     {store:'Duronic',price:36.99,url:'https://duronic.es/products/duronic-dm06-1-soporte-monitor-con-base-fija-y-superficie-de-63x30cm'},
     {store:'MediaMarkt',price:36.99,url:media+'elevador-para-pantalla-dm06-1-duronic-107482455.html'}]},
-  {brand:'Duronic',name:'DM06-2',width:82,depth:30,height:'Por confirmar',price:41.99,
-   note:'76 cm entre patas. La ficha da cifras distintas de altura y carga: confirma ambas antes de elegirlo.',
+  {brand:'Duronic',name:'DM06-2',width:82,depth:30,height:'To be confirmed',price:41.99,
+   note:'76 cm between the legs. The product page gives differing height and load figures: confirm both before choosing it.',
    url:'https://duronic.es/products/duronic-dm06-2-soporte-monitor-x2-elevador-pantalla-con-superficie-de-82-x-30cm',image:'https://duronic.es/cdn/shop/files/81W5O1iCztS._AC_SL1500_1200x888.jpg?v=1722943659'},
-  {brand:'Fellowes',store:'MediaMarkt',name:'Breyta 100016561',width:35.4,depth:30.4,height:'8,2 / 11,6 / 15,1',price:29.53,load:'15 kg',
-   note:'La ranura delantera puede impedir un apoyo plano. Confirma las medidas de la versión blanca antes de comprar.',
+  {brand:'Fellowes',store:'MediaMarkt',name:'Breyta 100016561',width:35.4,depth:30.4,height:'8.2 / 11.6 / 15.1',price:29.53,load:'15 kg',
+   note:'The front slot may prevent flat contact. Confirm the measurements of the white version before buying.',
    url:media+'soporte-para-monitor-fellowes-100016561-145790421.html',image:assets+'ASSET_MP_145790422/fee_786_587_png'},
   {brand:'SoBuy',name:'BBF02-W',width:47,depth:18,height:11,price:47.95,drawer:true,material:'MDF',load:'10 kg',
-   note:'Los dos cajones y los 18 cm de fondo dejan poco margen para la peana y la lámpara.',
+   note:'The two drawers and the 18 cm depth leave little margin for the monitor stand and the lamp.',
    url:sobuy+'sobuy-supporto-per-monitor-pc-scrivania-organizer-scrivania-rialzo-monitor-bianco-con-2-cassetti-bbf02-w',image:sobuyImages+'files/BBF02-W-S002_1200x1200.jpg?v=1715824927'},
-  {brand:'SoBuy',name:'BBF11-WN',width:60,depth:22,height:11,price:51.95,drawer:true,load:'10 kg en la tapa',
-   note:'Tres cajones. Los 14 kg anunciados para el conjunto no corresponden a la tapa.',
+  {brand:'SoBuy',name:'BBF11-WN',width:60,depth:22,height:11,price:51.95,drawer:true,load:'10 kg on the top',
+   note:'Three drawers. The 14 kg advertised for the whole unit does not apply to the top.',
    url:sobuy+'sobuy-bbf11-wn-soporte-para-monitor-con-3-cajones-blanco-y-natural',image:sobuyImages+'files/BBF11-WN-S005_1200x1200.jpg?v=1718778411'},
-  {brand:'SoBuy',name:'FRG198-N',width:47,depth:18,height:11,drawer:true,material:'Madera',
-   note:'Dos cajones bajo la plataforma. Verifica si queda borde libre en la parte trasera.',
+  {brand:'SoBuy',name:'FRG198-N',width:47,depth:18,height:11,drawer:true,material:'Wood',
+   note:'Two drawers under the platform. Check whether there is any free edge at the back.',
    image:sobuyImages+'files/FRG198-N-S005_1200x1200.jpg?v=1712733837',offers:[
     {store:'SoBuy',price:42.95,url:sobuy+'supporto-monitor-pc-da-scrivania-con-due-cassetti-frg198-n'},
     {store:'MediaMarkt',price:42.95,url:media+'soporte-para-monitor-sobuy-frg198-n-188782380.html'}]},
-  {brand:'Oakywood',name:'Desk Shelf Mini',width:46,depth:23,height:11,price:174.30,drawer:true,load:'100 kg',material:'Madera',
-   note:'El bloque inferior mide 36 × 21,4 cm. Comprueba el vuelo real de la tapa antes de elegir el lateral.',
+  {brand:'Oakywood',name:'Desk Shelf Mini',width:46,depth:23,height:11,price:174.30,drawer:true,load:'100 kg',material:'Wood',
+   note:'The lower block measures 36 × 21.4 cm. Check the actual overhang of the top before choosing which side.',
    url:oak+'desk-shelf-mini',image:oakImages+'deskshelfmini-oak-black-single-3.webp?v=1762440127'},
-  {brand:'Oakywood',name:'Desk Shelf Pro',width:105,depth:23,height:11,price:319.20,drawer:true,thickness:18,load:'100 kg',material:'Madera',
-   note:'El tablero mide 18 mm, pero los cajones modulares reducen el espacio accesible frente a la versión sin cajones.',
+  {brand:'Oakywood',name:'Desk Shelf Pro',width:105,depth:23,height:11,price:319.20,drawer:true,thickness:18,load:'100 kg',material:'Wood',
+   note:'The shelf is 18 mm thick, but the modular drawers reduce the accessible space compared with the version without drawers.',
    url:oak+'desk-shelf-pro',image:oakImages+'deskshelfpro-oak-single-black-03.webp?v=1762440306'},
   {brand:'Fellowes',name:'Designer Suites',width:40.64,depth:23.81,height:'11 / 13 / 15',load:'18 kg',
-   note:'Modelo 8038101. La bandeja de almacenamiento puede bloquear el acceso por debajo incluso en la posición más alta.',
+   note:'Model 8038101. The storage tray may block access from below even in the highest position.',
   image:'https://dam.elcorteingles.es/producto/www-001028638803727-00.jpg',offers:[
    {store:'MediaMarkt',price:37.68,url:media+'soporte-para-monitor-fellowes-8038101-97005695.html'},
    {store:'El Corte Inglés',url:'https://www.elcorteingles.es/electronica/A32549743-0043859528042-pr-soporte-para-monitor-fellowes-designer-suites-negro/'}]},
-  {store:'MediaMarkt',brand:'iggual',name:'EM2C',width:45.7,depth:33,height:'13–19',price:30.14,load:'30 kg',material:'Plástico',drawer:true,
-   note:'Los dos cajones frontales y la ranura para dispositivos limitan las zonas de apoyo.',
+  {store:'MediaMarkt',brand:'iggual',name:'EM2C',width:45.7,depth:33,height:'13–19',price:30.14,load:'30 kg',material:'Plastic',drawer:true,
+   note:'The two front drawers and the device slot limit the contact areas.',
    url:media+'soporte-para-monitor-iggual-em2c-157841058.html',image:assets+'ASSET_MP_191040657/fee_786_587_png'},
-  vidaModel('Pino alto 50',50,24,16,23.99,'Pino macizo sin tratar','para-monitor-madera-maciza-de-pino-50x24x16-cm/8720845579678.html','dw72b2341c/hi-res/222/2082/279/5489/813984/image_2_813984.jpg','Comprueba el espacio para el tornillo y si los 16 cm de elevación dejan la pantalla demasiado alta.'),
-  vidaModel('Compacto 42',42,24,13,15.99,'Madera de ingeniería','para-monitor-de-roble-negro-42x24x13-cm/8721158768254.html','dw47100577/hi-res/222/2082/279/5489/862407/image_2_862407.jpg','Mide cuánto borde queda libre junto a la peana en sus 42 cm de ancho.'),
-  vidaModel('Pino blanco 100',100,27,15,60.99,'Pino macizo','de-monitor-madera-maciza-de-pino-blanco-100x27x15-cm/8720286905685.html','dw7bfa5df7/hi-res/222/2082/279/5489/813930/image_2_813930.jpg','Eleva la pantalla 5 cm más que la versión de pino natural de 100 cm. Confirma la posición de los apoyos.'),
-  vidaModel('Roble negro 100',100,27,15,38.99,'Madera de ingeniería','para-monitor-roble-negro-100-x-27-x-15-cm/8721451226390.html','dwf71ac833/hi-res/222/2082/279/5489/8009605/image_1_8009605.jpg','Pesa 3,2 kg. La carga vertical indicada no mide su resistencia al vuelco.',{load:'20 kg'}),
-  vidaModel('Negro 50',50,27,15,22.99,'Madera de ingeniería','de-monitor-madera-ingenieria-negro-50x27x15-cm/8721158390318.html','dwf87621d6/hi-res/222/2082/279/5489/854743/image_2_854743.jpg','Mismas medidas que el pino blanco de 50 cm, pero distinto material. Pregunta por la resistencia al apriete.',{load:'25 kg'}),
-  vidaModel('Organizador 80',80,20,30,31.99,'Madera de ingeniería','monitor-organizador-escritorio-madera-ingenieria-blanco/8721158390219.html','dw1fde11ef/hi-res/222/2082/279/5489/854733/image_2_854733.jpg','La plataforma del monitor solo mide 55 × 20 × 9 cm. El resto corresponde al organizador.'),
-  vidaModel('Pino miel 81',81,20,30,26.99,'Pino macizo','para-monitor-madera-maciza-pino-marron-miel-81x20x30-cm/8720845579807.html','dw72693238/hi-res/222/2082/279/5489/813997/image_2_813997.jpg','Los 30 cm son la altura del conjunto. Confirma la altura del estante y si la base cabe en 20 cm de fondo.'),
-  vidaModel('Rinconero 49',49,28,'5,5 / 7,5 / 10,5',17.99,'Poliestireno HIPS','de-esquina-para-monitor-negro-49x28x105-cm/8720287167105.html','dw6ec96b39/hi-res/222/2082/279/5489/51723/image_2_51723.jpg','El contorno de esquina reduce el espacio útil. Busca una zona recta y plana.'),
-  vidaModel('Regulable 33,5',33.5,34,'5,5 / 7,5 / 10,5',11.99,'Poliestireno HIPS','para-monitor-negro-335x34x105-cm/8720287167082.html','dw79726a60/hi-res/436/457/51721/image_2_51721.jpg','El formato estrecho deja poco margen lateral. Comprueba la rigidez del plástico.'),
-  vidaModel('Compacto 37',37,28,11.5,23.99,'HIPS y metal','para-monitor-negro-37x28x115-cm/8720287167129.html','dw60a642fb/hi-res/436/457/51725/image_2_51725.jpg','Confirma qué parte es metálica y si hay un tramo plano sin nervios bajo el borde.'),
-  vidaModel('Cajón 43',43,30.5,13,25.99,'Poliestireno HIPS','para-monitor-negro-43x305x13-cm/8720287167099.html','dw84ea4452/hi-res/436/457/51722/image_2_51722.jpg','El cajón puede impedir que la zapata inferior toque la tapa.',{drawer:true}),
-  vidaModel('Cajones 100',100,27,15,51.99,'Madera de ingeniería','para-monitor-con-cajones-blanco-100x27x15-cm/8721158389589.html','dw95c6cd8a/hi-res/222/2082/279/5489/854670/image_2_854670.jpg','Comprueba si queda un tramo abierto entre los cajones y sus guías.',{drawer:true}),
+  vidaModel('Pino alto 50',50,24,16,23.99,'Untreated solid pine','para-monitor-madera-maciza-de-pino-50x24x16-cm/8720845579678.html','dw72b2341c/hi-res/222/2082/279/5489/813984/image_2_813984.jpg','Check the space for the screw and whether the 16 cm of lift leaves the screen too high.'),
+  vidaModel('Compacto 42',42,24,13,15.99,'Engineered wood','para-monitor-de-roble-negro-42x24x13-cm/8721158768254.html','dw47100577/hi-res/222/2082/279/5489/862407/image_2_862407.jpg','Measure how much edge is left free next to the monitor stand across its 42 cm width.'),
+  vidaModel('Pino blanco 100',100,27,15,60.99,'Solid pine','de-monitor-madera-maciza-de-pino-blanco-100x27x15-cm/8720286905685.html','dw7bfa5df7/hi-res/222/2082/279/5489/813930/image_2_813930.jpg','Raises the screen 5 cm more than the 100 cm natural pine version. Confirm the position of the supports.'),
+  vidaModel('Roble negro 100',100,27,15,38.99,'Engineered wood','para-monitor-roble-negro-100-x-27-x-15-cm/8721451226390.html','dwf71ac833/hi-res/222/2082/279/5489/8009605/image_1_8009605.jpg','Weighs 3.2 kg. The stated vertical load does not measure its resistance to tipping.',{load:'20 kg'}),
+  vidaModel('Negro 50',50,27,15,22.99,'Engineered wood','de-monitor-madera-ingenieria-negro-50x27x15-cm/8721158390318.html','dwf87621d6/hi-res/222/2082/279/5489/854743/image_2_854743.jpg','Same measurements as the 50 cm white pine, but a different material. Ask about its resistance to clamping.',{load:'25 kg'}),
+  vidaModel('Organizador 80',80,20,30,31.99,'Engineered wood','monitor-organizador-escritorio-madera-ingenieria-blanco/8721158390219.html','dw1fde11ef/hi-res/222/2082/279/5489/854733/image_2_854733.jpg','The monitor platform measures only 55 × 20 × 9 cm. The rest is the organiser.'),
+  vidaModel('Pino miel 81',81,20,30,26.99,'Solid pine','para-monitor-madera-maciza-pino-marron-miel-81x20x30-cm/8720845579807.html','dw72693238/hi-res/222/2082/279/5489/813997/image_2_813997.jpg','The 30 cm is the height of the whole unit. Confirm the shelf height and whether the base fits in a 20 cm depth.'),
+  vidaModel('Rinconero 49',49,28,'5.5 / 7.5 / 10.5',17.99,'HIPS polystyrene','de-esquina-para-monitor-negro-49x28x105-cm/8720287167105.html','dw6ec96b39/hi-res/222/2082/279/5489/51723/image_2_51723.jpg','The corner shape reduces the usable space. Look for a straight, flat area.'),
+  vidaModel('Regulable 33,5',33.5,34,'5.5 / 7.5 / 10.5',11.99,'HIPS polystyrene','para-monitor-negro-335x34x105-cm/8720287167082.html','dw79726a60/hi-res/436/457/51721/image_2_51721.jpg','The narrow format leaves little margin at the sides. Check how rigid the plastic is.'),
+  vidaModel('Compacto 37',37,28,11.5,23.99,'HIPS and metal','para-monitor-negro-37x28x115-cm/8720287167129.html','dw60a642fb/hi-res/436/457/51725/image_2_51725.jpg','Confirm which part is metal and whether there is a flat section without ribs under the edge.'),
+  vidaModel('Cajón 43',43,30.5,13,25.99,'HIPS polystyrene','para-monitor-negro-43x305x13-cm/8720287167099.html','dw84ea4452/hi-res/436/457/51722/image_2_51722.jpg','The drawer may stop the lower clamp pad from touching the top.',{drawer:true}),
+  vidaModel('Cajones 100',100,27,15,51.99,'Engineered wood','para-monitor-con-cajones-blanco-100x27x15-cm/8721158389589.html','dw95c6cd8a/hi-res/222/2082/279/5489/854670/image_2_854670.jpg','Check whether there is an open section between the drawers and their runners.',{drawer:true}),
   cockpit('Medium',74,179.90,'setup-cockpit-monitorerhoehung-medium','BA-SCM-NUS_clean_dekoriert.jpg?v=1737457366'),
   cockpit('Large',114,199.90,'setup-cockpit-large','BA-SCP-NUS_clean_dekoriert.jpg?v=1737456957'),
-  {brand:'IKEA', name:'ELLOVEN', width:47, depth:26, height:10, price:19.99, load:'20 kg', material:'Acero y cajón de bambú', drawer:true,
-   note:'El cajón ocupa el espacio justo bajo la tapa. El hueco para el teclado no sirve para sujetar directamente la mordaza a la tapa.',
+  {brand:'IKEA', name:'ELLOVEN', width:47, depth:26, height:10, price:19.99, load:'20 kg', material:'Steel and bamboo drawer', drawer:true,
+   note:'The drawer takes up the space right under the top. The keyboard gap cannot be used to fix the clamp directly to the top.',
    url:ikea+'p/elloven-soporte-monitor-con-cajon-antracita-00485101/', image:ikea+'images/products/elloven-soporte-monitor-con-cajon-antracita__0955983_pe804427_s5.jpg'}
 ];
 const byId = id => document.getElementById(id);
 const favorites = products.filter(product => product.favorite);
-byId('favorites').textContent = `Mis favoritos (${favorites.length})`;
-byId('catalog').textContent = `Catálogo (${products.length})`;
+byId('favorites').textContent = `My favourites (${favorites.length})`;
+byId('catalog').textContent = `Catalogue (${products.length})`;
 const offersFor = product => product.offers ?? [{store:product.store ?? product.brand, price:product.price, url:product.url},product.alternative].filter(Boolean);
 const storeNames = list => [...new Set(list.flatMap(offersFor).map(offer => offer.store))];
 function populateStores() {
   const collection = byId('favorites').getAttribute('aria-pressed') === 'true' ? favorites : products;
   const stores = storeNames(collection).sort((first,second) => first.localeCompare(second,'es'));
-  byId('store').replaceChildren(new Option('Todas',''));
+  byId('store').replaceChildren(new Option('All',''));
   for (const store of stores) byId('store').add(new Option(store,store));
 }
-const currency = new Intl.NumberFormat('es-ES',{style:'currency', currency:'EUR'});
-const priceText = product => product.price == null ? 'Consultar' : currency.format(product.price);
+const currency = new Intl.NumberFormat('en-GB',{style:'currency', currency:'EUR'});
+const priceText = product => product.price == null ? 'Check price' : currency.format(product.price);
 const displayedPrice = product => product.priceStore && product.priceStore !== product.store
   ? `${product.priceStore} · ${priceText(product)}` : priceText(product);
+// Product names are ranking keys, so descriptive ones are translated only for display.
+const englishNames = {
+  'Roble Artisan 55':'Artisan Oak 55', 'Madera envejecida 55':'Aged Wood 55', 'Gris Sonoma 55':'Sonoma Grey 55',
+  'XL marrón y negro':'XL brown and black', 'XL natural y negro':'XL natural and black',
+  'Gris Sonoma 85':'Sonoma Grey 85', 'Roble Artisan 85':'Artisan Oak 85', 'Madera envejecida 105':'Aged Wood 105',
+  'Roble negro 105':'Black Oak 105', 'Roble Artisan 105':'Artisan Oak 105', 'Pino natural 100':'Natural Pine 100',
+  'Pino blanco 50':'White Pine 50', 'Harmony blanco':'Harmony White', 'Roble negro ajustable':'Adjustable Black Oak',
+  'Pino extensible':'Extendable Pine', 'Regulable 38':'Adjustable 38', 'Roble con estante':'Oak with shelf',
+  'Bambú 41':'Bamboo 41', 'Dos niveles 42':'Two-tier 42', 'Blanco 50 × 20':'White 50 × 20', 'PVC blanco 50':'White PVC 50',
+  'Bambú doble 107':'Double Bamboo 107', 'Bambú 54':'Bamboo 54', 'Pino alto 50':'Tall Pine 50', 'Compacto 42':'Compact 42',
+  'Pino blanco 100':'White Pine 100', 'Roble negro 100':'Black Oak 100', 'Negro 50':'Black 50', 'Organizador 80':'Organiser 80',
+  'Pino miel 81':'Honey Pine 81', 'Rinconero 49':'Corner 49', 'Regulable 33,5':'Adjustable 33.5', 'Compacto 37':'Compact 37',
+  'Cajón 43':'Drawer 43', 'Cajones 100':'Drawers 100'
+};
+const displayName = product => englishNames[product.name] ?? product.name;
 function photoLink(product) {
-  const visual = product.image ? `<img loading="lazy" src="${product.image}" alt="${product.brand} ${product.name}" referrerpolicy="no-referrer">` :
-    `<div class="footprint"><span style="width:${product.width * 1.45}px;height:${product.depth * 1.45}px"></span>Planta · ${measure(product.width)} × ${measure(product.depth)} cm</div>`;
+  const visual = product.image ? `<img loading="lazy" src="${product.image}" alt="${product.brand} ${displayName(product)}" referrerpolicy="no-referrer">` :
+    `<div class="footprint"><span style="width:${product.width * 1.45}px;height:${product.depth * 1.45}px"></span>Footprint · ${measure(product.width)} × ${measure(product.depth)} cm</div>`;
   return `<a href="${product.url}" target="_blank" rel="noopener">${visual}</a>`;
 }
-const links = product => `<div class="offers">${product.offers.map(offer => `<a href="${offer.url}" target="_blank" rel="noopener">${product.listing ? 'Listado de ' : ''}${offer.store}${product.offers.length > 1 ? ` · ${priceText(offer)}` : ''} ↗</a>`).join('')}</div>`;
-const measure = value => value.toLocaleString('es-ES');
+const links = product => `<div class="offers">${product.offers.map(offer => `<a href="${offer.url}" target="_blank" rel="noopener">${product.listing ? 'Listing at ' : ''}${offer.store}${product.offers.length > 1 ? ` · ${priceText(offer)}` : ''} ↗</a>`).join('')}</div>`;
+const measure = value => value.toLocaleString('en-GB');
 const details = {
-  'Ancho × fondo × alto': product => product.width ? `${measure(product.width)}${product.maxWidth ? `–${product.maxWidth}` : ''} × ${measure(product.depth)} × ${measure(product.height ?? '?')} cm` : 'Sin datos',
-  'Grosor': product => product.thickness ? `${product.estimated ? '≈ ' : ''}${product.thickness} mm` : 'Sin datos',
-  'Hueco inferior': product => product.gap ? `${product.gap} mm` : product.drawer ? 'Con cajón' : 'Sin datos',
-  'Carga vertical': product => product.load || 'Sin datos',
-  'Material': product => product.material || 'Sin datos'
+  'Width × depth × height': product => product.width ? `${measure(product.width)}${product.maxWidth ? `–${product.maxWidth}` : ''} × ${measure(product.depth)} × ${measure(product.height ?? '?')} cm` : 'No data',
+  'Thickness': product => product.thickness ? `${product.estimated ? '≈ ' : ''}${product.thickness} mm` : 'No data',
+  'Space underneath': product => product.gap ? `${product.gap} mm` : product.drawer ? 'Has a drawer' : 'No data',
+  'Vertical load': product => product.load || 'No data',
+  'Material': product => product.material || 'No data'
 };
 function fitLimit(product) {
   const opening = byId('opening').valueAsNumber;
   const clearance = byId('clearance').valueAsNumber;
   if (product.thickness >= opening) {
-    if (product.estimated) return 'El canto estimado no deja margen';
-    return product.thickness === opening ? 'Sin margen de apertura' : 'La mordaza no abre lo suficiente';
+    if (product.estimated) return 'The estimated edge leaves no margin';
+    return product.thickness === opening ? 'No opening margin' : 'The clamp does not open wide enough';
   }
-  if (product.gap <= clearance) return product.gap === clearance ? 'Sin margen para el tornillo' : 'Hueco inferior insuficiente';
-  if (typeof product.height === 'number' && product.height * 10 <= clearance) return 'Altura total insuficiente para el tornillo';
+  if (product.gap <= clearance) return product.gap === clearance ? 'No margin for the screw' : 'Not enough space underneath';
+  if (typeof product.height === 'number' && product.height * 10 <= clearance) return 'Overall height too low for the screw';
   return '';
 }
 function assessment(product) {
-  let message = 'Falta medir el canto';
+  let message = 'Edge still to be measured';
   if (product.limit) message = product.limit;
-  else if (product.drawer) message = 'Poco aconsejable con cajón';
-  else if (product.estimated) message = 'Grosor estimado, pendiente de medir';
+  else if (product.drawer) message = 'Not advisable with a drawer';
+  else if (product.estimated) message = 'Estimated thickness, still to be measured';
   else if (product.thickness && product.gap) {
-    message = product.thickness < byId('opening').valueAsNumber && product.gap > byId('clearance').valueAsNumber ? 'Ambas medidas dejan margen' : 'Grosor y hueco publicados';
+    message = product.thickness < byId('opening').valueAsNumber && product.gap > byId('clearance').valueAsNumber ? 'Both measurements leave a margin' : 'Published thickness and space';
     return `<strong class="flag">${message}</strong>`;
-  } else if (product.thickness) message = 'Falta medir el hueco';
+  } else if (product.thickness) message = 'Space still to be measured';
   return `<strong class="flag warn">${message}</strong>`;
 }
 const priorities = [
-  ['Primera opción', ['Desk Shelf']],
-  ['Alternativa económica', ['Pino natural 100']],
-  ['Buen candidato', ['XL marrón y negro','XL natural y negro','Harmony blanco','Cockpit Medium','Cockpit Large','Bambú 41','SmartFit Extra Wide']],
-  ['Comprobar el perfil inferior', ['Roble Artisan 85','Gris Sonoma 85','Roble Artisan 55','Madera envejecida 55','Gris Sonoma 55','Roble Artisan 105','Roble negro 105','Madera envejecida 105']],
-  ['Comprobar el canto', ['Pino alto 50','Pino blanco 50','Negro 50','Roble negro 100','Pino blanco 100','Compacto 42','H80001','VATTENKAR','DA-90369','GB1051','B09LTQJQ2N','Blanco 50 × 20']],
-  ['Más limitaciones', ['923-044','Pino extensible','BBF04-N','Roble negro ajustable','CFW310778','Roble con estante','Dos niveles 42','Organizador 80','Pino miel 81','DM06-2','Compacto 37','Breyta 100016561','9169301','B00X4SCCFG','Regulable 38','Regulable 33,5','Rinconero 49']],
-  ['No lo elegiría para la lámpara', ['Desk Shelf Pro','Bambú doble 107','Cajones 100','Designer Suites','Desk Shelf Mini','BBF11-WN','Bambú 54','FRG198-N','BBF02-W','EM2C','Cajón 43','ELLOVEN','PVC blanco 50','DM06-1']]
+  ['First choice', ['Desk Shelf']],
+  ['Budget alternative', ['Pino natural 100']],
+  ['Good candidate', ['XL marrón y negro','XL natural y negro','Harmony blanco','Cockpit Medium','Cockpit Large','Bambú 41','SmartFit Extra Wide']],
+  ['Check the profile underneath', ['Roble Artisan 85','Gris Sonoma 85','Roble Artisan 55','Madera envejecida 55','Gris Sonoma 55','Roble Artisan 105','Roble negro 105','Madera envejecida 105']],
+  ['Check the edge', ['Pino alto 50','Pino blanco 50','Negro 50','Roble negro 100','Pino blanco 100','Compacto 42','H80001','VATTENKAR','DA-90369','GB1051','B09LTQJQ2N','Blanco 50 × 20']],
+  ['More limitations', ['923-044','Pino extensible','BBF04-N','Roble negro ajustable','CFW310778','Roble con estante','Dos niveles 42','Organizador 80','Pino miel 81','DM06-2','Compacto 37','Breyta 100016561','9169301','B00X4SCCFG','Regulable 38','Regulable 33,5','Rinconero 49']],
+  ['I would not choose it for the lamp', ['Desk Shelf Pro','Bambú doble 107','Cajones 100','Designer Suites','Desk Shelf Mini','BBF11-WN','Bambú 54','FRG198-N','BBF02-W','EM2C','Cajón 43','ELLOVEN','PVC blanco 50','DM06-1']]
 ];
 const ranking = new Map();
 for (const [label,names] of priorities) {
   for (const name of names) ranking.set(name,{rank:ranking.size,label});
 }
 function recommendation(product) {
-  const {rank,label} = ranking.get(product.name) ?? {rank:products.length,label:'Sin valorar'};
+  const {rank,label} = ranking.get(product.name) ?? {rank:products.length,label:'Not assessed'};
   const limit = fitLimit(product);
-  if (limit) return {rank:rank + products.length + 1,label:'Sin margen',limit};
+  if (limit) return {rank:rank + products.length + 1,label:'No margin',limit};
   return {rank,label};
 }
 const selected = new Set();
 function updateSelection() {
   byId('clear').hidden = !selected.size;
-  byId('compare').textContent = selected.size ? `Comparar (${selected.size})` : 'Comparar todos';
+  byId('compare').textContent = selected.size ? `Compare (${selected.size})` : 'Compare all';
 }
 function render() {
   updateSelection();
@@ -354,24 +369,24 @@ function render() {
   visible.sort((first,second) => (first[sortKey] ?? Infinity) - (second[sortKey] ?? Infinity) || first.rank - second.rank);
   const shops = storeNames(visible);
   const total = shortlist ? selected.size : favoritesOnly ? favorites.length : products.length;
-  byId('count').textContent = visible.length ? `${visible.length} de ${total} modelos · ${shops.length === 1 ? shops[0] : `${shops.length} tiendas`}` : 'Ningún modelo con estos filtros';
+  byId('count').textContent = visible.length ? `${visible.length} of ${total} ${total === 1 ? 'model' : 'models'} · ${shops.length === 1 ? shops[0] : `${shops.length} shops`}` : 'No models match these filters';
   byId('sheet').hidden = !comparing || !visible.length;
   byId('cards').hidden = comparing;
   if (comparing) {
     const rows = {
-      Modelo: product => `${photoLink(product)}<a href="${product.url}" target="_blank" rel="noopener">${product.brand} ${product.name} ↗</a>`,
-      Recomendación: product => product.label, Tienda: links, Precio: displayedPrice, Mordaza: assessment, ...details, Observaciones: product => product.note
+      Model: product => `${photoLink(product)}<a href="${product.url}" target="_blank" rel="noopener">${product.brand} ${displayName(product)} ↗</a>`,
+      Recommendation: product => product.label, Shop: links, Price: displayedPrice, Clamp: assessment, ...details, Notes: product => product.note
     };
     byId('sheet').innerHTML = `<table>${Object.entries(rows).map(([label,value]) => `<tr><th scope="row">${label}</th>${visible.map(product => `<td>${value(product)}</td>`).join('')}</tr>`).join('')}</table>`;
   } else {
     byId('cards').innerHTML = visible.map(product => `<article>
-      <strong>${product.favorite && !favoritesOnly ? 'Favorito · ' : ''}${product.label}</strong>
+      <strong>${product.favorite && !favoritesOnly ? 'Favourite · ' : ''}${product.label}</strong>
       ${photoLink(product)}<small>${product.store !== product.brand ? `${product.store} · ` : ''}${product.brand}</small>
-      <div class="row"><h2>${product.name}</h2><strong class="price">${displayedPrice(product)}</strong></div>
+      <div class="row"><h2>${displayName(product)}</h2><strong class="price">${displayedPrice(product)}</strong></div>
       <dl>${Object.entries(details).map(([label,value]) => `<dt>${label}</dt><dd>${value(product)}</dd>`).join('')}</dl>
       ${assessment(product)}<p>${product.note}</p>
       ${links(product)}
-      <label><input type="checkbox" value="${product.index}" ${selected.has(product.index) ? 'checked' : ''}>Comparar este modelo</label>
+      <label><input type="checkbox" value="${product.index}" ${selected.has(product.index) ? 'checked' : ''}>Compare this model</label>
     </article>`).join('');
   }
 }

@@ -148,8 +148,8 @@ for (const c of CAPES) {
   const k = cobertura(c, zones), a = avisCobertura(c, zones);
   if (!a && k.total !== k.n) avisMal.push(`${c.id} no avisa y le faltan ${k.n - k.total}`);
   if (a && k.total === k.n) avisMal.push(`${c.id} avisa «${a}» y las cubre todas`);
-  if (/solo municipios/.test(a) && k.barri > 0) avisMal.push(`${c.id} dice municipios y tiene ${k.barri} barrios`);
-  if (/solo barrios/.test(a) && k.muni > 0) avisMal.push(`${c.id} dice barrios y tiene ${k.muni} municipios`);
+  if (/municipalities only/.test(a) && k.barri > 0) avisMal.push(`${c.id} dice municipios y tiene ${k.barri} barrios`);
+  if (/neighbourhoods only/.test(a) && k.muni > 0) avisMal.push(`${c.id} dice barrios y tiene ${k.muni} municipios`);
 }
 ok(avisMal.length === 0, "el aviso de cobertura de cada capa dice la verdad",
    avisMal.length ? `(${avisMal.join("; ")})` : "");
@@ -369,7 +369,7 @@ for (const m of zones) {
   if (!/\.$/.test(f)) fraseMal.push(`${m.nom}: no acaba en punto`);
   if (/\s{2,}/.test(f)) fraseMal.push(`${m.nom}: espacios dobles`);
   llarg = Math.max(llarg, f.length);
-  if (/Destaca por/.test(f)) ambRasgo++;
+  if (/It stands out for/.test(f)) ambRasgo++;
 }
 ok(fraseMal.length === 0, `las ${zones.length} zonas producen una frase legible`,
    fraseMal.length ? `(${fraseMal.slice(0, 3).join(" · ")})` : `(la más larga, ${llarg} caracteres)`);

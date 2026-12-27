@@ -326,7 +326,7 @@ function base100(map) {
 
 const series = {
   sp500_tr: {
-    nombre: "S&P 500 (con dividendos)",
+    nombre: "S&P 500 (with dividends)",
     corto: "S&P 500",
     clase: "bolsa",
     moneda: "USD",
@@ -334,7 +334,7 @@ const series = {
     v: alinea(trIdx),
   },
   sp500_px: {
-    nombre: "S&P 500 (solo precio, sin dividendos)",
+    nombre: "S&P 500 (price only, without dividends)",
     corto: "S&P 500 sin dividendos",
     clase: "bolsa",
     moneda: "USD",
@@ -342,7 +342,7 @@ const series = {
     v: base100(precio),
   },
   bonos10: {
-    nombre: "Bono del Tesoro de EE. UU. a 10 años",
+    nombre: "10-year US Treasury bond",
     corto: "Bonos 10a EE. UU.",
     clase: "renta_fija",
     moneda: "USD",
@@ -350,7 +350,7 @@ const series = {
     v: alinea(bonoIdx),
   },
   letras3m: {
-    nombre: "Letras del Tesoro de EE. UU. a 3 meses",
+    nombre: "3-month US Treasury bills",
     corto: "Letras 3m (efectivo)",
     clase: "monetario",
     moneda: "USD",
@@ -358,7 +358,7 @@ const series = {
     v: alinea(letrasIdx),
   },
   oro: {
-    nombre: "Oro (dólares por onza troy)",
+    nombre: "Gold (dollars per troy ounce)",
     corto: "Oro",
     clase: "materia_prima",
     moneda: "USD",
@@ -366,7 +366,7 @@ const series = {
     v: base100(oro),
   },
   vivienda_us: {
-    nombre: "Vivienda en EE. UU. (Case-Shiller nacional)",
+    nombre: "US housing (Case-Shiller national)",
     corto: "Vivienda EE. UU.",
     clase: "inmobiliario",
     moneda: "USD",
@@ -374,7 +374,7 @@ const series = {
     v: base100(vivienda),
   },
   mundo: {
-    nombre: "Mundo desarrollado (MSCI World, con dividendos)",
+    nombre: "Developed world (MSCI World, with dividends)",
     corto: "Mundo",
     clase: "bolsa",
     moneda: "USD",
@@ -382,7 +382,7 @@ const series = {
     v: base100(yahooMap(world, { ajustado: true })),
   },
   mundo_exus: {
-    nombre: "Desarrollados sin EE. UU. (MSCI EAFE, con dividendos)",
+    nombre: "Developed markets ex-US (MSCI EAFE, with dividends)",
     corto: "Mundo sin EE. UU.",
     clase: "bolsa",
     moneda: "USD",
@@ -390,7 +390,7 @@ const series = {
     v: base100(yahooMap(eafe, { ajustado: true })),
   },
   nikkei: {
-    nombre: "Nikkei 225 (solo precio, sin dividendos)",
+    nombre: "Nikkei 225 (price only, without dividends)",
     corto: "Nikkei 225",
     clase: "bolsa",
     moneda: "JPY",
@@ -398,7 +398,7 @@ const series = {
     v: base100(yahooMap(n225)),
   },
   ibex: {
-    nombre: "IBEX 35 (solo precio, sin dividendos)",
+    nombre: "IBEX 35 (price only, without dividends)",
     corto: "IBEX 35",
     clase: "bolsa",
     moneda: "EUR",

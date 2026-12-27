@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Calculadora de estilo de vida · Coste mensual</title>
+<title>Lifestyle Cost Calculator · Monthly Cost</title>
 <style>
   /* Colorful brutalist theme — rotating per-category colors, colored borders and
      offset shadows, magenta total bar. Dark ink used only for text and thin lines,
@@ -106,54 +106,54 @@
 </head>
 <body>
 <header>
-  <h1>🧮 Calculadora de estilo de vida</h1>
-  <p>Marca lo que quieres en tu día a día, ajusta cantidad, precio y frecuencia, y descubre cuánto te costaría al mes.
-  Los valores de partida están pensados para <b>una pareja sin hijos en un municipio del área metropolitana</b> de Barcelona o Madrid.</p>
+  <h1>🧮 Lifestyle cost calculator</h1>
+  <p>Tick what you want in your day-to-day life, adjust quantity, price and frequency, and find out how much it would cost you per month.
+  The starting values are designed for <b>a couple without children in a town in the metropolitan area</b> of Barcelona or Madrid.</p>
 </header>
 
 <div class="toolbar">
-  <button type="button" class="tool" id="btnBuena" title="Cargar el ejemplo de vida buena">✨ Vida buena</button>
-  <button type="button" class="tool" id="btnNormal" title="Cargar el ejemplo de vida normal">🙂 Vida normal</button>
+  <button type="button" class="tool" id="btnBuena" title="Load the good life example">✨ Good life</button>
+  <button type="button" class="tool" id="btnNormal" title="Load the normal life example">🙂 Normal life</button>
   <span class="tool-sep" aria-hidden="true"></span>
-  <label class="tool-label" for="scenarioSel">Escenario:</label>
-  <select id="scenarioSel" class="tool" title="Cargar un conjunto de datos guardado">
-    <option value="">— Sin guardar —</option>
+  <label class="tool-label" for="scenarioSel">Scenario:</label>
+  <select id="scenarioSel" class="tool" title="Load a saved data set">
+    <option value="">— Not saved —</option>
   </select>
-  <button type="button" class="tool" id="btnSave" title="Guardar datos actuales" aria-label="Guardar datos actuales">💾</button>
-  <button type="button" class="tool" id="btnDelete" title="Eliminar escenario guardado" aria-label="Eliminar escenario guardado">🗑️</button>
-  <button type="button" class="tool" id="btnJubi" title="Abre la FIRE Calculator con este gasto ya puesto">📤 Enviar a FIRE Calculator</button>
+  <button type="button" class="tool" id="btnSave" title="Save current data" aria-label="Save current data">💾</button>
+  <button type="button" class="tool" id="btnDelete" title="Delete saved scenario" aria-label="Delete saved scenario">🗑️</button>
+  <button type="button" class="tool" id="btnJubi" title="Opens the FIRE Calculator with this spending already filled in">📤 Send to FIRE Calculator</button>
   <span id="saveState"></span>
 </div>
 
 <div class="wrap">
   <div class="hogar">
-    <h2>👪 Tu hogar</h2>
-    <label for="hPersonas">Personas <input id="hPersonas" type="number" min="1" step="1" value="2"></label>
-    <label for="hIngresos">Ingresos netos <input id="hIngresos" type="number" min="0" step="any" value="0"> €/mes</label>
-    <span class="hint">Solo se usan para el coste por persona y el sobrante: no multiplican ninguna línea.
-    Si sois más de uno, ajusta a mano la compra, los viajes y la ropa.</span>
+    <h2>👪 Your household</h2>
+    <label for="hPersonas">People <input id="hPersonas" type="number" min="1" step="1" value="2"></label>
+    <label for="hIngresos">Net income <input id="hIngresos" type="number" min="0" step="any" value="0"> €/month</label>
+    <span class="hint">Only used for the cost per person and the amount left over: they do not multiply any line.
+    If there is more than one of you, adjust groceries, travel and clothes by hand.</span>
   </div>
   <div class="summary" id="summary">
-    <h2>📊 Resumen por categoría</h2>
+    <h2>📊 Summary by category</h2>
     <div id="summaryBody"></div>
   </div>
   <div class="grid" id="grid"></div>
   <p class="note">
-    Los datos se guardan automáticamente en <b>este navegador</b> (no se envían a ningún sitio). Con 💾 puedes guardar
-    varios conjuntos de datos con nombre y volver a ellos desde la lista <b>Escenario</b>. Si borras el historial/caché
-    o cambias de dispositivo, se pierden. Las conversiones a mensual usan promedios
-    (30,44 días/mes · 4,35 semanas/mes). Los precios iniciales son solo orientativos: ajústalos a tu realidad.
+    Your data is saved automatically in <b>this browser</b> (it is not sent anywhere). With 💾 you can save
+    several named data sets and return to them from the <b>Scenario</b> list. If you clear your history/cache
+    or switch devices, they are lost. Monthly conversions use averages
+    (30.44 days/month · 4.35 weeks/month). The initial prices are only a guide: adjust them to your own situation.
   </p>
 </div>
 
 <div class="totalbar">
   <div class="inner">
-    <div class="box"><div class="k">Total mensual</div><div class="v m" id="totMes">0 €</div></div>
-    <div class="box"><div class="k">Total anual</div><div class="v a" id="totAnio">0 €</div></div>
-    <div class="box"><div class="k">Al día</div><div class="v d" id="totDia">0 €</div></div>
-    <div class="box"><div class="k">Por persona</div><div class="v" id="totPers" style="color:#fff">0 €</div></div>
-    <div class="box" id="boxSobra" style="display:none"><div class="k">Sobrante</div><div class="v" id="totSobra">0 €</div></div>
-    <div class="box"><div class="k">Líneas activas</div><div class="v" id="totLineas" style="color:var(--txt)">0</div></div>
+    <div class="box"><div class="k">Monthly total</div><div class="v m" id="totMes">0 €</div></div>
+    <div class="box"><div class="k">Annual total</div><div class="v a" id="totAnio">0 €</div></div>
+    <div class="box"><div class="k">Per day</div><div class="v d" id="totDia">0 €</div></div>
+    <div class="box"><div class="k">Per person</div><div class="v" id="totPers" style="color:#fff">0 €</div></div>
+    <div class="box" id="boxSobra" style="display:none"><div class="k">Left over</div><div class="v" id="totSobra">0 €</div></div>
+    <div class="box"><div class="k">Active lines</div><div class="v" id="totLineas" style="color:var(--txt)">0</div></div>
   </div>
 </div>
 
@@ -164,136 +164,136 @@ let lastTotal = 0; // total mensual actual (para enviar a la FIRE Calculator)
 
 /* ---- Frecuencias -> factor a MENSUAL ---- */
 const PERIODS = [
-  {v:'dia',    label:'al día',        f:365.25/12},
-  {v:'semana', label:'a la semana',   f:52.1786/12},
-  {v:'mes',    label:'al mes',        f:1},
-  {v:'trim',   label:'al trimestre',  f:1/3},
-  {v:'sem',    label:'al semestre',   f:1/6},
-  {v:'anual',  label:'al año',        f:1/12},
-  {v:'a2',     label:'cada 2 años',   f:1/24},
-  {v:'a3',     label:'cada 3 años',   f:1/36},
-  {v:'a5',     label:'cada 5 años',   f:1/60},
-  {v:'a10',    label:'cada 10 años',  f:1/120},
+  {v:'dia',    label:'per day',        f:365.25/12},
+  {v:'semana', label:'per week',   f:52.1786/12},
+  {v:'mes',    label:'per month',        f:1},
+  {v:'trim',   label:'per quarter',  f:1/3},
+  {v:'sem',    label:'per half-year',   f:1/6},
+  {v:'anual',  label:'per year',        f:1/12},
+  {v:'a2',     label:'every 2 years',   f:1/24},
+  {v:'a3',     label:'every 3 years',   f:1/36},
+  {v:'a5',     label:'every 5 years',   f:1/60},
+  {v:'a10',    label:'every 10 years',  f:1/120},
 ];
 const FACTOR = Object.fromEntries(PERIODS.map(p=>[p.v,p.f]));
 
 /* ---- Catálogo de estilo de vida (¡cuanto más detalle, mejor!) ----
    on: activado por defecto · q cantidad · p precio unitario · per frecuencia */
 const CATS = [
-{id:'vivienda', ico:'🏠', name:'Vivienda', items:[
-  {id:'v_alquiler', name:'Alquiler / hipoteca',        q:1, p:1100, per:'mes', on:true},
-  {id:'v_comunidad',name:'Comunidad de propietarios',  q:1, p:75,  per:'mes', on:true},
-  {id:'v_ibi',      name:'IBI',                         q:1, p:400, per:'anual', on:true},
-  {id:'v_basuras',  name:'Tasa de residuos / basuras', q:1, p:90,  per:'anual', on:true},
-  {id:'v_seghogar', name:'Seguro de hogar',            q:1, p:250, per:'anual', on:true},
-  {id:'v_luz',      name:'Electricidad',               q:1, p:70,  per:'mes', on:true},
-  {id:'v_agua',     name:'Agua',                        q:1, p:30,  per:'mes', on:true},
-  {id:'v_gas',      name:'Gas / calefacción',          q:1, p:50,  per:'mes', on:true},
-  {id:'v_internet', name:'Internet fibra',             q:1, p:40,  per:'mes', on:true},
-  {id:'v_movil',    name:'Móvil / tarifa datos',       q:1, p:20,  per:'mes', on:true},
-  {id:'v_manten',   name:'Mantenimiento / reparaciones',q:1,p:600, per:'anual', on:false},
-  {id:'v_muebles',  name:'Muebles y decoración',       q:1, p:600, per:'anual', on:false},
+{id:'vivienda', ico:'🏠', name:'Housing', items:[
+  {id:'v_alquiler', name:'Rent / mortgage',        q:1, p:1100, per:'mes', on:true},
+  {id:'v_comunidad',name:'Building service charge',  q:1, p:75,  per:'mes', on:true},
+  {id:'v_ibi',      name:'IBI (property tax)',                         q:1, p:400, per:'anual', on:true},
+  {id:'v_basuras',  name:'Waste collection charge', q:1, p:90,  per:'anual', on:true},
+  {id:'v_seghogar', name:'Home insurance',            q:1, p:250, per:'anual', on:true},
+  {id:'v_luz',      name:'Electricity',               q:1, p:70,  per:'mes', on:true},
+  {id:'v_agua',     name:'Water',                        q:1, p:30,  per:'mes', on:true},
+  {id:'v_gas',      name:'Gas / heating',          q:1, p:50,  per:'mes', on:true},
+  {id:'v_internet', name:'Fibre broadband',             q:1, p:40,  per:'mes', on:true},
+  {id:'v_movil',    name:'Mobile / data plan',       q:1, p:20,  per:'mes', on:true},
+  {id:'v_manten',   name:'Maintenance / repairs',q:1,p:600, per:'anual', on:false},
+  {id:'v_muebles',  name:'Furniture and decoration',       q:1, p:600, per:'anual', on:false},
 ]},
-{id:'domestico', ico:'🧹', name:'Servicios domésticos', items:[
-  {id:'d_limpieza', name:'Persona de limpieza (sesión)',q:1, p:40, per:'semana', on:false},
-  {id:'d_plancha',  name:'Plancha / lavandería',       q:1, p:15, per:'semana', on:false},
-  {id:'d_jardin',   name:'Jardinería',                 q:1, p:60, per:'mes', on:false},
-  {id:'d_tinto',    name:'Tintorería',                 q:2, p:8,  per:'mes', on:false},
-  {id:'d_asist',    name:'Asistencia / cuidados (por horas)',q:1, p:350, per:'mes', on:false},
+{id:'domestico', ico:'🧹', name:'Household services', items:[
+  {id:'d_limpieza', name:'Cleaner (session)',q:1, p:40, per:'semana', on:false},
+  {id:'d_plancha',  name:'Ironing / laundry',       q:1, p:15, per:'semana', on:false},
+  {id:'d_jardin',   name:'Gardening',                 q:1, p:60, per:'mes', on:false},
+  {id:'d_tinto',    name:'Dry cleaning',                 q:2, p:8,  per:'mes', on:false},
+  {id:'d_asist',    name:'Home help / care (hourly)',q:1, p:350, per:'mes', on:false},
 ]},
-{id:'comida', ico:'🍽️', name:'Alimentación', items:[
-  {id:'c_super',    name:'Compra supermercado',        q:1, p:120, per:'semana', on:true},
-  {id:'c_restau',   name:'Restaurante (comida/cena)',  q:2, p:22, per:'semana', on:true},
-  {id:'c_cafe',     name:'Café / desayuno fuera',      q:5, p:2.5,per:'semana', on:false},
-  {id:'c_delivery', name:'Comida a domicilio',         q:1, p:20, per:'semana', on:false},
-  {id:'c_special',  name:'Cenas / eventos especiales', q:1, p:60, per:'mes', on:false},
-  {id:'c_capricho', name:'Caprichos / snacks',         q:1, p:30, per:'mes', on:false},
+{id:'comida', ico:'🍽️', name:'Food', items:[
+  {id:'c_super',    name:'Supermarket shopping',        q:1, p:120, per:'semana', on:true},
+  {id:'c_restau',   name:'Restaurant (lunch/dinner)',  q:2, p:22, per:'semana', on:true},
+  {id:'c_cafe',     name:'Coffee / breakfast out',      q:5, p:2.5,per:'semana', on:false},
+  {id:'c_delivery', name:'Food delivery',         q:1, p:20, per:'semana', on:false},
+  {id:'c_special',  name:'Special dinners / events', q:1, p:60, per:'mes', on:false},
+  {id:'c_capricho', name:'Treats / snacks',         q:1, p:30, per:'mes', on:false},
 ]},
-{id:'transporte', ico:'🚗', name:'Transporte', items:[
-  {id:'t_cuota',    name:'Cuota coche / renting',      q:1, p:300, per:'mes', on:false},
-  {id:'t_seguro',   name:'Seguro del coche',           q:1, p:520, per:'anual', on:false},
-  {id:'t_combu',    name:'Combustible',                q:1, p:120, per:'mes', on:false},
-  {id:'t_manten',   name:'Mantenimiento + ITV',        q:1, p:500, per:'anual', on:false},
-  {id:'t_ivtm',     name:'Impuesto circulación (IVTM)',q:1, p:100, per:'anual', on:false},
-  {id:'t_parking',  name:'Parking / garaje',           q:1, p:90,  per:'mes', on:false},
-  {id:'t_peajes',   name:'Peajes',                      q:1, p:15,  per:'mes', on:false},
-  {id:'t_publico',  name:'Transporte público / abono', q:1, p:50,  per:'mes', on:true},
-  {id:'t_taxi',     name:'Taxi / VTC',                 q:2, p:12,  per:'mes', on:false},
-  {id:'t_bici',     name:'Moto / bici / patinete',     q:1, p:300, per:'anual', on:false},
+{id:'transporte', ico:'🚗', name:'Transport', items:[
+  {id:'t_cuota',    name:'Car payment / leasing',      q:1, p:300, per:'mes', on:false},
+  {id:'t_seguro',   name:'Car insurance',           q:1, p:520, per:'anual', on:false},
+  {id:'t_combu',    name:'Fuel',                q:1, p:120, per:'mes', on:false},
+  {id:'t_manten',   name:'Maintenance + ITV (vehicle inspection)',        q:1, p:500, per:'anual', on:false},
+  {id:'t_ivtm',     name:'IVTM (road tax)',q:1, p:100, per:'anual', on:false},
+  {id:'t_parking',  name:'Parking / garage',           q:1, p:90,  per:'mes', on:false},
+  {id:'t_peajes',   name:'Tolls',                      q:1, p:15,  per:'mes', on:false},
+  {id:'t_publico',  name:'Public transport / travel pass', q:1, p:50,  per:'mes', on:true},
+  {id:'t_taxi',     name:'Taxi / private hire',                 q:2, p:12,  per:'mes', on:false},
+  {id:'t_bici',     name:'Motorbike / bike / scooter',     q:1, p:300, per:'anual', on:false},
 ]},
-{id:'ocio', ico:'🎬', name:'Ocio y suscripciones', items:[
-  {id:'o_gym',      name:'Gimnasio',                   q:1, p:40, per:'mes', on:false},
-  {id:'o_video',    name:'Streaming vídeo (Netflix…)', q:1, p:15, per:'mes', on:true},
-  {id:'o_musica',   name:'Música (Spotify…)',          q:1, p:12, per:'mes', on:true},
+{id:'ocio', ico:'🎬', name:'Leisure and subscriptions', items:[
+  {id:'o_gym',      name:'Gym',                   q:1, p:40, per:'mes', on:false},
+  {id:'o_video',    name:'Video streaming (Netflix…)', q:1, p:15, per:'mes', on:true},
+  {id:'o_musica',   name:'Music (Spotify…)',          q:1, p:12, per:'mes', on:true},
   {id:'o_soft',     name:'Software / cloud / apps',    q:1, p:10, per:'mes', on:false},
-  {id:'o_eventos',  name:'Cine / teatro / conciertos', q:1, p:25, per:'mes', on:false},
-  {id:'o_fiesta',   name:'Salir de fiesta / copas',    q:1, p:35, per:'semana', on:false},
+  {id:'o_eventos',  name:'Cinema / theatre / concerts', q:1, p:25, per:'mes', on:false},
+  {id:'o_fiesta',   name:'Nights out / drinks',    q:1, p:35, per:'semana', on:false},
   {id:'o_hobby',    name:'Hobbies',                    q:1, p:40, per:'mes', on:false},
-  {id:'o_libros',   name:'Libros / prensa',            q:1, p:15, per:'mes', on:false},
-  {id:'o_juegos',   name:'Videojuegos',               q:1, p:15, per:'mes', on:false},
-  {id:'o_tabaco',   name:'Tabaco (paquete)',           q:1, p:5.5,per:'dia', on:false},
+  {id:'o_libros',   name:'Books / press',            q:1, p:15, per:'mes', on:false},
+  {id:'o_juegos',   name:'Video games',               q:1, p:15, per:'mes', on:false},
+  {id:'o_tabaco',   name:'Tobacco (packet)',           q:1, p:5.5,per:'dia', on:false},
 ]},
-{id:'viajes', ico:'✈️', name:'Vacaciones y viajes', items:[
-  {id:'vj_dias',    name:'Vacaciones (días × €/día)',  q:20, p:100, per:'anual', on:true},
-  {id:'vj_escapada',name:'Escapadas fin de semana',    q:1,  p:250, per:'trim', on:false},
-  {id:'vj_vuelos',  name:'Vuelos / desplazamientos',   q:1,  p:400, per:'anual', on:false},
+{id:'viajes', ico:'✈️', name:'Holidays and travel', items:[
+  {id:'vj_dias',    name:'Holidays (days × €/day)',  q:20, p:100, per:'anual', on:true},
+  {id:'vj_escapada',name:'Weekend breaks',    q:1,  p:250, per:'trim', on:false},
+  {id:'vj_vuelos',  name:'Flights / travel costs',   q:1,  p:400, per:'anual', on:false},
 ]},
-{id:'salud', ico:'🩺', name:'Salud y bienestar', items:[
-  {id:'s_seguro',   name:'Seguro médico privado',      q:1, p:60, per:'mes', on:false},
-  {id:'s_dentista', name:'Dentista',                   q:1, p:300,per:'anual', on:false},
-  {id:'s_optica',   name:'Óptica / gafas / lentillas', q:1, p:200,per:'anual', on:false},
-  {id:'s_farmacia', name:'Farmacia / medicación',      q:1, p:20, per:'mes', on:false},
-  {id:'s_fisio',    name:'Fisioterapia / masajes',     q:1, p:45, per:'mes', on:false},
-  {id:'s_psico',    name:'Psicólogo / terapia (sesión)',q:2, p:60, per:'mes', on:false},
-  {id:'s_suple',    name:'Suplementos / nutrición',    q:1, p:25, per:'mes', on:false},
+{id:'salud', ico:'🩺', name:'Health and well-being', items:[
+  {id:'s_seguro',   name:'Private health insurance',      q:1, p:60, per:'mes', on:false},
+  {id:'s_dentista', name:'Dentist',                   q:1, p:300,per:'anual', on:false},
+  {id:'s_optica',   name:'Optician / glasses / contact lenses', q:1, p:200,per:'anual', on:false},
+  {id:'s_farmacia', name:'Pharmacy / medication',      q:1, p:20, per:'mes', on:false},
+  {id:'s_fisio',    name:'Physiotherapy / massages',     q:1, p:45, per:'mes', on:false},
+  {id:'s_psico',    name:'Psychologist / therapy (session)',q:2, p:60, per:'mes', on:false},
+  {id:'s_suple',    name:'Supplements / nutrition',    q:1, p:25, per:'mes', on:false},
 ]},
-{id:'personal', ico:'👕', name:'Cuidado personal y ropa', items:[
-  {id:'p_ropa',     name:'Ropa',                       q:1, p:900,per:'anual', on:true},
-  {id:'p_calzado',  name:'Calzado',                    q:1, p:250,per:'anual', on:false},
-  {id:'p_pelu',     name:'Peluquería / barbería',      q:1, p:20, per:'mes', on:false},
-  {id:'p_estetica', name:'Estética / uñas / spa',      q:1, p:40, per:'mes', on:false},
-  {id:'p_cosme',    name:'Cosmética / perfumería',     q:1, p:25, per:'mes', on:false},
+{id:'personal', ico:'👕', name:'Personal care and clothing', items:[
+  {id:'p_ropa',     name:'Clothes',                       q:1, p:900,per:'anual', on:true},
+  {id:'p_calzado',  name:'Footwear',                    q:1, p:250,per:'anual', on:false},
+  {id:'p_pelu',     name:'Hairdresser / barber',      q:1, p:20, per:'mes', on:false},
+  {id:'p_estetica', name:'Beauty / nails / spa',      q:1, p:40, per:'mes', on:false},
+  {id:'p_cosme',    name:'Cosmetics / perfume',     q:1, p:25, per:'mes', on:false},
 ]},
-{id:'tecno', ico:'📱', name:'Tecnología', items:[
-  {id:'te_movil',   name:'Móvil nuevo',                q:1, p:650, per:'a3', on:true},
-  {id:'te_orden',   name:'Ordenador / portátil',       q:1, p:1000,per:'a5', on:false},
+{id:'tecno', ico:'📱', name:'Technology', items:[
+  {id:'te_movil',   name:'New mobile phone',                q:1, p:650, per:'a3', on:true},
+  {id:'te_orden',   name:'Computer / laptop',       q:1, p:1000,per:'a5', on:false},
   {id:'te_tablet',  name:'Tablet / e-reader',          q:1, p:400, per:'a5', on:false},
-  {id:'te_wear',    name:'Auriculares / wearables',    q:1, p:250, per:'a3', on:false},
-  {id:'te_gadgets', name:'Gadgets / accesorios',       q:1, p:150, per:'anual', on:false},
-  {id:'te_electro', name:'TV / electrodomésticos',     q:1, p:3000,per:'a10', on:false},
+  {id:'te_wear',    name:'Headphones / wearables',    q:1, p:250, per:'a3', on:false},
+  {id:'te_gadgets', name:'Gadgets / accessories',       q:1, p:150, per:'anual', on:false},
+  {id:'te_electro', name:'TV / household appliances',     q:1, p:3000,per:'a10', on:false},
 ]},
-{id:'mascotas', ico:'🐾', name:'Mascotas', items:[
-  {id:'m_comida',   name:'Comida',                     q:1, p:40, per:'mes', on:false},
-  {id:'m_vet',      name:'Veterinario',                q:1, p:300,per:'anual', on:false},
-  {id:'m_seguro',   name:'Seguro mascota',             q:1, p:12, per:'mes', on:false},
-  {id:'m_extra',    name:'Peluquería / accesorios',    q:1, p:20, per:'mes', on:false},
+{id:'mascotas', ico:'🐾', name:'Pets', items:[
+  {id:'m_comida',   name:'Food',                     q:1, p:40, per:'mes', on:false},
+  {id:'m_vet',      name:'Vet',                q:1, p:300,per:'anual', on:false},
+  {id:'m_seguro',   name:'Pet insurance',             q:1, p:12, per:'mes', on:false},
+  {id:'m_extra',    name:'Grooming / accessories',    q:1, p:20, per:'mes', on:false},
 ]},
-{id:'familia', ico:'👶', name:'Familia e hijos', items:[
-  {id:'f_guarde',   name:'Guardería / colegio',        q:1, p:450,per:'mes', on:false},
-  {id:'f_comedor',  name:'Comedor escolar',            q:1, p:120,per:'mes', on:false},
-  {id:'f_extra',    name:'Extraescolares',             q:1, p:80, per:'mes', on:false},
-  {id:'f_canguro',  name:'Canguro (horas)',            q:4, p:12, per:'mes', on:false},
-  {id:'f_ropa',     name:'Ropa y material',            q:1, p:60, per:'mes', on:false},
-  {id:'f_ocio',     name:'Ocio infantil',              q:1, p:50, per:'mes', on:false},
-  {id:'f_ahorro',   name:'Ahorro estudios',            q:1, p:100,per:'mes', on:false},
+{id:'familia', ico:'👶', name:'Family and children', items:[
+  {id:'f_guarde',   name:'Nursery / school',        q:1, p:450,per:'mes', on:false},
+  {id:'f_comedor',  name:'School meals',            q:1, p:120,per:'mes', on:false},
+  {id:'f_extra',    name:'After-school activities',             q:1, p:80, per:'mes', on:false},
+  {id:'f_canguro',  name:'Babysitter (hours)',            q:4, p:12, per:'mes', on:false},
+  {id:'f_ropa',     name:'Clothes and supplies',            q:1, p:60, per:'mes', on:false},
+  {id:'f_ocio',     name:'Children\'s leisure',              q:1, p:50, per:'mes', on:false},
+  {id:'f_ahorro',   name:'Education savings',            q:1, p:100,per:'mes', on:false},
 ]},
-{id:'deudas', ico:'💳', name:'Deudas y préstamos', items:[
-  {id:'de_personal',name:'Préstamo personal',          q:1, p:250,per:'mes', on:false},
-  {id:'de_consumo', name:'Crédito al consumo / financiación',q:1, p:80, per:'mes', on:false},
-  {id:'de_tarjeta', name:'Tarjeta de crédito / revolving',q:1, p:60, per:'mes', on:false},
-  {id:'de_estudios',name:'Préstamo de estudios',       q:1, p:150,per:'mes', on:false},
+{id:'deudas', ico:'💳', name:'Debts and loans', items:[
+  {id:'de_personal',name:'Personal loan',          q:1, p:250,per:'mes', on:false},
+  {id:'de_consumo', name:'Consumer credit / financing',q:1, p:80, per:'mes', on:false},
+  {id:'de_tarjeta', name:'Credit card / revolving credit',q:1, p:60, per:'mes', on:false},
+  {id:'de_estudios',name:'Student loan',       q:1, p:150,per:'mes', on:false},
 ]},
-{id:'otros', ico:'💡', name:'Otros e imprevistos', items:[
-  {id:'x_regalos',  name:'Regalos (cumples, Navidad)', q:1, p:600,per:'anual', on:false},
-  {id:'x_donac',    name:'Donaciones / ONG',           q:1, p:20, per:'mes', on:false},
-  {id:'x_seguros',  name:'Otros seguros (vida…)',      q:1, p:300,per:'anual', on:false},
-  {id:'x_banco',    name:'Comisiones bancarias',       q:1, p:60, per:'anual', on:false},
-  {id:'x_forma',    name:'Formación / cursos',         q:1, p:500,per:'anual', on:false},
-  {id:'x_reta',     name:'Cuota de autónomos (RETA)',  q:1, p:350,per:'mes', on:false},
-  {id:'x_gestoria', name:'Gestoría / asesoría',        q:1, p:60, per:'mes', on:false},
-  {id:'x_trastero', name:'Trastero / guardamuebles',   q:1, p:60, per:'mes', on:false},
-  {id:'x_ahorro',   name:'Ahorro / inversión (no es gasto)',q:1, p:200,per:'mes', on:false},
-  {id:'x_imprev',   name:'Imprevistos / colchón',      q:1, p:100,per:'mes', on:true},
+{id:'otros', ico:'💡', name:'Other and unexpected costs', items:[
+  {id:'x_regalos',  name:'Gifts (birthdays, Christmas)', q:1, p:600,per:'anual', on:false},
+  {id:'x_donac',    name:'Donations / charities',           q:1, p:20, per:'mes', on:false},
+  {id:'x_seguros',  name:'Other insurance (life…)',      q:1, p:300,per:'anual', on:false},
+  {id:'x_banco',    name:'Bank fees',       q:1, p:60, per:'anual', on:false},
+  {id:'x_forma',    name:'Training / courses',         q:1, p:500,per:'anual', on:false},
+  {id:'x_reta',     name:'RETA (self-employed contributions)',  q:1, p:350,per:'mes', on:false},
+  {id:'x_gestoria', name:'Accountant / advisory services',        q:1, p:60, per:'mes', on:false},
+  {id:'x_trastero', name:'Storage unit / furniture storage',   q:1, p:60, per:'mes', on:false},
+  {id:'x_ahorro',   name:'Savings / investment (not spending)',q:1, p:200,per:'mes', on:false},
+  {id:'x_imprev',   name:'Unexpected costs / buffer',      q:1, p:100,per:'mes', on:true},
 ]},
 ];
 
@@ -356,15 +356,15 @@ function save(){
     };
   });
   lsWrite(LS_KEY, store);
-  elSaveState.textContent = '✓ Guardado';
+  elSaveState.textContent = '✓ Saved';
   clearTimeout(saveTimer);
   saveTimer = setTimeout(()=>{ elSaveState.textContent=''; }, 1400);
 }
 
 /* ---- Render ---- */
 const escAttr = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-const fmt = n => Math.round(n).toLocaleString('es-ES') + ' €';
-const fmt2 = n => (Math.round(n*100)/100).toLocaleString('es-ES',{minimumFractionDigits:0,maximumFractionDigits:2}) + ' €';
+const fmt = n => Math.round(n).toLocaleString('en-GB') + ' €';
+const fmt2 = n => (Math.round(n*100)/100).toLocaleString('en-GB',{minimumFractionDigits:0,maximumFractionDigits:2}) + ' €';
 
 function periodOptions(sel){
   return PERIODS.map(p=>`<option value="${p.v}"${p.v===sel?' selected':''}>${p.label}</option>`).join('');
@@ -379,17 +379,17 @@ function rowHTML(catId, it, custom){
   const nm  = custom ? (v.nm !== undefined ? v.nm : it.name) : it.name;
   const a = escAttr(nm);   // el nombre se usa como texto y como etiqueta accesible
   const nameCell = custom
-    ? `<input class="namein" type="text" value="${a}" placeholder="Concepto" aria-label="Concepto personalizado">`
+    ? `<input class="namein" type="text" value="${a}" placeholder="Item" aria-label="Custom item">`
     : `<span class="name" title="${a}">${a}</span>`;
-  const del = custom ? `<button class="del" title="Eliminar línea" aria-label="Eliminar línea">✕</button>` : `<span class="del ph"></span>`;
+  const del = custom ? `<button class="del" title="Delete line" aria-label="Delete line">✕</button>` : `<span class="del ph"></span>`;
   return `<div class="row${custom?' custom':''}${en?'':' off'}" data-id="${it.id}" data-cat="${catId}">
-    <input class="en" type="checkbox"${en?' checked':''} aria-label="Incluir ${a}">
+    <input class="en" type="checkbox"${en?' checked':''} aria-label="Include ${a}">
     <div class="rmain">${nameCell}</div>
     <div class="rctrl">
-      <input class="q" type="number" min="0" step="any" value="${q}" aria-label="Cantidad de ${a}">
+      <input class="q" type="number" min="0" step="any" value="${q}" aria-label="Quantity: ${a}">
       <span class="op x" aria-hidden="true">×</span>
-      <input class="p" type="number" min="0" step="any" value="${p}" aria-label="Precio unitario de ${a}">
-      <select class="per" aria-label="Frecuencia de ${a}">${periodOptions(per)}</select>
+      <input class="p" type="number" min="0" step="any" value="${p}" aria-label="Unit price: ${a}">
+      <select class="per" aria-label="Frequency: ${a}">${periodOptions(per)}</select>
     </div>
     <span class="m">0 €</span>
     ${del}
@@ -405,14 +405,14 @@ function render(){
     const customRows = (store.custom[cat.id]||[]).map(it=>rowHTML(cat.id, it, true)).join('');
     return `<div class="cat" data-cat="${cat.id}">
       <div class="cat-head" role="button" tabindex="0" aria-expanded="${collapsed?'false':'true'}"
-           aria-controls="body-${cat.id}" aria-label="Plegar o desplegar ${escAttr(cat.name)}">
+           aria-controls="body-${cat.id}" aria-label="Collapse or expand ${escAttr(cat.name)}">
         <span class="ico" aria-hidden="true">${cat.ico}</span>
         <h2>${cat.name}</h2>
-        <span class="sub" data-sub="${cat.id}">0 €/mes</span>
+        <span class="sub" data-sub="${cat.id}">0 €/month</span>
       </div>
       <div class="cat-body" id="body-${cat.id}" style="${collapsed?'display:none':''}">
         ${rows}${customRows}
-        <button class="addline" data-add="${cat.id}">+ Añadir línea personalizada</button>
+        <button class="addline" data-add="${cat.id}">+ Add custom line</button>
       </div>
     </div>`;
   }).join('');
@@ -504,7 +504,7 @@ function compute(){
   });
 
   document.querySelectorAll('[data-sub]').forEach(s=>{
-    s.textContent = fmt(catTotals[s.dataset.sub]||0) + '/mes';
+    s.textContent = fmt(catTotals[s.dataset.sub]||0) + '/month';
   });
 
   lastTotal = total;
@@ -536,7 +536,7 @@ function renderSummary(catTotals, total){
     .sort((a,b)=>b.v-a.v);
   const max = rows.length ? rows[0].v : 1;
   const body = document.getElementById('summaryBody');
-  if(!rows.length){ body.innerHTML = `<p style="color:var(--mut);margin:0">Activa alguna línea para ver el desglose.</p>`; return; }
+  if(!rows.length){ body.innerHTML = `<p style="color:var(--mut);margin:0">Activate a line to see the breakdown.</p>`; return; }
   body.innerHTML = rows.map(r=>`
     <div class="bar-row">
       <span class="lbl">${r.ico} ${r.name}</span>
@@ -597,7 +597,7 @@ function presetValues(spec){
 }
 // Carga un ejemplo: sustituye los datos actuales (las líneas personalizadas se descartan).
 function loadPreset(spec, label){
-  if(!confirm(`¿Cargar el ejemplo "${label}"? Sustituirá los valores actuales.`)) return;
+  if(!confirm(`Load the "${label}" example? It will replace the current values.`)) return;
   store = {values:presetValues(spec), custom:{}, collapsed:store.collapsed, hogar:readHogar()};
   setCurrentName(''); refreshScenarioSel('');
   render(); save();
@@ -622,23 +622,23 @@ function getCurrentName(){
 }
 function refreshScenarioSel(selected){
   const st = readScenarios();
-  const names = Object.keys(st).sort((a,b)=>a.localeCompare(b,'es'));
-  scenarioSel.innerHTML = '<option value="">— Sin guardar —</option>'
+  const names = Object.keys(st).sort((a,b)=>a.localeCompare(b,'en-GB'));
+  scenarioSel.innerHTML = '<option value="">— Not saved —</option>'
     + names.map(n=>`<option value="${escAttr(n)}">${escAttr(n)}</option>`).join('');
   scenarioSel.value = (selected && st[selected]) ? selected : '';
 }
 
 /* ---- Toolbar ---- */
-document.getElementById('btnBuena').addEventListener('click', ()=> loadPreset(EJ_BUENA, 'Vida buena'));
-document.getElementById('btnNormal').addEventListener('click', ()=> loadPreset(EJ_NORMAL, 'Vida normal'));
+document.getElementById('btnBuena').addEventListener('click', ()=> loadPreset(EJ_BUENA, 'Good life'));
+document.getElementById('btnNormal').addEventListener('click', ()=> loadPreset(EJ_NORMAL, 'Normal life'));
 
 // Guardar los datos actuales bajo un nombre (nuevo o sobrescribiendo uno existente).
 document.getElementById('btnSave').addEventListener('click', ()=>{
   save();   // sincroniza store.values con lo que hay en pantalla
   const st = readScenarios();
-  const name = (prompt('Nombre para este conjunto de datos:', scenarioSel.value || '') || '').trim();
+  const name = (prompt('Name for this data set:', scenarioSel.value || '') || '').trim();
   if(!name) return;
-  if(st[name] && !confirm(`Ya existe un escenario llamado "${name}". ¿Sobrescribirlo con los datos actuales?`)) return;
+  if(st[name] && !confirm(`A scenario called "${name}" already exists. Overwrite it with the current data?`)) return;
   st[name] = JSON.parse(JSON.stringify({values:store.values, custom:store.custom, hogar:store.hogar}));
   writeScenarios(st);
   setCurrentName(name);
@@ -649,8 +649,8 @@ document.getElementById('btnSave').addEventListener('click', ()=>{
 // Eliminar el escenario seleccionado (no cambia los datos que hay ahora en pantalla).
 document.getElementById('btnDelete').addEventListener('click', ()=>{
   const name = scenarioSel.value;
-  if(!name){ alert('Elige primero un escenario guardado en la lista.'); return; }
-  if(!confirm(`¿Eliminar el escenario guardado "${name}"?\nEsto no modifica los datos que tienes ahora en pantalla.`)) return;
+  if(!name){ alert('First choose a saved scenario from the list.'); return; }
+  if(!confirm(`Delete the saved scenario "${name}"?\nThis does not change the data currently on screen.`)) return;
   const st = readScenarios();
   delete st[name];
   writeScenarios(st);
@@ -686,13 +686,13 @@ document.getElementById('btnJubi').addEventListener('click', ()=>{
     const {m, en} = rowMonthly(row);
     if(!en || m<=0) return;
     temporal += m;
-    nombres.push('· ' + row.querySelector('.name').textContent + ' (' + fmt(m) + '/mes)');
+    nombres.push('· ' + row.querySelector('.name').textContent + ' (' + fmt(m) + '/month)');
   });
   if(temporal > 0){
-    const msg = 'Vas a enviar ' + fmt(lastTotal) + '/mes, e incluye conceptos que suelen desaparecer '
-      + 'al jubilarte:\n\n' + nombres.join('\n') + '\n\nSuman ' + fmt(temporal) + '/mes ('
-      + fmt(temporal*12) + '/año). Sin ellos el gasto sería ' + fmt(lastTotal-temporal) + '/mes.\n\n'
-      + '¿Enviar el total completo de todas formas?\n(Cancela si prefieres desactivarlos antes.)';
+    const msg = 'You are about to send ' + fmt(lastTotal) + '/month, which includes items that usually disappear '
+      + 'when you retire:\n\n' + nombres.join('\n') + '\n\nThey add up to ' + fmt(temporal) + '/month ('
+      + fmt(temporal*12) + '/year). Without them, spending would be ' + fmt(lastTotal-temporal) + '/month.\n\n'
+      + 'Send the full total anyway?\n(Cancel if you would rather deactivate them first.)';
     if(!confirm(msg)) return;
   }
   // El traspaso viaja por la URL: la otra calculadora lee ?gasto= y no consulta

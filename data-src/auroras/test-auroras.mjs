@@ -197,7 +197,7 @@ const idsHtml = [...HTML.matchAll(/\bid="([^"]+)"/g)].map((coincidencia) => coin
 const ids = new Set(idsHtml);
 ok(ids.size === idsHtml.length, "el HTML no tiene identificadores duplicados");
 ok(!ids.has("lugar") && !ids.has("geo") && !ids.has("modo"), "Abisko es el destino fijo, sin mandos de otras ciudades");
-ok(!ids.has("ventanas") && !HTML.includes("Viajar antes: oportunidades del ciclo actual"), "no hay apartado de oportunidades de viaje del ciclo actual");
+ok(!ids.has("ventanas") && !HTML.includes("Travel sooner: opportunities in the current cycle"), "no hay apartado de oportunidades de viaje del ciclo actual");
 ok(/<details class="detalle" id="detalle">/.test(HTML), "la evidencia ampliada empieza plegada");
 const fotoUrl = new URL("../../pages/data/abisko-aurora.jpg", import.meta.url);
 const foto = existsSync(fotoUrl) ? readFileSync(fotoUrl) : null;
@@ -249,11 +249,11 @@ for (const [nombre, modo] of [["Abisko", "fuerte"], ["Barcelona", "vista"], ["Ma
 
 ctx.__l = lugar("Abisko");
 vm.runInContext("S.lugar = __l; S.modo = 'fuerte'; S.tab = 'historia'; S.escenario = true; pinta()", ctx);
-ok((nodos.get("horizonte").innerHTML.match(/<article /g) || []).length > 0 && !/\d+ %/.test(nodos.get("h-sub").innerHTML), "Abisko muestra el siguiente ciclo y no promete un porcentaje de éxito del viaje", `→ ${nodos.get("h-big").textContent}`);
+ok((nodos.get("horizonte").innerHTML.match(/<article /g) || []).length > 0 && !/\d+\s?%/.test(nodos.get("h-sub").innerHTML), "Abisko muestra el siguiente ciclo y no promete un porcentaje de éxito del viaje", `→ ${nodos.get("h-big").textContent}`);
 const siguienteVentana = vm.runInContext("ventanaSiguienteCiclo(C.futuro)", ctx);
-ok(siguienteVentana && nodos.get("h-big").textContent === vm.runInContext("rangoViaje(ventanaSiguienteCiclo(C.futuro)) + ' (aprox.)'", ctx) && !nodos.get("h-big").textContent.includes("2027"), "la cabecera recomienda meses y año aproximados del siguiente ciclo", `→ ${nodos.get("h-big").textContent}`);
+ok(siguienteVentana && nodos.get("h-big").textContent === vm.runInContext("rangoViaje(ventanaSiguienteCiclo(C.futuro)) + ' (approx.)'", ctx) && !nodos.get("h-big").textContent.includes("2027"), "la cabecera recomienda meses y año aproximados del siguiente ciclo", `→ ${nodos.get("h-big").textContent}`);
 ok(nodos.get("horizonte").innerHTML.includes(nodos.get("h-big").textContent), "la tarjeta principal y la cabecera muestran la misma ventana de viaje");
-ok(nodos.get("h-sub").innerHTML.includes("No es una fecha confirmada") && nodos.get("h-chip").textContent.includes("sin previsión oficial"), "el próximo máximo no se presenta como una predicción confirmada");
+ok(nodos.get("h-sub").innerHTML.includes("This is not a confirmed date") && nodos.get("h-chip").textContent.includes("no official NOAA forecast"), "el próximo máximo no se presenta como una predicción confirmada");
 ok((nodos.get("horizonte").innerHTML.match(/<article /g) || []).length === 3 && nodos.get("horizonte").innerHTML.includes("2029–2032"), "la vista principal distingue máximo reciente, transición y próximo máximo");
 ok(nodos.get("tb-mapa").innerHTML.includes("2035") && !nodos.get("n-escenario").hidden, "el calendario inicial muestra el siguiente ciclo junto a su incertidumbre");
 nodos.get("escenario").eventos.change({ target: { checked: false } });
@@ -261,8 +261,8 @@ ok(!nodos.get("tb-mapa").innerHTML.includes("2035") && nodos.get("n-escenario").
 nodos.get("escenario").eventos.change({ target: { checked: true } });
 ok(nodos.get("tb-mapa").innerHTML.includes("2035") && !nodos.get("n-escenario").hidden, "el selector del ciclo 26 amplía el calendario y muestra el aviso");
 ok((nodos.get("temporadas").innerHTML.match(/<li /g) || []).length === 12, "la vista estacional tiene doce meses");
-ok(nodos.get("tb-tormentas").innerHTML.includes("Señal + oscuridad") && !nodos.get("tb-tormentas").innerHTML.includes("Dónde se vio"), "las tormentas no se presentan como avistamientos confirmados en Abisko");
-ok(nodos.get("tb-anos").innerHTML.includes("Kp nocturno") && !nodos.get("tb-anos").innerHTML.includes("Mejor noche"), "el historial usa el Kp nocturno, no promete el brillo de una noche");
+ok(nodos.get("tb-tormentas").innerHTML.includes("Signal + darkness") && !nodos.get("tb-tormentas").innerHTML.includes("Where it was seen"), "las tormentas no se presentan como avistamientos confirmados en Abisko");
+ok(nodos.get("tb-anos").innerHTML.includes("night-time Kp") && !nodos.get("tb-anos").innerHTML.includes("Best night"), "el historial usa el Kp nocturno, no promete el brillo de una noche");
 ctx.__tipMovil = { w: 300, svg: { getBoundingClientRect: () => ({ width: 280 }) }, tip: { innerHTML: "", classList: { add() {} }, offsetWidth: 280, style: {} } };
 vm.runInContext("ponTip(__tipMovil, 'señal histórica', 280, 30)", ctx);
 ok(ctx.__tipMovil.tip.style.left === "0px", "un tooltip de ancho completo no rebasa el borde móvil");
@@ -281,7 +281,7 @@ try {
   arranqueCtx.fetch = async () => { throw new Error("sin conexión"); };
   await vm.runInContext("cargaPronto()", arranqueCtx);
   vm.runInContext("S.tab = 'pronto'; graficoPronto(C)", arranqueCtx);
-  ok(nodos.get("g-pronto").innerHTML.includes("No se ha podido cargar"), "un fallo de NOAA conserva la orientación histórica y ofrece su enlace");
+  ok(nodos.get("g-pronto").innerHTML.includes("Could not be loaded"), "un fallo de NOAA conserva la orientación histórica y ofrece su enlace");
 } catch (error) {
   ok(false, "el arranque completo y el error de NOAA se gestionan", error.stack);
 }
@@ -292,7 +292,7 @@ const errorCtx = vm.createContext({
 });
 try {
   await vm.runInContext(script, errorCtx);
-  ok(nodos.get("h-big").textContent === "Orientación estacional" && nodos.get("horizonte").innerHTML.includes("no está disponible"), "si falla la carga no quedan recomendaciones ni estados de carga falsos");
+  ok(nodos.get("h-big").textContent === "Seasonal guidance" && nodos.get("horizonte").innerHTML.includes("is not available"), "si falla la carga no quedan recomendaciones ni estados de carga falsos");
 } catch (error) {
   ok(false, "la carga fallida se gestiona sin excepción", error.message);
 }

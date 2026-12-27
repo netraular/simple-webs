@@ -8,7 +8,7 @@ function escapeText(text) {
 
 export function writeDraw(assignments, output) {
   const rows = assignments.map(({ regala, recibe, fija }) => {
-    const label = fija ? ' <span class="fixed">Fija</span>' : '';
+    const label = fija ? ' <span class="fixed">Fixed</span>' : '';
     return `      <tr><th scope="row">${escapeText(regala)}</th><td>${escapeText(recibe)}${label}</td></tr>`;
   }).join('\n');
   const html = readFileSync(template, 'utf8')

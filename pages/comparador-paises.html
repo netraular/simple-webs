@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Dónde retirarte en Europa con una cartera indexada: impuestos, coste de vida y margen mensual, con fuentes y supuestos editables.">
-<title>Brújula · Dónde vivir</title>
+<meta name="description" content="Where to retire in Europe on an index portfolio: taxes, cost of living and monthly margin, with sources and editable assumptions.">
+<title>Compass · Where to Live</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&amp;family=DM+Sans:opsz,wght@9..40,400..700&amp;display=swap" rel="stylesheet">
@@ -83,108 +83,108 @@
 </head>
 <body>
 <main class="wrap">
-  <header><span class="brand">Brújula</span><h1>Dónde vivir</h1></header>
-  <div class="modes" role="group" aria-label="Objetivo">
-    <button type="button" id="retireMode" aria-pressed="true" aria-controls="retireControls">Retirarme</button>
-    <button type="button" id="workMode" aria-pressed="false" aria-controls="workControls">Trabajar</button>
+  <header><span class="brand">Compass</span><h1>Where to live</h1></header>
+  <div class="modes" role="group" aria-label="Goal">
+    <button type="button" id="retireMode" aria-pressed="true" aria-controls="retireControls">Retire</button>
+    <button type="button" id="workMode" aria-pressed="false" aria-controls="workControls">Work</button>
   </div>
-  <section id="retireControls" aria-label="Cartera para la retirada">
+  <section id="retireControls" aria-label="Portfolio for withdrawals">
     <div class="controls">
-      <label class="field">Cartera actual (€)<input id="capital" type="number" min="1" max="100000000" step="any" value="1000000" required></label>
-      <label class="field">Retirada anual (%)<input id="withdrawalRate" type="number" min="0" max="10" step="any" value="3.5" required></label>
-      <label class="field vehicle">Inversión<select id="vehicle"><option value="fund">Fondo indexado</option><option value="etf">ETF indexado</option></select></label>
+      <label class="field">Current portfolio (€)<input id="capital" type="number" min="1" max="100000000" step="any" value="1000000" required></label>
+      <label class="field">Annual withdrawal (%)<input id="withdrawalRate" type="number" min="0" max="10" step="any" value="3.5" required></label>
+      <label class="field vehicle">Investment<select id="vehicle"><option value="fund">Index fund</option><option value="etf">Index ETF</option></select></label>
     </div>
     <details class="advanced">
-      <summary id="assumptionsLabel">Supuestos · 30 años invertidos</summary>
+      <summary id="assumptionsLabel">Assumptions · 30 years invested</summary>
       <div class="advanced-grid">
-        <label class="field">Coste de adquisición total (€)<input id="costBasis" type="number" min="0" step="any" value="200000" required></label>
-        <label class="field">Antigüedad de los lotes (años)<input id="holdingYears" type="number" min="0" max="100" step="1" value="30" required></label>
-        <label class="field">Margen sobre coste de vida (%)<input id="costBuffer" type="number" min="0" max="100" step="any" value="15" required></label>
-        <label class="field">Sanidad y otros extras (€/mes)<input id="monthlyExtras" type="number" min="0" max="10000" step="any" value="250" required></label>
+        <label class="field">Total acquisition cost (€)<input id="costBasis" type="number" min="0" step="any" value="200000" required></label>
+        <label class="field">Age of the lots (years)<input id="holdingYears" type="number" min="0" max="100" step="1" value="30" required></label>
+        <label class="field">Buffer on cost of living (%)<input id="costBuffer" type="number" min="0" max="100" step="any" value="15" required></label>
+        <label class="field">Healthcare and other extras (€/month)<input id="monthlyExtras" type="number" min="0" max="10000" step="any" value="250" required></label>
       </div>
-      <p class="small">Una persona, alquiler individual. UCITS de acumulación UE/EEE; fondo abierto o ETF cotizado. Compra única conservada: el coste inicial de 200.000 € es un ejemplo editable, no se deduce de los 30 años.</p>
+      <p class="small">One person, renting alone. EU/EEA accumulating UCITS; open-ended fund or listed ETF. Single purchase, held: the initial cost of €200,000 is an editable example, not derived from the 30 years.</p>
       <div class="checks">
-        <label class="check"><input id="bulgariaEligible" type="checkbox"><span id="bulgariaLabel">Bulgaria: confirmado que el fondo y su reembolso cumplen la exención por oferta pública UE/EEE.</span></label>
-        <label class="check" id="czechCheck"><input id="czechEligible" type="checkbox"><span>Chequia: confirmado que el reembolso de este fondo extranjero se considera transmisión de valores.</span></label>
-        <label class="check" id="slovakiaCheck" hidden><input id="slovakiaEligible" type="checkbox"><span>Eslovaquia: confirmados mercado regulado elegible y más de un año desde la admisión del ETF.</span></label>
+        <label class="check"><input id="bulgariaEligible" type="checkbox"><span id="bulgariaLabel">Bulgaria: confirmed that the fund and its redemption qualify for the EU/EEA public offering exemption.</span></label>
+        <label class="check" id="czechCheck"><input id="czechEligible" type="checkbox"><span>Czechia: confirmed that redeeming this foreign fund counts as a transfer of securities.</span></label>
+        <label class="check" id="slovakiaCheck" hidden><input id="slovakiaEligible" type="checkbox"><span>Slovakia: confirmed eligible regulated market and more than one year since the ETF was admitted.</span></label>
       </div>
     </details>
   </section>
-  <section id="workControls" aria-label="Escenario laboral" hidden>
+  <section id="workControls" aria-label="Work scenario" hidden>
     <div class="controls">
-      <label class="field">Bruto en Barcelona (€/año)<input id="salary" type="number" min="20000" max="200000" step="any" value="60000" required></label>
+      <label class="field">Gross salary in Barcelona (€/year)<input id="salary" type="number" min="20000" max="200000" step="any" value="60000" required></label>
     </div>
-    <p class="small">Perfil tech equivalente. Estimaciones laborales heredadas de 2024–2025, no ofertas actuales.</p>
+    <p class="small">Equivalent tech profile. Employment estimates carried over from 2024–2025, not current offers.</p>
   </section>
   <p class="error" id="error" role="status" hidden></p>
   <section aria-labelledby="resultsTitle" id="resultsSection">
-    <div class="result-head"><h2 id="resultsTitle">Más margen para vivir</h2><p id="withdrawalSummary" aria-live="polite"></p></div>
-    <p class="disclaimer" id="disclaimer">Primer año estimado. Fondo y residencia fiscal por validar.</p>
+    <div class="result-head"><h2 id="resultsTitle">More margin to live on</h2><p id="withdrawalSummary" aria-live="polite"></p></div>
+    <p class="disclaimer" id="disclaimer">Estimated first year. Fund and tax residence still to be validated.</p>
     <div id="results"></div>
-    <button type="button" class="more" id="showMore" aria-expanded="false" aria-controls="results">Ver todos los países</button>
+    <button type="button" class="more" id="showMore" aria-expanded="false" aria-controls="results">Show all countries</button>
   </section>
   <details class="method" id="retireMethod">
-    <summary>Fuentes, cálculo y límites</summary>
+    <summary>Sources, calculation and limits</summary>
     <div class="content">
-      <p><strong>Fiscalidad consultada el 26/09/2026.</strong> Selección de nueve destinos, no un censo de Europa. Los enlaces fiscales y de precios están en cada país. Un resultado de cero es una exención condicionada al vehículo, operación y antigüedad indicados, no una aprobación de tu caso.</p>
-      <p><strong>Se grava la ganancia, no toda la retirada.</strong> Ganancia = venta × (1 − coste de adquisición / cartera). Con los valores iniciales se venden 35.000 €: 7.000 € de capital y 28.000 € de ganancia. Se supone la misma antigüedad y proporción de ganancia en todos los lotes; aportaciones periódicas requieren calcular por lotes, normalmente FIFO.</p>
-      <p><strong>Margen mensual</strong> = (venta anual − impuesto sobre la ganancia − patrimonio modelado) / 12 − coste mensual. El coste suma alquiler de un dormitorio fuera del centro y gasto individual de Numbeo, añade un 15 % de colchón y 250 €/mes para sanidad y otros extras. Ambos suplementos son hipótesis editables, no precios observados ni cotizaciones sanitarias calculadas. Barcelona conserva un presupuesto editorial de la versión anterior.</p>
-      <p><strong>Precios orientativos.</strong> Numbeo es colaborativo, no una oferta de alquiler ni un presupuesto completo. Datos consultados en septiembre de 2026; Brno convertido a euros por la fuente. Vivienda, seguro médico, cotizaciones de personas sin actividad y divisas pueden cambiar la clasificación. No se incluyen mudanza, comisiones de venta ni impuestos soportados dentro del fondo.</p>
-      <p><strong>Los 30 años son pasados.</strong> No se predice la ley dentro de 30 años ni se garantiza que una retirada del 3,5 % sea sostenible. Este cálculo no simula rentabilidad futura, inflación ni riesgo de secuencia. Excluye dividendos cobrados, pensiones, otros ingresos, deudas y otros bienes. España muestra cuotas íntegras antes de mínimos personales y del límite IRPF-patrimonio; Portugal no optimiza la agregación opcional.</p>
-      <p><strong>Antes de mudarte:</strong> confirma por ISIN la calificación del fondo, documentos de compra, tratamiento de traspasos y reconocimiento de fechas y coste en destino. No se presume una actualización de la base fiscal al emigrar. La residencia requiere un traslado efectivo y revisar el convenio y centro de intereses, no solo contar días.</p>
-      <p><strong>Salida de España.</strong> Una cartera indexada ordinaria de 1 M€ no activa por sí sola el exit tax. El artículo 95 bis exige, entre otras condiciones, residencia en 10 de los últimos 15 ejercicios y valores conjuntos superiores a 4 M€, o una participación superior al 25 % en una entidad cuyo valor exceda 1 M€. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a95bis" target="_blank" rel="noopener noreferrer">Ley del IRPF</a>.</p>
-      <p><strong>Otros destinos investigados.</strong> Suiza no se clasifica: las plusvalías privadas pueden estar exentas, pero tributan la renta acumulada de los fondos y el patrimonio; Zúrich ronda 3.755 €/mes antes de extras. Bélgica ya no debe tratarse como un cero general en 2026; su reforma, Reynders y la tasa sobre cuentas necesitan un modelo específico. No se asigna una cuota a ninguno de estos países.</p>
-      <p class="sources"><a href="https://taxsummaries.pwc.com/switzerland/individual/income-determination" target="_blank" rel="noopener noreferrer">Suiza: rentas</a><a href="https://taxsummaries.pwc.com/switzerland/individual/other-taxes" target="_blank" rel="noopener noreferrer">Suiza: patrimonio</a><a href="https://www.numbeo.com/cost-of-living/in/Zurich?displayCurrency=EUR" target="_blank" rel="noopener noreferrer">Zúrich: precios</a><a href="https://curvo.eu/article/belgium-capital-gains-tax" target="_blank" rel="noopener noreferrer">Bélgica: reforma 2026</a></p>
-      <p>Los regímenes del 7 % de <a href="https://taxsummaries.pwc.com/italy/individual/taxes-on-personal-income" target="_blank" rel="noopener noreferrer">Italia</a> y <a href="https://taxsummaries.pwc.com/greece/individual/other-tax-credits-and-incentives" target="_blank" rel="noopener noreferrer">Grecia</a> requieren pensión extranjera: vivir de ventas de fondos no basta. El antiguo <a href="https://taxsummaries.pwc.com/portugal/individual/other-tax-credits-and-incentives" target="_blank" rel="noopener noreferrer">NHR portugués</a> tampoco se presupone para nuevos residentes.</p>
+      <p><strong>Tax rules checked on 26/09/2026.</strong> A selection of nine destinations, not a census of Europe. Tax and price links are under each country. A zero result is an exemption conditional on the vehicle, transaction and holding period stated, not approval of your case.</p>
+      <p><strong>The gain is taxed, not the whole withdrawal.</strong> Gain = sale × (1 − acquisition cost / portfolio). With the initial values, €35,000 is sold: €7,000 of capital and €28,000 of gain. All lots are assumed to have the same age and proportion of gain; regular contributions require a lot-by-lot calculation, normally FIFO.</p>
+      <p><strong>Monthly margin</strong> = (annual sale − tax on the gain − modelled wealth tax) / 12 − monthly cost. The cost adds up rent for a one-bedroom flat outside the centre and Numbeo's single-person spending, then adds a 15% buffer and €250/month for healthcare and other extras. Both supplements are editable assumptions, not observed prices or calculated health contributions. Barcelona keeps an editorial budget from the previous version.</p>
+      <p><strong>Indicative prices.</strong> Numbeo is crowdsourced, not a rental offer or a complete budget. Data checked in September 2026; Brno converted to euros by the source. Housing, health insurance, contributions for people not in work and currencies can change the ranking. Moving costs, selling fees and taxes borne inside the fund are not included.</p>
+      <p><strong>The 30 years are in the past.</strong> This does not predict the law 30 years from now or guarantee that a 3.5% withdrawal is sustainable. The calculation does not simulate future returns, inflation or sequence risk. It excludes dividends received, pensions, other income, debts and other assets. Spain shows gross tax before personal allowances and the joint cap on IRPF (income tax) and wealth tax; Portugal does not optimise optional aggregation.</p>
+      <p><strong>Before you move:</strong> confirm by ISIN the fund's classification, purchase documents, treatment of fund-to-fund transfers and recognition of dates and cost at your destination. No step-up in tax basis on emigrating is assumed. Residence requires an actual move and a review of the tax treaty and centre of interests, not just counting days.</p>
+      <p><strong>Leaving Spain.</strong> An ordinary index portfolio of €1 million does not trigger the exit tax by itself. Article 95 bis requires, among other conditions, residence in 10 of the last 15 tax years and combined securities worth more than €4 million, or a stake of more than 25% in an entity worth more than €1 million. <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a95bis" target="_blank" rel="noopener noreferrer">Spanish income tax act (Ley del IRPF)</a>.</p>
+      <p><strong>Other destinations researched.</strong> Switzerland is not ranked: private capital gains may be exempt, but income accumulated in funds and wealth are taxed; Zurich costs around €3,755/month before extras. Belgium should no longer be treated as a general zero in 2026; its reform, the Reynders tax and the tax on securities accounts need a specific model. No tax figure is assigned to either country.</p>
+      <p class="sources"><a href="https://taxsummaries.pwc.com/switzerland/individual/income-determination" target="_blank" rel="noopener noreferrer">Switzerland: income</a><a href="https://taxsummaries.pwc.com/switzerland/individual/other-taxes" target="_blank" rel="noopener noreferrer">Switzerland: wealth tax</a><a href="https://www.numbeo.com/cost-of-living/in/Zurich?displayCurrency=EUR" target="_blank" rel="noopener noreferrer">Zurich: prices</a><a href="https://curvo.eu/article/belgium-capital-gains-tax" target="_blank" rel="noopener noreferrer">Belgium: 2026 reform</a></p>
+      <p>The 7% regimes in <a href="https://taxsummaries.pwc.com/italy/individual/taxes-on-personal-income" target="_blank" rel="noopener noreferrer">Italy</a> and <a href="https://taxsummaries.pwc.com/greece/individual/other-tax-credits-and-incentives" target="_blank" rel="noopener noreferrer">Greece</a> require a foreign pension: living off fund sales is not enough. The former <a href="https://taxsummaries.pwc.com/portugal/individual/other-tax-credits-and-incentives" target="_blank" rel="noopener noreferrer">Portuguese NHR</a> is not assumed for new residents either.</p>
     </div>
   </details>
   <details class="method" id="workMethod" hidden>
-    <summary>Supuestos laborales</summary>
+    <summary>Work assumptions</summary>
     <div class="content">
-      <p>Se conserva el modelo orientativo de 2024–2025: el salario de cada ciudad escala con el bruto de referencia de Barcelona. Los impuestos y cotizaciones se interpolan entre puntos ancla; no son una liquidación fiscal. El coste de vida no escala con el sueldo. Ahorro = neto disponible − gastos.</p>
-      <p>Una persona, sin hijos ni coche, alquiler de un dormitorio. Se resta la pensión obligatoria que queda bloqueada. Varsovia supone contrato B2B; Ámsterdam supone acceso temporal al 30 %-ruling. No se han actualizado estos supuestos durante la investigación de retirada.</p>
+      <p>The indicative 2024–2025 model is kept: each city's salary scales with the Barcelona reference gross salary. Taxes and contributions are interpolated between anchor points; they are not a tax assessment. The cost of living does not scale with salary. Savings = available net pay − expenses.</p>
+      <p>One person, no children or car, renting a one-bedroom flat. Mandatory pension contributions that stay locked in are subtracted. Warsaw assumes a B2B contract; Amsterdam assumes temporary access to the 30% ruling. These assumptions were not updated during the withdrawal research.</p>
       <p id="fxSummary"></p>
     </div>
   </details>
-  <footer>Estimaciones orientativas, no asesoramiento fiscal personalizado.</footer>
-  <noscript>Activa JavaScript para calcular la comparación.</noscript>
+  <footer>Indicative estimates, not personalised tax advice.</footer>
+  <noscript>Enable JavaScript to calculate the comparison.</noscript>
 </main>
 <script>
 "use strict";
 const RETIREMENT_DEFAULTS = {capital:1000000, costBasis:200000, withdrawalRate:3.5, holdingYears:30, costBuffer:15, monthlyExtras:250, vehicle:'fund', bulgariaEligible:false, czechEligible:false, slovakiaEligible:false};
 const RETIREMENT_COUNTRIES = [
-  {id:'gr', pais:'Grecia', ciudad:'Tesalónica', rent:428.57, other:839.60, costDate:'20/09/2026', costCity:'Thessaloniki',
+  {id:'gr', pais:'Greece', ciudad:'Thessaloniki', rent:428.57, other:839.60, costDate:'20/09/2026', costCity:'Thessaloniki',
     taxSource:'https://taxsummaries.pwc.com/greece/individual/income-determination',
-    conditions:'Exención de plusvalías de UCITS griegos o UE/EEE, también fondos no cotizados. Se supone que tu ISIN cumple esta calificación. No depende del régimen especial del 7 % para pensionistas. Debe justificarse la financiación de los gastos para las reglas griegas de renta presunta; no se modelan impuestos sobre transacciones.'},
-  {id:'bg', pais:'Bulgaria', ciudad:'Sofía', rent:523.02, other:763.90, costDate:'22/09/2026', costCity:'Sofia',
+    conditions:'Capital gains exemption for Greek or EU/EEA UCITS, including unlisted funds. Your ISIN is assumed to meet this classification. It does not depend on the special 7% regime for pensioners. You must be able to show how your spending is funded under the Greek deemed income rules; transaction taxes are not modelled.'},
+  {id:'bg', pais:'Bulgaria', ciudad:'Sofia', rent:523.02, other:763.90, costDate:'22/09/2026', costCity:'Sofia',
     taxSource:'https://www.elana.net/bg/trading/polezno/pomosht/danychno-tretirane-na-dohodi',
     taxSourceExtra:'https://kik-info.com/normativna-baza/zakoni/zddfl/',
-    conditions:'Fondos: reembolso de un organismo admitido a oferta pública en Bulgaria, UE o EEE. ETF: operación en mercado regulado elegible UE/EEE, no cualquier MTF, OTC o fracción contractual. Sin confirmar esa condición no se asigna un impuesto ni margen.'},
-  {id:'hr', pais:'Croacia', ciudad:'Zagreb', rent:592.35, other:825.40, costDate:'26/09/2026', costCity:'Zagreb',
+    conditions:'Funds: redemption of an undertaking admitted to public offering in Bulgaria, the EU or the EEA. ETFs: trade on an eligible EU/EEA regulated market, not just any MTF, OTC trade or contractual fraction. Until that condition is confirmed, no tax or margin is assigned.'},
+  {id:'hr', pais:'Croatia', ciudad:'Zagreb', rent:592.35, other:825.40, costDate:'26/09/2026', costCity:'Zagreb',
     taxSource:'https://porezna-uprava.gov.hr/hr/dohodak-od-kapitala-po-osnovi-kapitalnih-dobitaka/4653',
-    conditions:'Incluye participaciones de instituciones de inversión colectiva. Ganancias exentas tras más de dos años desde la adquisición; antes, 12 %. FIFO: deben acreditarse los lotes vendidos. La exención no se extiende a dividendos cobrados.'},
-  {id:'si', pais:'Eslovenia', ciudad:'Liubliana', rent:797.92, other:874, costDate:'19/09/2026', costCity:'Ljubljana',
+    conditions:'Includes units in collective investment undertakings. Gains are exempt more than two years after acquisition; before that, 12%. FIFO: the lots sold must be documented. The exemption does not extend to dividends received.'},
+  {id:'si', pais:'Slovenia', ciudad:'Ljubljana', rent:797.92, other:874, costDate:'19/09/2026', costCity:'Ljubljana',
     taxSource:'https://www.fu.gov.si/en/life_events_individuals/disposal_of_securities_other_holdings_or_investment_coupons/',
-    conditions:'Valores y participaciones de inversión nacionales o extranjeros: 25 % antes de cinco años, 20 % desde cinco, 15 % desde diez y 0 % desde quince. Cuando hay impuesto se omiten gastos normalizados deducibles: cuota conservadora.'},
-  {id:'sk', pais:'Eslovaquia', ciudad:'Bratislava', rent:723.85, other:855.30, costDate:'22/09/2026', costCity:'Bratislava',
+    conditions:'Domestic or foreign securities and investment units: 25% before five years, 20% from five, 15% from ten and 0% from fifteen. Where tax is due, standardised deductible costs are left out: a conservative tax figure.'},
+  {id:'sk', pais:'Slovakia', ciudad:'Bratislava', rent:723.85, other:855.30, costDate:'22/09/2026', costCity:'Bratislava',
     taxSource:'https://podpora.financnasprava.sk/187246-Pr%C3%ADjmy-z-vyplatenia-vr%C3%A1tenia-podielov%C3%BDch-listov',
     taxSourceExtra:'https://www.accace.sk/redemacia-podielovych-listov-z-pohladu-dani-a-odvodov-news-flash/',
     etfTaxSource:'https://podpora.financnasprava.sk/575795-Pr%C3%ADjmy-fyzickej-osoby-z-predaja-cenn%C3%BDch-papierov',
-    conditions:'Fondos anteriores a 2004: exención transitoria, incluidos extranjeros. Compras anteriores a 2000 requieren más de un año; de 2000 a 2003, más de tres. Se estima el año como 2026 menos antigüedad; acredita la fecha y continuidad originales. Compras desde 2004: normalmente 19 % más posibles cotizaciones, no modeladas. ETF: más de un año de tenencia y de admisión a mercado regulado elegible.'},
-  {id:'cz', pais:'Chequia', ciudad:'Brno', rent:714.32, other:771.70, costDate:'10/09/2026', costCity:'Brno',
+    conditions:'Funds from before 2004: transitional exemption, including foreign funds. Purchases before 2000 require more than one year; from 2000 to 2003, more than three. The year is estimated as 2026 minus the holding period; document the original date and continuity. Purchases from 2004 onwards: normally 19% plus possible contributions, not modelled. ETFs: more than one year both held and admitted to an eligible regulated market.'},
+  {id:'cz', pais:'Czechia', ciudad:'Brno', rent:714.32, other:771.70, costDate:'10/09/2026', costCity:'Brno',
     taxSource:'https://taxsummaries.pwc.com/czech-republic/individual/income-determination',
-    conditions:'Transmisión de valores tras más de tres años: exenta. Desde 2026 se elimina el tope de 40 millones CZK. Para el reembolso de un fondo extranjero queda por confirmar su clasificación como transmisión de valores. Con tres años o menos el régimen general no se modela. Precios convertidos de CZK a EUR por Numbeo.'},
-  {id:'cy', pais:'Chipre', ciudad:'Pafos', rent:875, other:817.50, costDate:'24/09/2026', costCity:'Paphos',
+    conditions:'Transfer of securities after more than three years: exempt. The CZK 40 million cap is removed from 2026. Whether redeeming a foreign fund is classified as a transfer of securities remains to be confirmed. At three years or less, the general regime is not modelled. Prices converted from CZK to EUR by Numbeo.'},
+  {id:'cy', pais:'Cyprus', ciudad:'Paphos', rent:875, other:817.50, costDate:'24/09/2026', costCity:'Paphos',
     taxSource:'https://taxsummaries.pwc.com/cyprus/individual/income-determination',
-    conditions:'La exención de disposición de títulos incluye participaciones de fondos. Se excluyen inversiones vinculadas a inmuebles chipriotas. Desde 2031 se prevé tratar ciertos reembolsos de fondos societarios como dividendos: no se proyecta un 0 % perpetuo. El GHS sobre dividendos e intereses no se aplica aquí al importe vendido. La vía de residencia de 60 días exige vínculos adicionales, no solo vivir de una cartera.'},
-  {id:'pt', pais:'Portugal', ciudad:'Oporto', rent:851.79, other:717.40, costDate:'23/09/2026', costCity:'Porto',
+    conditions:'The exemption for disposals of securities includes fund units. Investments linked to Cypriot real estate are excluded. From 2031, certain redemptions of corporate funds are expected to be treated as dividends: a perpetual 0% is not projected. The GHS (health system contribution) on dividends and interest is not applied here to the amount sold. The 60-day residence route requires additional ties, not just living off a portfolio.'},
+  {id:'pt', pais:'Portugal', ciudad:'Porto', rent:851.79, other:717.40, costDate:'23/09/2026', costCity:'Porto',
     taxSource:'https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/cirs_rep/Pages/irs43.aspx',
     taxSourceExtra:'https://taxsummaries.pwc.com/portugal/individual/income-determination',
-    conditions:'28 % ordinario para valores cotizados y fondos abiertos; exclusión del 10 % de la ganancia con más de dos y menos de cinco años, 20 % desde cinco y 30 % desde ocho. Tras treinta años equivale al 19,6 % sobre la ganancia. La agregación opcional podría reducirlo; no se optimiza. Para ventas de menos de un año puede haber integración obligatoria con rentas altas: pendiente.'},
-  {id:'es', pais:'España', ciudad:'Barcelona', rent:1100, other:920, costDate:null, costCity:null,
+    conditions:'Ordinary 28% rate for listed securities and open-ended funds; 10% of the gain is excluded when held for more than two and less than five years, 20% from five and 30% from eight. After thirty years this equals 19.6% of the gain. Optional aggregation could reduce it; this is not optimised. For sales within one year, aggregation may be mandatory for high incomes: pending.'},
+  {id:'es', pais:'Spain', ciudad:'Barcelona', rent:1100, other:920, costDate:null, costCity:null,
     taxSource:'https://taxsummaries.pwc.com/spain/individual/taxes-on-personal-income',
     taxSourceExtra:'https://atc.gencat.cat/ca/tributs/impost-patrimoni/',
-    conditions:'Referencia catalana, cuotas íntegras conservadoras. Ahorro: 19/21/23/27/30 %. No se descuentan mínimos personales ni pérdidas compensables. Patrimonio: mínimo de 500.000 €, sin deudas ni otros bienes, sobre el capital inicial. No se aplica el límite conjunto IRPF-patrimonio, que puede reducir hasta un 80 % esta última cuota. Escala patrimonial publicada para 2025: verificar el ejercicio de declaración. Por encima de 3 M€ se deja pendiente la interacción con grandes fortunas.'}
+    conditions:'Catalan reference, conservative gross tax figures. Savings income: 19/21/23/27/30%. Personal allowances and offsettable losses are not deducted. Wealth tax: €500,000 allowance, with no debts or other assets, on the initial capital. The joint cap on IRPF (income tax) and wealth tax, which can reduce the latter by up to 80%, is not applied. Wealth tax scale published for 2025: check the tax year being declared. Above €3 million, the interaction with the large fortunes tax is left pending.'}
 ].map(country => ({...country, costSource:country.costCity ? `https://www.numbeo.com/cost-of-living/in/${country.costCity}?displayCurrency=EUR` : null}));
 
 function progressiveTax(amount, brackets){
@@ -220,41 +220,41 @@ function calculateRetirement(options = {}){
   const rows = RETIREMENT_COUNTRIES.map(country => {
     let rate = 0;
     let status = 'estimated';
-    let rule = 'Exención UCITS UE/EEE';
+    let rule = 'EU/EEA UCITS exemption';
     let wealthTax = 0;
     if (country.id === 'bg'){
       status = settings.bulgariaEligible ? 'estimated' : 'needs-review';
-      rule = settings.bulgariaEligible ? 'Operación exenta confirmada' : 'Exención por confirmar';
+      rule = settings.bulgariaEligible ? 'Exempt transaction confirmed' : 'Exemption to be confirmed';
     }
     if (country.id === 'hr'){
       rate = holdingYears > 2 ? 0 : .12;
-      rule = holdingYears > 2 ? 'Exención por antigüedad' : '12 % sobre la ganancia';
+      rule = holdingYears > 2 ? 'Holding period exemption' : '12% on the gain';
     }
     if (country.id === 'si'){
       rate = holdingYears >= 15 ? 0 : holdingYears >= 10 ? .15 : holdingYears >= 5 ? .20 : .25;
-      rule = rate === 0 ? 'Exención por antigüedad' : 'Cuota antes de gastos deducibles';
+      rule = rate === 0 ? 'Holding period exemption' : 'Tax before deductible costs';
     }
     if (country.id === 'sk'){
       const acquisitionYear = 2026 - holdingYears;
       const historicFund = vehicle === 'fund' && (acquisitionYear < 2000 && holdingYears > 1 || acquisitionYear >= 2000 && acquisitionYear < 2004 && holdingYears > 3);
       const eligibleETF = vehicle === 'etf' && holdingYears > 1 && settings.slovakiaEligible;
       status = historicFund || eligibleETF ? 'estimated' : 'needs-review';
-      rule = historicFund ? 'Compra anterior a 2004 acreditada' : eligibleETF ? 'ETF en mercado elegible' : 'Régimen pendiente de verificar';
+      rule = historicFund ? 'Documented purchase before 2004' : eligibleETF ? 'ETF on an eligible market' : 'Regime still to be verified';
     }
     if (country.id === 'cz'){
       status = holdingYears > 3 && (vehicle === 'etf' || settings.czechEligible) ? 'estimated' : 'needs-review';
-      rule = status === 'estimated' ? 'Exención por antigüedad' : 'Régimen pendiente de verificar';
+      rule = status === 'estimated' ? 'Holding period exemption' : 'Regime still to be verified';
     }
-    if (country.id === 'cy') rule = 'Exención de valores en 2026';
+    if (country.id === 'cy') rule = 'Securities exemption in 2026';
     if (country.id === 'pt'){
       rate = .28 * (holdingYears >= 8 ? .7 : holdingYears >= 5 ? .8 : holdingYears > 2 ? .9 : 1);
       status = holdingYears < 1 ? 'needs-review' : 'estimated';
-      rule = holdingYears < 1 ? 'Posible agregación obligatoria' : 'Régimen ordinario, sin optimizar';
+      rule = holdingYears < 1 ? 'Possible mandatory aggregation' : 'Ordinary regime, not optimised';
     }
     if (country.id === 'es'){
       wealthTax = progressiveTax(Math.max(0, capital - 500000), [[167129.45,.0021],[334252.88,.00315],[668499.75,.00525],[1336999.75,.00945],[2673999.01,.01365],[5347998.03,.01785],[10695996.06,.02205],[20000000,.0275],[Infinity,.0348]]);
       status = capital > 3000000 ? 'needs-review' : 'estimated';
-      rule = capital > 3000000 ? 'Grandes fortunas por revisar' : 'Cuotas íntegras, antes de reducciones';
+      rule = capital > 3000000 ? 'Large fortunes tax to be reviewed' : 'Gross tax, before reductions';
     }
     const tax = status === 'needs-review' ? null : country.id === 'es'
       ? progressiveTax(gain, [[6000,.19],[50000,.21],[200000,.23],[300000,.27],[Infinity,.30]]) : gain * rate;
@@ -267,22 +267,22 @@ function calculateRetirement(options = {}){
 
 const FX = {EUR:1,CHF:1.06,GBP:1.17,DKK:.134,SEK:.0875,NOK:.0855,PLN:.234};
 const WORK_COUNTRIES = [
-  {id:'bcn',flag:'es',ciudad:'Barcelona',pais:'España',mon:'EUR',bruto:60000,eff:[[30000,21.5],[45000,27.5],[60000,31.8],[80000,35.6],[120000,40.8]],pension:0,cost:2020},
-  {id:'mad',flag:'es',ciudad:'Madrid',pais:'España',mon:'EUR',bruto:60000,eff:[[30000,20.8],[45000,26.6],[60000,30.6],[80000,34.2],[120000,39.4]],pension:0,cost:2140},
-  {id:'zur',flag:'ch',ciudad:'Zúrich',pais:'Suiza',mon:'CHF',bruto:135000,eff:[[80000,20.5],[100000,22.5],[135000,26],[180000,29.5]],pension:3500,cost:3665},
-  {id:'lux',flag:'lu',ciudad:'Luxemburgo',pais:'Luxemburgo',mon:'EUR',bruto:90000,eff:[[60000,30],[90000,35.5],[120000,39.5]],pension:0,cost:2710},
-  {id:'ams',flag:'nl',ciudad:'Ámsterdam',pais:'Países Bajos',mon:'EUR',bruto:80000,eff:[[60000,14.8],[80000,20.1],[100000,23.1]],pension:4500,cost:2920,note:'Supone acceso al 30 %-ruling, temporal; sin él el resultado empeora.'},
-  {id:'osl',flag:'no',ciudad:'Oslo',pais:'Noruega',mon:'NOK',bruto:900000,eff:[[700000,30],[900000,33],[1200000,36.5]],pension:0,cost:25850},
-  {id:'war',flag:'pl',ciudad:'Varsovia',pais:'Polonia',mon:'PLN',bruto:300000,eff:[[200000,25.1],[300000,20.7],[400000,20.3]],pension:0,cost:8010,note:'Contrato B2B con ryczałt del 12 %, no nómina. Sin equivalencia de vacaciones, paro y bajas.'},
-  {id:'vie',flag:'at',ciudad:'Viena',pais:'Austria',mon:'EUR',bruto:75000,eff:[[55000,34],[75000,39],[95000,42.5]],pension:0,cost:1850},
-  {id:'lon',flag:'gb',ciudad:'Londres',pais:'Reino Unido',mon:'GBP',bruto:80000,eff:[[55000,26],[80000,28.8],[100000,31.4],[130000,37.9]],pension:4000,cost:3040,note:'Requiere permiso de trabajo. El modelo no incluye bonus ni progresión salarial.'},
-  {id:'muc',flag:'de',ciudad:'Múnich',pais:'Alemania',mon:'EUR',bruto:85000,eff:[[55000,36.5],[75000,40.4],[85000,41.8],[100000,43.5]],pension:0,cost:2440},
-  {id:'sto',flag:'se',ciudad:'Estocolmo',pais:'Suecia',mon:'SEK',bruto:780000,eff:[[550000,27.5],[780000,32],[1000000,36]],pension:0,cost:24320},
-  {id:'dub',flag:'ie',ciudad:'Dublín',pais:'Irlanda',mon:'EUR',bruto:85000,eff:[[60000,27.5],[85000,32.4],[110000,36.9]],pension:0,cost:3280},
-  {id:'ber',flag:'de',ciudad:'Berlín',pais:'Alemania',mon:'EUR',bruto:75000,eff:[[55000,36.5],[75000,40.4],[85000,41.8],[100000,43.5]],pension:0,cost:2038},
-  {id:'cph',flag:'dk',ciudad:'Copenhague',pais:'Dinamarca',mon:'DKK',bruto:680000,eff:[[500000,36],[680000,40],[900000,43.5]],pension:34000,cost:20500},
-  {id:'par',flag:'fr',ciudad:'París',pais:'Francia',mon:'EUR',bruto:70000,eff:[[50000,28],[70000,33.5],[90000,36.4]],pension:0,cost:2228},
-  {id:'bru',flag:'be',ciudad:'Bruselas',pais:'Bélgica',mon:'EUR',bruto:75000,eff:[[55000,39],[75000,42.5],[95000,45]],pension:0,cost:2050}
+  {id:'bcn',flag:'es',ciudad:'Barcelona',pais:'Spain',mon:'EUR',bruto:60000,eff:[[30000,21.5],[45000,27.5],[60000,31.8],[80000,35.6],[120000,40.8]],pension:0,cost:2020},
+  {id:'mad',flag:'es',ciudad:'Madrid',pais:'Spain',mon:'EUR',bruto:60000,eff:[[30000,20.8],[45000,26.6],[60000,30.6],[80000,34.2],[120000,39.4]],pension:0,cost:2140},
+  {id:'zur',flag:'ch',ciudad:'Zurich',pais:'Switzerland',mon:'CHF',bruto:135000,eff:[[80000,20.5],[100000,22.5],[135000,26],[180000,29.5]],pension:3500,cost:3665},
+  {id:'lux',flag:'lu',ciudad:'Luxembourg',pais:'Luxembourg',mon:'EUR',bruto:90000,eff:[[60000,30],[90000,35.5],[120000,39.5]],pension:0,cost:2710},
+  {id:'ams',flag:'nl',ciudad:'Amsterdam',pais:'Netherlands',mon:'EUR',bruto:80000,eff:[[60000,14.8],[80000,20.1],[100000,23.1]],pension:4500,cost:2920,note:'Assumes access to the 30% ruling, which is temporary; without it the result is worse.'},
+  {id:'osl',flag:'no',ciudad:'Oslo',pais:'Norway',mon:'NOK',bruto:900000,eff:[[700000,30],[900000,33],[1200000,36.5]],pension:0,cost:25850},
+  {id:'war',flag:'pl',ciudad:'Warsaw',pais:'Poland',mon:'PLN',bruto:300000,eff:[[200000,25.1],[300000,20.7],[400000,20.3]],pension:0,cost:8010,note:'B2B contract with 12% ryczałt (flat-rate tax), not payroll employment. No equivalent holiday, unemployment or sick leave cover.'},
+  {id:'vie',flag:'at',ciudad:'Vienna',pais:'Austria',mon:'EUR',bruto:75000,eff:[[55000,34],[75000,39],[95000,42.5]],pension:0,cost:1850},
+  {id:'lon',flag:'gb',ciudad:'London',pais:'United Kingdom',mon:'GBP',bruto:80000,eff:[[55000,26],[80000,28.8],[100000,31.4],[130000,37.9]],pension:4000,cost:3040,note:'Requires a work permit. The model does not include bonuses or salary progression.'},
+  {id:'muc',flag:'de',ciudad:'Munich',pais:'Germany',mon:'EUR',bruto:85000,eff:[[55000,36.5],[75000,40.4],[85000,41.8],[100000,43.5]],pension:0,cost:2440},
+  {id:'sto',flag:'se',ciudad:'Stockholm',pais:'Sweden',mon:'SEK',bruto:780000,eff:[[550000,27.5],[780000,32],[1000000,36]],pension:0,cost:24320},
+  {id:'dub',flag:'ie',ciudad:'Dublin',pais:'Ireland',mon:'EUR',bruto:85000,eff:[[60000,27.5],[85000,32.4],[110000,36.9]],pension:0,cost:3280},
+  {id:'ber',flag:'de',ciudad:'Berlin',pais:'Germany',mon:'EUR',bruto:75000,eff:[[55000,36.5],[75000,40.4],[85000,41.8],[100000,43.5]],pension:0,cost:2038},
+  {id:'cph',flag:'dk',ciudad:'Copenhagen',pais:'Denmark',mon:'DKK',bruto:680000,eff:[[500000,36],[680000,40],[900000,43.5]],pension:34000,cost:20500},
+  {id:'par',flag:'fr',ciudad:'Paris',pais:'France',mon:'EUR',bruto:70000,eff:[[50000,28],[70000,33.5],[90000,36.4]],pension:0,cost:2228},
+  {id:'bru',flag:'be',ciudad:'Brussels',pais:'Belgium',mon:'EUR',bruto:75000,eff:[[55000,39],[75000,42.5],[95000,45]],pension:0,cost:2050}
 ];
 
 function salaryTax(anchors, gross){
@@ -310,7 +310,7 @@ function calculateWork(salary){
 }
 
 const ui = Object.fromEntries(['retireMode','workMode','retireControls','workControls','capital','withdrawalRate','vehicle','costBasis','holdingYears','costBuffer','monthlyExtras','bulgariaEligible','czechEligible','slovakiaEligible','bulgariaLabel','czechCheck','slovakiaCheck','salary','assumptionsLabel','error','resultsSection','resultsTitle','withdrawalSummary','disclaimer','results','showMore','retireMethod','workMethod','fxSummary'].map(id => [id,document.getElementById(id)]));
-const euros = new Intl.NumberFormat('es-ES',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+const euros = new Intl.NumberFormat('en-GB',{style:'currency',currency:'EUR',maximumFractionDigits:0});
 const formatMoney = amount => euros.format(amount);
 const formatEstimate = amount => '≈ ' + formatMoney(Math.round(amount / 10) * 10);
 let mode = 'retire';
@@ -322,26 +322,26 @@ function sourceLink(url, label){
 
 function retirementRow(country){
   const pending = country.status === 'needs-review';
-  const sources = [sourceLink(ui.vehicle.value === 'etf' && country.etfTaxSource ? country.etfTaxSource : country.taxSource,'Fiscalidad')];
-  if (country.taxSourceExtra) sources.push(sourceLink(country.taxSourceExtra,'Detalle fiscal'));
-  if (country.costSource) sources.push(sourceLink(country.costSource,`Precios · ${country.costDate}`));
-  const taxBreakdown = pending ? '<p>Sin cuota fiable no se calcula el margen. Las condiciones de la exención figuran a continuación.</p>' : `<dl><dt>Disponible tras impuestos / mes</dt><dd>${formatMoney(country.monthlyNet)}</dd><dt>Impuesto sobre ganancia / año</dt><dd>${formatMoney(country.tax)}</dd><dt>Patrimonio modelado / año</dt><dd>${formatMoney(country.wealthTax)}</dd></dl>`;
+  const sources = [sourceLink(ui.vehicle.value === 'etf' && country.etfTaxSource ? country.etfTaxSource : country.taxSource,'Tax rules')];
+  if (country.taxSourceExtra) sources.push(sourceLink(country.taxSourceExtra,'Tax details'));
+  if (country.costSource) sources.push(sourceLink(country.costSource,`Prices · ${country.costDate}`));
+  const taxBreakdown = pending ? '<p>Without a reliable tax figure, the margin is not calculated. The exemption conditions are listed below.</p>' : `<dl><dt>Available after tax / month</dt><dd>${formatMoney(country.monthlyNet)}</dd><dt>Tax on gain / year</dt><dd>${formatMoney(country.tax)}</dd><dt>Modelled wealth tax / year</dt><dd>${formatMoney(country.wealthTax)}</dd></dl>`;
   return `<details class="destination" id="country-${country.id}"><summary>
     <img class="flag" src="https://flagcdn.com/w40/${country.id}.png" width="28" height="20" alt="" loading="lazy">
     <span class="place"><strong>${country.pais}</strong><small>${country.ciudad} · ${country.rule}</small></span>
-    <span class="amount ${pending ? 'pending' : country.monthlyMargin < 0 ? 'negative' : ''}"><strong>${pending ? 'Pendiente' : formatEstimate(country.monthlyMargin)}</strong><small>${pending ? 'sin clasificar' : 'de margen / mes'}</small></span>
+    <span class="amount ${pending ? 'pending' : country.monthlyMargin < 0 ? 'negative' : ''}"><strong>${pending ? 'Pending' : formatEstimate(country.monthlyMargin)}</strong><small>${pending ? 'not ranked' : 'margin / month'}</small></span>
     </summary><div class="country-detail">${taxBreakdown}
-    <dl><dt>Coste de vida total / mes</dt><dd>${formatMoney(country.monthlyCost)}</dd></dl>
-    <p>${country.conditions}</p><p class="small">${country.costSource ? `Base de precios: ${formatMoney(country.rent)} de alquiler + ${formatMoney(country.other)} de otros gastos al mes, antes de tus suplementos.` : 'Base de 2.020 €/mes: presupuesto orientativo heredado, no precios observados.'}</p>
+    <dl><dt>Total cost of living / month</dt><dd>${formatMoney(country.monthlyCost)}</dd></dl>
+    <p>${country.conditions}</p><p class="small">${country.costSource ? `Price basis: ${formatMoney(country.rent)} rent + ${formatMoney(country.other)} other expenses per month, before your supplements.` : 'Basis of €2,020/month: indicative budget carried over, not observed prices.'}</p>
     <p class="sources">${sources.join(' ')}</p></div></details>`;
 }
 
 function workRow(country){
   return `<details class="destination" id="country-${country.id}"><summary>
     <img class="flag" src="https://flagcdn.com/w40/${country.flag}.png" width="28" height="20" alt="" loading="lazy">
-    <span class="place"><strong>${country.ciudad}</strong><small>${country.pais}${country.id === 'bcn' ? ' · referencia' : ''}</small></span>
-    <span class="amount ${country.monthlyMargin < 0 ? 'negative' : ''}"><strong>${formatEstimate(country.monthlyMargin)}</strong><small>de ahorro / mes</small></span>
-    </summary><div class="country-detail"><dl><dt>Bruto anual equivalente</dt><dd>${formatMoney(country.gross)}</dd><dt>Neto disponible / mes</dt><dd>${formatMoney(country.monthlyNet)}</dd><dt>Coste de vida / mes</dt><dd>${formatMoney(country.monthlyCost)}</dd><dt>Pensión bloqueada / año</dt><dd>${formatMoney(country.pension)}</dd></dl>${country.note ? `<p>${country.note}</p>` : ''}</div></details>`;
+    <span class="place"><strong>${country.ciudad}</strong><small>${country.pais}${country.id === 'bcn' ? ' · reference' : ''}</small></span>
+    <span class="amount ${country.monthlyMargin < 0 ? 'negative' : ''}"><strong>${formatEstimate(country.monthlyMargin)}</strong><small>savings / month</small></span>
+    </summary><div class="country-detail"><dl><dt>Equivalent annual gross</dt><dd>${formatMoney(country.gross)}</dd><dt>Available net pay / month</dt><dd>${formatMoney(country.monthlyNet)}</dd><dt>Cost of living / month</dt><dd>${formatMoney(country.monthlyCost)}</dd><dt>Locked-in pension / year</dt><dd>${formatMoney(country.pension)}</dd></dl>${country.note ? `<p>${country.note}</p>` : ''}</div></details>`;
 }
 
 function render(){
@@ -354,7 +354,7 @@ function render(){
   ui.workMode.setAttribute('aria-pressed',String(!retirement));
   ui.czechCheck.hidden = ui.vehicle.value === 'etf';
   ui.slovakiaCheck.hidden = ui.vehicle.value !== 'etf';
-  ui.bulgariaLabel.textContent = ui.vehicle.value === 'fund' ? 'Bulgaria: confirmado que el fondo y su reembolso cumplen la exención por oferta pública UE/EEE.' : 'Bulgaria: confirmada ejecución del ETF en un mercado regulado elegible UE/EEE, no MTF ni OTC.';
+  ui.bulgariaLabel.textContent = ui.vehicle.value === 'fund' ? 'Bulgaria: confirmed that the fund and its redemption qualify for the EU/EEA public offering exemption.' : 'Bulgaria: confirmed that the ETF trade is executed on an eligible EU/EEA regulated market, not an MTF or OTC.';
   try {
     const settings = {vehicle:ui.vehicle.value,bulgariaEligible:ui.bulgariaEligible.checked,czechEligible:ui.czechEligible.checked,slovakiaEligible:ui.slovakiaEligible.checked};
     for (const key of ['capital','withdrawalRate','costBasis','holdingYears','costBuffer','monthlyExtras']) settings[key] = ui[key].valueAsNumber;
@@ -362,11 +362,11 @@ function render(){
     const openRows = new Set(Array.from(ui.results.querySelectorAll('details[open]'),detail => detail.id));
     ui.results.innerHTML = (showAll ? rows : rows.slice(0,5)).map(retirement ? retirementRow : workRow).join('');
     for (const detail of ui.results.querySelectorAll('details')) detail.open = openRows.has(detail.id);
-    ui.resultsTitle.textContent = retirement ? 'Más margen para vivir' : 'Más ahorro trabajando';
-    ui.withdrawalSummary.textContent = retirement ? `${formatMoney(rows[0].withdrawal / 12)} brutos / mes` : `${formatMoney(rows.find(country => country.id === 'bcn').monthlyMargin)} / mes en Barcelona`;
-    ui.disclaimer.textContent = retirement ? 'Primer año estimado. Fondo y residencia fiscal por validar.' : 'Escenarios laborales 2024–2025. No incluyen fiscalidad de tu cartera.';
-    ui.assumptionsLabel.textContent = `Supuestos · ${settings.holdingYears} años invertidos`;
-    ui.showMore.textContent = showAll ? 'Ver solo cinco' : `Ver ${rows.length} ${retirement ? 'países' : 'ciudades'}`;
+    ui.resultsTitle.textContent = retirement ? 'More margin to live on' : 'More savings from working';
+    ui.withdrawalSummary.textContent = retirement ? `${formatMoney(rows[0].withdrawal / 12)} gross / month` : `${formatMoney(rows.find(country => country.id === 'bcn').monthlyMargin)} / month in Barcelona`;
+    ui.disclaimer.textContent = retirement ? 'Estimated first year. Fund and tax residence still to be validated.' : 'Work scenarios 2024–2025. Tax on your portfolio is not included.';
+    ui.assumptionsLabel.textContent = `Assumptions · ${settings.holdingYears} ${settings.holdingYears === 1 ? 'year' : 'years'} invested`;
+    ui.showMore.textContent = showAll ? 'Show only five' : `Show ${rows.length} ${retirement ? 'countries' : 'cities'}`;
     ui.showMore.setAttribute('aria-expanded',String(showAll));
     ui.error.hidden = true;
     ui.resultsSection.hidden = false;
@@ -375,7 +375,7 @@ function render(){
     ui.results.innerHTML = '';
     ui.resultsSection.hidden = true;
     ui.error.hidden = false;
-    ui.error.textContent = error.message === 'costBasis' ? 'El coste de adquisición debe estar entre cero y el valor de la cartera. Este escenario no modela pérdidas latentes.' : 'Revisa los importes: todos deben estar completos y dentro de sus límites. La antigüedad se expresa en años enteros.';
+    ui.error.textContent = error.message === 'costBasis' ? 'The acquisition cost must be between zero and the value of the portfolio. This scenario does not model unrealised losses.' : 'Check the amounts: all must be filled in and within their limits. The holding period is given in whole years.';
   }
 }
 
@@ -385,7 +385,7 @@ ui.showMore.addEventListener('click',() => {showAll = !showAll;render();});
 ui.retireControls.addEventListener('input',render);
 ui.workControls.addEventListener('input',render);
 ui.vehicle.addEventListener('change',() => {ui.bulgariaEligible.checked = false;ui.slovakiaEligible.checked = false;render();});
-ui.fxSummary.textContent = 'Cambios heredados, no cotizaciones actuales: ' + Object.entries(FX).filter(([currency]) => currency !== 'EUR').map(([currency,rate]) => `1 ${currency} = ${rate} EUR`).join('; ') + '.';
+ui.fxSummary.textContent = 'Exchange rates carried over, not current quotes: ' + Object.entries(FX).filter(([currency]) => currency !== 'EUR').map(([currency,rate]) => `1 ${currency} = ${rate} EUR`).join('; ') + '.';
 render();
 </script>
 </body>

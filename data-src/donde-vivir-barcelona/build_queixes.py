@@ -178,15 +178,16 @@ def main() -> None:
         "arees_excloses": list(AREES_FORA),
         "tipus_exclosos": list(TIPUS_FORA),
         "arees_neteja": list(AREES_NETEJA),
-        "nota": ("Avisos, quejas y sugerencias que los vecinos mandan al Ayuntamiento "
-                 "por el IRIS, por mil habitantes. Mide la propensión a avisar tanto "
-                 "como el problema: un barrio organizado y con tiempo avisa más que uno "
-                 "que dejó de esperar respuesta, así que la cifra alta no prueba que un "
-                 "sitio esté peor. Se cuentan solo las fichas con barrio y se descartan "
-                 "las áreas administrativas (trámites, hacienda, gestiones), que hablan "
-                 f"del Ayuntamiento y no del lugar. Dato de {ANY}, el último año "
-                 "completo. No existe para los municipios: cada ayuntamiento tiene su "
-                 "propio buzón y ninguno publica el recuento por zonas."),
+        "nota": ("Reports, complaints and suggestions that residents send to the City "
+                 "Council through IRIS, per thousand residents. It measures the tendency "
+                 "to report as much as the problem: an organised neighbourhood with time "
+                 "on its hands reports more than one that has stopped expecting a reply, "
+                 "so a high figure does not prove that a place is worse. Only records "
+                 "with a neighbourhood are counted, and administrative areas (paperwork, "
+                 "tax, procedures) are left out, as they are about the City Council and "
+                 f"not the place. Figure for {ANY}, the last full year. It does not exist "
+                 "for the municipalities: each council has its own mailbox and none "
+                 "publishes the count by area."),
         "barris": barris,
     }
     SORTIDA.write_text(json.dumps(dades, ensure_ascii=False, indent=1) + "\n", encoding="utf8")

@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amigo invisible</title>
+<title>Secret Santa</title>
 <style>
 :root{--ink:#162f27;--muted:#4b6158;--green:#215846;--cream:#fbfaf5;--paper:#fff;--line:#cbd8cc;--gold:#79461c;--red:#983c39}
 *{box-sizing:border-box}
@@ -26,7 +26,7 @@ tbody tr:nth-child(even){background:#f3f6f1}
 <body>
 <main>
   <header class="masthead">
-    <div><h1>Amigo invisible</h1><p class="summary">{{participantes}} participantes</p></div>
+    <div><h1>Secret Santa</h1><p class="summary">{{participantes}} participants</p></div>
     <span class="stamp" aria-hidden="true">
       <svg class="gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <rect x="3" y="8" width="18" height="4" rx="1"/>
@@ -34,8 +34,8 @@ tbody tr:nth-child(even){background:#f3f6f1}
       </svg>
     </span>
   </header>
-  <table aria-label="Asignaciones del sorteo">
-    <thead><tr><th scope="col">Quien regala</th><th scope="col">Quien recibe</th></tr></thead>
+  <table aria-label="Draw results">
+    <thead><tr><th scope="col">Gives</th><th scope="col">Receives</th></tr></thead>
     <tbody>
 {{filas}}
     </tbody>

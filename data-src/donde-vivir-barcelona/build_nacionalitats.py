@@ -204,15 +204,16 @@ def main() -> None:
         "any": ANY,
         "poblacio_padro": tot_reg,
         "celles_emmascarades": {"regions": amagades_reg, "grups": amagades_grp},
-        "nota": ("Reparto de la población por la región geográfica de su nacionalidad, "
-                 "según el padrón municipal. La nacionalidad no es el idioma ni el "
-                 "origen: quien se nacionaliza deja de contar como extranjero aunque "
-                 "llegara el año pasado, un brasileño cuenta en América del Sur y no "
-                 "habla español, y un argentino con pasaporte italiano cuenta en la UE. "
-                 "«América Latina» es Caribe más América Central más América del Sur, "
-                 "que es lo más cerca que llega un dato público de «habla hispana» sin "
-                 "llegar a serlo. No existe para los municipios: ni Idescat ni el INE "
-                 "publican el desglose por origen por debajo de la provincia."),
+        "nota": ("Breakdown of the population by the geographical region of their "
+                 "nationality, according to the municipal register. Nationality is "
+                 "neither language nor origin: anyone who is naturalised stops counting "
+                 "as foreign even if they arrived last year, a Brazilian counts under "
+                 "South America and does not speak Spanish, and an Argentinian with an "
+                 "Italian passport counts under the EU. “Latin America” is the Caribbean "
+                 "plus Central America plus South America, which is the closest a public "
+                 "figure gets to “Spanish-speaking” without actually being it. It does "
+                 "not exist for the municipalities: neither Idescat nor INE publishes "
+                 "the breakdown by origin below province level."),
         "barris": barris,
     }
     SORTIDA.write_text(json.dumps(dades, ensure_ascii=False, indent=1) + "\n", encoding="utf8")

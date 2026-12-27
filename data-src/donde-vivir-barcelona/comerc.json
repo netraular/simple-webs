@@ -6,7 +6,7 @@
  "any": 2022,
  "locals": 66088,
  "min_locals_per_percentatge": 30,
- "nota": "Porcentaje de locales de planta baja sin actividad económica, según el censo comercial, que se levanta recorriendo la ciudad a pie. Mide si los bajos de la calle están abiertos o cerrados, no cuánto comercio hay: un barrio residencial con pocos locales y todos abiertos sale igual de bien que uno con muchos. Es dato de 2022 porque el censo de 2024 que publica el portal está truncado (44.000 filas y 72 barrios, con valores imposibles). No existe para los municipios: fuera de Barcelona no hay censo comercial comparable. El porcentaje solo se publica con 30 locales o más.",
+ "nota": "Percentage of ground-floor premises with no economic activity, according to the commercial census, which is compiled by walking the city. It measures whether street-level premises are open or closed, not how much retail there is: a residential neighbourhood with few premises, all of them open, does just as well as one with many. The figure is from 2022 because the 2024 census published on the portal is truncated (44,000 rows and 72 neighbourhoods, with impossible values). It does not exist for the municipalities: outside Barcelona there is no comparable commercial census. The percentage is only published with 30 premises or more.",
  "barris": {
   "19": {
    "nom": "les Corts",

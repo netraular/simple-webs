@@ -14,7 +14,7 @@
   "COM",
   "POR"
  ],
- "nota": "Espacios deportivos, no instalaciones: un polideportivo con tres pistas son tres. Se descartan vestuarios, almacenes, servicios, gradas, comercio y portería, que acompañan al deporte pero no son donde se hace; con ese corte el recuento cuadra con el que publica Idescat (EMEX f300). Es un recuento y no metros cuadrados a propósito: la mitad de los m² de Cataluña son campos de golf y espacios naturales, y por superficie un municipio con un golf saldría disparado. Los de Barcelona se asignan a barrio por sus coordenadas dentro del polígono: es geometría, no una estimación. La tasa por mil habitantes es ruido en los municipios pequeños.",
+ "nota": "Sports spaces, not facilities: a sports centre with three courts counts as three. Changing rooms, storerooms, toilets, stands, shops and reception areas are left out, as they go with sport but are not where it is done; with that cut the count matches the one published by Idescat (EMEX f300). It is deliberately a count and not square metres: half of Catalonia's m² are golf courses and natural spaces, and by surface area a municipality with a golf course would shoot up. Those in Barcelona are assigned to a neighbourhood by their coordinates within the polygon: it is geometry, not an estimate. The rate per thousand residents is noise in small municipalities.",
  "cobertura": {
   "municipis": 92,
   "municipis_total": 92,

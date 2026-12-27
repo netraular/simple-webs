@@ -2,8 +2,8 @@
  "meta": {
   "metode": "Encaminament multimodal porta a porta amb MOTIS sobre els GTFS oficials (Rodalies de Catalunya/Renfe, FGC, TMB metro i bus, TRAM, busos interurbans de la Generalitat), servit per la instancia publica de Transitous. Cami a peu a 4,5 km/h als dos extrems, maxim 30 min de cami abans de la primera parada i despres de l'ultima. Nomes horari programat, sense temps real.",
   "font": "https://api.transitous.org/api/v1/plan (MOTIS / Transitous)",
-  "hora_referencia": "arribada a les 09:00 de dimarts 2026-09-29 (hora local CEST, UTC+2); dia feiner sense festius",
-  "hora_punta": "sortides_hora_punta = nombre de sortides diferents de transport public entre les 07:00 i les 09:00 locals que porten a placa de Catalunya en un trajecte optim de Pareto (sortir mes tard / arribar mes aviat). Mesura la frequencia util, no el total de circulacions.",
+  "hora_referencia": "arrival at 09:00 on Tuesday 2026-09-29 (CEST local time, UTC+2); a working day with no public holidays",
+  "hora_punta": "sortides_hora_punta (peak-hour departures) = number of different public transport departures between 07:00 and 09:00 local time that reach Plaça de Catalunya on a Pareto-optimal journey (leaving later / arriving earlier). It measures useful frequency, not the total number of services.",
   "desglos": "Cada desti porta el trajecte partit en les parts que es viuen diferent: a_peu_acces (portal -> primera parada), a_peu_transbord, a_peu_final (ultima parada -> desti), a_peu (la suma dels tres), en_vehicle i espera (temps mort als transbords). min = la suma de tot. `linies` son els trams de transport public en ordre, amb codi de linia i les parades on puges i baixes. ATENCIO: a_peu es el que camines a la ruta MES RAPIDA, no el minim possible: podria haver-hi una alternativa mes lenta i amb menys cami que el router descarta.",
   "destins": {
    "roche-sant-cugat": {

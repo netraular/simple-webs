@@ -207,14 +207,14 @@ def main() -> None:
         "font": "Mossos d'Esquadra · Fets coneguts per ABP (Socrata qnyt-emjc), "
                 "creuat amb dtpq-6fvw i i2dd-kfpa",
         "factor_prorrateig": round(factor, 4),
-        "nota": ("Reparto entre distritos según los Mossos; nivel total según el "
-                 "Balance de Criminalidad del Ministerio del Interior, que es la "
-                 "misma vara con la que se miden los 91 municipios. Los recuentos "
-                 "son absolutos: la tasa la calcula build-transport.mjs. Es dato "
-                 "de distrito, no de barrio: los barrios de un mismo distrito "
-                 "comparten número. «ABP Virtual» (ciberdelincuencia, sin "
-                 "territorio) y «ABP Barcelona» (unidad aparte de los distritos) "
-                 "quedan fuera."),
+        "nota": ("Split between districts according to the Mossos; overall level "
+                 "according to the Ministerio del Interior's Balance de "
+                 "Criminalidad, the same yardstick used for the 91 municipalities. "
+                 "The counts are absolute: the rate is calculated by "
+                 "build-transport.mjs. It is a district figure, not a neighbourhood "
+                 "one: neighbourhoods in the same district share a number. “ABP "
+                 "Virtual” (cybercrime, with no territory) and “ABP Barcelona” (a "
+                 "unit separate from the districts) are left out."),
         "sense_dada": ("No hay equivalente de «robos con fuerza en domicilios»: los "
                        "Mossos publican «Robatori amb força» y «…interior vehicle», "
                        "y ninguna de las dos es eso."),

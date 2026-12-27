@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Álgebra lineal · respuestas</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Linear Algebra · Answers</title>
 <style>
 body{font-family:system-ui,sans-serif;background:#0f172a;color:#e2e8f0;margin:0;min-height:100vh;display:flex;flex-wrap:wrap;gap:2rem;justify-content:center;align-items:flex-start;padding:2rem;box-sizing:border-box}
 .c{width:420px;max-width:100%;box-sizing:border-box;padding:1.5rem 2rem;background:#1e293b;border-radius:16px}
@@ -37,25 +37,25 @@ li.ok .m,.r .m{border-color:#4ade80}
 .work summary{cursor:pointer;color:#cbd5e1;font-size:.86rem;font-weight:600}
 @media(max-width:540px){.sheet{padding:1rem}.sheet .m:not(.fields){gap:.15rem .45rem;padding:.2rem .4rem}}
 </style></head><body>
-<h1>Álgebra lineal · respuestas</h1>
+<h1>Linear Algebra · Answers</h1>
 
 <div class="c">
-<h2>1 · Matriz en base canónica</h2>
+<h2>1 · Matrix in the standard basis</h2>
 <p class="e">f(x,y,z) = (−6z, 2x−5y−2z, −5x−4y−2z)</p>
 <ul>
-<li class="ok"><b>a</b> (ninguna de las otras)</li>
+<li class="ok"><b>a</b> (none of the others)</li>
 <li><b>b</b> <span class="m"><span>0</span><span>0</span><span>-6</span><span>2</span><span>-5</span><span>-2</span><span>-5</span><span>1</span><span>-2</span></span></li>
 <li><b>c</b> <span class="m"><span>0</span><span>0</span><span>0</span><span>2</span><span>-5</span><span>-2</span><span>-5</span><span>-4</span><span>-2</span></span></li>
 <li><b>d</b> <span class="m"><span>0</span><span>2</span><span>-5</span><span>0</span><span>-5</span><span>-4</span><span>-6</span><span>-2</span><span>-2</span></span></li>
 <li><b>e</b> <span class="m"><span>-4</span><span>2</span><span>-5</span><span>0</span><span>-5</span><span>-4</span><span>-6</span><span>-2</span><span>-2</span></span></li>
 </ul>
-<p class="n">La correcta sería <span class="m"><span>0</span><span>0</span><span>-6</span><span>2</span><span>-5</span><span>-2</span><span>-5</span><span>-4</span><span>-2</span></span></p>
+<p class="n">The correct one would be <span class="m"><span>0</span><span>0</span><span>-6</span><span>2</span><span>-5</span><span>-2</span><span>-5</span><span>-4</span><span>-2</span></span></p>
 </div>
 <div class="c">
-<h2>2 · Una base del núcleo</h2>
+<h2>2 · A basis of the kernel</h2>
 <p class="e">M = <span class="m"><span>-4</span><span>0</span><span>0</span><span>-2</span><span>-4</span><span>-2</span><span>4</span><span>0</span><span>0</span></span></p>
 <ul>
-<li><b>a</b> (ninguna de las otras)</li>
+<li><b>a</b> (none of the others)</li>
 <li class="ok"><b>b</b> {(0, 2, −4)}</li>
 <li><b>c</b> {(−2, 0, 2)}</li>
 <li><b>d</b> {(0, 2, −4), (−2, 0, 2)}</li>
@@ -64,92 +64,92 @@ li.ok .m,.r .m{border-color:#4ade80}
 <p class="n">x = 0, z = −2y · dim Ker = 1</p>
 </div>
 <div class="c">
-<h2>3 · Una base de la imagen</h2>
+<h2>3 · A basis of the image</h2>
 <p class="e">M = <span class="m"><span>-8</span><span>-8</span><span>0</span><span>-6</span><span>-6</span><span>0</span><span>-4</span><span>-4</span><span>0</span></span></p>
 <ul>
 <li><b>a</b> {(−8, −6, −4), (0, 0, 1)}</li>
 <li><b>b</b> {(−8, −6, −4), (0, 0, 1), (−1, 1, 0)}</li>
 <li class="ok"><b>c</b> {(−8, −6, −4)}</li>
 <li><b>d</b> {(0, 0, 1), (−1, 1, 0)}</li>
-<li><b>e</b> (ninguna de las otras)</li>
+<li><b>e</b> (none of the others)</li>
 </ul>
 <p class="n">col1 = col2, col3 = 0 · dim Im = 1</p>
 </div>
 
 
 <div class="c sheet">
-<h2>4 · Matriz en otra base</h2>
-<p class="e">Sea M la matriz de una aplicación lineal expresada en la base canónica:</p>
+<h2>4 · Matrix in another basis</h2>
+<p class="e">Let M be the matrix of a linear map in the standard basis:</p>
 <p class="e">M = <span class="m"><span>-3</span><span>-3</span><span>3</span><span>-1</span><span>2</span><span>0</span><span>-3</span><span>0</span><span>-3</span></span></p>
-<p class="e">Calcula la matriz de la aplicación lineal en la siguiente base:</p>
+<p class="e">Find the matrix of the linear map in the following basis:</p>
 <p class="e">B = {(−2,3,−1), (1,3,1), (−1,−1,2)}</p>
-<ul class="options" aria-label="Opciones del ejercicio 4">
-<li><b>a</b><span>(ninguna de las otras)</span></li>
-<li><b>b</b><span class="option-value"><span class="term"><span class="fraction" role="math" aria-label="uno dividido entre menos veinticinco"><span>1</span><span>−25</span></span> ·</span><span class="m"><span>−48</span><span>−90</span><span>37</span><span>−55</span><span>50</span><span>−40</span><span>−109</span><span>5</span><span>98</span></span></span></li>
-<li class="ok"><b>c</b><span class="option-value"><span class="term"><span class="fraction" role="math" aria-label="uno dividido entre menos veinticinco"><span>1</span><span>−25</span></span> ·</span><span class="m"><span>−48</span><span>−90</span><span>81</span><span>−55</span><span>50</span><span>−40</span><span>−109</span><span>5</span><span>98</span></span></span><span class="correct">Respuesta correcta</span></li>
-<li><b>d</b><span class="option-value"><span class="term"><span class="fraction" role="math" aria-label="uno dividido entre menos veinticinco"><span>1</span><span>−25</span></span> ·</span><span class="m"><span>−48</span><span>−90</span><span>81</span><span>−55</span><span>50</span><span>−40</span><span>−109</span><span>−2</span><span>98</span></span></span></li>
-<li><b>e</b><span class="option-value"><span class="term"><span class="fraction" role="math" aria-label="uno dividido entre menos veinticinco"><span>1</span><span>−25</span></span> ·</span><span class="m"><span>−48</span><span>−48</span><span>81</span><span>−55</span><span>50</span><span>−40</span><span>−109</span><span>5</span><span>98</span></span></span></li>
+<ul class="options" aria-label="Options for exercise 4">
+<li><b>a</b><span>(none of the others)</span></li>
+<li><b>b</b><span class="option-value"><span class="term"><span class="fraction" role="math" aria-label="one divided by minus twenty-five"><span>1</span><span>−25</span></span> ·</span><span class="m"><span>−48</span><span>−90</span><span>37</span><span>−55</span><span>50</span><span>−40</span><span>−109</span><span>5</span><span>98</span></span></span></li>
+<li class="ok"><b>c</b><span class="option-value"><span class="term"><span class="fraction" role="math" aria-label="one divided by minus twenty-five"><span>1</span><span>−25</span></span> ·</span><span class="m"><span>−48</span><span>−90</span><span>81</span><span>−55</span><span>50</span><span>−40</span><span>−109</span><span>5</span><span>98</span></span></span><span class="correct">Correct answer</span></li>
+<li><b>d</b><span class="option-value"><span class="term"><span class="fraction" role="math" aria-label="one divided by minus twenty-five"><span>1</span><span>−25</span></span> ·</span><span class="m"><span>−48</span><span>−90</span><span>81</span><span>−55</span><span>50</span><span>−40</span><span>−109</span><span>−2</span><span>98</span></span></span></li>
+<li><b>e</b><span class="option-value"><span class="term"><span class="fraction" role="math" aria-label="one divided by minus twenty-five"><span>1</span><span>−25</span></span> ·</span><span class="m"><span>−48</span><span>−48</span><span>81</span><span>−55</span><span>50</span><span>−40</span><span>−109</span><span>5</span><span>98</span></span></span></li>
 </ul>
 <details class="work">
-<summary>Desarrollo</summary>
-<p class="n">La matriz P tiene como columnas los vectores de B en el orden dado:</p>
+<summary>Working</summary>
+<p class="n">The columns of P are the vectors of B in the given order:</p>
 <p class="equation">P = <span class="m"><span>−2</span><span>1</span><span>−1</span><span>3</span><span>3</span><span>−1</span><span>−1</span><span>1</span><span>2</span></span></p>
-<p class="n">Como P convierte coordenadas de B a la base canónica, la matriz buscada es P⁻¹MP. Al multiplicar se obtiene la opción c.</p>
+<p class="n">Since P converts coordinates from B to the standard basis, the matrix we want is P⁻¹MP. Multiplying gives option c.</p>
 </details>
 </div>
 
 <div class="c w sheet">
-<h2>5 · Endomorfismo f: ℝ³ → ℝ³</h2>
-<p class="e">El endomorfismo f está definido en la base canónica por:</p>
+<h2>5 · Endomorphism f: ℝ³ → ℝ³</h2>
+<p class="e">The endomorphism f is defined in the standard basis by:</p>
 <p class="equation"><span>f(x,y,z) =</span><span class="term">(−75x+29y−23z,</span><span class="term">183x−73y+57z,</span><span class="term">475x−187y+147z)</span></p>
 
-<p class="st">1. Calcula la matriz asociada a f usando la base canónica C₃ tanto en el dominio como en el codominio.</p>
+<p class="st">1. Find the matrix of f using the standard basis C₃ for both the domain and the codomain.</p>
 <p class="equation"><span>M(f | C₃, C₃) =</span><span class="m fields"><span class="slot">−75</span><span class="slot">29</span><span class="slot">−23</span><span class="slot">183</span><span class="slot">−73</span><span class="slot">57</span><span class="slot">475</span><span class="slot">−187</span><span class="slot">147</span></span></p>
 
-<p class="st">2. El vector (−1/7, 3/7, 1) es un vector propio de f. Calcula su valor propio asociado.</p>
-<p class="equation"><span>Valor propio asociado =</span><span class="slot">−1</span></p>
+<p class="st">2. The vector (−1/7, 3/7, 1) is an eigenvector of f. Find its eigenvalue.</p>
+<p class="equation"><span>Eigenvalue =</span><span class="slot">−1</span></p>
 
-<p class="st">3. Calcula el polinomio característico mónico p(λ) = det(λI − M) y escribe sus cuatro coeficientes, de mayor a menor grado.</p>
+<p class="st">3. Find the monic characteristic polynomial p(λ) = det(λI − M) and write its four coefficients, from highest to lowest degree.</p>
 <p class="equation"><span>p(λ) =</span><span class="term"><span class="slot">1</span> λ³</span><span class="term">+ <span class="slot">1</span> λ²</span><span class="term">+ <span class="slot">−4</span> λ</span><span class="term">+ <span class="slot">−4</span></span></p>
 
-<p class="st">4. Calcula los valores propios y escríbelos en una lista de menor a mayor. Repite cada uno tantas veces como indique su multiplicidad algebraica.</p>
+<p class="st">4. Find the eigenvalues and list them from smallest to largest, repeating each one according to its algebraic multiplicity.</p>
 <p class="equation"><span class="term">{<span class="slot">−2</span>, <span class="slot">−1</span>, <span class="slot">2</span>}</span></p>
-<p class="n">Si algún resultado es una fracción, escríbelo en forma fraccionaria, no decimal (por ejemplo, 15/7 o −1/21).</p>
+<p class="n">If a result is a fraction, write it as a fraction, not a decimal (for example, 15/7 or −1/21).</p>
 <details class="work">
-<summary>Desarrollo</summary>
-<p class="n">1. Las filas de M contienen los coeficientes de x, y, z de cada componente de f.</p>
-<p class="n">2. Al aplicar f al vector propio se obtiene (1/7, −3/7, −1), que es el opuesto del vector original.</p>
-<p class="n">3. La traza de M es −1, la suma de sus menores principales de orden 2 es 168 − 100 − 72 = −4 y su determinante es 4. Por tanto, p(λ) = λ³ + λ² − 4λ − 4.</p>
-<p class="n">4. Al factorizar, p(λ) = (λ + 1)(λ + 2)(λ − 2). Las tres raíces son simples.</p>
+<summary>Working</summary>
+<p class="n">1. The rows of M hold the x, y, z coefficients of each component of f.</p>
+<p class="n">2. Applying f to the eigenvector gives (1/7, −3/7, −1), the opposite of the original vector.</p>
+<p class="n">3. The trace of M is −1, the sum of its order-2 principal minors is 168 − 100 − 72 = −4 and its determinant is 4. Therefore p(λ) = λ³ + λ² − 4λ − 4.</p>
+<p class="n">4. Factorising, p(λ) = (λ + 1)(λ + 2)(λ − 2). All three roots are simple.</p>
 </details>
 </div>
 
 <div class="c w sheet">
-<h2>6 · Diagonalización</h2>
-<p class="e">Sea f: ℝ³ → ℝ³ el endomorfismo cuya matriz asociada es:</p>
+<h2>6 · Diagonalisation</h2>
+<p class="e">Let f: ℝ³ → ℝ³ be the endomorphism whose matrix is:</p>
 <p class="e">A = <span class="m"><span>-3</span><span>0</span><span>-20</span><span>-30</span><span>3</span><span>-116</span><span>0</span><span>0</span><span>2</span></span></p>
 
-<p class="st">1. Sabiendo que 2 es un valor propio de A, calcula el vector propio asociado cuya coordenada x es −4.</p>
-<p class="equation"><span>Vector propio =</span><span class="term">(−4, <span class="slot">−4</span>, <span class="slot">1</span>)</span></p>
+<p class="st">1. Given that 2 is an eigenvalue of A, find the corresponding eigenvector whose x coordinate is −4.</p>
+<p class="equation"><span>Eigenvector =</span><span class="term">(−4, <span class="slot">−4</span>, <span class="slot">1</span>)</span></p>
 
-<p class="st">2. Los vectores (1, 5, 0) y (0, 1, 0) son vectores propios de A con valores propios −3 y 3, respectivamente. Escribe A como P·D·P⁻¹ con D = diag(3, −3, 2).</p>
+<p class="st">2. The vectors (1, 5, 0) and (0, 1, 0) are eigenvectors of A with eigenvalues −3 and 3, respectively. Write A as P·D·P⁻¹ with D = diag(3, −3, 2).</p>
 <p class="equation"><span>A =</span>
 <span class="m fields"><span class="slot">0</span><span class="slot">1</span><span>−4</span><span class="slot">1</span><span class="slot">5</span><span class="slot">−4</span><span class="slot">0</span><span class="slot">0</span><span class="slot">1</span></span>
 <span class="term">· <span class="m"><span>3</span><span>0</span><span>0</span><span>0</span><span>−3</span><span>0</span><span>0</span><span>0</span><span>2</span></span></span>
 <span class="term">· <span class="m fields"><span class="slot">−5</span><span class="slot">1</span><span class="slot">−16</span><span class="slot">1</span><span class="slot">0</span><span class="slot">4</span><span class="slot">0</span><span class="slot">0</span><span class="slot">1</span></span></span></p>
 
-<p class="st">3. Calcula A⁴ mostrando el paso intermedio P·D⁴·P⁻¹.</p>
+<p class="st">3. Find A⁴, showing the intermediate step P·D⁴·P⁻¹.</p>
 <p class="equation"><span>A⁴ =</span>
 <span class="m fields"><span class="slot">0</span><span class="slot">1</span><span class="slot">−4</span><span class="slot">1</span><span class="slot">5</span><span class="slot">−4</span><span class="slot">0</span><span class="slot">0</span><span class="slot">1</span></span>
 <span class="term">· <span class="m fields"><span class="slot">81</span><span>0</span><span>0</span><span>0</span><span class="slot">81</span><span>0</span><span>0</span><span>0</span><span class="slot">16</span></span></span>
 <span class="term">· <span class="m fields"><span class="slot">−5</span><span class="slot">1</span><span class="slot">−16</span><span class="slot">1</span><span class="slot">0</span><span class="slot">4</span><span class="slot">0</span><span class="slot">0</span><span class="slot">1</span></span></span></p>
 <p class="equation"><span>=</span><span class="m fields"><span class="slot">81</span><span class="slot">0</span><span class="slot">260</span><span class="slot">0</span><span class="slot">81</span><span class="slot">260</span><span class="slot">0</span><span class="slot">0</span><span class="slot">16</span></span></p>
-<p class="n">Si algún resultado es una fracción, escríbelo en forma fraccionaria, no decimal (por ejemplo, 15/7 o −1/21).</p>
+<p class="n">If a result is a fraction, write it as a fraction, not a decimal (for example, 15/7 or −1/21).</p>
 <details class="work">
-<summary>Desarrollo</summary>
-<p class="n">1. De (A − 2I)v = 0, con x = −4, salen 20 − 20z = 0 y 120 + y − 116z = 0. Así, z = 1 e y = −4.</p>
-<p class="n">2. Los vectores propios se colocan como columnas de P siguiendo el orden de los valores propios en D: 3, −3, 2.</p>
-<p class="n">3. Al elevar P·D·P⁻¹ a la cuarta potencia se cancelan los factores P⁻¹P. Para calcular D⁴ basta elevar a la cuarta potencia cada entrada de su diagonal.</p>
+<summary>Working</summary>
+<p class="n">1. From (A − 2I)v = 0 with x = −4 we get 20 − 20z = 0 and 120 + y − 116z = 0, so z = 1 and y = −4.</p>
+<p class="n">2. The eigenvectors are the columns of P, in the same order as the eigenvalues in D: 3, −3, 2.</p>
+<p class="n">3. Raising P·D·P⁻¹ to the fourth power cancels the P⁻¹P factors. For D⁴, just raise each diagonal entry to the fourth power.</p>
 </details>
 </div>
 

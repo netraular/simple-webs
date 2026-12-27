@@ -27,7 +27,7 @@
   type, not the visual contents; future removal or hotlink blocking remains possible.
 - Cards, the alternative table view, the leading offer and the three-GPU comparison
   share the same remote URLs. Fixed photo areas retain their dimensions on failure;
-  absent or failed images display `Sin imagen`. Failed URLs are remembered for the
+  absent or failed images display `No image`. Failed URLs are remembered for the
   page session so changing filters does not repeatedly request broken images.
 - This refresh reads catalogue sale prices only; individual product-page stock
   and delivery availability were not checked. Observations from the previous

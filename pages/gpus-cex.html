@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Tarjetas gráficas de segunda mano en CeX España, ordenadas por rendimiento PassMark por euro, con precios y fuentes fechados.">
-<title>GPUs CeX · Rendimiento por euro</title>
+<meta name="description" content="Second-hand graphics cards at CeX Spain, ranked by PassMark performance per euro, with dated prices and sources.">
+<title>CeX GPUs · Performance per Euro</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
@@ -39,41 +39,41 @@ details{margin-top:28px;border-top:1px solid var(--line);padding-top:14px;font-s
 </head>
 <body>
 <main>
-<header><h1>GPUs <span>CeX</span></h1><span>Segunda mano · España</span></header>
-<p class="meta" id="snapshot">Cargando catálogo y puntuaciones…</p>
-<section class="filters" id="filters" aria-label="Filtros de tarjetas gráficas">
-<label class="field search">Modelo o ensamblador<input type="search" id="search" placeholder="RTX 3070, Radeon, MSI…"></label>
-<label class="field">Presupuesto mínimo (€)<input type="number" id="minBudget" min="0" step="any" placeholder="Sin mínimo"></label>
-<label class="field">Presupuesto máximo (€)<input type="number" id="budget" min="0" step="any" placeholder="Sin límite"></label>
-<label class="field">Memoria mínima<select id="vram"><option value="0">Cualquiera</option><option value="4">4 GB</option><option value="6">6 GB</option><option value="8">8 GB</option><option value="12">12 GB</option><option value="16">16 GB</option></select></label>
-<label class="field">G3D Mark mínimo<input type="number" id="minimum" min="0" step="1" placeholder="Sin mínimo"></label>
-<label class="field">Ordenar por<select id="sort"><option value="value">Rendimiento / €</option><option value="score">Más rendimiento</option><option value="price">Menor precio</option></select></label>
+<header><h1><span>CeX</span> GPUs</h1><span>Second-hand · Spain</span></header>
+<p class="meta" id="snapshot">Loading catalogue and scores…</p>
+<section class="filters" id="filters" aria-label="Graphics card filters">
+<label class="field search">Model or card maker<input type="search" id="search" placeholder="RTX 3070, Radeon, MSI…"></label>
+<label class="field">Minimum budget (€)<input type="number" id="minBudget" min="0" step="any" placeholder="No minimum"></label>
+<label class="field">Maximum budget (€)<input type="number" id="budget" min="0" step="any" placeholder="No limit"></label>
+<label class="field">Minimum memory<select id="vram"><option value="0">Any</option><option value="4">4 GB</option><option value="6">6 GB</option><option value="8">8 GB</option><option value="12">12 GB</option><option value="16">16 GB</option></select></label>
+<label class="field">Minimum G3D Mark<input type="number" id="minimum" min="0" step="1" placeholder="No minimum"></label>
+<label class="field">Sort by<select id="sort"><option value="value">Performance / €</option><option value="score">Highest performance</option><option value="price">Lowest price</option></select></label>
 </section>
-<div class="options"><label class="check"><input type="checkbox" id="group" checked>Solo la oferta más barata de cada GPU y memoria</label><label class="check"><input type="checkbox" id="frontier">Sin alternativas más baratas e igual de rápidas</label></div>
-<p class="note">G3D Mark es un benchmark sintético, no FPS en juegos. Una buena ratio no garantiza compatibilidad, soporte de drivers ni buen rendimiento en juegos actuales. Precios sin envío; stock y precio final por confirmar en CeX.</p>
+<div class="options"><label class="check"><input type="checkbox" id="group" checked>Only the cheapest offer for each GPU and memory size</label><label class="check"><input type="checkbox" id="frontier">No cheaper alternative that is just as fast</label></div>
+<p class="note">G3D Mark is a synthetic benchmark, not gaming FPS. A good ratio does not guarantee compatibility, driver support or good performance in current games. Prices exclude delivery; confirm stock and the final price with CeX.</p>
 <section aria-labelledby="rankingTitle">
-<div class="results-head"><h2 id="rankingTitle">Rendimiento por euro</h2><div class="results-tools"><span id="count" class="count" aria-live="polite"></span><div class="views" role="group" aria-label="Vista de resultados"><button type="button" id="gridView" aria-pressed="true" aria-controls="cards" title="Vista de tarjetas"><span class="icon grid-icon" aria-hidden="true"></span>Tarjetas</button><button type="button" id="tableView" aria-pressed="false" aria-controls="table" title="Vista de tabla"><span class="icon table-icon" aria-hidden="true"></span>Tabla</button></div></div></div>
+<div class="results-head"><h2 id="rankingTitle">Performance per euro</h2><div class="results-tools"><span id="count" class="count" aria-live="polite"></span><div class="views" role="group" aria-label="Results view"><button type="button" id="gridView" aria-pressed="true" aria-controls="cards" title="Card view"><span class="icon grid-icon" aria-hidden="true"></span>Cards</button><button type="button" id="tableView" aria-pressed="false" aria-controls="table" title="Table view"><span class="icon table-icon" aria-hidden="true"></span>Table</button></div></div></div>
 <div id="winner" class="winner" hidden></div>
-<p id="status" class="message" role="status">Cargando datos…</p>
+<p id="status" class="message" role="status">Loading data…</p>
 <div id="cards" class="cards" hidden></div>
-<div id="table" class="table-wrap" hidden><table><thead><tr><th scope="col">Comparar</th><th scope="col">Tarjeta gráfica</th><th scope="col">CeX</th><th scope="col">Memoria</th><th scope="col">G3D Mark</th><th scope="col">Puntos / €</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="table" class="table-wrap" hidden><table><thead><tr><th scope="col">Compare</th><th scope="col">Graphics card</th><th scope="col">CeX</th><th scope="col">Memory</th><th scope="col">G3D Mark</th><th scope="col">Points / €</th></tr></thead><tbody id="rows"></tbody></table></div>
 </section>
-<section id="comparison" class="comparison" hidden aria-labelledby="comparisonTitle"><div class="compare-title"><h2 id="comparisonTitle">Cara a cara <small id="selectedCount"></small></h2><button type="button" class="clear" id="clear">Quitar selección</button></div><div class="table-wrap"><table id="comparisonTable"></table></div><p class="note">Puntuación de la familia de GPU, no una medición de esta unidad usada. El overclock y la refrigeración del ensamblador pueden cambiar el resultado.</p></section>
-<details><summary>Fuentes, cálculo y límites</summary>
-<p><strong>Relación rendimiento/precio = G3D Mark ÷ precio de venta CeX en euros.</strong> Más puntos por euro es mejor dentro de este benchmark. No se utilizan precios de recompra, vales ni valoraciones de clientes. Las ofertas se conservan por separado; al agrupar se elige la más barata de la misma GPU y capacidad de memoria.</p>
-<p>PassMark agrega pruebas de usuarios con equipos diferentes. Sus puntuaciones cambian con las muestras y no equivalen a una comparativa controlada de juegos. No miden por separado ray tracing, escalado, generación de fotogramas, IA o edición de vídeo. La puntuación puede agrupar capacidades de memoria o revisiones; la tabla lo indica. Las variantes ambiguas y las GPU externas no reciben una puntuación de sobremesa por aproximación.</p>
-<p>Una alternativa domina a otra si cuesta igual o menos y obtiene igual o más puntuación, con al menos una mejora estricta. Esa comparación solo considera precio y G3D Mark, no memoria, consumo ni otras prestaciones. Una tarjeta antigua de 2 GB puede ganar por euro y ser inadecuada para un juego moderno. Comprueba requisitos del juego, fuente de alimentación, conectores, dimensiones, drivers y estado de la unidad.</p>
-<p id="coverage"></p><p>La fecha corresponde a la captura, no a una consulta en tiempo real. El catálogo puede cambiar durante la descarga. La presencia en el listado no garantiza envío a domicilio ni stock en tu tienda. El envío no se suma porque depende del pedido.</p><p>Fotos de catálogo servidas directamente por CeX: son ilustrativas del modelo, no fotografías de la unidad usada. Si CeX retira una imagen o impide su carga, se muestra «Sin imagen». Los archivos de imagen no se guardan en este sitio.</p>
-<p class="links"><a href="https://es.webuy.com/search/?categoryIds=887&amp;categoryName=tarjetas-graficas-pci-e" target="_blank" rel="noopener noreferrer">Catálogo CeX</a><a href="https://www.videocardbenchmark.net/GPU_mega_page.html" target="_blank" rel="noopener noreferrer">PassMark: puntuaciones</a><a href="https://www.videocardbenchmark.net/gpu_test_info.html" target="_blank" rel="noopener noreferrer">PassMark: metodología</a></p>
+<section id="comparison" class="comparison" hidden aria-labelledby="comparisonTitle"><div class="compare-title"><h2 id="comparisonTitle">Head to head <small id="selectedCount"></small></h2><button type="button" class="clear" id="clear">Clear selection</button></div><div class="table-wrap"><table id="comparisonTable"></table></div><p class="note">Score for the GPU family, not a measurement of this used unit. The card maker's overclock and cooling can change the result.</p></section>
+<details><summary>Sources, calculation and limits</summary>
+<p><strong>Price/performance ratio = G3D Mark ÷ CeX sale price in euros.</strong> More points per euro is better within this benchmark. Buy-in prices, vouchers and customer ratings are not used. Offers are kept separate; grouping picks the cheapest one with the same GPU and memory capacity.</p>
+<p>PassMark aggregates tests from users with different systems. Its scores change as samples come in and are not equivalent to a controlled comparison of games. They do not separately measure ray tracing, upscaling, frame generation, AI or video editing. A score may group memory capacities or revisions; the table says so. Ambiguous variants and external GPUs are not given an approximate desktop score.</p>
+<p>One alternative dominates another if it costs the same or less and scores the same or more, with at least one strict improvement. That comparison considers only price and G3D Mark, not memory, power consumption or other features. An old 2 GB card can win per euro and be unsuitable for a modern game. Check the game's requirements, power supply, connectors, dimensions, drivers and the condition of the unit.</p>
+<p id="coverage"></p><p>The date is that of the capture, not of a real-time query. The catalogue may change during the download. Being listed does not guarantee home delivery or stock in your shop. Delivery is not added because it depends on the order.</p><p>Catalogue photos served directly by CeX: they illustrate the model and are not photographs of the used unit. If CeX removes an image or blocks it from loading, “No image” is shown. Image files are not stored on this site.</p>
+<p class="links"><a href="https://es.webuy.com/search/?categoryIds=887&amp;categoryName=tarjetas-graficas-pci-e" target="_blank" rel="noopener noreferrer">CeX catalogue</a><a href="https://www.videocardbenchmark.net/GPU_mega_page.html" target="_blank" rel="noopener noreferrer">PassMark: scores</a><a href="https://www.videocardbenchmark.net/gpu_test_info.html" target="_blank" rel="noopener noreferrer">PassMark: methodology</a></p>
 </details>
-<footer>Comparativa independiente. Sin afiliación con CeX ni PassMark.</footer>
-<noscript>Activa JavaScript para consultar la comparativa.</noscript>
+<footer>Independent comparison. Not affiliated with CeX or PassMark.</footer>
+<noscript>Enable JavaScript to view the comparison.</noscript>
 </main>
 <script>
 "use strict";
 function rankOffers(offers, settings = {}) {
   const {query = '', minBudget = 0, budget = Infinity, vram = 0, minimum = 0, group = true, frontier = false, sort = 'value'} = settings;
-  if (![minBudget, budget, vram, minimum].every(value => typeof value === 'number' && value >= 0 && !Number.isNaN(value)) || minBudget > budget) throw new RangeError('Filtros numéricos no válidos');
+  if (![minBudget, budget, vram, minimum].every(value => typeof value === 'number' && value >= 0 && !Number.isNaN(value)) || minBudget > budget) throw new RangeError('Invalid numeric filters');
   const terms = query.toLowerCase().trim().split(/\s+/);
   let rows = offers.filter(offer => offer.price >= minBudget && offer.price <= budget && (offer.vram ?? 0) >= vram && (!minimum || (offer.score ?? 0) >= minimum) && terms.every(term => offer.name.toLowerCase().includes(term))).map(offer => ({...offer, value: offer.score ? offer.score / offer.price : null}));
   if (group) {
@@ -93,8 +93,8 @@ function rankOffers(offers, settings = {}) {
   });
 }
 const ui = Object.fromEntries(['snapshot','filters','search','minBudget','budget','vram','minimum','sort','group','frontier','rankingTitle','count','winner','status','cards','gridView','tableView','table','rows','comparison','comparisonTable','selectedCount','clear','coverage'].map(id => [id, document.getElementById(id)]));
-const euros = new Intl.NumberFormat('es-ES', {style:'currency', currency:'EUR', maximumFractionDigits:2});
-const number = new Intl.NumberFormat('es-ES', {maximumFractionDigits:1});
+const euros = new Intl.NumberFormat('en-GB', {style:'currency', currency:'EUR', maximumFractionDigits:2});
+const number = new Intl.NumberFormat('en-GB', {maximumFractionDigits:1});
 const escapeHTML = value => String(value).replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
 const productURL = offer => `https://es.webuy.com/product-detail?id=${encodeURIComponent(offer.id)}`;
 let offers = [];
@@ -103,24 +103,24 @@ const failedImages = new Set();
 let resultView = 'cards';
 function productImage(offer) {
   const available = offer.image && !failedImages.has(offer.image);
-  return `<div class="photo">${available ? `<img class="gpu-image" src="${escapeHTML(offer.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="240" height="180">` : ''}<span class="photo-placeholder" ${available ? 'hidden' : ''}>Sin imagen</span></div>`;
+  return `<div class="photo">${available ? `<img class="gpu-image" src="${escapeHTML(offer.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="240" height="180">` : ''}<span class="photo-placeholder" ${available ? 'hidden' : ''}>No image</span></div>`;
 }
 function selectionControl(offer) {
-  return `<input type="checkbox" data-id="${escapeHTML(offer.id)}" aria-label="Comparar ${escapeHTML(offer.name)}" ${selected.has(offer.id) ? 'checked' : ''} ${selected.size >= 3 && !selected.has(offer.id) ? 'disabled' : ''}>`;
+  return `<input type="checkbox" data-id="${escapeHTML(offer.id)}" aria-label="Compare ${escapeHTML(offer.name)}" ${selected.has(offer.id) ? 'checked' : ''} ${selected.size >= 3 && !selected.has(offer.id) ? 'disabled' : ''}>`;
 }
 function renderComparison() {
   const items = offers.filter(offer => selected.has(offer.id));
   ui.comparison.hidden = items.length === 0;
   ui.selectedCount.textContent = `${items.length} / 3`;
   const fields = [
-    ['Modelo', offer => productImage(offer)],
+    ['Model', offer => productImage(offer)],
     ['GPU', offer => escapeHTML(offer.name)],
-    ['Precio CeX', offer => euros.format(offer.price)],
-    ['G3D Mark', offer => offer.score === null ? 'Sin referencia' : number.format(offer.score)],
-    ['Puntos / €', offer => offer.score === null ? '—' : number.format(offer.score / offer.price)],
-    ['Memoria', offer => offer.vram === null ? 'No indicada' : `${number.format(offer.vram)} GB`],
-    ['Referencia', offer => escapeHTML(offer.benchmarkName || offer.matchNote)],
-    ['Oferta', offer => `<a href="${productURL(offer)}" target="_blank" rel="noopener noreferrer">Ver en CeX</a>`]
+    ['CeX price', offer => euros.format(offer.price)],
+    ['G3D Mark', offer => offer.score === null ? 'No reference' : number.format(offer.score)],
+    ['Points / €', offer => offer.score === null ? '—' : number.format(offer.score / offer.price)],
+    ['Memory', offer => offer.vram === null ? 'Not stated' : `${number.format(offer.vram)} GB`],
+    ['Reference', offer => escapeHTML(offer.benchmarkName || offer.matchNote)],
+    ['Offer', offer => `<a href="${productURL(offer)}" target="_blank" rel="noopener noreferrer">View at CeX</a>`]
   ];
   ui.comparisonTable.innerHTML = `<tbody>${fields.map(([label, format]) => `<tr><th scope="row">${label}</th>${items.map(offer => `<td>${format(offer)}</td>`).join('')}</tr>`).join('')}</tbody>`;
 }
@@ -131,23 +131,23 @@ function render() {
   const minimum = ui.minimum.value === '' ? 0 : ui.minimum.valueAsNumber;
   const invalidNumbers = [minBudget, budget, minimum].some(value => value < 0 || Number.isNaN(value));
   if (invalidNumbers || minBudget > budget) {
-    ui.status.textContent = invalidNumbers ? 'Introduce un presupuesto y una puntuación válidos, iguales o mayores que cero.' : 'El presupuesto mínimo no puede superar el máximo.';
+    ui.status.textContent = invalidNumbers ? 'Enter a valid budget and score, equal to or greater than zero.' : 'The minimum budget cannot exceed the maximum.';
     ui.status.hidden = false; ui.table.hidden = true; ui.cards.hidden = true; ui.winner.hidden = true; ui.count.textContent = ''; return;
   }
   const rows = rankOffers(offers, {query:ui.search.value, minBudget, budget, vram:Number(ui.vram.value), minimum, group:ui.group.checked, frontier:ui.frontier.checked, sort:ui.sort.value});
-  ui.count.textContent = `${rows.length} ofertas · ${rows.filter(row => row.score !== null).length} con benchmark`;
-  ui.rankingTitle.textContent = {value:'Rendimiento por euro', score:'Mayor rendimiento', price:'Menor precio'}[ui.sort.value];
+  ui.count.textContent = `${rows.length} ${rows.length === 1 ? 'offer' : 'offers'} · ${rows.filter(row => row.score !== null).length} with benchmark`;
+  ui.rankingTitle.textContent = {value:'Performance per euro', score:'Highest performance', price:'Lowest price'}[ui.sort.value];
   const best = [...rows].filter(row => row.value !== null).sort((first, second) => second.value - first.value || first.price - second.price)[0];
   ui.winner.hidden = !best;
-  if (best) ui.winner.innerHTML = `<div class="winner-product">${productImage(best)}<div><small>MEJOR RATIO CON ESTOS FILTROS</small><a href="${productURL(best)}" target="_blank" rel="noopener noreferrer"><strong>${escapeHTML(best.name)}</strong></a><small>${euros.format(best.price)} · ${number.format(best.score)} puntos G3D Mark</small></div></div><div class="ratio"><strong>${number.format(best.value)}</strong><small>puntos por euro</small></div>`;
+  if (best) ui.winner.innerHTML = `<div class="winner-product">${productImage(best)}<div><small>BEST RATIO WITH THESE FILTERS</small><a href="${productURL(best)}" target="_blank" rel="noopener noreferrer"><strong>${escapeHTML(best.name)}</strong></a><small>${euros.format(best.price)} · ${number.format(best.score)} G3D Mark points</small></div></div><div class="ratio"><strong>${number.format(best.value)}</strong><small>points per euro</small></div>`;
   const maximum = Math.max(1, ...rows.map(row => row.value ?? 0));
   const maximumScore = Math.max(1, ...rows.map(row => row.score ?? 0));
-  ui.cards.innerHTML = rows.map((row, index) => `<article class="gpu-card"><div class="card-top"><span class="rank">#${index + 1}</span><label class="check">${selectionControl(row)}Comparar</label></div><a class="card-image" href="${productURL(row)}" target="_blank" rel="noopener noreferrer" aria-label="Ver ${escapeHTML(row.name)} en CeX">${productImage(row)}</a><div class="card-main"><h3><a href="${productURL(row)}" target="_blank" rel="noopener noreferrer">${escapeHTML(row.name)}</a></h3><div class="card-spec"><small>${row.vram === null ? 'Memoria no indicada' : `${number.format(row.vram)} GB de memoria`}</small><span class="card-price">${euros.format(row.price)}</span></div><div class="card-metrics"><div class="card-metric"><small>G3D MARK</small><strong>${row.score === null ? '—' : number.format(row.score)}</strong><div class="bar performance-bar" aria-hidden="true"><span style="width:${(row.score ?? 0) / maximumScore * 100}%"></span></div></div><div class="card-metric value"><small>PUNTOS / €</small><strong>${row.value === null ? '—' : number.format(row.value)}</strong><div class="bar" aria-hidden="true"><span style="width:${(row.value ?? 0) / maximum * 100}%"></span></div></div></div><span class="badge">${row.score === null ? 'Sin referencia de rendimiento' : !row.dominated ? 'No dominada por precio / puntos' : 'Hay una alternativa más barata o rápida'}</span><p class="card-note">${escapeHTML(row.matchNote)}</p></div></article>`).join('');
-  ui.rows.innerHTML = rows.map(row => `<tr><td>${selectionControl(row)}</td><td><div class="product">${productImage(row)}<div><a href="${productURL(row)}" target="_blank" rel="noopener noreferrer"><strong>${escapeHTML(row.name)}</strong></a><small>${escapeHTML(row.matchNote)}</small></div></div></td><td class="price">${euros.format(row.price)}</td><td>${row.vram === null ? '—' : `${number.format(row.vram)} GB`}</td><td>${row.score === null ? '<span class="warning">Sin referencia</span>' : `<a href="${escapeHTML(row.benchmarkUrl)}" target="_blank" rel="noopener noreferrer">${number.format(row.score)}</a>`}</td><td class="value">${row.value === null ? '—' : `${number.format(row.value)}<div class="bar" aria-hidden="true"><span style="width:${row.value / maximum * 100}%"></span></div>${!row.dominated ? '<span class="badge">No dominada por precio / puntos</span>' : ''}`}</td></tr>`).join('');
+  ui.cards.innerHTML = rows.map((row, index) => `<article class="gpu-card"><div class="card-top"><span class="rank">#${index + 1}</span><label class="check">${selectionControl(row)}Compare</label></div><a class="card-image" href="${productURL(row)}" target="_blank" rel="noopener noreferrer" aria-label="View ${escapeHTML(row.name)} at CeX">${productImage(row)}</a><div class="card-main"><h3><a href="${productURL(row)}" target="_blank" rel="noopener noreferrer">${escapeHTML(row.name)}</a></h3><div class="card-spec"><small>${row.vram === null ? 'Memory not stated' : `${number.format(row.vram)} GB of memory`}</small><span class="card-price">${euros.format(row.price)}</span></div><div class="card-metrics"><div class="card-metric"><small>G3D MARK</small><strong>${row.score === null ? '—' : number.format(row.score)}</strong><div class="bar performance-bar" aria-hidden="true"><span style="width:${(row.score ?? 0) / maximumScore * 100}%"></span></div></div><div class="card-metric value"><small>POINTS / €</small><strong>${row.value === null ? '—' : number.format(row.value)}</strong><div class="bar" aria-hidden="true"><span style="width:${(row.value ?? 0) / maximum * 100}%"></span></div></div></div><span class="badge">${row.score === null ? 'No performance reference' : !row.dominated ? 'Not dominated on price / points' : 'A cheaper or faster alternative exists'}</span><p class="card-note">${escapeHTML(row.matchNote)}</p></div></article>`).join('');
+  ui.rows.innerHTML = rows.map(row => `<tr><td>${selectionControl(row)}</td><td><div class="product">${productImage(row)}<div><a href="${productURL(row)}" target="_blank" rel="noopener noreferrer"><strong>${escapeHTML(row.name)}</strong></a><small>${escapeHTML(row.matchNote)}</small></div></div></td><td class="price">${euros.format(row.price)}</td><td>${row.vram === null ? '—' : `${number.format(row.vram)} GB`}</td><td>${row.score === null ? '<span class="warning">No reference</span>' : `<a href="${escapeHTML(row.benchmarkUrl)}" target="_blank" rel="noopener noreferrer">${number.format(row.score)}</a>`}</td><td class="value">${row.value === null ? '—' : `${number.format(row.value)}<div class="bar" aria-hidden="true"><span style="width:${row.value / maximum * 100}%"></span></div>${!row.dominated ? '<span class="badge">Not dominated on price / points</span>' : ''}`}</td></tr>`).join('');
   ui.table.hidden = rows.length === 0 || resultView !== 'table'; ui.cards.hidden = rows.length === 0 || resultView !== 'cards'; ui.status.hidden = rows.length > 0;
   ui.gridView.setAttribute('aria-pressed', String(resultView === 'cards'));
   ui.tableView.setAttribute('aria-pressed', String(resultView === 'table'));
-  ui.status.textContent = 'No hay ofertas con estos filtros.';
+  ui.status.textContent = 'No offers match these filters.';
   renderComparison();
 }
 async function load() {
@@ -155,16 +155,16 @@ async function load() {
     const response = await fetch('data/gpus-cex.json');
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
-    if (!Array.isArray(data.offers) || !data.offers.length || !data.offers.every(offer => typeof offer.id === 'string' && typeof offer.name === 'string' && Number.isFinite(offer.price) && offer.price > 0 && (offer.score === null || Number.isFinite(offer.score) && offer.score > 0) && (offer.vram === null || Number.isFinite(offer.vram) && offer.vram > 0) && typeof offer.matchNote === 'string' && (!offer.image || /^https:\/\/es\.static\.webuy\.com\//.test(offer.image)) && (offer.score === null || /^https:\/\/www\.videocardbenchmark\.net\//.test(offer.benchmarkUrl)))) throw new Error('Formato de datos no válido');
+    if (!Array.isArray(data.offers) || !data.offers.length || !data.offers.every(offer => typeof offer.id === 'string' && typeof offer.name === 'string' && Number.isFinite(offer.price) && offer.price > 0 && (offer.score === null || Number.isFinite(offer.score) && offer.score > 0) && (offer.vram === null || Number.isFinite(offer.vram) && offer.vram > 0) && typeof offer.matchNote === 'string' && (!offer.image || /^https:\/\/es\.static\.webuy\.com\//.test(offer.image)) && (offer.score === null || /^https:\/\/www\.videocardbenchmark\.net\//.test(offer.benchmarkUrl)))) throw new Error('Invalid data format');
     const date = new Date(data.capturedAt);
-    if (!Number.isFinite(date.getTime())) throw new Error('Fecha no válida');
+    if (!Number.isFinite(date.getTime())) throw new Error('Invalid date');
     offers = data.offers;
-    ui.snapshot.textContent = `Precios: ${date.toLocaleString('es-ES', {timeZone:'Europe/Madrid'})} (hora peninsular) · PassMark: ${data.benchmarkCheckedAt} · ${offers.length} ofertas · ${offers.filter(offer => offer.image).length} fotos de catálogo · EUR`;
-    ui.coverage.textContent = `${offers.filter(offer => offer.score !== null).length} de ${offers.length} ofertas tienen una referencia de rendimiento. Las restantes aparecen sin ratio y no compiten por la mejor relación precio/rendimiento. ${data.catalogueNote}`;
+    ui.snapshot.textContent = `Prices: ${date.toLocaleString('en-GB', {timeZone:'Europe/Madrid'})} (mainland Spain time) · PassMark: ${data.benchmarkCheckedAt} · ${offers.length} offers · ${offers.filter(offer => offer.image).length} catalogue photos · EUR`;
+    ui.coverage.textContent = `${offers.filter(offer => offer.score !== null).length} of ${offers.length} offers have a performance reference. The rest appear without a ratio and do not compete for the best price/performance ratio. ${data.catalogueNote}`;
     render();
   } catch (error) {
-    ui.snapshot.textContent = 'Catálogo no disponible'; ui.status.hidden = false; ui.status.classList.add('error');
-    ui.status.textContent = 'No se han podido cargar los datos. Recarga la página para volver a intentarlo.';
+    ui.snapshot.textContent = 'Catalogue unavailable'; ui.status.hidden = false; ui.status.classList.add('error');
+    ui.status.textContent = 'The data could not be loaded. Reload the page to try again.';
   }
 }
 ui.filters.addEventListener('input', render);

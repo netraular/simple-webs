@@ -587,7 +587,7 @@ if (GEO) {
 
   const TOL = GEO.meta?.tolerancia_m;
   ok(esNum(TOL) && TOL > 0, `meta.tolerancia_m = ${TOL} m`);
-  ok(typeof GEO.meta?.nota === "string" && /superficie|lindes/i.test(GEO.meta.nota),
+  ok(typeof GEO.meta?.nota === "string" && /measure areas|property boundaries/i.test(GEO.meta.nota),
      "meta.nota avisa de que estos polígonos no sirven para medir");
 
   // Un anillo que no cierra, o con menos de cuatro puntos, no es un polígono:

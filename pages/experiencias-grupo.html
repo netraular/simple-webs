@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Relatos de Reddit sobre tríos, swingers, intercambios y relaciones abiertas que salieron mal, resumidos y agrupados por problema.">
+<title>Cuando no sale bien · Tríos, swingers e intercambios</title>
+<style>
+:root{--ink:#2b2430;--mute:#6a6070;--accent:#7a2f55;--soft:#f5e6ed;--paper:#fff;--bg:#f8f5f7;--line:#dfd5dc}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:22px 20px 48px}
+h1,h2,p{margin:0}h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:14px 0 8px}
+a{color:var(--accent);text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.back,.muted{color:var(--mute);font-size:14px}.intro{max-width:68ch}
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:22px 0 12px}
+label{display:grid;gap:4px;font-size:13px;font-weight:600;color:var(--mute);flex:1 1 190px}
+select,button{font:inherit;color:var(--ink);min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--paper);width:100%}
+button{width:auto;cursor:pointer}button:hover{border-color:var(--accent)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:14px;margin:12px 0 0;padding:0;list-style:none}
+.card{position:relative;display:flex;flex-direction:column;gap:8px;padding:16px;background:var(--paper);border:1px solid var(--line);border-radius:8px}
+.card:hover{border-color:var(--accent)}.card h2{font-size:19px;line-height:1.25}
+.card h2 a{text-decoration:none}.card h2 a::after{content:"";position:absolute;inset:0}.card:hover h2 a{text-decoration:underline}
+.tags{display:flex;flex-wrap:wrap;gap:6px;font-size:12px;font-weight:600}.tags span{padding:2px 8px;border-radius:99px;background:var(--soft);color:var(--accent)}
+.meta{margin-top:auto;padding-top:6px;font-size:13px;color:var(--mute)}
+details{margin-top:28px;padding-top:14px;border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:600}details p{max-width:72ch;margin-top:8px;font-size:14px;color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../index.html">← Todas las webs</a>
+<h1>Cuando no sale bien</h1>
+<p class="intro">Relatos de Reddit sobre tríos, swingers, intercambios y relaciones abiertas que acabaron mal o dejaron dudas. Cada tarjeta abre la historia original, en inglés.</p>
+<p class="muted" style="margin-top:8px">Solo hay malas experiencias, elegidas a propósito: no indican con qué frecuencia sale mal.</p>
+<form class="filters" id="filters">
+  <label>Situación<select name="type"><option value="">Todas</option></select></label>
+  <label>Qué falló<select name="issue"><option value="">Todo</option></select></label>
+  <label>Subreddit<select name="sub"><option value="">Todos</option></select></label>
+  <label>Orden<select name="sort"><option value="">Variado</option><option value="comments">Más comentadas</option><option value="date">Más recientes</option></select></label>
+  <button type="reset">Limpiar</button>
+</form>
+<p class="muted" id="count" aria-live="polite"></p>
+<ul class="cards" id="cards"></ul>
+<p id="empty" hidden>No hay historias con esa combinación.</p>
+<details>
+  <summary>Cómo se han elegido</summary>
+  <p>Son relatos en primera persona, con al menos cinco comentarios, leídos antes de incluirlos. Dos están recopilados en r/openmarriageregret por alguien distinto de su autor. Los títulos y resúmenes son propios y no sustituyen al original.</p>
+  <p>Se han descartado los que parecían inventados o escritos como erotismo, los que implicaban a menores y los que el archivo marcaba como retirados. Aun así, nadie puede garantizar que un relato anónimo sea cierto. No se han revisado los comentarios en busca de acusaciones de falsedad.</p>
+  <p>Votos y comentarios proceden de una copia de archivo de PullPush y pueden diferir de los actuales. Algún enlace puede haber dejado de funcionar. Selección de diciembre de 2026.</p>
+</details>
+<noscript><p>Activa JavaScript para ver las historias.</p></noscript>
+</main>
+<script type="application/json" id="data">
+[
+{"id":"fcif7h","sub":"relationship_advice","score":88,"comments":50,"date":"2020-03","type":"Trío","issue":"Celos","title":"Él lo propuso y después se volvió distante","text":"Tras meses sugiriéndolo, hicieron un trío con otro hombre. Desde entonces él la rechaza, le habla mal y evita comentar lo ocurrido."},
+{"id":"1vllvsi","sub":"Swingers","score":9,"comments":63,"date":"2026-08","type":"Swingers e intercambio","issue":"No era lo esperado","title":"Años de intercambios para descubrir que no le gustan","text":"Le resultan forzados y suele quedarse sin atención. Su marido sigue entusiasmado, y ella intenta recuperar las ganas por él."},
+{"id":"1ns4weu","sub":"Marriage","score":223,"comments":110,"date":"2025-09","type":"Trío","issue":"Presión","title":"Insistió tanto que rompió algo sin llegar a hacerlo","text":"Durante un año animó a su mujer a estar con otro hombre sin ver que ella empezaba a odiar la idea. Nunca ocurrió, pero ahora están dándose un tiempo."},
+{"id":"1sf2920","sub":"offmychest","score":6,"comments":29,"date":"2026-04","type":"Trío","issue":"Amistades","title":"Empezó con una pareja amiga y acabó saliendo con él","text":"La invitaron a un trío y conectó más con el novio. La pareja rompió, ella empezó a salir con él y perdió a su amiga."},
+{"id":"1tb4nqj","sub":"relationship_advice","score":1894,"comments":816,"date":"2026-05","type":"Relación abierta","issue":"Acuerdos y límites","title":"Cada uno entendió una cosa distinta por «abrir la relación»","text":"Ella creyó que podían ver a otras personas por separado; él dice que solo hablaba de tríos. Ahora él lo considera una infidelidad y duda si seguir."},
+{"id":"1vi0xw3","sub":"nonmonogamy","score":3,"comments":17,"date":"2026-08","type":"Swingers e intercambio","issue":"Sentimientos","title":"Diez años sin problemas, hasta que él empezó a enamorarse","text":"Quedaban los cuatro con otra pareja y él se está enamorando de la otra mujer. Su esposa creía que ese no era el plan, y han acudido a terapia."},
+{"id":"1g8sd8n","sub":"openmarriageregret","score":91,"comments":34,"date":"2024-10","type":"Trío","issue":"Mentiras","title":"Él se marchó a mitad del trío que había organizado","text":"No soportó verla disfrutar con la amiga de ambos. Después ella supo que él llevaba un mes planeándolo por mensajes y diciendo que ella estaba al tanto."},
+{"id":"hudewl","sub":"relationship_advice","score":91,"comments":48,"date":"2020-07","type":"Trío","issue":"Alcohol y consentimiento","title":"Dos años después, él siente que se aprovecharon","text":"Bebieron mucho y acabaron en un trío con un amigo. Él apenas lo recuerda y ya no confía en ella, que lo veía consciente y participativo."},
+{"id":"1ricsnc","sub":"Swingers","score":65,"comments":176,"date":"2026-03","type":"Swingers e intercambio","issue":"Desigualdad","title":"Con otra mujer sí, con otro hombre no","text":"Tras año y medio de intercambios y tríos con mujeres, ella pide uno con otro hombre. Su marido se siente insuficiente, y ella se plantea negarle los demás."},
+{"id":"1vrqkbz","sub":"TrueOffMyChest","score":349,"comments":38,"date":"2026-08","type":"Trío","issue":"Autoestima","title":"Fue bien, pero reavivó su trastorno alimentario","text":"No se arrepiente del trío con su mejor amiga y el novio de esta. Aun así, comparar sus cuerpos le hizo volver a restringir la comida."},
+{"id":"1ngsleh","sub":"Marriage","score":4,"comments":16,"date":"2025-09","type":"Relación a tres","issue":"Sentimientos","title":"Del trío a que su marido no quisiera dejar a la otra","text":"Tras 17 años casados, formaron una relación a tres. Él empezó a dormir con la otra mujer cada semana y admitió que sentía algo; ella cree que el matrimonio se acaba."},
+{"id":"1qd133a","sub":"Swingers","score":9,"comments":43,"date":"2026-01","type":"Swingers e intercambio","issue":"No era lo esperado","title":"No encuentran una pareja que guste a los dos","text":"En tres años han hecho cinco intercambios y cada vez juegan más por separado. Él echa de menos que sea algo compartido y duda si alguien debe ceder."},
+{"id":"1nbhrpg","sub":"offmychest","score":542,"comments":83,"date":"2025-09","type":"Trío","issue":"Amistades","title":"Un trío entre amigos acabó con todo el grupo","text":"Dos de los tres se adelantaron cuando la novia de él había pedido que esperaran, y una mintió a su pareja. Lo cuenta una amiga que ve deshacerse el grupo."},
+{"id":"1mrf7sl","sub":"openmarriageregret","score":48,"comments":61,"date":"2025-08","type":"Trío","issue":"Atención desigual","title":"Se sintió de más en su propio trío","text":"Su mujer y la invitada siguieron casi tres horas sin él. La segunda vez conectaron aún más, y él teme que ella encontrara algo que le falta en casa."},
+{"id":"1uiu3iw","sub":"relationship_advice","score":1,"comments":154,"date":"2026-06","type":"Trío","issue":"Presión","title":"«O trío o lo dejamos», y ella cedió","text":"A ella la idea le hace sentirse mal, pero aceptó cuando él puso la relación en juego. Siente que ella lo eligió a él y él no la eligió a ella."},
+{"id":"1vlvbbu","sub":"Swingers","score":1,"comments":31,"date":"2026-08","type":"Swingers e intercambio","issue":"Desigualdad","title":"Ella lleva quince años en el ambiente; él acaba de llegar","text":"Él quiere empezar jugando siempre juntos y ella está acostumbrada a ir por libre en las fiestas. Se siente un trámite y está perdiendo el interés."},
+{"id":"1rg8hjz","sub":"openmarriageregret","score":106,"comments":21,"date":"2026-02","type":"Trío","issue":"Presión","title":"La convenció, pero quien lo disfrutó fue ella","text":"A él le molestó recibir menos atención y le exigió cortar el contacto con la otra chica. La discusión sacó a la luz la presión previa y ella lo dejó."},
+{"id":"d2uwad","sub":"relationships","score":87,"comments":58,"date":"2019-09","type":"Swingers e intercambio","issue":"Mentiras","title":"Probaron el intercambio tras una infidelidad y él volvió a engañarla","text":"A él le costaba respetar las normas y ella decidió parar. Años después descubrió que la había engañado durante el embarazo, y él culpó en parte a haberlo dejado."},
+{"id":"1r0o3lj","sub":"polyamory","score":18,"comments":34,"date":"2026-02","type":"Trío","issue":"Autoestima","title":"Quería hacerlo, pero su cuerpo se bloqueó","text":"Todo era consentido y nadie le presionó. Aun así, al estar junto al mejor amigo de su pareja no pudo tener una erección y afloraron miedos antiguos."},
+{"id":"1srxsaz","sub":"Swingers","score":74,"comments":61,"date":"2026-04","type":"Trío","issue":"Atención desigual","title":"Muchos tríos buenos y uno que lo cambió todo","text":"Él se besó aparte con una amiga de la invitada y luego centró su atención en la «nueva». Tras cuatro años juntos, ella se siente insegura y poco querida."},
+{"id":"3l7uht","sub":"relationships","score":34,"comments":47,"date":"2015-09","type":"Swingers e intercambio","issue":"Acuerdos y límites","title":"La propuesta de un compañero derivó en mensajes sexuales","text":"Un colega swinger se lo propuso a su mujer y él no se negó con claridad. Ella siguió escribiéndose con él y no entendía por qué le dolía."},
+{"id":"1gv55q7","sub":"openmarriageregret","score":47,"comments":48,"date":"2024-11","type":"Relación abierta","issue":"Desigualdad","title":"Cuatro años abiertos para él; dos semanas para ella","text":"Cuando ella empezó a hablar con otro hombre, él miró su móvil y vio que habían ido más lejos de lo que decía. Cerró la relación, y a ella le parece injusto."},
+{"id":"fuxacc","sub":"relationship_advice","score":5,"comments":42,"date":"2020-04","type":"Trío","issue":"Acuerdos y límites","title":"Se adelantó por mensaje y lo estropeó antes de empezar","text":"Pidió fotos íntimas al amigo con el que planeaban el trío dando por hecho que valía. El amigo se sintió incómodo y su novia dejó de hablarle."},
+{"id":"1vd7v25","sub":"polyamory","score":16,"comments":14,"date":"2026-08","type":"Relación a tres","issue":"Autoestima","title":"La tercera persona también puede sentirse fuera","text":"Tras su primer trío con la pareja con la que sale, supo que habían vuelto a acostarse sin ella. La tranquilizan, pero siente que no es suficiente."},
+{"id":"kl17y3","sub":"relationship_advice","score":376,"comments":134,"date":"2020-12","type":"Trío","issue":"Presión","title":"Él no deja de pedirlo y ella se está hundiendo","text":"Le ha dicho que no le apetece y él responde que sería para él. Ella, que ya sufría depresión, piensa en aceptar solo para que pare."},
+{"id":"1viadlj","sub":"nonmonogamy","score":8,"comments":13,"date":"2026-08","type":"Trío","issue":"Sentimientos","title":"Le cuesta dejar al amigo con el que hacían tríos","text":"Empezó a verlo a solas con el acuerdo de su marido, pero a él le afecta más de lo que admite. Ella nota que también siente más de lo previsto."},
+{"id":"d58m6n","sub":"relationships","score":235,"comments":146,"date":"2019-09","type":"Swingers e intercambio","issue":"Acuerdos y límites","title":"Él iría a un club swinger sin ella y no ve el problema","text":"Para ella rompería su relación monógama; él se rio y llamó ilógica su postura. La discusión le hace dudar de irse a vivir juntos."},
+{"id":"1q1pi10","sub":"offmychest","score":3,"comments":5,"date":"2026-01","type":"Trío","issue":"Presión","title":"Dijo que no varias veces y ellas siguieron","text":"La chica que le gustaba apareció con una amiga para hacer un trío. Llegó a empezar, se sintió forzado, lo paró y dejó de verla."},
+{"id":"1pkn5am","sub":"polyamory","score":112,"comments":52,"date":"2025-12","type":"Trío","issue":"Celos","title":"Le dijo que sí y se enfadó al escuchar los detalles","text":"Ella le pidió permiso por mensaje antes de un trío en un club. Él aceptó, pero luego confesó que quería vivir esa primera vez con ella."},
+{"id":"1pu96cj","sub":"openmarriageregret","score":0,"comments":25,"date":"2025-12","type":"Relación abierta","issue":"Mentiras","title":"Abrieron el matrimonio y él mintió sobre el preservativo","text":"Se acostó con otra mujer tras una discusión, sin tenerlo claro, y ocultó que no usó protección. Siguieron meses de peleas y terapia, con cuatro hijos."},
+{"id":"hvq5uv","sub":"relationship_advice","score":79,"comments":63,"date":"2020-07","type":"Trío","issue":"Amistades","title":"Todos sabían lo del trío menos él","text":"Su novia había estado con dos de sus amigos días antes de conocerlo. No le molesta su pasado, sino que los tres se lo ocultaran durante dos años."},
+{"id":"1scad56","sub":"TrueOffMyChest","score":158,"comments":14,"date":"2026-04","type":"Trío","issue":"Alcohol y consentimiento","title":"Rechazó el trío y él intentó forzarla · Contiene agresión sexual","text":"Una amiga insistía en que se acostara con su novio. Ella dijo que no, pero él se le echó encima en su casa, y sospecha que su amiga lo sabía."}
+]
+</script>
+<script>
+const stories = JSON.parse(document.getElementById("data").textContent);
+const form = document.getElementById("filters");
+const cards = document.getElementById("cards");
+const month = new Intl.DateTimeFormat("es", {month: "short", year: "numeric", timeZone: "UTC"});
+const make = (tag, text, className = "") => Object.assign(document.createElement(tag), {textContent: text, className});
+
+for (const key of ["type", "issue", "sub"]) {
+  const values = [...new Set(stories.map(story => story[key]))].sort((a, b) => a.localeCompare(b, "es"));
+  for (const value of values) {
+    form.elements[key].add(new Option(key === "sub" ? "r/" + value : value, value));
+  }
+}
+
+function render() {
+  const {type, issue, sub, sort} = Object.fromEntries(new FormData(form));
+  const shown = stories.filter(story => (!type || story.type === type) && (!issue || story.issue === issue) && (!sub || story.sub === sub));
+  if (sort === "comments") shown.sort((a, b) => b.comments - a.comments);
+  if (sort === "date") shown.sort((a, b) => b.date.localeCompare(a.date));
+  cards.replaceChildren(...shown.map(story => {
+    const card = make("li", "", "card");
+    const tags = make("div", "", "tags");
+    tags.append(make("span", story.type), make("span", story.issue));
+    const link = Object.assign(make("a", story.title), {
+      href: `https://www.reddit.com/r/${story.sub}/comments/${story.id}/`, target: "_blank", rel: "noopener noreferrer"
+    });
+    const heading = make("h2", "");
+    heading.append(link);
+    const votes = `${story.score} ${story.score === 1 ? "voto" : "votos"}`;
+    card.append(tags, heading, make("p", story.text), make("p", `r/${story.sub} · ${votes} · ${story.comments} comentarios · ${month.format(new Date(story.date + "-01"))}`, "meta"));
+    return card;
+  }));
+  document.getElementById("count").textContent = `${shown.length} de ${stories.length} historias`;
+  document.getElementById("empty").hidden = shown.length > 0;
+}
+
+form.addEventListener("change", render);
+form.addEventListener("reset", () => setTimeout(render));
+form.addEventListener("submit", event => event.preventDefault());
+render();
+</script>
+</body>
+</html>
